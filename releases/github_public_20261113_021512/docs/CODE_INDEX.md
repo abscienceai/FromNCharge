@@ -1,0 +1,177 @@
+# Original research code index
+
+This inventory lists included source files without claiming all stages are required by the final manuscript.
+
+## src
+
+- `src/01_berlin_monthly_audit.py`
+- `src/02_london_source_audit.py`
+- `src/03_london_detailed_audit.py`
+- `src/04_london_linkage_quality_audit.py`
+- `src/05_london_relational_build.py`
+- `src/06_london_spatial_readiness.py`
+
+## src/cities
+
+- `src/cities/stage10b_london_graph.py`
+- `src/cities/stage10c_graphs.py`
+- `src/cities/stage10d_charger_snap.py`
+- `src/cities/stage10e_london_incident_pilot.py`
+- `src/cities/stage10f_london_temporal_validation.py`
+- `src/cities/stage10g_date_repair.py`
+
+## src/figures
+
+- `src/figures/stage18au_english_essential_figures.py`
+- `src/figures/stage_fig14_15_sf.py`
+- `src/figures/stage_fig16_17_and_sf_inventory.py`
+
+## src/ingestion
+
+- `src/ingestion/stage07_acquire.py`
+- `src/ingestion/stage08_charging.py`
+- `src/ingestion/stage08b_09a.py`
+- `src/ingestion/stage09b_energy_audit.py`
+- `src/ingestion/stage09c_energy_linkage.py`
+- `src/ingestion/stage09d_hf_epfl_diagnostic.py`
+- `src/ingestion/stage09e_temporal_alignment.py`
+- `src/ingestion/stage10a_osm_acquisition.py`
+- `src/ingestion/stage11a_hazard_acquire.py`
+- `src/ingestion/stage11b_hazard_audit.py`
+- `src/ingestion/stage11c_regional_hazards.py`
+- `src/ingestion/stage12a_infrastructure.py`
+- `src/ingestion/stage12b_repair_and_reliability.py`
+- `src/ingestion/stage12c_psps_geography.py`
+
+## src/simulation
+
+- `src/simulation/stage13a_london_energy.py`
+- `src/simulation/stage13b_fix.py`
+- `src/simulation/stage13b_measured_charge_windows.py`
+- `src/simulation/stage13c_empirical_transfer.py`
+- `src/simulation/stage14a_london_charger_access.py`
+- `src/simulation/stage14b_london_capacity.py`
+- `src/simulation/stage14c_energy_capacity.py`
+- `src/simulation/stage14d_joint_road_site.py`
+- `src/simulation/stage14e_joint_mission_capacity.py`
+- `src/simulation/stage15a_full_london_joint.py`
+- `src/simulation/stage15b_paired_effects.py`
+- `src/simulation/stage15c_soc_sensitivity.py`
+- `src/simulation/stage15d_dispatch_routes.py`
+- `src/simulation/stage15e_joint_dispatch_charge.py`
+- `src/simulation/stage15f_paired_decomposition.py`
+- `src/simulation/stage15g_strict_assignment_audit.py`
+- `src/simulation/stage15h_cluster_bootstrap.py`
+- `src/simulation/stage15i_incident_cluster_robustness.py`
+- `src/simulation/stage16a_anchor_mask_robustness.py`
+- `src/simulation/stage16b_topology_mechanisms.py`
+- `src/simulation/stage16d_equal164_full.py`
+- `src/simulation/stage16d_equal164_pilot.py`
+- `src/simulation/stage16d_equal164_singlemask.py`
+- `src/simulation/stage16e_station_cluster.py`
+- `src/simulation/stage16f_manuscript_audit.py`
+- `src/simulation/stage17l_sf_directed_incident_routes.py`
+- `src/simulation/stage17m_sf_roundtrip_geometry.py`
+- `src/simulation/stage17n_sf_precharge_energy.py`
+- `src/simulation/stage17p_sf_charge_detours.py`
+- `src/simulation/stage17s_sf_site_loss.py`
+- `src/simulation/stage17t_sf_joint.py`
+- `src/simulation/stage18ai_eta080_engine_copy.py`
+- `src/simulation/stage18ai_eta090_engine_copy.py`
+- `src/simulation/stage18ai_eta095_engine_copy.py`
+- `src/simulation/stage18g_seattle_directed_roundtrip_pilot.py`
+- `src/simulation/stage18h_seattle_energy_envelope.py`
+- `src/simulation/stage18l_seattle_road_disruption.py`
+- `src/simulation/stage18m_seattle_joint_topology.py`
+- `src/simulation/stage18r_seattle_measured_window_completion.py`
+- `src/simulation/stage18x_berlin_fast_registry_access.py`
+- `src/simulation/stage18y_berlin_joint_pilot.py`
+
+## src/validation
+
+- `src/validation/stage09f_verify.py`
+- `src/validation/stage16c_london_edge_budget_preflight.py`
+- `src/validation/stage16cb_london_equal_budget.py`
+- `src/validation/stage16cc_london_equal164_routes.py`
+- `src/validation/stage16d_input_preflight.py`
+- `src/validation/stage16d_model_contract.py`
+- `src/validation/stage16d_pilot_gate.py`
+- `src/validation/stage16g_manuscript_bridge.py`
+- `src/validation/stage17a_multicity_inventory.py`
+- `src/validation/stage17b_multicity_readiness.py`
+- `src/validation/stage17c_sf_geometry_dispatch_audit.py`
+- `src/validation/stage17d_sf_response_unit_structure.py`
+- `src/validation/stage17e_sf_canonical_cohorts.py`
+- `src/validation/stage17f_sf_timing_unit_area.py`
+- `src/validation/stage17g_sf_official_registry_audit.py`
+- `src/validation/stage17h_sf_esf4_station_geo.py`
+- `src/validation/stage17i_sf_station_road_snap.py`
+- `src/validation/stage17j_sf_directed_graph_preflight.py`
+- `src/validation/stage17k_sf_oneway_semantics.py`
+- `src/validation/stage17o_sf_energy_tail_chargers.py`
+- `src/validation/stage17q_sf_charging_requirement.py`
+- `src/validation/stage17r2_sf_epfl_coverage_reanalysis.py`
+- `src/validation/stage17r_sf_epfl_envelope.py`
+- `src/validation/stage18a_seattle_berlin_readiness.py`
+- `src/validation/stage18aa_berlin_replay.py`
+- `src/validation/stage18ab_four_city_comparability.py`
+- `src/validation/stage18ac_four_city_mechanism_readiness.py`
+- `src/validation/stage18ad_four_city_figures.py`
+- `src/validation/stage18ae_figure_quality.py`
+- `src/validation/stage18af_sensitivity_gate.py`
+- `src/validation/stage18ag_seattle_soc_monotonicity.py`
+- `src/validation/stage18ah_efficiency_engine_preflight.py`
+- `src/validation/stage18ai_seattle_efficiency_replay.py`
+- `src/validation/stage18aj_seattle_eta_response_audit.py`
+- `src/validation/stage18ak_london_factor_inventory.py`
+- `src/validation/stage18al_london14c_reconciliation.py`
+- `src/validation/stage18am_london14c_matched.py`
+- `src/validation/stage18ao_london_port_regression.py`
+- `src/validation/stage18ap_london_port_mechanism.py`
+- `src/validation/stage18aq_london_port_station_diagnostic.py`
+- `src/validation/stage18ar_evidence_lock.py`
+- `src/validation/stage18b_seattle_berlin_semantic_gate.py`
+- `src/validation/stage18c_seattle_berlin_cohorts.py`
+- `src/validation/stage18d_station_reference_berlin_baseline.py`
+- `src/validation/stage18e_seattle_station_spatial_gate.py`
+- `src/validation/stage18f_seattle_road_semantics_preflight.py`
+- `src/validation/stage18i_seattle_paired_soc_thresholds.py`
+- `src/validation/stage18j_seattle_disruption_design.py`
+- `src/validation/stage18k_seattle_physical_road_masks.py`
+- `src/validation/stage18n_seattle_joint_energy_audit.py`
+- `src/validation/stage18o_seattle_joint_manuscript_gate.py`
+- `src/validation/stage18p_measured_charging_readiness.py`
+- `src/validation/stage18q_epfl_measured_windows.py`
+- `src/validation/stage18s_seattle_charge_essential_validation.py`
+- `src/validation/stage18t_seattle_manuscript_milestone.py`
+- `src/validation/stage18u_four_city_readiness.py`
+- `src/validation/stage18v2_london_actual_schema_reconciliation.py`
+- `src/validation/stage18v_london_equal164_crosscheck.py`
+- `src/validation/stage18w_berlin_source_preflight.py`
+- `src/validation/stage18z_berlin_joint_audit.py`
+- `src/validation/stage19a_epfl_cohort_preflight.py`
+- `src/validation/stage19b_epfl_source_reconciliation.py`
+- `src/validation/stage19c_epfl_distribution_lineage.py`
+- `src/validation/stage19d_epfl_session_join.py`
+- `src/validation/stage19e_epfl_timestamp_preflight.py`
+- `src/validation/stage19f_epfl_same_window_replay.py`
+- `src/validation/stage19g_london_first_window_replay.py`
+- `src/validation/stage19h_first_window_gate_decomposition.py`
+- `src/validation/stage19i_nominal_measured_threshold_screen.py`
+- `src/validation/stage19j_real_mission_replay_contract.py`
+- `src/validation/stage19k_event_level_physics_contract.py`
+- `src/validation/stage19l_seattle_paired_mission_replay.py`
+- `src/validation/stage19m_false_safe_diagnostics.py`
+- `src/validation/stage19n_robustness_and_clustering.py`
+- `src/validation/stage20a_london_port_pair_diagnostics.py`
+- `src/validation/stage20b_assignment_mechanism_audit.py`
+- `src/validation/stage20c_london_site_identity_audit.py`
+- `src/validation/stage20e_london_protected_port_counterfactual.py`
+- `src/validation/stage20f_london_train_selected_policy.py`
+- `src/validation/stage20g_unit_corrected_protected_policy.py`
+- `src/validation/stage20h_full_survivor.py`
+- `src/validation/stage20i_london_policy_explanation.py`
+- `src/validation/stage21a_sf_berlin_readiness.py`
+- `src/validation/stage21b_existing_city_experiments.py`
+- `src/validation/stage21c_four_city_evidence.py`
+

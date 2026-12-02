@@ -1,0 +1,8 @@
+MISSION_PAIR_COLUMNS: ['incident_number', 'station_name', 'date', 'dispatch_count', 'observed_median_travel_s', 'observed_min_travel_s', 'observed_max_travel_s', 'directed_distance_m', 'split', 'predicted_distance_s', 'predicted_constant_s']
+Traceback (most recent call last):
+  File "/home/msoylu/alper/FromNCharge/src/validation/stage16cc_london_equal164_routes.py", line 714, in <module>
+    main()
+  File "/home/msoylu/alper/FromNCharge/src/validation/stage16cc_london_equal164_routes.py", line 370, in main
+    assert len(missions) == 3096
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError

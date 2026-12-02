@@ -1,0 +1,22 @@
+{
+  "distinct_figures": 5,
+  "figure_bundle": "results/release/stage18at_verified_original_figures.zip",
+  "figure_bundle_sha256": "365465df808415acbf89b446a014780a1556a382eb8e5a5b0e9ef46314dfc866",
+  "figure_manifest": "results/release/stage18at_verified_figures_manifest.csv",
+  "figure_manifest_sha256": "c1f895e1f4b05171120a4378e7f3e9cfd4466a9a858cdb0884c33b9fad72fb26",
+  "further_figures_automatically_approved": false,
+  "github_published": false,
+  "manuscript_modified": false,
+  "other_candidate_inventory": "results/release/stage18at_other_figure_candidates.csv",
+  "other_candidate_inventory_sha256": "7c2a0a2fe8f4affa5c721fe0d2ba4c21890a2cb34d8b5912d4b91d4127fc2c3a",
+  "raw_data_included": false,
+  "simulation_rerun": false,
+  "source18ad_audit_sha256": "6b2f40dabda7c741244c9c74ce2d4df0dacc4d2e48414733a9e44b9c1ce1b6f8",
+  "source18ar_audit_sha256": "79705e0ca817d29d5a0cc1bf0f5794a99f93621666c6f9d1a41659448fc943a2",
+  "source18ar_manifest_sha256": "68346354137cfe8635bd19013b2ad69595dbc2f12ee9f68e13125f20f35c853b",
+  "source18ar_notes_sha256": "06fbb2e245003b0bd43554d7d83c19693816b7091aee7dfca890b68e3e2e2586",
+  "stage": "0.18AT",
+  "status": "FIVE_VERIFIED_FIGURES_FIFTEEN_FORMATS_PACKAGED_FOR_MANUSCRIPT_HANDOFF",
+  "unverified_figure_candidates": 5,
+  "verified_figure_files": 15
+}

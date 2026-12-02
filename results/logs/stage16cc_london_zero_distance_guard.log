@@ -1,0 +1,307 @@
+MISSION_PAIR_COLUMNS: ['incident_number', 'station_name', 'date', 'dispatch_count', 'observed_median_travel_s', 'observed_min_travel_s', 'observed_max_travel_s', 'directed_distance_m', 'split', 'predicted_distance_s', 'predicted_constant_s']
+HOLDOUT_ZERO_DISTANCE_SOURCE_ROWS: 2
+[LIVE] Holdout pairs: 3096 | stations: 101
+[LIVE] Road edges loaded: 200000
+[LIVE] Road edges loaded: 400000
+[LIVE] Road edges loaded: 600000
+[LIVE] Road edges loaded: 800000
+[LIVE] Road edges loaded: 1000000
+[LIVE] Road edges loaded: 1200000
+[LIVE] Road edges loaded: 1400000
+[LIVE] Road edges loaded: 1600000
+[LIVE] Road edges loaded: 1800000
+[LIVE] Road edges loaded: 1977740
+[LIVE] Graph nodes: 1035917 | unique directed arcs: 1977740
+INCIDENT_SNAP_COLUMNS: ['incident_number', 'cal_year', 'incident_group', 'latitude', 'longitude', 'strict_eligible', 'nearest_node_id', 'straight_line_snap_m', 'within_150m', 'within_500m', 'within_3000m', 'in_largest_scc']
+STATION_SCHEMA_DISCOVERY: [{'path': 'results/tables/london_2025_fire_route_pilot.csv', 'columns': ['incident_number', 'station_name', 'observed_travel_seconds', 'directed_route_distance_m', 'station_to_incident_straight_m', 'implied_effective_speed_kmh', 'incident_snap_distance_m', 'note'], 'node_column': None}, {'path': 'results/tables/london_2025_fire_routed_dispatches.csv', 'columns': ['source_csv_row', 'mobilisation_id', 'incident_number', 'station_name', 'date', 'observed_travel_s', 'directed_distance_m', 'incident_snap_m', 'implied_speed_kmh'], 'node_column': None}, {'path': 'results/tables/london_2025_fire_station_incident_pairs.csv', 'columns': ['incident_number', 'station_name', 'date', 'dispatch_count', 'observed_median_travel_s', 'observed_min_travel_s', 'observed_max_travel_s', 'directed_distance_m', 'split', 'predicted_distance_s', 'predicted_constant_s'], 'node_column': None}, {'path': 'results/tables/london_2025_fire_station_incident_pairs_dated.csv', 'columns': ['incident_number', 'station_name', 'date', 'month', 'dispatch_count', 'observed_median_travel_s', 'directed_distance_m', 'median_incident_snap_m', 'split', 'prediction_distance_s', 'prediction_global_s', 'prediction_station_median_s'], 'node_column': None}, {'path': 'results/tables/london_station_road_snap.csv', 'columns': ['station_name', 'official_station', 'latitude_wgs84', 'longitude_wgs84', 'nearest_osm_node_id', 'nearest_node_distance_m', 'within_200m', 'source_crs', 'target_crs'], 'node_column': 'nearest_osm_node_id'}, {'path': 'results/tables/stage13a_london_fire_roundtrip_geometry.csv', 'columns': ['incident_number', 'station_name', 'date', 'split', 'dispatch_count', 'observed_outbound_travel_s', 'outbound_distance_m', 'return_distance_m', 'roundtrip_distance_m'], 'node_column': None}, {'path': 'results/tables/stage14a_london_station_charger_access.csv', 'columns': ['station_name', 'nearest_2026_candidate_source_id', 'station_to_charger_km', 'charger_to_station_km', 'both_directions_routable', 'operational_availability_verified'], 'node_column': None}, {'path': 'results/tables/stage14b_station_assignments.csv', 'columns': ['loss_unit', 'loss_fraction', 'replicate', 'seed', 'assumed_ports_per_proxy', 'remaining_proxy_sites', 'remaining_registry_rows', 'removed_units', 'station_name', 'historical_pair_weight', 'assigned', 'site_position', 'roundtrip_km', 'queue_wait_min', 'service_finish_min'], 'node_column': None}, {'path': 'results/tables/stage14b_station_site_bidirectional_matrix.csv', 'columns': ['station_name', 'charger_road_node_osm_id', 'station_to_site_km', 'site_to_station_km', 'same_site_roundtrip_km', 'charger_operational_verified'], 'node_column': None}, {'path': 'results/tables/stage14d_station_route_changes.csv', 'columns': ['road_design', 'road_rep', 'site_loss', 'site_rep', 'station_name', 'historical_pair_weight', 'selected_site_osm', 'original_roundtrip_km', 'disrupted_roundtrip_km', 'newly_unreachable', 'within_5km_each_leg'], 'node_column': None}, {'path': 'results/tables/stage15h_station_level_coupled_outcomes.csv', 'columns': ['road_case', 'road_replicate', 'site_loss_fraction', 'site_replicate', 'ports_per_site', 'vehicle_profile', 'starting_soc', 'measured_source', 'reserve_policy', 'station_name', 'holdout_pairs_at_station', 'strict_old_geometry_feasible', 'strict_disrupted_frozen_feasible', 'strict_disrupted_refitted_feasible'], 'node_column': None}, {'path': 'results/tables/stage16cc_london_holdout_identity_manifest.csv', 'columns': ['incident_number', 'station_name', 'dated_source_date', 'dated_source_split', 'crosswalk_method'], 'node_column': None}]
+COMPLETE_STATION_SOURCES: ['results/tables/london_station_road_snap.csv']
+STATION_MAPPING_BASELINE_ERRORS: [('results/tables/london_station_road_snap.csv', 0.0, 0.0)]
+[LIVE] Station source selected: results/tables/london_station_road_snap.csv
+[LIVE] Intact baseline station: 20 / 101
+[LIVE] Intact baseline station: 40 / 101
+[LIVE] Intact baseline station: 60 / 101
+[LIVE] Intact baseline station: 80 / 101
+[LIVE] Intact baseline station: 100 / 101
+[LIVE] Intact baseline station: 101 / 101
+[LIVE] 3096 intact outbound routes reproduced. Maximum error m: 0.0
+[LIVE] Routing mask 1 /33: original101__equal164__rep00 | removed arcs: 164
+[LIVE] Mask 1 /33 | station 20 / 101
+[LIVE] Mask 1 /33 | station 40 / 101
+[LIVE] Mask 1 /33 | station 60 / 101
+[LIVE] Mask 1 /33 | station 80 / 101
+[LIVE] Mask 1 /33 | station 100 / 101
+[LIVE] Mask 1 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 1 /33 | unreachable: 21 | detoured >10m: 706
+[LIVE] Routing mask 2 /33: original101__equal164__rep01 | removed arcs: 164
+[LIVE] Mask 2 /33 | station 20 / 101
+[LIVE] Mask 2 /33 | station 40 / 101
+[LIVE] Mask 2 /33 | station 60 / 101
+[LIVE] Mask 2 /33 | station 80 / 101
+[LIVE] Mask 2 /33 | station 100 / 101
+[LIVE] Mask 2 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 2 /33 | unreachable: 21 | detoured >10m: 714
+[LIVE] Routing mask 3 /33: original101__equal164__rep02 | removed arcs: 164
+[LIVE] Mask 3 /33 | station 20 / 101
+[LIVE] Mask 3 /33 | station 40 / 101
+[LIVE] Mask 3 /33 | station 60 / 101
+[LIVE] Mask 3 /33 | station 80 / 101
+[LIVE] Mask 3 /33 | station 100 / 101
+[LIVE] Mask 3 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 3 /33 | unreachable: 21 | detoured >10m: 723
+[LIVE] Routing mask 4 /33: original101__equal164__rep03 | removed arcs: 164
+[LIVE] Mask 4 /33 | station 20 / 101
+[LIVE] Mask 4 /33 | station 40 / 101
+[LIVE] Mask 4 /33 | station 60 / 101
+[LIVE] Mask 4 /33 | station 80 / 101
+[LIVE] Mask 4 /33 | station 100 / 101
+[LIVE] Mask 4 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 4 /33 | unreachable: 21 | detoured >10m: 710
+[LIVE] Routing mask 5 /33: original101__equal164__rep04 | removed arcs: 164
+[LIVE] Mask 5 /33 | station 20 / 101
+[LIVE] Mask 5 /33 | station 40 / 101
+[LIVE] Mask 5 /33 | station 60 / 101
+[LIVE] Mask 5 /33 | station 80 / 101
+[LIVE] Mask 5 /33 | station 100 / 101
+[LIVE] Mask 5 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 5 /33 | unreachable: 21 | detoured >10m: 713
+[LIVE] Routing mask 6 /33: original101__equal164__rep05 | removed arcs: 164
+[LIVE] Mask 6 /33 | station 20 / 101
+[LIVE] Mask 6 /33 | station 40 / 101
+[LIVE] Mask 6 /33 | station 60 / 101
+[LIVE] Mask 6 /33 | station 80 / 101
+[LIVE] Mask 6 /33 | station 100 / 101
+[LIVE] Mask 6 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 6 /33 | unreachable: 21 | detoured >10m: 717
+[LIVE] Routing mask 7 /33: original101__equal164__rep06 | removed arcs: 164
+[LIVE] Mask 7 /33 | station 20 / 101
+[LIVE] Mask 7 /33 | station 40 / 101
+[LIVE] Mask 7 /33 | station 60 / 101
+[LIVE] Mask 7 /33 | station 80 / 101
+[LIVE] Mask 7 /33 | station 100 / 101
+[LIVE] Mask 7 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 7 /33 | unreachable: 21 | detoured >10m: 718
+[LIVE] Routing mask 8 /33: original101__equal164__rep07 | removed arcs: 164
+[LIVE] Mask 8 /33 | station 20 / 101
+[LIVE] Mask 8 /33 | station 40 / 101
+[LIVE] Mask 8 /33 | station 60 / 101
+[LIVE] Mask 8 /33 | station 80 / 101
+[LIVE] Mask 8 /33 | station 100 / 101
+[LIVE] Mask 8 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 8 /33 | unreachable: 21 | detoured >10m: 695
+[LIVE] Routing mask 9 /33: corridor_q25__equal164__rep00 | removed arcs: 164
+[LIVE] Mask 9 /33 | station 20 / 101
+[LIVE] Mask 9 /33 | station 40 / 101
+[LIVE] Mask 9 /33 | station 60 / 101
+[LIVE] Mask 9 /33 | station 80 / 101
+[LIVE] Mask 9 /33 | station 100 / 101
+[LIVE] Mask 9 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 9 /33 | unreachable: 75 | detoured >10m: 982
+[LIVE] Routing mask 10 /33: corridor_q25__equal164__rep01 | removed arcs: 164
+[LIVE] Mask 10 /33 | station 20 / 101
+[LIVE] Mask 10 /33 | station 40 / 101
+[LIVE] Mask 10 /33 | station 60 / 101
+[LIVE] Mask 10 /33 | station 80 / 101
+[LIVE] Mask 10 /33 | station 100 / 101
+[LIVE] Mask 10 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 10 /33 | unreachable: 60 | detoured >10m: 980
+[LIVE] Routing mask 11 /33: corridor_q25__equal164__rep02 | removed arcs: 164
+[LIVE] Mask 11 /33 | station 20 / 101
+[LIVE] Mask 11 /33 | station 40 / 101
+[LIVE] Mask 11 /33 | station 60 / 101
+[LIVE] Mask 11 /33 | station 80 / 101
+[LIVE] Mask 11 /33 | station 100 / 101
+[LIVE] Mask 11 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 11 /33 | unreachable: 60 | detoured >10m: 996
+[LIVE] Routing mask 12 /33: corridor_q25__equal164__rep03 | removed arcs: 164
+[LIVE] Mask 12 /33 | station 20 / 101
+[LIVE] Mask 12 /33 | station 40 / 101
+[LIVE] Mask 12 /33 | station 60 / 101
+[LIVE] Mask 12 /33 | station 80 / 101
+[LIVE] Mask 12 /33 | station 100 / 101
+[LIVE] Mask 12 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 12 /33 | unreachable: 39 | detoured >10m: 981
+[LIVE] Routing mask 13 /33: corridor_q25__equal164__rep04 | removed arcs: 164
+[LIVE] Mask 13 /33 | station 20 / 101
+[LIVE] Mask 13 /33 | station 40 / 101
+[LIVE] Mask 13 /33 | station 60 / 101
+[LIVE] Mask 13 /33 | station 80 / 101
+[LIVE] Mask 13 /33 | station 100 / 101
+[LIVE] Mask 13 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 13 /33 | unreachable: 75 | detoured >10m: 982
+[LIVE] Routing mask 14 /33: corridor_q25__equal164__rep05 | removed arcs: 164
+[LIVE] Mask 14 /33 | station 20 / 101
+[LIVE] Mask 14 /33 | station 40 / 101
+[LIVE] Mask 14 /33 | station 60 / 101
+[LIVE] Mask 14 /33 | station 80 / 101
+[LIVE] Mask 14 /33 | station 100 / 101
+[LIVE] Mask 14 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 14 /33 | unreachable: 75 | detoured >10m: 1004
+[LIVE] Routing mask 15 /33: corridor_q25__equal164__rep06 | removed arcs: 164
+[LIVE] Mask 15 /33 | station 20 / 101
+[LIVE] Mask 15 /33 | station 40 / 101
+[LIVE] Mask 15 /33 | station 60 / 101
+[LIVE] Mask 15 /33 | station 80 / 101
+[LIVE] Mask 15 /33 | station 100 / 101
+[LIVE] Mask 15 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 15 /33 | unreachable: 75 | detoured >10m: 962
+[LIVE] Routing mask 16 /33: corridor_q25__equal164__rep07 | removed arcs: 164
+[LIVE] Mask 16 /33 | station 20 / 101
+[LIVE] Mask 16 /33 | station 40 / 101
+[LIVE] Mask 16 /33 | station 60 / 101
+[LIVE] Mask 16 /33 | station 80 / 101
+[LIVE] Mask 16 /33 | station 100 / 101
+[LIVE] Mask 16 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 16 /33 | unreachable: 75 | detoured >10m: 979
+[LIVE] Routing mask 17 /33: corridor_q50__equal164__rep00 | removed arcs: 164
+[LIVE] Mask 17 /33 | station 20 / 101
+[LIVE] Mask 17 /33 | station 40 / 101
+[LIVE] Mask 17 /33 | station 60 / 101
+[LIVE] Mask 17 /33 | station 80 / 101
+[LIVE] Mask 17 /33 | station 100 / 101
+[LIVE] Mask 17 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 17 /33 | unreachable: 2 | detoured >10m: 692
+[LIVE] Routing mask 18 /33: corridor_q50__equal164__rep01 | removed arcs: 164
+[LIVE] Mask 18 /33 | station 20 / 101
+[LIVE] Mask 18 /33 | station 40 / 101
+[LIVE] Mask 18 /33 | station 60 / 101
+[LIVE] Mask 18 /33 | station 80 / 101
+[LIVE] Mask 18 /33 | station 100 / 101
+[LIVE] Mask 18 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 18 /33 | unreachable: 2 | detoured >10m: 691
+[LIVE] Routing mask 19 /33: corridor_q50__equal164__rep02 | removed arcs: 164
+[LIVE] Mask 19 /33 | station 20 / 101
+[LIVE] Mask 19 /33 | station 40 / 101
+[LIVE] Mask 19 /33 | station 60 / 101
+[LIVE] Mask 19 /33 | station 80 / 101
+[LIVE] Mask 19 /33 | station 100 / 101
+[LIVE] Mask 19 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 19 /33 | unreachable: 2 | detoured >10m: 696
+[LIVE] Routing mask 20 /33: corridor_q50__equal164__rep03 | removed arcs: 164
+[LIVE] Mask 20 /33 | station 20 / 101
+[LIVE] Mask 20 /33 | station 40 / 101
+[LIVE] Mask 20 /33 | station 60 / 101
+[LIVE] Mask 20 /33 | station 80 / 101
+[LIVE] Mask 20 /33 | station 100 / 101
+[LIVE] Mask 20 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 20 /33 | unreachable: 2 | detoured >10m: 690
+[LIVE] Routing mask 21 /33: corridor_q50__equal164__rep04 | removed arcs: 164
+[LIVE] Mask 21 /33 | station 20 / 101
+[LIVE] Mask 21 /33 | station 40 / 101
+[LIVE] Mask 21 /33 | station 60 / 101
+[LIVE] Mask 21 /33 | station 80 / 101
+[LIVE] Mask 21 /33 | station 100 / 101
+[LIVE] Mask 21 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 21 /33 | unreachable: 2 | detoured >10m: 700
+[LIVE] Routing mask 22 /33: corridor_q50__equal164__rep05 | removed arcs: 164
+[LIVE] Mask 22 /33 | station 20 / 101
+[LIVE] Mask 22 /33 | station 40 / 101
+[LIVE] Mask 22 /33 | station 60 / 101
+[LIVE] Mask 22 /33 | station 80 / 101
+[LIVE] Mask 22 /33 | station 100 / 101
+[LIVE] Mask 22 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 22 /33 | unreachable: 2 | detoured >10m: 695
+[LIVE] Routing mask 23 /33: corridor_q50__equal164__rep06 | removed arcs: 164
+[LIVE] Mask 23 /33 | station 20 / 101
+[LIVE] Mask 23 /33 | station 40 / 101
+[LIVE] Mask 23 /33 | station 60 / 101
+[LIVE] Mask 23 /33 | station 80 / 101
+[LIVE] Mask 23 /33 | station 100 / 101
+[LIVE] Mask 23 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 23 /33 | unreachable: 2 | detoured >10m: 667
+[LIVE] Routing mask 24 /33: corridor_q50__equal164__rep07 | removed arcs: 164
+[LIVE] Mask 24 /33 | station 20 / 101
+[LIVE] Mask 24 /33 | station 40 / 101
+[LIVE] Mask 24 /33 | station 60 / 101
+[LIVE] Mask 24 /33 | station 80 / 101
+[LIVE] Mask 24 /33 | station 100 / 101
+[LIVE] Mask 24 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 24 /33 | unreachable: 0 | detoured >10m: 692
+[LIVE] Routing mask 25 /33: corridor_q75__equal164__rep00 | removed arcs: 164
+[LIVE] Mask 25 /33 | station 20 / 101
+[LIVE] Mask 25 /33 | station 40 / 101
+[LIVE] Mask 25 /33 | station 60 / 101
+[LIVE] Mask 25 /33 | station 80 / 101
+[LIVE] Mask 25 /33 | station 100 / 101
+[LIVE] Mask 25 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 25 /33 | unreachable: 0 | detoured >10m: 391
+[LIVE] Routing mask 26 /33: corridor_q75__equal164__rep01 | removed arcs: 164
+[LIVE] Mask 26 /33 | station 20 / 101
+[LIVE] Mask 26 /33 | station 40 / 101
+[LIVE] Mask 26 /33 | station 60 / 101
+[LIVE] Mask 26 /33 | station 80 / 101
+[LIVE] Mask 26 /33 | station 100 / 101
+[LIVE] Mask 26 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 26 /33 | unreachable: 0 | detoured >10m: 371
+[LIVE] Routing mask 27 /33: corridor_q75__equal164__rep02 | removed arcs: 164
+[LIVE] Mask 27 /33 | station 20 / 101
+[LIVE] Mask 27 /33 | station 40 / 101
+[LIVE] Mask 27 /33 | station 60 / 101
+[LIVE] Mask 27 /33 | station 80 / 101
+[LIVE] Mask 27 /33 | station 100 / 101
+[LIVE] Mask 27 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 27 /33 | unreachable: 0 | detoured >10m: 398
+[LIVE] Routing mask 28 /33: corridor_q75__equal164__rep03 | removed arcs: 164
+[LIVE] Mask 28 /33 | station 20 / 101
+[LIVE] Mask 28 /33 | station 40 / 101
+[LIVE] Mask 28 /33 | station 60 / 101
+[LIVE] Mask 28 /33 | station 80 / 101
+[LIVE] Mask 28 /33 | station 100 / 101
+[LIVE] Mask 28 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 28 /33 | unreachable: 0 | detoured >10m: 393
+[LIVE] Routing mask 29 /33: corridor_q75__equal164__rep04 | removed arcs: 164
+[LIVE] Mask 29 /33 | station 20 / 101
+[LIVE] Mask 29 /33 | station 40 / 101
+[LIVE] Mask 29 /33 | station 60 / 101
+[LIVE] Mask 29 /33 | station 80 / 101
+[LIVE] Mask 29 /33 | station 100 / 101
+[LIVE] Mask 29 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 29 /33 | unreachable: 0 | detoured >10m: 381
+[LIVE] Routing mask 30 /33: corridor_q75__equal164__rep05 | removed arcs: 164
+[LIVE] Mask 30 /33 | station 20 / 101
+[LIVE] Mask 30 /33 | station 40 / 101
+[LIVE] Mask 30 /33 | station 60 / 101
+[LIVE] Mask 30 /33 | station 80 / 101
+[LIVE] Mask 30 /33 | station 100 / 101
+[LIVE] Mask 30 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 30 /33 | unreachable: 0 | detoured >10m: 375
+[LIVE] Routing mask 31 /33: corridor_q75__equal164__rep06 | removed arcs: 164
+[LIVE] Mask 31 /33 | station 20 / 101
+[LIVE] Mask 31 /33 | station 40 / 101
+[LIVE] Mask 31 /33 | station 60 / 101
+[LIVE] Mask 31 /33 | station 80 / 101
+[LIVE] Mask 31 /33 | station 100 / 101
+[LIVE] Mask 31 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 31 /33 | unreachable: 0 | detoured >10m: 382
+[LIVE] Routing mask 32 /33: corridor_q75__equal164__rep07 | removed arcs: 164
+[LIVE] Mask 32 /33 | station 20 / 101
+[LIVE] Mask 32 /33 | station 40 / 101
+[LIVE] Mask 32 /33 | station 60 / 101
+[LIVE] Mask 32 /33 | station 80 / 101
+[LIVE] Mask 32 /33 | station 100 / 101
+[LIVE] Mask 32 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 32 /33 | unreachable: 0 | detoured >10m: 382
+[LIVE] Routing mask 33 /33: corridor_q50_repeat__equal164__rep00 | removed arcs: 164
+[LIVE] Mask 33 /33 | station 20 / 101
+[LIVE] Mask 33 /33 | station 40 / 101
+[LIVE] Mask 33 /33 | station 60 / 101
+[LIVE] Mask 33 /33 | station 80 / 101
+[LIVE] Mask 33 /33 | station 100 / 101
+[LIVE] Mask 33 /33 | station 101 / 101
+[LIVE] MASK COMPLETED: 33 /33 | unreachable: 0 | detoured >10m: 710
+
+========== FROMNCHARGE 0.16C-C ==========
+STATUS: LONDON_EQUAL164_HOLDOUT_DIRECTED_ROUTES_AUDITED
+HOLDOUT_PAIRS: 3096
+MASK_COUNT: 33
+BASELINE_MAX_ABS_ERROR_M: 0.0
+VARIANT: corridor_q25 | MASKS: 8 | NEWLY_UNREACHABLE_MIN_MEDIAN_MAX: 39 75.0 75 | DETOURED_GT10M_MEDIAN: 981.5
+VARIANT: corridor_q50 | MASKS: 8 | NEWLY_UNREACHABLE_MIN_MEDIAN_MAX: 0 2.0 2 | DETOURED_GT10M_MEDIAN: 692.0
+VARIANT: corridor_q50_repeat | MASKS: 1 | NEWLY_UNREACHABLE_MIN_MEDIAN_MAX: 0 0.0 0 | DETOURED_GT10M_MEDIAN: 710.0
+VARIANT: corridor_q75 | MASKS: 8 | NEWLY_UNREACHABLE_MIN_MEDIAN_MAX: 0 0.0 0 | DETOURED_GT10M_MEDIAN: 382.0
+VARIANT: original101 | MASKS: 8 | NEWLY_UNREACHABLE_MIN_MEDIAN_MAX: 21 21.0 21 | DETOURED_GT10M_MEDIAN: 713.5
+SUMMARY_SHA256: 45aa65d7cf70d93c7231477106bf1fde8c44527319d2ddd6e725ee9d244e79e5
+AUDIT_SHA256: b082f348f39124c0e3b20a4cadeaa7df4be676873059a94a5c4da29e45a6df2b
+OBSERVED_ROAD_FAILURES: NO
+OBSERVED_EV_MISSION_SUCCESS: NO
+PRISM_MODIFIED: NO
+SEMANTIC_VALIDATION: PASSED

@@ -1,0 +1,7 @@
+[LIVE] Loading London graph and SCC labels
+[LIVE] Verified baseline: 20 stations; 357 site proxies
+[LIVE] Road: intact replicate: 1 completed rows: 128
+[LIVE] Road: half_anchor_arcs replicate: 1 completed rows: 256
+[LIVE] Road: half_anchor_arcs replicate: 2 completed rows: 384
+[LIVE] Road: half_anchor_arcs replicate: 3 completed rows: 512
+[LIVE] Road: all_anchor_arcs replicate: 1 completed rows: 640

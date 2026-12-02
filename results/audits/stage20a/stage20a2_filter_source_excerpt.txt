@@ -1,0 +1,104 @@
+0038 
+0039 WINDOW_MIN = 15.0
+0040 MAX_GAP_MIN = 2.0
+0041 POWER_MAX_W = 50000.0
+0042 
+0162 
+0163 def integrate(run, start, stop):
+0164     """Piecewise trapezoidal AC meter input from real observations."""
+0165     times = [p[0] for p in run]
+0166     powers = [p[1] for p in run]
+0183         gap = times[j] - times[j - 1]
+0184 
+0185         if gap > MAX_GAP_MIN + 1e-8:
+0186             raise RuntimeError('Forbidden interpolation across gap')
+0187 
+0205         gap = max(0.0, t2 - t1)
+0206 
+0207         if gap > MAX_GAP_MIN + 1e-8:
+0208             raise RuntimeError('Large gap in accepted window')
+0209 
+0246                 conflicts += 1
+0247 
+0248             continue
+0249 
+0250         last_t, last_p = t, p
+0285                 runs.append(current)
+0286             current = []
+0287             continue
+0288 
+0289         valid_count += 1
+0293             gaps.append(gap)
+0294 
+0295             if gap > MAX_GAP_MIN + 1e-8 or gap <= 0:
+0296                 runs.append(current)
+0297                 current = []
+0306     for run in runs:
+0307         if len(run) < 2:
+0308             continue
+0309 
+0310         first = run[0][0]
+0506             ):
+0507                 bad_time += 1
+0508                 continue
+0509 
+0510             power = num(row['ac_power_w'])
+0559                 'duration_min': 15,
+0560                 'max_observation_gap_min': fmt(gap),
+0561                 'measured_ac_input_kwh_trapezoidal':
+0562                     fmt(kwh, 8),
+0563                 'positive_energy':
+0564                     'YES' if kwh > 1e-8 else 'NO',
+0565                 'power_50kw_gate_applied': 'YES',
+0572             status = 'CONFLICTING_TIMESTAMPS_EXCLUDED'
+0573         elif windows:
+0574             status = 'COMPLETE_15MIN_WINDOWS'
+0575         else:
+0576             status = 'INSUFFICIENT_CONTIGUOUS_COVERAGE'
+0585                 reference['official_session_id'],
+0586             'raw_power_points': len(source_points),
+0587             'accepted_power_points': qc['valid_points'],
+0588             'invalid_power_points': qc['invalid'],
+0589             'negative_power_points': qc['negative'],
+0590             'over_50kw_points_excluded': qc['above_50kw'],
+0591             'duplicated_timestamps': qc['duplicates'],
+0592             'conflicting_timestamps': qc['conflicts'],
+0594             'p90_sample_gap_min': fmt(qc['p90_gap']),
+0595             'observed_span_min': fmt(qc['span']),
+0596             'complete_15min_windows': len(windows),
+0597             'positive_energy_windows':
+0598                 sum(w[2] > 1e-8 for w in windows),
+0599             'coverage_decision': status,
+0600             'in_existing_linkage_table':
+0601                 'YES' if key in link_keys else 'NO'
+0612         'start_excel_serial', 'end_excel_serial',
+0613         'duration_min', 'max_observation_gap_min',
+0614         'measured_ac_input_kwh_trapezoidal',
+0615         'positive_energy', 'power_50kw_gate_applied',
+0616         'battery_delivered_energy_verified'
+0617     ]
+0650         'verified_sessions_without_power': len(absent),
+0651         'session_coverage_status': dict(quality),
+0652         'complete_15min_windows': len(window_rows),
+0653         'positive_energy_windows':
+0654             sum(r['positive_energy'] == 'YES' for r in window_rows),
+0655         'windows_by_connector': dict(connector_windows),
+0656         'maximum_allowed_measurement_gap_minutes': MAX_GAP_MIN,
+0657         'measurement_power_ceiling_w': POWER_MAX_W,
+0658         'session_csv': str(SESSION_OUT.relative_to(R)),
+0687 
+0688     energies = [
+0689         float(r['measured_ac_input_kwh_trapezoidal'])
+0690         for r in window_rows
+0691     ]
+0693     print('SESSION_COVERAGE_STATUS:', dict(quality), flush=True)
+0694     print(
+0695         'COMPLETE_15MIN_AC_WINDOWS:',
+0696         len(window_rows),
+0697         flush=True
+0698     )
+0699     print(
+0700         'POSITIVE_ENERGY_WINDOWS:',
+0701         report['positive_energy_windows'],
+0702         flush=True
+0703     )

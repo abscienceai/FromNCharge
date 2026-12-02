@@ -1,0 +1,19 @@
+[LIVE] Verified 2025 missions: 16480 pairs; 13328 unique incidents
+[LIVE] Loading London graph and SCC labels
+[LIVE] Charging registry: 583 rows; 578 routable candidate rows
+[LIVE] Computing directed station/incident to charger distances
+[LIVE] Computing directed charger to station/incident distances
+[LIVE] Random charger loss: 0% repeat 1/1 remaining: 578
+[LIVE] Random charger loss: 25% repeat 1/3 remaining: 434
+[LIVE] Random charger loss: 25% repeat 2/3 remaining: 434
+[LIVE] Random charger loss: 25% repeat 3/3 remaining: 434
+[LIVE] Random charger loss: 50% repeat 1/3 remaining: 289
+[LIVE] Random charger loss: 50% repeat 2/3 remaining: 289
+[LIVE] Random charger loss: 50% repeat 3/3 remaining: 289
+[LIVE] Random charger loss: 75% repeat 1/3 remaining: 144
+[LIVE] Random charger loss: 75% repeat 2/3 remaining: 144
+[LIVE] Random charger loss: 75% repeat 3/3 remaining: 144
+[LIVE] Random charger loss: 90% repeat 1/3 remaining: 58
+[LIVE] Random charger loss: 90% repeat 2/3 remaining: 58
+[LIVE] Random charger loss: 90% repeat 3/3 remaining: 58
+[LIVE] Random charger loss: 100% repeat 1/1 remaining: 0

@@ -1,0 +1,102 @@
+{
+  "identity": [
+    "corridor_q25__equal164__rep06",
+    0.9,
+    3,
+    1,
+    "scenario_M",
+    0.15
+  ],
+  "baseline_classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+  "input_sha256": "ef2f69f5f00c6bebfbe718e0b35a82394829f6b15a687dfbf09286b007f171fa",
+  "scenarios": {
+    "GAIN_MINUS_1_BASE_COST": {
+      "requested_training_gain_gap": 1,
+      "cost_margin_multiplier": 1.0,
+      "original_training_gain": 7545,
+      "minimum_allowed_training_gain": 7544,
+      "original_cost": 3117.7682235554207,
+      "base_cost_margin": 155.88841117777105,
+      "cost_cap": 3273.656634733192,
+      "tests": {
+        "NO_LOSS": {
+          "solver_status": 2,
+          "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "PROVEN_INFEASIBLE"
+        },
+        "NO_GAIN": {
+          "solver_status": 2,
+          "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "PROVEN_INFEASIBLE"
+        }
+      },
+      "classification": "UNAVOIDABLE"
+    },
+    "GAIN_MINUS_2_BASE_COST": {
+      "requested_training_gain_gap": 2,
+      "cost_margin_multiplier": 1.0,
+      "original_training_gain": 7545,
+      "minimum_allowed_training_gain": 7543,
+      "original_cost": 3117.7682235554207,
+      "base_cost_margin": 155.88841117777105,
+      "cost_cap": 3273.656634733192,
+      "tests": {
+        "NO_LOSS": {
+          "solver_status": 2,
+          "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "PROVEN_INFEASIBLE"
+        },
+        "NO_GAIN": {
+          "solver_status": 2,
+          "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "PROVEN_INFEASIBLE"
+        }
+      },
+      "classification": "UNAVOIDABLE"
+    },
+    "EXACT_GAIN_DOUBLE_COST_MARGIN": {
+      "requested_training_gain_gap": 0,
+      "cost_margin_multiplier": 2.0,
+      "original_training_gain": 7545,
+      "minimum_allowed_training_gain": 7545,
+      "original_cost": 3117.7682235554207,
+      "base_cost_margin": 155.88841117777105,
+      "cost_cap": 3429.545045910963,
+      "tests": {
+        "NO_LOSS": {
+          "solver_status": 2,
+          "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "PROVEN_INFEASIBLE"
+        },
+        "NO_GAIN": {
+          "solver_status": 2,
+          "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "PROVEN_INFEASIBLE"
+        }
+      },
+      "classification": "UNAVOIDABLE"
+    },
+    "GAIN_MINUS_2_DOUBLE_COST_MARGIN": {
+      "requested_training_gain_gap": 2,
+      "cost_margin_multiplier": 2.0,
+      "original_training_gain": 7545,
+      "minimum_allowed_training_gain": 7543,
+      "original_cost": 3117.7682235554207,
+      "base_cost_margin": 155.88841117777105,
+      "cost_cap": 3429.545045910963,
+      "tests": {
+        "NO_LOSS": {
+          "solver_status": 2,
+          "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "PROVEN_INFEASIBLE"
+        },
+        "NO_GAIN": {
+          "solver_status": 2,
+          "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "PROVEN_INFEASIBLE"
+        }
+      },
+      "classification": "UNAVOIDABLE"
+    }
+  }
+}

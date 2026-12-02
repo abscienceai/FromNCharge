@@ -1,0 +1,33 @@
+{
+  "stage": "0.15I",
+  "status": "INCIDENT_AND_CROSSED_CLUSTER_SENSITIVITY_VERIFIED",
+  "created_utc": "2026-11-08T05:08:08.267890+00:00",
+  "historical_holdout_pairs": 3096,
+  "station_clusters": 101,
+  "unique_holdout_incidents": 2440,
+  "incidents_with_multiple_station_pairs": 508,
+  "pairs_in_multi_station_incidents": 1164,
+  "max_station_pairs_per_incident": 7,
+  "reconstructed_scenario_cells": 32,
+  "verified_station_scenario_rows": 3232,
+  "energy_threshold_boundary_checks": 9696,
+  "paired_effects": 32,
+  "bootstrap_iterations": 2000,
+  "station_bootstrap_seed_reused": 20261108,
+  "incident_and_crossed_bootstrap_seed": 20261109,
+  "source_stage13a_sha256": "b5b61155c8f668a2a0ab64caa304f55383d84a4dc7c948fa938f70f5bbc2dffc",
+  "source_stage15d_sha256": "89617788b19730017ca6f2d5719e6a791050fb3fc21ca5c74b2c19a0a60aa3db",
+  "source_stage15h_sha256": "0d87f4eaff4b217b582fd4d2ba54bd6861b29f80448ed2e970f22fb0d2301ea3",
+  "result_csv": "results/tables/stage15i_cross_cluster_sensitivity.csv",
+  "result_sha256": "c30b454b815efca8183762f6b8a867f4f99ba679a0d8e63f919b34442833bfe7",
+  "limitations": [
+    "Individual outcomes reconstructed from energy rank, not observed electric vehicle missions.",
+    "Crossed Poisson weights are descriptive sensitivity, not a calibrated population confidence interval.",
+    "Site loss masks remain fixed and are not independent bootstrap clusters.",
+    "2026 charger proxies are operationally unverified.",
+    "Vehicle parameters and outages are hypothetical."
+  ],
+  "original_data_modified": false,
+  "existing_audits_modified": false,
+  "manuscript_modified": false
+}

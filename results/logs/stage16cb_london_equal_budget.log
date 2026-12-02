@@ -1,0 +1,10 @@
+[LIVE] Discovered variant counts: {'original101': 101, 'corridor_q25': 0, 'corridor_q50': 0, 'corridor_q75': 0, 'corridor_q50_repeat': 0}
+STATUS: LONDON_ALTERNATIVE_CLOSURES_NOT_IDENTIFIED
+DISCOVERED_FILES: {}
+OTHER_HEADERS: [{'path': 'results/tables/stage16a_alternative_corridor_arcs.csv', 'columns': ['road_variant', 'station_name', 'from_graph_node', 'to_graph_node', 'path_position_fraction', 'charger_candidate_rank_zero_based', 'selection_quantile_target', 'seed', 'observed_road_failure']}, {'path': 'results/tables/stage16a_anchor_mask_sensitivity.csv', 'columns': ['road_variant', 'anchor_count', 'directed_graph_arcs_removed', 'road_variant_seed', 'site_loss_fraction', 'site_replicate', 'site_seed', 'site_mask_source', 'surviving_site_proxies', 'ports_per_site', 'vehicle_profile', 'starting_soc', 'measured_source', 'assumed_power_cap_kw', 'reserve_policy', 'train_gain_old_geometry', 'train_gain_new_geometry', 'holdout_pairs', 'old_nocharge_feasible_pairs', 'new_nocharge_feasible_pairs', 'old_geometry_strict_feasible_pairs', 'disrupted_geometry_frozen_strict_feasible_pairs', 'disrupted_geometry_refit_strict_feasible_pairs', 'disrupted_geometry_refit_fraction', 'incident_unreachable_pairs_in_full_cohort']}, {'path': 'results/tables/stage16a_paired_road_effects.csv', 'columns': ['road_variant', 'site_loss_fraction', 'ports_per_site', 'vehicle_profile', 'starting_soc', 'mask_replicates', 'paired_mean_road_effect_pp', 'paired_median_road_effect_pp', 'min_road_effect_pp', 'max_road_effect_pp', 'these_values_are_confidence_intervals']}, {'path': 'results/tables/stage16a_site_mask_manifest.csv', 'columns': ['loss_fraction', 'replicate', 'random_seed', 'retained_site_proxies', 'mask_sha256', 'mask_provenance', 'observed_site_outage']}]
+Traceback (most recent call last):
+  File "/home/msoylu/alper/FromNCharge/src/validation/stage16cb_london_equal_budget.py", line 740, in <module>
+    main()
+  File "/home/msoylu/alper/FromNCharge/src/validation/stage16cb_london_equal_budget.py", line 330, in main
+    raise RuntimeError(
+RuntimeError: Five complete 101-anchor variants not yet identified; no masks written

@@ -1,0 +1,11 @@
+{
+  "status": "COMPONENTS_AUDITED",
+  "total_nodes": 529618,
+  "total_directed_edges": 1011184,
+  "weak_component_count": 1108,
+  "largest_weak_nodes": 520505,
+  "largest_weak_fraction": 0.982793,
+  "strong_component_count": 4778,
+  "largest_strong_nodes": 516760,
+  "largest_strong_fraction": 0.975722
+}

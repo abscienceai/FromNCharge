@@ -1,0 +1,180 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.9F",
+  "timestamp_utc": "2026-11-07T22:30:53.420509+00:00",
+  "epfl": {
+    "status": "FULLY_RECONCILED",
+    "official_sessions": 1878,
+    "observed_sessions": 1878,
+    "unique_verified_links": 1878,
+    "unresolved_links": 0,
+    "unresolved_examples": [],
+    "connectors": {
+      "CCS1": {
+        "offset_distribution": {
+          "0": 1129
+        },
+        "number_of_verified_links": 1129,
+        "maximum_absolute_time_delta_min": 0.0,
+        "median_absolute_time_delta_min": 0.0
+      },
+      "CCS2": {
+        "offset_distribution": {
+          "1129": 749
+        },
+        "number_of_verified_links": 749,
+        "maximum_absolute_time_delta_min": 0.0,
+        "median_absolute_time_delta_min": 0.0
+      }
+    },
+    "source_crosswalk_sha256": "88a58bec22b1748e99a152eeac100280f89aa1a9a0a39f37f937aae82536d702",
+    "verified_crosswalk": "results/tables/epfl_verified_session_crosswalk.csv",
+    "verified_crosswalk_sha256": "09662aa7dbb7a41d4c77687998a8d11cd1695f047e3c209b3b4f37311af4de25",
+    "raw_source_modified": false
+  },
+  "kit": {
+    "status": "METADATA_AUDITED",
+    "duckdb_version": "1.4.1",
+    "files": {
+      "ev-charging_lf.parquet": {
+        "status": "VERIFIED_METADATA",
+        "size_bytes": 422470722,
+        "reported_parquet_rows": 24474687,
+        "columns": [
+          {
+            "name": "charging_uuid",
+            "type": "UUID"
+          },
+          {
+            "name": "timestamp_ns",
+            "type": "TIMESTAMP"
+          },
+          {
+            "name": "u_l1_v",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "u_l2_v",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "u_l3_v",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "i_l1_a",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "i_l2_a",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "i_l3_a",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "p_l1_w",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "p_l2_w",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "p_l3_w",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "q_l1_var",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "q_l2_var",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "q_l3_var",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "s_l1_va",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "s_l2_va",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "s_l3_va",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "phi_l1_degree",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "phi_l2_degree",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "phi_l3_degree",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "soc_percent",
+            "type": "DECIMAL(4,1)"
+          },
+          {
+            "name": "setpoint_a",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "ev-charging_hf.parquet": {
+        "status": "VERIFIED_METADATA",
+        "size_bytes": 22382024820,
+        "reported_parquet_rows": 2502695871,
+        "columns": [
+          {
+            "name": "charging_uuid",
+            "type": "UUID"
+          },
+          {
+            "name": "timestamp_ns",
+            "type": "TIMESTAMP"
+          },
+          {
+            "name": "u_l1_v",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "u_l2_v",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "u_l3_v",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "i_l1_a",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "i_l2_a",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "i_l3_a",
+            "type": "DECIMAL(7,3)"
+          },
+          {
+            "name": "setpoint_a",
+            "type": "BIGINT"
+          }
+        ]
+      }
+    }
+  },
+  "synthetic_data_generated": false
+}

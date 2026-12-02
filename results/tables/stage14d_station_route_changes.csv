@@ -1,0 +1,801 @@
+road_design,road_rep,site_loss,site_rep,station_name,historical_pair_weight,selected_site_osm,original_roundtrip_km,disrupted_roundtrip_km,newly_unreachable,within_5km_each_leg
+intact,1,0.0,1,Barking,224,7865987246,5.720491,5.720491,0,1
+intact,1,0.0,1,Beckenham,106,4221684867,3.55631,3.55631,0,1
+intact,1,0.0,1,Biggin Hill,29,1584079698,1.423076,1.423076,0,1
+intact,1,0.0,1,Brixton,228,7769508992,2.774655,2.774655,0,1
+intact,1,0.0,1,Dowgate,184,4086354613,1.984162,1.984162,0,1
+intact,1,0.0,1,East Greenwich,178,11369049482,2.227689,2.227689,0,1
+intact,1,0.0,1,Erith,200,7956323938,5.146461,5.146461,0,1
+intact,1,0.0,1,Feltham,239,1744497679,2.716468,2.716468,0,1
+intact,1,0.0,1,Finchley,150,3670686890,4.136437,4.136437,0,1
+intact,1,0.0,1,Hillingdon,193,11581760569,0.0,0.0,0,1
+intact,1,0.0,1,Lewisham,106,629449,1.328635,1.328635,0,1
+intact,1,0.0,1,Leyton,160,2016309098,4.647791,4.647791,0,1
+intact,1,0.0,1,Millwall,81,1768660788,1.91466,1.91466,0,1
+intact,1,0.0,1,Norbury,149,4360704524,2.130398,2.130398,0,1
+intact,1,0.0,1,North Kensington,168,1263615189,3.014096,3.014096,0,1
+intact,1,0.0,1,Park Royal,136,1697708595,3.242239,3.242239,0,1
+intact,1,0.0,1,Ruislip,77,6515932487,7.112335,7.112335,0,1
+intact,1,0.0,1,Shoreditch,209,248175133,0.474247,0.474247,0,1
+intact,1,0.0,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+intact,1,0.0,1,Wimbledon,120,21315535,0.936639,0.936639,0,1
+intact,1,0.5,1,Barking,224,3228451655,7.286055,7.286055,0,1
+intact,1,0.5,1,Beckenham,106,11618224866,7.065898,7.065898,0,1
+intact,1,0.5,1,Biggin Hill,29,1605101371,10.9448,10.9448,0,0
+intact,1,0.5,1,Brixton,228,7769508992,2.774655,2.774655,0,1
+intact,1,0.5,1,Dowgate,184,4086354613,1.984162,1.984162,0,1
+intact,1,0.5,1,East Greenwich,178,11369049482,2.227689,2.227689,0,1
+intact,1,0.5,1,Erith,200,7956323938,5.146461,5.146461,0,1
+intact,1,0.5,1,Feltham,239,5641554624,3.608058,3.608058,0,1
+intact,1,0.5,1,Finchley,150,10735755457,4.990308,4.990308,0,1
+intact,1,0.5,1,Hillingdon,193,6515932487,7.769632,7.769632,0,1
+intact,1,0.5,1,Lewisham,106,629449,1.328635,1.328635,0,1
+intact,1,0.5,1,Leyton,160,109074,6.416145,6.416145,0,1
+intact,1,0.5,1,Millwall,81,1768660788,1.91466,1.91466,0,1
+intact,1,0.5,1,Norbury,149,13230602091,2.179315,2.179315,0,1
+intact,1,0.5,1,North Kensington,168,1263615189,3.014096,3.014096,0,1
+intact,1,0.5,1,Park Royal,136,1157879279,5.88897,5.88897,0,1
+intact,1,0.5,1,Ruislip,77,6515932487,7.112335,7.112335,0,1
+intact,1,0.5,1,Shoreditch,209,248175133,0.474247,0.474247,0,1
+intact,1,0.5,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+intact,1,0.5,1,Wimbledon,120,54588562,1.794204,1.794204,0,1
+intact,1,0.5,2,Barking,224,7865987246,5.720491,5.720491,0,1
+intact,1,0.5,2,Beckenham,106,4221684867,3.55631,3.55631,0,1
+intact,1,0.5,2,Biggin Hill,29,1605101371,10.9448,10.9448,0,0
+intact,1,0.5,2,Brixton,228,7769508992,2.774655,2.774655,0,1
+intact,1,0.5,2,Dowgate,184,11508516160,2.053523,2.053523,0,1
+intact,1,0.5,2,East Greenwich,178,9108923744,6.246686,6.246686,0,1
+intact,1,0.5,2,Erith,200,3316938795,10.814034,10.814034,0,0
+intact,1,0.5,2,Feltham,239,1744497679,2.716468,2.716468,0,1
+intact,1,0.5,2,Finchley,150,9273576878,5.011426,5.011426,0,1
+intact,1,0.5,2,Hillingdon,193,11581760569,0.0,0.0,0,1
+intact,1,0.5,2,Lewisham,106,12136208067,1.362977,1.362977,0,1
+intact,1,0.5,2,Leyton,160,2016309098,4.647791,4.647791,0,1
+intact,1,0.5,2,Millwall,81,1747145907,4.585788,4.585788,0,1
+intact,1,0.5,2,Norbury,149,4360704524,2.130398,2.130398,0,1
+intact,1,0.5,2,North Kensington,168,1263615189,3.014096,3.014096,0,1
+intact,1,0.5,2,Park Royal,136,1697708595,3.242239,3.242239,0,1
+intact,1,0.5,2,Ruislip,77,6515932487,7.112335,7.112335,0,1
+intact,1,0.5,2,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+intact,1,0.5,2,Wennington,143,9804242206,14.082118,14.082118,0,0
+intact,1,0.5,2,Wimbledon,120,5679662548,3.019763,3.019763,0,1
+intact,1,0.5,3,Barking,224,7865987246,5.720491,5.720491,0,1
+intact,1,0.5,3,Beckenham,106,4221684867,3.55631,3.55631,0,1
+intact,1,0.5,3,Biggin Hill,29,11183818532,16.237745,16.237745,0,0
+intact,1,0.5,3,Brixton,228,7769508992,2.774655,2.774655,0,1
+intact,1,0.5,3,Dowgate,184,11508516160,2.053523,2.053523,0,1
+intact,1,0.5,3,East Greenwich,178,11369049482,2.227689,2.227689,0,1
+intact,1,0.5,3,Erith,200,7956323938,5.146461,5.146461,0,1
+intact,1,0.5,3,Feltham,239,5641554624,3.608058,3.608058,0,1
+intact,1,0.5,3,Finchley,150,10735755457,4.990308,4.990308,0,1
+intact,1,0.5,3,Hillingdon,193,7205205361,0.329893,0.329893,0,1
+intact,1,0.5,3,Lewisham,106,12136208067,1.362977,1.362977,0,1
+intact,1,0.5,3,Leyton,160,2016309098,4.647791,4.647791,0,1
+intact,1,0.5,3,Millwall,81,1747145907,4.585788,4.585788,0,1
+intact,1,0.5,3,Norbury,149,4360704524,2.130398,2.130398,0,1
+intact,1,0.5,3,North Kensington,168,3670330412,4.256892,4.256892,0,1
+intact,1,0.5,3,Park Royal,136,1697708595,3.242239,3.242239,0,1
+intact,1,0.5,3,Ruislip,77,256302033,10.181453,10.181453,0,0
+intact,1,0.5,3,Shoreditch,209,1034393420,1.554358,1.554358,0,1
+intact,1,0.5,3,Wennington,143,9804242206,14.082118,14.082118,0,0
+intact,1,0.5,3,Wimbledon,120,21315535,0.936639,0.936639,0,1
+intact,1,0.9,1,Barking,224,9804242206,13.819987,13.819987,0,0
+intact,1,0.9,1,Beckenham,106,12299701947,14.709305,14.709305,0,0
+intact,1,0.9,1,Biggin Hill,29,1584079698,1.423076,1.423076,0,1
+intact,1,0.9,1,Brixton,228,8328190317,9.53002,9.53002,0,1
+intact,1,0.9,1,Dowgate,184,12346288115,3.961597,3.961597,0,1
+intact,1,0.9,1,East Greenwich,178,243704271,7.289738,7.289738,0,1
+intact,1,0.9,1,Erith,200,243704271,27.062286,27.062286,0,0
+intact,1,0.9,1,Feltham,239,384576006,23.600183,23.600183,0,0
+intact,1,0.9,1,Finchley,150,12437277669,9.977269,9.977269,0,0
+intact,1,0.9,1,Hillingdon,193,224784,24.384605,24.384605,0,0
+intact,1,0.9,1,Lewisham,106,243704271,4.975687,4.975687,0,1
+intact,1,0.9,1,Leyton,160,9813330908,8.862293,8.862293,0,1
+intact,1,0.9,1,Millwall,81,1747145907,4.585788,4.585788,0,1
+intact,1,0.9,1,Norbury,149,13230602091,2.179315,2.179315,0,1
+intact,1,0.9,1,North Kensington,168,2412358541,9.193054,9.193054,0,1
+intact,1,0.9,1,Park Royal,136,1157879279,5.88897,5.88897,0,1
+intact,1,0.9,1,Ruislip,77,8254001893,26.436261,26.436261,0,0
+intact,1,0.9,1,Shoreditch,209,1034393420,1.554358,1.554358,0,1
+intact,1,0.9,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+intact,1,0.9,1,Wimbledon,120,8328190317,9.549165,9.549165,0,1
+intact,1,0.9,2,Barking,224,5194273592,13.914569,13.914569,0,0
+intact,1,0.9,2,Beckenham,106,1892871964,8.198135,8.198135,0,1
+intact,1,0.9,2,Biggin Hill,29,1584079698,1.423076,1.423076,0,1
+intact,1,0.9,2,Brixton,228,7760625098,5.852619,5.852619,0,1
+intact,1,0.9,2,Dowgate,184,11530100305,5.499304,5.499304,0,1
+intact,1,0.9,2,East Greenwich,178,3757927667,8.189167,8.189167,0,1
+intact,1,0.9,2,Erith,200,247486694,18.493678,18.493678,0,0
+intact,1,0.9,2,Feltham,239,11853896131,8.491945,8.491945,0,1
+intact,1,0.9,2,Finchley,150,3670686890,4.136437,4.136437,0,1
+intact,1,0.9,2,Hillingdon,193,26198842,10.178043,10.178043,0,0
+intact,1,0.9,2,Lewisham,106,3757927667,5.781973,5.781973,0,1
+intact,1,0.9,2,Leyton,160,2104482290,5.460742,5.460742,0,1
+intact,1,0.9,2,Millwall,81,11530100305,14.035458,14.035458,0,0
+intact,1,0.9,2,Norbury,149,5142787875,9.575153,9.575153,0,1
+intact,1,0.9,2,North Kensington,168,6501668517,6.533938,6.533938,0,1
+intact,1,0.9,2,Park Royal,136,8254001892,10.664572,10.664572,0,0
+intact,1,0.9,2,Ruislip,77,26198842,24.729467,24.729467,0,0
+intact,1,0.9,2,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+intact,1,0.9,2,Wennington,143,173735185,15.740795,15.740795,0,0
+intact,1,0.9,2,Wimbledon,120,5034603013,12.389605,12.389605,0,0
+intact,1,0.9,3,Barking,224,4295421453,11.275403,11.275403,0,0
+intact,1,0.9,3,Beckenham,106,5259803022,8.932203,8.932203,0,1
+intact,1,0.9,3,Biggin Hill,29,5259803022,18.201699,18.201699,0,0
+intact,1,0.9,3,Brixton,228,12331532604,7.657883,7.657883,0,1
+intact,1,0.9,3,Dowgate,184,2072686040,2.074737,2.074737,0,1
+intact,1,0.9,3,East Greenwich,178,1768660788,11.710461,11.710461,0,0
+intact,1,0.9,3,Erith,200,1768660788,32.231352,32.231352,0,0
+intact,1,0.9,3,Feltham,239,11853896131,8.491945,8.491945,0,1
+intact,1,0.9,3,Finchley,150,4381517478,6.325294,6.325294,0,1
+intact,1,0.9,3,Hillingdon,193,11581760569,0.0,0.0,0,1
+intact,1,0.9,3,Lewisham,106,11204963803,8.511634,8.511634,0,1
+intact,1,0.9,3,Leyton,160,8236656802,11.415691,11.415691,0,0
+intact,1,0.9,3,Millwall,81,1768660788,1.91466,1.91466,0,1
+intact,1,0.9,3,Norbury,149,6287522091,3.938466,3.938466,0,1
+intact,1,0.9,3,North Kensington,168,8154943192,6.80626,6.80626,0,1
+intact,1,0.9,3,Park Royal,136,304693171,6.058435,6.058435,0,1
+intact,1,0.9,3,Ruislip,77,11581760569,14.660013,14.660013,0,0
+intact,1,0.9,3,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+intact,1,0.9,3,Wennington,143,173735185,15.740795,15.740795,0,0
+intact,1,0.9,3,Wimbledon,120,12331532604,11.341841,11.341841,0,0
+intact,1,1.0,1,Barking,224,,,,0,0
+intact,1,1.0,1,Beckenham,106,,,,0,0
+intact,1,1.0,1,Biggin Hill,29,,,,0,0
+intact,1,1.0,1,Brixton,228,,,,0,0
+intact,1,1.0,1,Dowgate,184,,,,0,0
+intact,1,1.0,1,East Greenwich,178,,,,0,0
+intact,1,1.0,1,Erith,200,,,,0,0
+intact,1,1.0,1,Feltham,239,,,,0,0
+intact,1,1.0,1,Finchley,150,,,,0,0
+intact,1,1.0,1,Hillingdon,193,,,,0,0
+intact,1,1.0,1,Lewisham,106,,,,0,0
+intact,1,1.0,1,Leyton,160,,,,0,0
+intact,1,1.0,1,Millwall,81,,,,0,0
+intact,1,1.0,1,Norbury,149,,,,0,0
+intact,1,1.0,1,North Kensington,168,,,,0,0
+intact,1,1.0,1,Park Royal,136,,,,0,0
+intact,1,1.0,1,Ruislip,77,,,,0,0
+intact,1,1.0,1,Shoreditch,209,,,,0,0
+intact,1,1.0,1,Wennington,143,,,,0,0
+intact,1,1.0,1,Wimbledon,120,,,,0,0
+half_anchor_arcs,1,0.0,1,Barking,224,3228451655,5.720491,7.286055,0,1
+half_anchor_arcs,1,0.0,1,Beckenham,106,4221684867,3.55631,3.55631,0,1
+half_anchor_arcs,1,0.0,1,Biggin Hill,29,1584079698,1.423076,1.423076,0,1
+half_anchor_arcs,1,0.0,1,Brixton,228,7769508992,2.774655,2.774655,0,1
+half_anchor_arcs,1,0.0,1,Dowgate,184,4086354613,1.984162,1.984162,0,1
+half_anchor_arcs,1,0.0,1,East Greenwich,178,11369049482,2.227689,2.227689,0,1
+half_anchor_arcs,1,0.0,1,Erith,200,7956323938,5.146461,6.15948,0,1
+half_anchor_arcs,1,0.0,1,Feltham,239,1744497679,2.716468,2.716468,0,1
+half_anchor_arcs,1,0.0,1,Finchley,150,3670686890,4.136437,4.192069,0,1
+half_anchor_arcs,1,0.0,1,Hillingdon,193,11581760569,0.0,0.0,0,1
+half_anchor_arcs,1,0.0,1,Lewisham,106,629449,1.328635,1.328635,0,1
+half_anchor_arcs,1,0.0,1,Leyton,160,2016309098,4.647791,4.647791,0,1
+half_anchor_arcs,1,0.0,1,Millwall,81,1768660788,1.91466,2.085346,0,1
+half_anchor_arcs,1,0.0,1,Norbury,149,13230602091,2.130398,2.179315,0,1
+half_anchor_arcs,1,0.0,1,North Kensington,168,1263615189,3.014096,3.109498,0,1
+half_anchor_arcs,1,0.0,1,Park Royal,136,1697708595,3.242239,4.031511,0,1
+half_anchor_arcs,1,0.0,1,Ruislip,77,6515932487,7.112335,7.112335,0,1
+half_anchor_arcs,1,0.0,1,Shoreditch,209,248175133,0.474247,0.474247,0,1
+half_anchor_arcs,1,0.0,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,1,0.0,1,Wimbledon,120,21315535,0.936639,0.936639,0,1
+half_anchor_arcs,1,0.5,1,Barking,224,3228451655,7.286055,7.286055,0,1
+half_anchor_arcs,1,0.5,1,Beckenham,106,11618224866,7.065898,7.065898,0,1
+half_anchor_arcs,1,0.5,1,Biggin Hill,29,1605101371,10.9448,10.9448,0,0
+half_anchor_arcs,1,0.5,1,Brixton,228,7769508992,2.774655,2.774655,0,1
+half_anchor_arcs,1,0.5,1,Dowgate,184,4086354613,1.984162,1.984162,0,1
+half_anchor_arcs,1,0.5,1,East Greenwich,178,11369049482,2.227689,2.227689,0,1
+half_anchor_arcs,1,0.5,1,Erith,200,7956323938,5.146461,6.15948,0,1
+half_anchor_arcs,1,0.5,1,Feltham,239,5641554624,3.608058,3.608058,0,1
+half_anchor_arcs,1,0.5,1,Finchley,150,10735755457,4.990308,4.990308,0,1
+half_anchor_arcs,1,0.5,1,Hillingdon,193,6515932487,7.769632,8.501124,0,1
+half_anchor_arcs,1,0.5,1,Lewisham,106,629449,1.328635,1.328635,0,1
+half_anchor_arcs,1,0.5,1,Leyton,160,109074,6.416145,6.416145,0,1
+half_anchor_arcs,1,0.5,1,Millwall,81,1768660788,1.91466,2.085346,0,1
+half_anchor_arcs,1,0.5,1,Norbury,149,13230602091,2.179315,2.179315,0,1
+half_anchor_arcs,1,0.5,1,North Kensington,168,1263615189,3.014096,3.109498,0,1
+half_anchor_arcs,1,0.5,1,Park Royal,136,1157879279,5.88897,5.88897,0,1
+half_anchor_arcs,1,0.5,1,Ruislip,77,6515932487,7.112335,7.112335,0,1
+half_anchor_arcs,1,0.5,1,Shoreditch,209,248175133,0.474247,0.474247,0,1
+half_anchor_arcs,1,0.5,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,1,0.5,1,Wimbledon,120,54588562,1.794204,1.794204,0,1
+half_anchor_arcs,1,0.5,2,Barking,224,598922352,5.720491,7.809583,0,1
+half_anchor_arcs,1,0.5,2,Beckenham,106,4221684867,3.55631,3.55631,0,1
+half_anchor_arcs,1,0.5,2,Biggin Hill,29,1605101371,10.9448,10.9448,0,0
+half_anchor_arcs,1,0.5,2,Brixton,228,7769508992,2.774655,2.774655,0,1
+half_anchor_arcs,1,0.5,2,Dowgate,184,11508516160,2.053523,2.053523,0,1
+half_anchor_arcs,1,0.5,2,East Greenwich,178,9108923744,6.246686,6.246686,0,1
+half_anchor_arcs,1,0.5,2,Erith,200,3316938795,10.814034,10.814034,0,0
+half_anchor_arcs,1,0.5,2,Feltham,239,1744497679,2.716468,2.716468,0,1
+half_anchor_arcs,1,0.5,2,Finchley,150,9273576878,5.011426,5.011426,0,1
+half_anchor_arcs,1,0.5,2,Hillingdon,193,11581760569,0.0,0.0,0,1
+half_anchor_arcs,1,0.5,2,Lewisham,106,12136208067,1.362977,1.362977,0,1
+half_anchor_arcs,1,0.5,2,Leyton,160,2016309098,4.647791,4.647791,0,1
+half_anchor_arcs,1,0.5,2,Millwall,81,1747145907,4.585788,4.585788,0,1
+half_anchor_arcs,1,0.5,2,Norbury,149,4360704524,2.130398,2.263448,0,1
+half_anchor_arcs,1,0.5,2,North Kensington,168,1263615189,3.014096,3.109498,0,1
+half_anchor_arcs,1,0.5,2,Park Royal,136,1697708595,3.242239,4.031511,0,1
+half_anchor_arcs,1,0.5,2,Ruislip,77,6515932487,7.112335,7.112335,0,1
+half_anchor_arcs,1,0.5,2,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+half_anchor_arcs,1,0.5,2,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,1,0.5,2,Wimbledon,120,5679662548,3.019763,3.019763,0,1
+half_anchor_arcs,1,0.5,3,Barking,224,598922352,5.720491,7.809583,0,1
+half_anchor_arcs,1,0.5,3,Beckenham,106,4221684867,3.55631,3.55631,0,1
+half_anchor_arcs,1,0.5,3,Biggin Hill,29,11183818532,16.237745,16.237745,0,0
+half_anchor_arcs,1,0.5,3,Brixton,228,7769508992,2.774655,2.774655,0,1
+half_anchor_arcs,1,0.5,3,Dowgate,184,11508516160,2.053523,2.053523,0,1
+half_anchor_arcs,1,0.5,3,East Greenwich,178,11369049482,2.227689,2.227689,0,1
+half_anchor_arcs,1,0.5,3,Erith,200,7956323938,5.146461,6.15948,0,1
+half_anchor_arcs,1,0.5,3,Feltham,239,5641554624,3.608058,3.608058,0,1
+half_anchor_arcs,1,0.5,3,Finchley,150,10735755457,4.990308,4.990308,0,1
+half_anchor_arcs,1,0.5,3,Hillingdon,193,7205205361,0.329893,1.705842,0,1
+half_anchor_arcs,1,0.5,3,Lewisham,106,12136208067,1.362977,1.362977,0,1
+half_anchor_arcs,1,0.5,3,Leyton,160,2016309098,4.647791,4.647791,0,1
+half_anchor_arcs,1,0.5,3,Millwall,81,1747145907,4.585788,4.585788,0,1
+half_anchor_arcs,1,0.5,3,Norbury,149,4360704524,2.130398,2.263448,0,1
+half_anchor_arcs,1,0.5,3,North Kensington,168,3670330412,4.256892,4.256892,0,1
+half_anchor_arcs,1,0.5,3,Park Royal,136,1697708595,3.242239,4.031511,0,1
+half_anchor_arcs,1,0.5,3,Ruislip,77,256302033,10.181453,10.181453,0,0
+half_anchor_arcs,1,0.5,3,Shoreditch,209,1034393420,1.554358,1.554358,0,1
+half_anchor_arcs,1,0.5,3,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,1,0.5,3,Wimbledon,120,21315535,0.936639,0.936639,0,1
+half_anchor_arcs,1,0.9,1,Barking,224,9804242206,13.819987,13.819987,0,0
+half_anchor_arcs,1,0.9,1,Beckenham,106,12299701947,14.709305,14.709305,0,0
+half_anchor_arcs,1,0.9,1,Biggin Hill,29,1584079698,1.423076,1.423076,0,1
+half_anchor_arcs,1,0.9,1,Brixton,228,8328190317,9.53002,9.53002,0,1
+half_anchor_arcs,1,0.9,1,Dowgate,184,12346288115,3.961597,3.961597,0,1
+half_anchor_arcs,1,0.9,1,East Greenwich,178,243704271,7.289738,7.289738,0,1
+half_anchor_arcs,1,0.9,1,Erith,200,243704271,27.062286,27.062286,0,0
+half_anchor_arcs,1,0.9,1,Feltham,239,384576006,23.600183,23.600183,0,0
+half_anchor_arcs,1,0.9,1,Finchley,150,12437277669,9.977269,9.977269,0,0
+half_anchor_arcs,1,0.9,1,Hillingdon,193,224784,24.384605,24.384605,0,0
+half_anchor_arcs,1,0.9,1,Lewisham,106,243704271,4.975687,4.975687,0,1
+half_anchor_arcs,1,0.9,1,Leyton,160,9813330908,8.862293,8.862293,0,1
+half_anchor_arcs,1,0.9,1,Millwall,81,1747145907,4.585788,4.585788,0,1
+half_anchor_arcs,1,0.9,1,Norbury,149,13230602091,2.179315,2.179315,0,1
+half_anchor_arcs,1,0.9,1,North Kensington,168,2412358541,9.193054,9.469878,0,1
+half_anchor_arcs,1,0.9,1,Park Royal,136,1157879279,5.88897,5.88897,0,1
+half_anchor_arcs,1,0.9,1,Ruislip,77,8254001893,26.436261,26.436261,0,0
+half_anchor_arcs,1,0.9,1,Shoreditch,209,1034393420,1.554358,1.554358,0,1
+half_anchor_arcs,1,0.9,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,1,0.9,1,Wimbledon,120,8328190317,9.549165,9.549165,0,1
+half_anchor_arcs,1,0.9,2,Barking,224,5194273592,13.914569,13.914569,0,0
+half_anchor_arcs,1,0.9,2,Beckenham,106,1892871964,8.198135,8.198135,0,1
+half_anchor_arcs,1,0.9,2,Biggin Hill,29,1584079698,1.423076,1.423076,0,1
+half_anchor_arcs,1,0.9,2,Brixton,228,7760625098,5.852619,5.852619,0,1
+half_anchor_arcs,1,0.9,2,Dowgate,184,11530100305,5.499304,5.499304,0,1
+half_anchor_arcs,1,0.9,2,East Greenwich,178,3757927667,8.189167,8.189167,0,1
+half_anchor_arcs,1,0.9,2,Erith,200,247486694,18.493678,18.493678,0,0
+half_anchor_arcs,1,0.9,2,Feltham,239,11853896131,8.491945,8.491945,0,1
+half_anchor_arcs,1,0.9,2,Finchley,150,3670686890,4.136437,4.192069,0,1
+half_anchor_arcs,1,0.9,2,Hillingdon,193,26198842,10.178043,10.178043,0,0
+half_anchor_arcs,1,0.9,2,Lewisham,106,3757927667,5.781973,5.781973,0,1
+half_anchor_arcs,1,0.9,2,Leyton,160,2104482290,5.460742,7.171683,0,1
+half_anchor_arcs,1,0.9,2,Millwall,81,11530100305,14.035458,14.035458,0,0
+half_anchor_arcs,1,0.9,2,Norbury,149,5142787875,9.575153,9.575153,0,1
+half_anchor_arcs,1,0.9,2,North Kensington,168,6501668517,6.533938,7.63979,0,1
+half_anchor_arcs,1,0.9,2,Park Royal,136,8254001892,10.664572,10.664572,0,0
+half_anchor_arcs,1,0.9,2,Ruislip,77,26198842,24.729467,25.185769,0,0
+half_anchor_arcs,1,0.9,2,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+half_anchor_arcs,1,0.9,2,Wennington,143,173735185,15.740795,15.740795,0,0
+half_anchor_arcs,1,0.9,2,Wimbledon,120,5034603013,12.389605,12.389605,0,0
+half_anchor_arcs,1,0.9,3,Barking,224,4295421453,11.275403,11.275403,0,0
+half_anchor_arcs,1,0.9,3,Beckenham,106,5259803022,8.932203,8.932203,0,1
+half_anchor_arcs,1,0.9,3,Biggin Hill,29,5259803022,18.201699,18.201699,0,0
+half_anchor_arcs,1,0.9,3,Brixton,228,12331532604,7.657883,7.657883,0,1
+half_anchor_arcs,1,0.9,3,Dowgate,184,2072686040,2.074737,2.074737,0,1
+half_anchor_arcs,1,0.9,3,East Greenwich,178,1768660788,11.710461,11.710461,0,0
+half_anchor_arcs,1,0.9,3,Erith,200,1768660788,32.231352,32.231352,0,0
+half_anchor_arcs,1,0.9,3,Feltham,239,11853896131,8.491945,8.491945,0,1
+half_anchor_arcs,1,0.9,3,Finchley,150,4381517478,6.325294,6.325294,0,1
+half_anchor_arcs,1,0.9,3,Hillingdon,193,11581760569,0.0,0.0,0,1
+half_anchor_arcs,1,0.9,3,Lewisham,106,11204963803,8.511634,8.511634,0,1
+half_anchor_arcs,1,0.9,3,Leyton,160,8236656802,11.415691,11.415691,0,0
+half_anchor_arcs,1,0.9,3,Millwall,81,1768660788,1.91466,2.085346,0,1
+half_anchor_arcs,1,0.9,3,Norbury,149,6287522091,3.938466,4.071516,0,1
+half_anchor_arcs,1,0.9,3,North Kensington,168,8154943192,6.80626,6.80626,0,1
+half_anchor_arcs,1,0.9,3,Park Royal,136,304693171,6.058435,6.058435,0,1
+half_anchor_arcs,1,0.9,3,Ruislip,77,11581760569,14.660013,15.391505,0,0
+half_anchor_arcs,1,0.9,3,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+half_anchor_arcs,1,0.9,3,Wennington,143,173735185,15.740795,15.740795,0,0
+half_anchor_arcs,1,0.9,3,Wimbledon,120,12331532604,11.341841,11.341841,0,0
+half_anchor_arcs,1,1.0,1,Barking,224,,,,0,0
+half_anchor_arcs,1,1.0,1,Beckenham,106,,,,0,0
+half_anchor_arcs,1,1.0,1,Biggin Hill,29,,,,0,0
+half_anchor_arcs,1,1.0,1,Brixton,228,,,,0,0
+half_anchor_arcs,1,1.0,1,Dowgate,184,,,,0,0
+half_anchor_arcs,1,1.0,1,East Greenwich,178,,,,0,0
+half_anchor_arcs,1,1.0,1,Erith,200,,,,0,0
+half_anchor_arcs,1,1.0,1,Feltham,239,,,,0,0
+half_anchor_arcs,1,1.0,1,Finchley,150,,,,0,0
+half_anchor_arcs,1,1.0,1,Hillingdon,193,,,,0,0
+half_anchor_arcs,1,1.0,1,Lewisham,106,,,,0,0
+half_anchor_arcs,1,1.0,1,Leyton,160,,,,0,0
+half_anchor_arcs,1,1.0,1,Millwall,81,,,,0,0
+half_anchor_arcs,1,1.0,1,Norbury,149,,,,0,0
+half_anchor_arcs,1,1.0,1,North Kensington,168,,,,0,0
+half_anchor_arcs,1,1.0,1,Park Royal,136,,,,0,0
+half_anchor_arcs,1,1.0,1,Ruislip,77,,,,0,0
+half_anchor_arcs,1,1.0,1,Shoreditch,209,,,,0,0
+half_anchor_arcs,1,1.0,1,Wennington,143,,,,0,0
+half_anchor_arcs,1,1.0,1,Wimbledon,120,,,,0,0
+half_anchor_arcs,2,0.0,1,Barking,224,3228451655,5.720491,7.286055,0,1
+half_anchor_arcs,2,0.0,1,Beckenham,106,4221684867,3.55631,4.74224,0,1
+half_anchor_arcs,2,0.0,1,Biggin Hill,29,1584079698,1.423076,1.99927,0,1
+half_anchor_arcs,2,0.0,1,Brixton,228,7769508992,2.774655,2.774655,0,1
+half_anchor_arcs,2,0.0,1,Dowgate,184,4086354613,1.984162,1.984162,0,1
+half_anchor_arcs,2,0.0,1,East Greenwich,178,11369049482,2.227689,3.132818,0,1
+half_anchor_arcs,2,0.0,1,Erith,200,7956323938,5.146461,6.15948,0,1
+half_anchor_arcs,2,0.0,1,Feltham,239,1744497679,2.716468,2.776451,0,1
+half_anchor_arcs,2,0.0,1,Finchley,150,3670686890,4.136437,4.136437,0,1
+half_anchor_arcs,2,0.0,1,Hillingdon,193,11581760569,0.0,0.0,0,1
+half_anchor_arcs,2,0.0,1,Lewisham,106,629449,1.328635,1.328635,0,1
+half_anchor_arcs,2,0.0,1,Leyton,160,2016309098,4.647791,4.647791,0,1
+half_anchor_arcs,2,0.0,1,Millwall,81,1768660788,1.91466,1.91466,0,1
+half_anchor_arcs,2,0.0,1,Norbury,149,4360704524,2.130398,2.130398,0,1
+half_anchor_arcs,2,0.0,1,North Kensington,168,1263615189,3.014096,3.109498,0,1
+half_anchor_arcs,2,0.0,1,Park Royal,136,1697708595,3.242239,4.031511,0,1
+half_anchor_arcs,2,0.0,1,Ruislip,77,6515932487,7.112335,7.112335,0,1
+half_anchor_arcs,2,0.0,1,Shoreditch,209,248175133,0.474247,0.557782,0,1
+half_anchor_arcs,2,0.0,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,2,0.0,1,Wimbledon,120,21315535,0.936639,0.936639,0,1
+half_anchor_arcs,2,0.5,1,Barking,224,3228451655,7.286055,7.286055,0,1
+half_anchor_arcs,2,0.5,1,Beckenham,106,11618224866,7.065898,7.065898,0,1
+half_anchor_arcs,2,0.5,1,Biggin Hill,29,1605101371,10.9448,10.9448,0,0
+half_anchor_arcs,2,0.5,1,Brixton,228,7769508992,2.774655,2.774655,0,1
+half_anchor_arcs,2,0.5,1,Dowgate,184,4086354613,1.984162,1.984162,0,1
+half_anchor_arcs,2,0.5,1,East Greenwich,178,11369049482,2.227689,3.132818,0,1
+half_anchor_arcs,2,0.5,1,Erith,200,7956323938,5.146461,6.15948,0,1
+half_anchor_arcs,2,0.5,1,Feltham,239,5641554624,3.608058,3.608058,0,1
+half_anchor_arcs,2,0.5,1,Finchley,150,10735755457,4.990308,4.990308,0,1
+half_anchor_arcs,2,0.5,1,Hillingdon,193,6515932487,7.769632,7.769632,0,1
+half_anchor_arcs,2,0.5,1,Lewisham,106,629449,1.328635,1.328635,0,1
+half_anchor_arcs,2,0.5,1,Leyton,160,109074,6.416145,6.416145,0,1
+half_anchor_arcs,2,0.5,1,Millwall,81,1768660788,1.91466,1.91466,0,1
+half_anchor_arcs,2,0.5,1,Norbury,149,13230602091,2.179315,2.179315,0,1
+half_anchor_arcs,2,0.5,1,North Kensington,168,1263615189,3.014096,3.109498,0,1
+half_anchor_arcs,2,0.5,1,Park Royal,136,1157879279,5.88897,5.88897,0,1
+half_anchor_arcs,2,0.5,1,Ruislip,77,6515932487,7.112335,7.112335,0,1
+half_anchor_arcs,2,0.5,1,Shoreditch,209,248175133,0.474247,0.557782,0,1
+half_anchor_arcs,2,0.5,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,2,0.5,1,Wimbledon,120,54588562,1.794204,1.794204,0,1
+half_anchor_arcs,2,0.5,2,Barking,224,598922352,5.720491,7.809583,0,1
+half_anchor_arcs,2,0.5,2,Beckenham,106,4221684867,3.55631,4.74224,0,1
+half_anchor_arcs,2,0.5,2,Biggin Hill,29,1605101371,10.9448,10.9448,0,0
+half_anchor_arcs,2,0.5,2,Brixton,228,7769508992,2.774655,2.774655,0,1
+half_anchor_arcs,2,0.5,2,Dowgate,184,11508516160,2.053523,2.053523,0,1
+half_anchor_arcs,2,0.5,2,East Greenwich,178,9108923744,6.246686,6.246686,0,1
+half_anchor_arcs,2,0.5,2,Erith,200,3316938795,10.814034,10.814034,0,0
+half_anchor_arcs,2,0.5,2,Feltham,239,1744497679,2.716468,2.776451,0,1
+half_anchor_arcs,2,0.5,2,Finchley,150,9273576878,5.011426,5.011426,0,1
+half_anchor_arcs,2,0.5,2,Hillingdon,193,11581760569,0.0,0.0,0,1
+half_anchor_arcs,2,0.5,2,Lewisham,106,12136208067,1.362977,1.362977,0,1
+half_anchor_arcs,2,0.5,2,Leyton,160,2016309098,4.647791,4.647791,0,1
+half_anchor_arcs,2,0.5,2,Millwall,81,1747145907,4.585788,4.585788,0,1
+half_anchor_arcs,2,0.5,2,Norbury,149,4360704524,2.130398,2.130398,0,1
+half_anchor_arcs,2,0.5,2,North Kensington,168,1263615189,3.014096,3.109498,0,1
+half_anchor_arcs,2,0.5,2,Park Royal,136,1697708595,3.242239,4.031511,0,1
+half_anchor_arcs,2,0.5,2,Ruislip,77,6515932487,7.112335,7.112335,0,1
+half_anchor_arcs,2,0.5,2,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+half_anchor_arcs,2,0.5,2,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,2,0.5,2,Wimbledon,120,5679662548,3.019763,3.019763,0,1
+half_anchor_arcs,2,0.5,3,Barking,224,598922352,5.720491,7.809583,0,1
+half_anchor_arcs,2,0.5,3,Beckenham,106,4221684867,3.55631,4.74224,0,1
+half_anchor_arcs,2,0.5,3,Biggin Hill,29,11183818532,16.237745,16.237745,0,0
+half_anchor_arcs,2,0.5,3,Brixton,228,7769508992,2.774655,2.774655,0,1
+half_anchor_arcs,2,0.5,3,Dowgate,184,11508516160,2.053523,2.053523,0,1
+half_anchor_arcs,2,0.5,3,East Greenwich,178,11369049482,2.227689,3.132818,0,1
+half_anchor_arcs,2,0.5,3,Erith,200,7956323938,5.146461,6.15948,0,1
+half_anchor_arcs,2,0.5,3,Feltham,239,5641554624,3.608058,3.608058,0,1
+half_anchor_arcs,2,0.5,3,Finchley,150,10735755457,4.990308,4.990308,0,1
+half_anchor_arcs,2,0.5,3,Hillingdon,193,7205205361,0.329893,0.329893,0,1
+half_anchor_arcs,2,0.5,3,Lewisham,106,12136208067,1.362977,1.362977,0,1
+half_anchor_arcs,2,0.5,3,Leyton,160,2016309098,4.647791,4.647791,0,1
+half_anchor_arcs,2,0.5,3,Millwall,81,1747145907,4.585788,4.585788,0,1
+half_anchor_arcs,2,0.5,3,Norbury,149,4360704524,2.130398,2.130398,0,1
+half_anchor_arcs,2,0.5,3,North Kensington,168,3670330412,4.256892,4.256892,0,1
+half_anchor_arcs,2,0.5,3,Park Royal,136,1697708595,3.242239,4.031511,0,1
+half_anchor_arcs,2,0.5,3,Ruislip,77,256302033,10.181453,10.181453,0,0
+half_anchor_arcs,2,0.5,3,Shoreditch,209,1034393420,1.554358,1.554358,0,1
+half_anchor_arcs,2,0.5,3,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,2,0.5,3,Wimbledon,120,21315535,0.936639,0.936639,0,1
+half_anchor_arcs,2,0.9,1,Barking,224,9804242206,13.819987,13.819987,0,0
+half_anchor_arcs,2,0.9,1,Beckenham,106,12299701947,14.709305,14.709305,0,0
+half_anchor_arcs,2,0.9,1,Biggin Hill,29,1584079698,1.423076,1.99927,0,1
+half_anchor_arcs,2,0.9,1,Brixton,228,8328190317,9.53002,9.53002,0,1
+half_anchor_arcs,2,0.9,1,Dowgate,184,12346288115,3.961597,3.961597,0,1
+half_anchor_arcs,2,0.9,1,East Greenwich,178,243704271,7.289738,7.289738,0,1
+half_anchor_arcs,2,0.9,1,Erith,200,243704271,27.062286,27.062286,0,0
+half_anchor_arcs,2,0.9,1,Feltham,239,384576006,23.600183,23.600183,0,0
+half_anchor_arcs,2,0.9,1,Finchley,150,12437277669,9.977269,9.977269,0,0
+half_anchor_arcs,2,0.9,1,Hillingdon,193,224784,24.384605,24.384605,0,0
+half_anchor_arcs,2,0.9,1,Lewisham,106,243704271,4.975687,4.975687,0,1
+half_anchor_arcs,2,0.9,1,Leyton,160,9813330908,8.862293,8.862293,0,1
+half_anchor_arcs,2,0.9,1,Millwall,81,1747145907,4.585788,4.585788,0,1
+half_anchor_arcs,2,0.9,1,Norbury,149,13230602091,2.179315,2.179315,0,1
+half_anchor_arcs,2,0.9,1,North Kensington,168,2412358541,9.193054,9.469878,0,1
+half_anchor_arcs,2,0.9,1,Park Royal,136,1157879279,5.88897,5.88897,0,1
+half_anchor_arcs,2,0.9,1,Ruislip,77,8254001893,26.436261,26.436261,0,0
+half_anchor_arcs,2,0.9,1,Shoreditch,209,1034393420,1.554358,1.554358,0,1
+half_anchor_arcs,2,0.9,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,2,0.9,1,Wimbledon,120,8328190317,9.549165,9.549165,0,1
+half_anchor_arcs,2,0.9,2,Barking,224,5194273592,13.914569,13.914569,0,0
+half_anchor_arcs,2,0.9,2,Beckenham,106,1892871964,8.198135,8.198135,0,1
+half_anchor_arcs,2,0.9,2,Biggin Hill,29,1584079698,1.423076,1.99927,0,1
+half_anchor_arcs,2,0.9,2,Brixton,228,7760625098,5.852619,5.852619,0,1
+half_anchor_arcs,2,0.9,2,Dowgate,184,11530100305,5.499304,5.499304,0,1
+half_anchor_arcs,2,0.9,2,East Greenwich,178,3757927667,8.189167,8.189167,0,1
+half_anchor_arcs,2,0.9,2,Erith,200,247486694,18.493678,18.493678,0,0
+half_anchor_arcs,2,0.9,2,Feltham,239,11853896131,8.491945,8.491945,0,1
+half_anchor_arcs,2,0.9,2,Finchley,150,3670686890,4.136437,4.136437,0,1
+half_anchor_arcs,2,0.9,2,Hillingdon,193,26198842,10.178043,10.178043,0,0
+half_anchor_arcs,2,0.9,2,Lewisham,106,3757927667,5.781973,5.781973,0,1
+half_anchor_arcs,2,0.9,2,Leyton,160,2104482290,5.460742,5.460742,0,1
+half_anchor_arcs,2,0.9,2,Millwall,81,11530100305,14.035458,14.035458,0,0
+half_anchor_arcs,2,0.9,2,Norbury,149,5142787875,9.575153,9.575153,0,1
+half_anchor_arcs,2,0.9,2,North Kensington,168,6501668517,6.533938,7.63979,0,1
+half_anchor_arcs,2,0.9,2,Park Royal,136,8254001892,10.664572,10.664572,0,0
+half_anchor_arcs,2,0.9,2,Ruislip,77,26198842,24.729467,24.729467,0,0
+half_anchor_arcs,2,0.9,2,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+half_anchor_arcs,2,0.9,2,Wennington,143,173735185,15.740795,15.740795,0,0
+half_anchor_arcs,2,0.9,2,Wimbledon,120,5034603013,12.389605,12.389605,0,0
+half_anchor_arcs,2,0.9,3,Barking,224,4295421453,11.275403,11.275403,0,0
+half_anchor_arcs,2,0.9,3,Beckenham,106,5259803022,8.932203,8.932203,0,1
+half_anchor_arcs,2,0.9,3,Biggin Hill,29,5259803022,18.201699,18.201699,0,0
+half_anchor_arcs,2,0.9,3,Brixton,228,12331532604,7.657883,7.657883,0,1
+half_anchor_arcs,2,0.9,3,Dowgate,184,2072686040,2.074737,2.074737,0,1
+half_anchor_arcs,2,0.9,3,East Greenwich,178,1768660788,11.710461,11.954179,0,0
+half_anchor_arcs,2,0.9,3,Erith,200,1768660788,32.231352,32.326138,0,0
+half_anchor_arcs,2,0.9,3,Feltham,239,11853896131,8.491945,8.491945,0,1
+half_anchor_arcs,2,0.9,3,Finchley,150,4381517478,6.325294,6.325294,0,1
+half_anchor_arcs,2,0.9,3,Hillingdon,193,11581760569,0.0,0.0,0,1
+half_anchor_arcs,2,0.9,3,Lewisham,106,11204963803,8.511634,8.511634,0,1
+half_anchor_arcs,2,0.9,3,Leyton,160,8236656802,11.415691,11.415691,0,0
+half_anchor_arcs,2,0.9,3,Millwall,81,1768660788,1.91466,1.91466,0,1
+half_anchor_arcs,2,0.9,3,Norbury,149,6287522091,3.938466,3.938466,0,1
+half_anchor_arcs,2,0.9,3,North Kensington,168,8154943192,6.80626,6.80626,0,1
+half_anchor_arcs,2,0.9,3,Park Royal,136,304693171,6.058435,6.058435,0,1
+half_anchor_arcs,2,0.9,3,Ruislip,77,11581760569,14.660013,14.660013,0,0
+half_anchor_arcs,2,0.9,3,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+half_anchor_arcs,2,0.9,3,Wennington,143,173735185,15.740795,15.740795,0,0
+half_anchor_arcs,2,0.9,3,Wimbledon,120,12331532604,11.341841,11.341841,0,0
+half_anchor_arcs,2,1.0,1,Barking,224,,,,0,0
+half_anchor_arcs,2,1.0,1,Beckenham,106,,,,0,0
+half_anchor_arcs,2,1.0,1,Biggin Hill,29,,,,0,0
+half_anchor_arcs,2,1.0,1,Brixton,228,,,,0,0
+half_anchor_arcs,2,1.0,1,Dowgate,184,,,,0,0
+half_anchor_arcs,2,1.0,1,East Greenwich,178,,,,0,0
+half_anchor_arcs,2,1.0,1,Erith,200,,,,0,0
+half_anchor_arcs,2,1.0,1,Feltham,239,,,,0,0
+half_anchor_arcs,2,1.0,1,Finchley,150,,,,0,0
+half_anchor_arcs,2,1.0,1,Hillingdon,193,,,,0,0
+half_anchor_arcs,2,1.0,1,Lewisham,106,,,,0,0
+half_anchor_arcs,2,1.0,1,Leyton,160,,,,0,0
+half_anchor_arcs,2,1.0,1,Millwall,81,,,,0,0
+half_anchor_arcs,2,1.0,1,Norbury,149,,,,0,0
+half_anchor_arcs,2,1.0,1,North Kensington,168,,,,0,0
+half_anchor_arcs,2,1.0,1,Park Royal,136,,,,0,0
+half_anchor_arcs,2,1.0,1,Ruislip,77,,,,0,0
+half_anchor_arcs,2,1.0,1,Shoreditch,209,,,,0,0
+half_anchor_arcs,2,1.0,1,Wennington,143,,,,0,0
+half_anchor_arcs,2,1.0,1,Wimbledon,120,,,,0,0
+half_anchor_arcs,3,0.0,1,Barking,224,3228451655,5.720491,7.286055,0,1
+half_anchor_arcs,3,0.0,1,Beckenham,106,4221684867,3.55631,4.74224,0,1
+half_anchor_arcs,3,0.0,1,Biggin Hill,29,1584079698,1.423076,1.99927,0,1
+half_anchor_arcs,3,0.0,1,Brixton,228,4598589333,2.774655,2.9827,0,1
+half_anchor_arcs,3,0.0,1,Dowgate,184,4086354613,1.984162,1.984162,0,1
+half_anchor_arcs,3,0.0,1,East Greenwich,178,11369049482,2.227689,2.227689,0,1
+half_anchor_arcs,3,0.0,1,Erith,200,7956323938,5.146461,5.146461,0,1
+half_anchor_arcs,3,0.0,1,Feltham,239,1744497679,2.716468,2.776451,0,1
+half_anchor_arcs,3,0.0,1,Finchley,150,3670686890,4.136437,4.136437,0,1
+half_anchor_arcs,3,0.0,1,Hillingdon,193,11581760569,0.0,0.0,0,1
+half_anchor_arcs,3,0.0,1,Lewisham,106,629449,1.328635,1.328635,0,1
+half_anchor_arcs,3,0.0,1,Leyton,160,2016309098,4.647791,4.647791,0,1
+half_anchor_arcs,3,0.0,1,Millwall,81,1768660788,1.91466,1.91466,0,1
+half_anchor_arcs,3,0.0,1,Norbury,149,4360704524,2.130398,2.130398,0,1
+half_anchor_arcs,3,0.0,1,North Kensington,168,1263615189,3.014096,3.109498,0,1
+half_anchor_arcs,3,0.0,1,Park Royal,136,1697708595,3.242239,3.242239,0,1
+half_anchor_arcs,3,0.0,1,Ruislip,77,6515932487,7.112335,7.654579,0,1
+half_anchor_arcs,3,0.0,1,Shoreditch,209,248175133,0.474247,0.557782,0,1
+half_anchor_arcs,3,0.0,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,3,0.0,1,Wimbledon,120,21315535,0.936639,1.568599,0,1
+half_anchor_arcs,3,0.5,1,Barking,224,3228451655,7.286055,7.286055,0,1
+half_anchor_arcs,3,0.5,1,Beckenham,106,11618224866,7.065898,7.065898,0,1
+half_anchor_arcs,3,0.5,1,Biggin Hill,29,1605101371,10.9448,10.9448,0,0
+half_anchor_arcs,3,0.5,1,Brixton,228,4598589333,2.774655,2.9827,0,1
+half_anchor_arcs,3,0.5,1,Dowgate,184,4086354613,1.984162,1.984162,0,1
+half_anchor_arcs,3,0.5,1,East Greenwich,178,11369049482,2.227689,2.227689,0,1
+half_anchor_arcs,3,0.5,1,Erith,200,7956323938,5.146461,5.146461,0,1
+half_anchor_arcs,3,0.5,1,Feltham,239,5641554624,3.608058,3.608058,0,1
+half_anchor_arcs,3,0.5,1,Finchley,150,10735755457,4.990308,4.990308,0,1
+half_anchor_arcs,3,0.5,1,Hillingdon,193,6515932487,7.769632,8.501124,0,1
+half_anchor_arcs,3,0.5,1,Lewisham,106,629449,1.328635,1.328635,0,1
+half_anchor_arcs,3,0.5,1,Leyton,160,109074,6.416145,6.416145,0,1
+half_anchor_arcs,3,0.5,1,Millwall,81,1768660788,1.91466,1.91466,0,1
+half_anchor_arcs,3,0.5,1,Norbury,149,13230602091,2.179315,2.179315,0,1
+half_anchor_arcs,3,0.5,1,North Kensington,168,1263615189,3.014096,3.109498,0,1
+half_anchor_arcs,3,0.5,1,Park Royal,136,1157879279,5.88897,5.88897,0,1
+half_anchor_arcs,3,0.5,1,Ruislip,77,6515932487,7.112335,7.654579,0,1
+half_anchor_arcs,3,0.5,1,Shoreditch,209,248175133,0.474247,0.557782,0,1
+half_anchor_arcs,3,0.5,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,3,0.5,1,Wimbledon,120,54588562,1.794204,1.794204,0,1
+half_anchor_arcs,3,0.5,2,Barking,224,598922352,5.720491,7.809583,0,1
+half_anchor_arcs,3,0.5,2,Beckenham,106,4221684867,3.55631,4.74224,0,1
+half_anchor_arcs,3,0.5,2,Biggin Hill,29,1605101371,10.9448,10.9448,0,0
+half_anchor_arcs,3,0.5,2,Brixton,228,4598589333,2.774655,2.9827,0,1
+half_anchor_arcs,3,0.5,2,Dowgate,184,11508516160,2.053523,2.053523,0,1
+half_anchor_arcs,3,0.5,2,East Greenwich,178,9108923744,6.246686,6.246686,0,1
+half_anchor_arcs,3,0.5,2,Erith,200,3316938795,10.814034,10.814034,0,0
+half_anchor_arcs,3,0.5,2,Feltham,239,1744497679,2.716468,2.776451,0,1
+half_anchor_arcs,3,0.5,2,Finchley,150,9273576878,5.011426,5.011426,0,1
+half_anchor_arcs,3,0.5,2,Hillingdon,193,11581760569,0.0,0.0,0,1
+half_anchor_arcs,3,0.5,2,Lewisham,106,12136208067,1.362977,1.362977,0,1
+half_anchor_arcs,3,0.5,2,Leyton,160,2016309098,4.647791,4.647791,0,1
+half_anchor_arcs,3,0.5,2,Millwall,81,1747145907,4.585788,4.585788,0,1
+half_anchor_arcs,3,0.5,2,Norbury,149,4360704524,2.130398,2.130398,0,1
+half_anchor_arcs,3,0.5,2,North Kensington,168,1263615189,3.014096,3.109498,0,1
+half_anchor_arcs,3,0.5,2,Park Royal,136,1697708595,3.242239,3.242239,0,1
+half_anchor_arcs,3,0.5,2,Ruislip,77,6515932487,7.112335,7.654579,0,1
+half_anchor_arcs,3,0.5,2,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+half_anchor_arcs,3,0.5,2,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,3,0.5,2,Wimbledon,120,5679662548,3.019763,3.019763,0,1
+half_anchor_arcs,3,0.5,3,Barking,224,598922352,5.720491,7.809583,0,1
+half_anchor_arcs,3,0.5,3,Beckenham,106,4221684867,3.55631,4.74224,0,1
+half_anchor_arcs,3,0.5,3,Biggin Hill,29,11183818532,16.237745,16.237745,0,0
+half_anchor_arcs,3,0.5,3,Brixton,228,4598589333,2.774655,2.9827,0,1
+half_anchor_arcs,3,0.5,3,Dowgate,184,11508516160,2.053523,2.053523,0,1
+half_anchor_arcs,3,0.5,3,East Greenwich,178,11369049482,2.227689,2.227689,0,1
+half_anchor_arcs,3,0.5,3,Erith,200,7956323938,5.146461,5.146461,0,1
+half_anchor_arcs,3,0.5,3,Feltham,239,5641554624,3.608058,3.608058,0,1
+half_anchor_arcs,3,0.5,3,Finchley,150,10735755457,4.990308,4.990308,0,1
+half_anchor_arcs,3,0.5,3,Hillingdon,193,7205205361,0.329893,1.705842,0,1
+half_anchor_arcs,3,0.5,3,Lewisham,106,12136208067,1.362977,1.362977,0,1
+half_anchor_arcs,3,0.5,3,Leyton,160,2016309098,4.647791,4.647791,0,1
+half_anchor_arcs,3,0.5,3,Millwall,81,1747145907,4.585788,4.585788,0,1
+half_anchor_arcs,3,0.5,3,Norbury,149,4360704524,2.130398,2.130398,0,1
+half_anchor_arcs,3,0.5,3,North Kensington,168,3670330412,4.256892,4.256892,0,1
+half_anchor_arcs,3,0.5,3,Park Royal,136,1697708595,3.242239,3.242239,0,1
+half_anchor_arcs,3,0.5,3,Ruislip,77,256302033,10.181453,10.181453,0,0
+half_anchor_arcs,3,0.5,3,Shoreditch,209,1034393420,1.554358,1.554358,0,1
+half_anchor_arcs,3,0.5,3,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,3,0.5,3,Wimbledon,120,21315535,0.936639,1.568599,0,1
+half_anchor_arcs,3,0.9,1,Barking,224,9804242206,13.819987,13.819987,0,0
+half_anchor_arcs,3,0.9,1,Beckenham,106,12299701947,14.709305,14.709305,0,0
+half_anchor_arcs,3,0.9,1,Biggin Hill,29,1584079698,1.423076,1.99927,0,1
+half_anchor_arcs,3,0.9,1,Brixton,228,8328190317,9.53002,9.53002,0,1
+half_anchor_arcs,3,0.9,1,Dowgate,184,12346288115,3.961597,3.961597,0,1
+half_anchor_arcs,3,0.9,1,East Greenwich,178,243704271,7.289738,7.289738,0,1
+half_anchor_arcs,3,0.9,1,Erith,200,243704271,27.062286,27.062286,0,0
+half_anchor_arcs,3,0.9,1,Feltham,239,384576006,23.600183,23.600183,0,0
+half_anchor_arcs,3,0.9,1,Finchley,150,12437277669,9.977269,9.977269,0,0
+half_anchor_arcs,3,0.9,1,Hillingdon,193,224784,24.384605,24.384605,0,0
+half_anchor_arcs,3,0.9,1,Lewisham,106,243704271,4.975687,4.975687,0,1
+half_anchor_arcs,3,0.9,1,Leyton,160,9813330908,8.862293,8.862293,0,1
+half_anchor_arcs,3,0.9,1,Millwall,81,1747145907,4.585788,4.585788,0,1
+half_anchor_arcs,3,0.9,1,Norbury,149,13230602091,2.179315,2.179315,0,1
+half_anchor_arcs,3,0.9,1,North Kensington,168,2412358541,9.193054,9.469878,0,1
+half_anchor_arcs,3,0.9,1,Park Royal,136,1157879279,5.88897,5.88897,0,1
+half_anchor_arcs,3,0.9,1,Ruislip,77,8254001893,26.436261,26.436261,0,0
+half_anchor_arcs,3,0.9,1,Shoreditch,209,1034393420,1.554358,1.554358,0,1
+half_anchor_arcs,3,0.9,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+half_anchor_arcs,3,0.9,1,Wimbledon,120,8328190317,9.549165,9.549165,0,1
+half_anchor_arcs,3,0.9,2,Barking,224,5194273592,13.914569,13.914569,0,0
+half_anchor_arcs,3,0.9,2,Beckenham,106,1892871964,8.198135,8.198135,0,1
+half_anchor_arcs,3,0.9,2,Biggin Hill,29,1584079698,1.423076,1.99927,0,1
+half_anchor_arcs,3,0.9,2,Brixton,228,7760625098,5.852619,6.069007,0,1
+half_anchor_arcs,3,0.9,2,Dowgate,184,11530100305,5.499304,5.499304,0,1
+half_anchor_arcs,3,0.9,2,East Greenwich,178,3757927667,8.189167,8.189167,0,1
+half_anchor_arcs,3,0.9,2,Erith,200,247486694,18.493678,18.493678,0,0
+half_anchor_arcs,3,0.9,2,Feltham,239,11853896131,8.491945,8.491945,0,1
+half_anchor_arcs,3,0.9,2,Finchley,150,3670686890,4.136437,4.136437,0,1
+half_anchor_arcs,3,0.9,2,Hillingdon,193,26198842,10.178043,10.178043,0,0
+half_anchor_arcs,3,0.9,2,Lewisham,106,3757927667,5.781973,5.781973,0,1
+half_anchor_arcs,3,0.9,2,Leyton,160,2104482290,5.460742,5.460742,0,1
+half_anchor_arcs,3,0.9,2,Millwall,81,11530100305,14.035458,14.035458,0,0
+half_anchor_arcs,3,0.9,2,Norbury,149,5142787875,9.575153,9.575153,0,1
+half_anchor_arcs,3,0.9,2,North Kensington,168,6501668517,6.533938,7.63979,0,1
+half_anchor_arcs,3,0.9,2,Park Royal,136,8254001892,10.664572,10.664572,0,0
+half_anchor_arcs,3,0.9,2,Ruislip,77,26198842,24.729467,25.591851,0,0
+half_anchor_arcs,3,0.9,2,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+half_anchor_arcs,3,0.9,2,Wennington,143,173735185,15.740795,15.740795,0,0
+half_anchor_arcs,3,0.9,2,Wimbledon,120,5034603013,12.389605,12.389605,0,0
+half_anchor_arcs,3,0.9,3,Barking,224,4295421453,11.275403,11.275403,0,0
+half_anchor_arcs,3,0.9,3,Beckenham,106,5259803022,8.932203,8.932203,0,1
+half_anchor_arcs,3,0.9,3,Biggin Hill,29,5259803022,18.201699,18.201699,0,0
+half_anchor_arcs,3,0.9,3,Brixton,228,12331532604,7.657883,7.657883,0,1
+half_anchor_arcs,3,0.9,3,Dowgate,184,2072686040,2.074737,2.074737,0,1
+half_anchor_arcs,3,0.9,3,East Greenwich,178,1768660788,11.710461,11.710461,0,0
+half_anchor_arcs,3,0.9,3,Erith,200,1768660788,32.231352,32.231352,0,0
+half_anchor_arcs,3,0.9,3,Feltham,239,11853896131,8.491945,8.491945,0,1
+half_anchor_arcs,3,0.9,3,Finchley,150,4381517478,6.325294,6.325294,0,1
+half_anchor_arcs,3,0.9,3,Hillingdon,193,11581760569,0.0,0.0,0,1
+half_anchor_arcs,3,0.9,3,Lewisham,106,11204963803,8.511634,8.511634,0,1
+half_anchor_arcs,3,0.9,3,Leyton,160,8236656802,11.415691,11.415691,0,0
+half_anchor_arcs,3,0.9,3,Millwall,81,1768660788,1.91466,1.91466,0,1
+half_anchor_arcs,3,0.9,3,Norbury,149,6287522091,3.938466,3.938466,0,1
+half_anchor_arcs,3,0.9,3,North Kensington,168,8154943192,6.80626,6.80626,0,1
+half_anchor_arcs,3,0.9,3,Park Royal,136,304693171,6.058435,6.058435,0,1
+half_anchor_arcs,3,0.9,3,Ruislip,77,11581760569,14.660013,15.797587,0,0
+half_anchor_arcs,3,0.9,3,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+half_anchor_arcs,3,0.9,3,Wennington,143,173735185,15.740795,15.740795,0,0
+half_anchor_arcs,3,0.9,3,Wimbledon,120,12331532604,11.341841,11.341841,0,0
+half_anchor_arcs,3,1.0,1,Barking,224,,,,0,0
+half_anchor_arcs,3,1.0,1,Beckenham,106,,,,0,0
+half_anchor_arcs,3,1.0,1,Biggin Hill,29,,,,0,0
+half_anchor_arcs,3,1.0,1,Brixton,228,,,,0,0
+half_anchor_arcs,3,1.0,1,Dowgate,184,,,,0,0
+half_anchor_arcs,3,1.0,1,East Greenwich,178,,,,0,0
+half_anchor_arcs,3,1.0,1,Erith,200,,,,0,0
+half_anchor_arcs,3,1.0,1,Feltham,239,,,,0,0
+half_anchor_arcs,3,1.0,1,Finchley,150,,,,0,0
+half_anchor_arcs,3,1.0,1,Hillingdon,193,,,,0,0
+half_anchor_arcs,3,1.0,1,Lewisham,106,,,,0,0
+half_anchor_arcs,3,1.0,1,Leyton,160,,,,0,0
+half_anchor_arcs,3,1.0,1,Millwall,81,,,,0,0
+half_anchor_arcs,3,1.0,1,Norbury,149,,,,0,0
+half_anchor_arcs,3,1.0,1,North Kensington,168,,,,0,0
+half_anchor_arcs,3,1.0,1,Park Royal,136,,,,0,0
+half_anchor_arcs,3,1.0,1,Ruislip,77,,,,0,0
+half_anchor_arcs,3,1.0,1,Shoreditch,209,,,,0,0
+half_anchor_arcs,3,1.0,1,Wennington,143,,,,0,0
+half_anchor_arcs,3,1.0,1,Wimbledon,120,,,,0,0
+all_anchor_arcs,1,0.0,1,Barking,224,3228451655,5.720491,7.286055,0,1
+all_anchor_arcs,1,0.0,1,Beckenham,106,4221684867,3.55631,4.74224,0,1
+all_anchor_arcs,1,0.0,1,Biggin Hill,29,1584079698,1.423076,1.99927,0,1
+all_anchor_arcs,1,0.0,1,Brixton,228,4598589333,2.774655,2.9827,0,1
+all_anchor_arcs,1,0.0,1,Dowgate,184,1268903276,1.984162,2.272291,0,1
+all_anchor_arcs,1,0.0,1,East Greenwich,178,11369049482,2.227689,3.132818,0,1
+all_anchor_arcs,1,0.0,1,Erith,200,7956323938,5.146461,6.15948,0,1
+all_anchor_arcs,1,0.0,1,Feltham,239,1744497679,2.716468,2.776451,0,1
+all_anchor_arcs,1,0.0,1,Finchley,150,3670686890,4.136437,4.192069,0,1
+all_anchor_arcs,1,0.0,1,Hillingdon,193,11581760569,0.0,0.0,0,1
+all_anchor_arcs,1,0.0,1,Lewisham,106,629449,1.328635,1.345881,0,1
+all_anchor_arcs,1,0.0,1,Leyton,160,2016309098,4.647791,4.647791,0,1
+all_anchor_arcs,1,0.0,1,Millwall,81,1768660788,1.91466,2.085346,0,1
+all_anchor_arcs,1,0.0,1,Norbury,149,13230602091,2.130398,2.179315,0,1
+all_anchor_arcs,1,0.0,1,North Kensington,168,1263615189,3.014096,3.109498,0,1
+all_anchor_arcs,1,0.0,1,Park Royal,136,1697708595,3.242239,4.031511,0,1
+all_anchor_arcs,1,0.0,1,Ruislip,77,6515932487,7.112335,7.654579,0,1
+all_anchor_arcs,1,0.0,1,Shoreditch,209,248175133,0.474247,0.557782,0,1
+all_anchor_arcs,1,0.0,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+all_anchor_arcs,1,0.0,1,Wimbledon,120,21315535,0.936639,1.568599,0,1
+all_anchor_arcs,1,0.5,1,Barking,224,3228451655,7.286055,7.286055,0,1
+all_anchor_arcs,1,0.5,1,Beckenham,106,11618224866,7.065898,7.065898,0,1
+all_anchor_arcs,1,0.5,1,Biggin Hill,29,1605101371,10.9448,10.9448,0,0
+all_anchor_arcs,1,0.5,1,Brixton,228,4598589333,2.774655,2.9827,0,1
+all_anchor_arcs,1,0.5,1,Dowgate,184,1268903276,1.984162,2.272291,0,1
+all_anchor_arcs,1,0.5,1,East Greenwich,178,11369049482,2.227689,3.132818,0,1
+all_anchor_arcs,1,0.5,1,Erith,200,7956323938,5.146461,6.15948,0,1
+all_anchor_arcs,1,0.5,1,Feltham,239,5641554624,3.608058,3.608058,0,1
+all_anchor_arcs,1,0.5,1,Finchley,150,10735755457,4.990308,4.990308,0,1
+all_anchor_arcs,1,0.5,1,Hillingdon,193,6515932487,7.769632,8.501124,0,1
+all_anchor_arcs,1,0.5,1,Lewisham,106,629449,1.328635,1.345881,0,1
+all_anchor_arcs,1,0.5,1,Leyton,160,109074,6.416145,6.416145,0,1
+all_anchor_arcs,1,0.5,1,Millwall,81,1768660788,1.91466,2.085346,0,1
+all_anchor_arcs,1,0.5,1,Norbury,149,13230602091,2.179315,2.179315,0,1
+all_anchor_arcs,1,0.5,1,North Kensington,168,1263615189,3.014096,3.109498,0,1
+all_anchor_arcs,1,0.5,1,Park Royal,136,1157879279,5.88897,5.88897,0,1
+all_anchor_arcs,1,0.5,1,Ruislip,77,6515932487,7.112335,7.654579,0,1
+all_anchor_arcs,1,0.5,1,Shoreditch,209,248175133,0.474247,0.557782,0,1
+all_anchor_arcs,1,0.5,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+all_anchor_arcs,1,0.5,1,Wimbledon,120,54588562,1.794204,1.794204,0,1
+all_anchor_arcs,1,0.5,2,Barking,224,598922352,5.720491,7.809583,0,1
+all_anchor_arcs,1,0.5,2,Beckenham,106,4221684867,3.55631,4.74224,0,1
+all_anchor_arcs,1,0.5,2,Biggin Hill,29,1605101371,10.9448,10.9448,0,0
+all_anchor_arcs,1,0.5,2,Brixton,228,4598589333,2.774655,2.9827,0,1
+all_anchor_arcs,1,0.5,2,Dowgate,184,11508516160,2.053523,2.878951,0,1
+all_anchor_arcs,1,0.5,2,East Greenwich,178,9108923744,6.246686,6.246686,0,1
+all_anchor_arcs,1,0.5,2,Erith,200,3316938795,10.814034,10.814034,0,0
+all_anchor_arcs,1,0.5,2,Feltham,239,1744497679,2.716468,2.776451,0,1
+all_anchor_arcs,1,0.5,2,Finchley,150,9273576878,5.011426,5.011426,0,1
+all_anchor_arcs,1,0.5,2,Hillingdon,193,11581760569,0.0,0.0,0,1
+all_anchor_arcs,1,0.5,2,Lewisham,106,12136208067,1.362977,1.380223,0,1
+all_anchor_arcs,1,0.5,2,Leyton,160,2016309098,4.647791,4.647791,0,1
+all_anchor_arcs,1,0.5,2,Millwall,81,1747145907,4.585788,4.585788,0,1
+all_anchor_arcs,1,0.5,2,Norbury,149,4360704524,2.130398,2.263448,0,1
+all_anchor_arcs,1,0.5,2,North Kensington,168,1263615189,3.014096,3.109498,0,1
+all_anchor_arcs,1,0.5,2,Park Royal,136,1697708595,3.242239,4.031511,0,1
+all_anchor_arcs,1,0.5,2,Ruislip,77,6515932487,7.112335,7.654579,0,1
+all_anchor_arcs,1,0.5,2,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+all_anchor_arcs,1,0.5,2,Wennington,143,9804242206,14.082118,14.082118,0,0
+all_anchor_arcs,1,0.5,2,Wimbledon,120,5679662548,3.019763,3.019763,0,1
+all_anchor_arcs,1,0.5,3,Barking,224,598922352,5.720491,7.809583,0,1
+all_anchor_arcs,1,0.5,3,Beckenham,106,4221684867,3.55631,4.74224,0,1
+all_anchor_arcs,1,0.5,3,Biggin Hill,29,11183818532,16.237745,16.237745,0,0
+all_anchor_arcs,1,0.5,3,Brixton,228,4598589333,2.774655,2.9827,0,1
+all_anchor_arcs,1,0.5,3,Dowgate,184,1268903276,2.053523,2.272291,0,1
+all_anchor_arcs,1,0.5,3,East Greenwich,178,11369049482,2.227689,3.132818,0,1
+all_anchor_arcs,1,0.5,3,Erith,200,7956323938,5.146461,6.15948,0,1
+all_anchor_arcs,1,0.5,3,Feltham,239,5641554624,3.608058,3.608058,0,1
+all_anchor_arcs,1,0.5,3,Finchley,150,10735755457,4.990308,4.990308,0,1
+all_anchor_arcs,1,0.5,3,Hillingdon,193,7205205361,0.329893,1.705842,0,1
+all_anchor_arcs,1,0.5,3,Lewisham,106,12136208067,1.362977,1.380223,0,1
+all_anchor_arcs,1,0.5,3,Leyton,160,2016309098,4.647791,4.647791,0,1
+all_anchor_arcs,1,0.5,3,Millwall,81,1747145907,4.585788,4.585788,0,1
+all_anchor_arcs,1,0.5,3,Norbury,149,4360704524,2.130398,2.263448,0,1
+all_anchor_arcs,1,0.5,3,North Kensington,168,3670330412,4.256892,4.256892,0,1
+all_anchor_arcs,1,0.5,3,Park Royal,136,1697708595,3.242239,4.031511,0,1
+all_anchor_arcs,1,0.5,3,Ruislip,77,256302033,10.181453,10.181453,0,0
+all_anchor_arcs,1,0.5,3,Shoreditch,209,1034393420,1.554358,1.554358,0,1
+all_anchor_arcs,1,0.5,3,Wennington,143,9804242206,14.082118,14.082118,0,0
+all_anchor_arcs,1,0.5,3,Wimbledon,120,21315535,0.936639,1.568599,0,1
+all_anchor_arcs,1,0.9,1,Barking,224,9804242206,13.819987,13.819987,0,0
+all_anchor_arcs,1,0.9,1,Beckenham,106,12299701947,14.709305,14.709305,0,0
+all_anchor_arcs,1,0.9,1,Biggin Hill,29,1584079698,1.423076,1.99927,0,1
+all_anchor_arcs,1,0.9,1,Brixton,228,8328190317,9.53002,9.53002,0,1
+all_anchor_arcs,1,0.9,1,Dowgate,184,12346288115,3.961597,4.254068,0,1
+all_anchor_arcs,1,0.9,1,East Greenwich,178,243704271,7.289738,7.289738,0,1
+all_anchor_arcs,1,0.9,1,Erith,200,243704271,27.062286,27.062286,0,0
+all_anchor_arcs,1,0.9,1,Feltham,239,384576006,23.600183,23.600183,0,0
+all_anchor_arcs,1,0.9,1,Finchley,150,12437277669,9.977269,9.977269,0,0
+all_anchor_arcs,1,0.9,1,Hillingdon,193,224784,24.384605,24.384605,0,0
+all_anchor_arcs,1,0.9,1,Lewisham,106,243704271,4.975687,4.992933,0,1
+all_anchor_arcs,1,0.9,1,Leyton,160,9813330908,8.862293,8.862293,0,1
+all_anchor_arcs,1,0.9,1,Millwall,81,1747145907,4.585788,4.585788,0,1
+all_anchor_arcs,1,0.9,1,Norbury,149,13230602091,2.179315,2.179315,0,1
+all_anchor_arcs,1,0.9,1,North Kensington,168,2412358541,9.193054,9.469878,0,1
+all_anchor_arcs,1,0.9,1,Park Royal,136,1157879279,5.88897,5.88897,0,1
+all_anchor_arcs,1,0.9,1,Ruislip,77,8254001893,26.436261,26.436261,0,0
+all_anchor_arcs,1,0.9,1,Shoreditch,209,1034393420,1.554358,1.554358,0,1
+all_anchor_arcs,1,0.9,1,Wennington,143,9804242206,14.082118,14.082118,0,0
+all_anchor_arcs,1,0.9,1,Wimbledon,120,8328190317,9.549165,9.549165,0,1
+all_anchor_arcs,1,0.9,2,Barking,224,5194273592,13.914569,13.914569,0,0
+all_anchor_arcs,1,0.9,2,Beckenham,106,1892871964,8.198135,8.198135,0,1
+all_anchor_arcs,1,0.9,2,Biggin Hill,29,1584079698,1.423076,1.99927,0,1
+all_anchor_arcs,1,0.9,2,Brixton,228,7760625098,5.852619,6.069007,0,1
+all_anchor_arcs,1,0.9,2,Dowgate,184,11530100305,5.499304,5.499304,0,1
+all_anchor_arcs,1,0.9,2,East Greenwich,178,3757927667,8.189167,8.189167,0,1
+all_anchor_arcs,1,0.9,2,Erith,200,247486694,18.493678,18.493678,0,0
+all_anchor_arcs,1,0.9,2,Feltham,239,11853896131,8.491945,8.491945,0,1
+all_anchor_arcs,1,0.9,2,Finchley,150,3670686890,4.136437,4.192069,0,1
+all_anchor_arcs,1,0.9,2,Hillingdon,193,26198842,10.178043,10.178043,0,0
+all_anchor_arcs,1,0.9,2,Lewisham,106,3757927667,5.781973,5.799219,0,1
+all_anchor_arcs,1,0.9,2,Leyton,160,2104482290,5.460742,7.171683,0,1
+all_anchor_arcs,1,0.9,2,Millwall,81,11530100305,14.035458,14.035458,0,0
+all_anchor_arcs,1,0.9,2,Norbury,149,5142787875,9.575153,9.575153,0,1
+all_anchor_arcs,1,0.9,2,North Kensington,168,6501668517,6.533938,7.63979,0,1
+all_anchor_arcs,1,0.9,2,Park Royal,136,8254001892,10.664572,10.664572,0,0
+all_anchor_arcs,1,0.9,2,Ruislip,77,26198842,24.729467,25.591851,0,0
+all_anchor_arcs,1,0.9,2,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+all_anchor_arcs,1,0.9,2,Wennington,143,173735185,15.740795,15.740795,0,0
+all_anchor_arcs,1,0.9,2,Wimbledon,120,5034603013,12.389605,12.389605,0,0
+all_anchor_arcs,1,0.9,3,Barking,224,4295421453,11.275403,11.275403,0,0
+all_anchor_arcs,1,0.9,3,Beckenham,106,5259803022,8.932203,8.932203,0,1
+all_anchor_arcs,1,0.9,3,Biggin Hill,29,5259803022,18.201699,18.201699,0,0
+all_anchor_arcs,1,0.9,3,Brixton,228,12331532604,7.657883,7.657883,0,1
+all_anchor_arcs,1,0.9,3,Dowgate,184,2072686040,2.074737,3.263988,0,1
+all_anchor_arcs,1,0.9,3,East Greenwich,178,1768660788,11.710461,11.954179,0,0
+all_anchor_arcs,1,0.9,3,Erith,200,1768660788,32.231352,32.326138,0,0
+all_anchor_arcs,1,0.9,3,Feltham,239,11853896131,8.491945,8.491945,0,1
+all_anchor_arcs,1,0.9,3,Finchley,150,4381517478,6.325294,6.325294,0,1
+all_anchor_arcs,1,0.9,3,Hillingdon,193,11581760569,0.0,0.0,0,1
+all_anchor_arcs,1,0.9,3,Lewisham,106,11204963803,8.511634,8.511634,0,1
+all_anchor_arcs,1,0.9,3,Leyton,160,8236656802,11.415691,11.415691,0,0
+all_anchor_arcs,1,0.9,3,Millwall,81,1768660788,1.91466,2.085346,0,1
+all_anchor_arcs,1,0.9,3,Norbury,149,6287522091,3.938466,4.071516,0,1
+all_anchor_arcs,1,0.9,3,North Kensington,168,8154943192,6.80626,6.80626,0,1
+all_anchor_arcs,1,0.9,3,Park Royal,136,304693171,6.058435,6.058435,0,1
+all_anchor_arcs,1,0.9,3,Ruislip,77,11581760569,14.660013,15.797587,0,0
+all_anchor_arcs,1,0.9,3,Shoreditch,209,11530100305,2.004533,2.004533,0,1
+all_anchor_arcs,1,0.9,3,Wennington,143,173735185,15.740795,15.740795,0,0
+all_anchor_arcs,1,0.9,3,Wimbledon,120,12331532604,11.341841,11.341841,0,0
+all_anchor_arcs,1,1.0,1,Barking,224,,,,0,0
+all_anchor_arcs,1,1.0,1,Beckenham,106,,,,0,0
+all_anchor_arcs,1,1.0,1,Biggin Hill,29,,,,0,0
+all_anchor_arcs,1,1.0,1,Brixton,228,,,,0,0
+all_anchor_arcs,1,1.0,1,Dowgate,184,,,,0,0
+all_anchor_arcs,1,1.0,1,East Greenwich,178,,,,0,0
+all_anchor_arcs,1,1.0,1,Erith,200,,,,0,0
+all_anchor_arcs,1,1.0,1,Feltham,239,,,,0,0
+all_anchor_arcs,1,1.0,1,Finchley,150,,,,0,0
+all_anchor_arcs,1,1.0,1,Hillingdon,193,,,,0,0
+all_anchor_arcs,1,1.0,1,Lewisham,106,,,,0,0
+all_anchor_arcs,1,1.0,1,Leyton,160,,,,0,0
+all_anchor_arcs,1,1.0,1,Millwall,81,,,,0,0
+all_anchor_arcs,1,1.0,1,Norbury,149,,,,0,0
+all_anchor_arcs,1,1.0,1,North Kensington,168,,,,0,0
+all_anchor_arcs,1,1.0,1,Park Royal,136,,,,0,0
+all_anchor_arcs,1,1.0,1,Ruislip,77,,,,0,0
+all_anchor_arcs,1,1.0,1,Shoreditch,209,,,,0,0
+all_anchor_arcs,1,1.0,1,Wennington,143,,,,0,0
+all_anchor_arcs,1,1.0,1,Wimbledon,120,,,,0,0

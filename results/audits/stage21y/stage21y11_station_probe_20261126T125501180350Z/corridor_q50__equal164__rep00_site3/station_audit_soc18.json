@@ -1,0 +1,181 @@
+{
+  "mask": "corridor_q50__equal164__rep00",
+  "rep": 3,
+  "soc": 0.18,
+  "outcome_fingerprint": "b3c31789b2c0005fc2c340a8ddd3b5e27e17efa9bc4ef1535a2a814f5bab6113",
+  "outcome_changes": [
+    [
+      "Clapham",
+      0,
+      1
+    ],
+    [
+      "Fulham",
+      40,
+      6
+    ],
+    [
+      "Purley",
+      -29,
+      -11
+    ],
+    [
+      "Tooting",
+      -8,
+      -1
+    ],
+    [
+      "Wallington",
+      -4,
+      -1
+    ],
+    [
+      "West Norwood",
+      -1,
+      0
+    ]
+  ],
+  "station_details": [
+    {
+      "station": "Chelsea",
+      "standard_site": 28,
+      "minimax_site": 200,
+      "frozen_train": 58,
+      "standard_train": 58,
+      "minimax_train": 58,
+      "frozen_holdout": 13,
+      "standard_holdout": 13,
+      "minimax_holdout": 13,
+      "train_delta": 0,
+      "holdout_delta": 0,
+      "standard_loss": 0,
+      "minimax_loss": 0
+    },
+    {
+      "station": "Clapham",
+      "standard_site": 200,
+      "minimax_site": 342,
+      "frozen_train": 59,
+      "standard_train": 59,
+      "minimax_train": 59,
+      "frozen_holdout": 15,
+      "standard_holdout": 15,
+      "minimax_holdout": 16,
+      "train_delta": 0,
+      "holdout_delta": 1,
+      "standard_loss": 0,
+      "minimax_loss": 0
+    },
+    {
+      "station": "Ealing",
+      "standard_site": 79,
+      "minimax_site": 79,
+      "frozen_train": 50,
+      "standard_train": 50,
+      "minimax_train": 50,
+      "frozen_holdout": 11,
+      "standard_holdout": 10,
+      "minimax_holdout": 10,
+      "train_delta": 0,
+      "holdout_delta": 0,
+      "standard_loss": 1,
+      "minimax_loss": 1
+    },
+    {
+      "station": "Fulham",
+      "standard_site": -1,
+      "minimax_site": 28,
+      "frozen_train": 40,
+      "standard_train": 0,
+      "minimax_train": 40,
+      "frozen_holdout": 6,
+      "standard_holdout": 0,
+      "minimax_holdout": 6,
+      "train_delta": 40,
+      "holdout_delta": 6,
+      "standard_loss": 6,
+      "minimax_loss": 0
+    },
+    {
+      "station": "Mitcham",
+      "standard_site": 219,
+      "minimax_site": 102,
+      "frozen_train": 48,
+      "standard_train": 48,
+      "minimax_train": 48,
+      "frozen_holdout": 8,
+      "standard_holdout": 8,
+      "minimax_holdout": 8,
+      "train_delta": 0,
+      "holdout_delta": 0,
+      "standard_loss": 0,
+      "minimax_loss": 0
+    },
+    {
+      "station": "Purley",
+      "standard_site": 43,
+      "minimax_site": -1,
+      "frozen_train": 29,
+      "standard_train": 29,
+      "minimax_train": 0,
+      "frozen_holdout": 11,
+      "standard_holdout": 11,
+      "minimax_holdout": 0,
+      "train_delta": -29,
+      "holdout_delta": -11,
+      "standard_loss": 0,
+      "minimax_loss": 11
+    },
+    {
+      "station": "Tooting",
+      "standard_site": 342,
+      "minimax_site": 210,
+      "frozen_train": 67,
+      "standard_train": 67,
+      "minimax_train": 59,
+      "frozen_holdout": 18,
+      "standard_holdout": 18,
+      "minimax_holdout": 17,
+      "train_delta": -8,
+      "holdout_delta": -1,
+      "standard_loss": 0,
+      "minimax_loss": 1
+    },
+    {
+      "station": "Wallington",
+      "standard_site": 102,
+      "minimax_site": 43,
+      "frozen_train": 43,
+      "standard_train": 43,
+      "minimax_train": 39,
+      "frozen_holdout": 10,
+      "standard_holdout": 10,
+      "minimax_holdout": 9,
+      "train_delta": -4,
+      "holdout_delta": -1,
+      "standard_loss": 0,
+      "minimax_loss": 1
+    },
+    {
+      "station": "West Norwood",
+      "standard_site": 210,
+      "minimax_site": 219,
+      "frozen_train": 73,
+      "standard_train": 73,
+      "minimax_train": 72,
+      "frozen_holdout": 19,
+      "standard_holdout": 19,
+      "minimax_holdout": 19,
+      "train_delta": -1,
+      "holdout_delta": 0,
+      "standard_loss": 0,
+      "minimax_loss": 0
+    }
+  ],
+  "standard_worst_stations": [
+    "Fulham"
+  ],
+  "minimax_worst_stations": [
+    "Purley"
+  ]
+}

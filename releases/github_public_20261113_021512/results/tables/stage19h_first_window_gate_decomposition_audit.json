@@ -1,0 +1,67 @@
+{
+  "common_sessions": 447,
+  "counts": {
+    "at_least_14min_overlap": 158,
+    "endpoint_observed_valid": 447,
+    "exact_same_interval": 147,
+    "first15_all_at_least50": 116,
+    "first15_any_over50": 299,
+    "first15_gate_pass": 148,
+    "full16_gate_pass": 147,
+    "no_interval_overlap": 220,
+    "positive_time_interval_overlap": 227
+  },
+  "detail_csv": "results/tables/stage19h_first_window_gate_decomposition.csv",
+  "detail_sha256": "18d3b553ec69bf6aade912dd81e0d16d489cddd5e08e9843feb7ca94e481a837",
+  "energy_distributions_kwh": {
+    "exact_match_trapezoid_minus_seattle": {
+      "maximum": 0.0,
+      "median": 0.0,
+      "minimum": 0.0,
+      "n": 147,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "left_hold_minus_trapezoid_first_interval": {
+      "maximum": 0.3588416666666667,
+      "median": 0.0,
+      "minimum": -0.41666666666666785,
+      "n": 447,
+      "p10": -0.400621666666666,
+      "p90": 0.07617166666666582
+    },
+    "nominal_12p5_minus_london_first": {
+      "maximum": 10.4429,
+      "median": 0.8333333333333339,
+      "minimum": 0.0,
+      "n": 447,
+      "p10": 0.0,
+      "p90": 6.17145
+    },
+    "unaligned_london_minus_seattle_median": {
+      "maximum": 9.882200000000001,
+      "median": 2.1691666666666674,
+      "minimum": -1.3725120000000004,
+      "n": 447,
+      "p10": -0.17147500000000057,
+      "p90": 5.8621702
+    }
+  },
+  "exact_window_mismatch_count": 0,
+  "exact_window_mismatch_examples": [],
+  "gate_ineligibility_is_not_zero_delivered_energy": true,
+  "london_15_bin_interpretation": "15 samples treated as forward one-minute bins for this methodological comparison; physical meter interval semantics unverified",
+  "manuscript_modified": false,
+  "no_new_mission_simulation": true,
+  "not_a_field_mission_success_estimate": true,
+  "previous_results_modified": false,
+  "raw_files_modified": false,
+  "same_timestamp_interval_is_not_same_selection_policy": true,
+  "source19g_sha256": "c984eeb929450ff7e95eb1eba8d5b6532ea0adc66410b0d2a816019bb44c172a",
+  "source_london_processed_sha256": "bcf7495ca581448b55d173172686f8345ea5412015c2e8a37dcadf3edf5aa74b",
+  "source_seattle_18q_windows_sha256": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+  "source_stage19d_pairs_sha256": "d82b73d9827c41cc881f87dbd401fd2296743fb07afeda89f6edc9262b8d0458",
+  "source_stage19g_details_sha256": "3f82e1ca4bcf714c2357d9dc5cbec7f5d871a694876c0553e23c8252fdb6dd97",
+  "stage": "0.19H",
+  "status": "EPFL_FIRST_WINDOW_CAP_GATE_AND_SAME_INTERVAL_AUDIT_COMPLETE"
+}

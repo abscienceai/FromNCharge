@@ -1,0 +1,329 @@
+{
+  "stage": "0.20D-9",
+  "status": "PASS",
+  "input_sha256": {
+    "results/audits/stage20d/stage20d8_event_level_outcomes_20261123T165540554279Z.csv": "4025412ae64a8f0ecab6fbaf9151768adb02cbcf5fb0034773ca2cedd9613040",
+    "results/audits/stage20d/stage20d8_event_level_summary_20261123T165540554279Z.json": "733d882ba023392f111923a0b3b6be698533658fd22ab487a4817a302257cdfd",
+    "results/tables/stage16d_london_equal164_station_outcomes.csv": "ea37b0965174fc867a3e01e2e1f74c41feea63feacb0c1f58de09a3b1605466c"
+  },
+  "issues": [],
+  "cases": [
+    {
+      "case": 1,
+      "mask_id": "corridor_q25__equal164__rep00",
+      "site_loss_fraction": 0.5,
+      "site_replicate": 2,
+      "ports_per_site": 2,
+      "profile": "scenario_H",
+      "starting_soc": 0.25,
+      "frozen_feasible": 2854,
+      "refitted_feasible": 2853,
+      "lost_pairs": 1,
+      "gained_pairs": 0,
+      "net_pairs": -1,
+      "lost_unique_incidents": 1,
+      "gained_unique_incidents": 0,
+      "affected_unique_incidents": 1,
+      "incident_ids_both_lost_and_gained": 0,
+      "lost_incident_ids": [
+        "229810-08122025"
+      ],
+      "gained_incident_ids": [],
+      "assignment_changed_stations": 14,
+      "loss_site_categories": {
+        "DIFFERENT_SITE": 1
+      },
+      "gain_site_categories": {},
+      "station_reconciliation_mismatches": [],
+      "top_loss_stations": [
+        [
+          "Feltham",
+          1
+        ]
+      ],
+      "top_gain_stations": [],
+      "top_loss_site_transitions": [
+        {
+          "old": "1744497679",
+          "new": "1648670383",
+          "pairs": 1
+        }
+      ],
+      "top_gain_site_transitions": []
+    },
+    {
+      "case": 2,
+      "mask_id": "corridor_q75__equal164__rep00",
+      "site_loss_fraction": 0.9,
+      "site_replicate": 2,
+      "ports_per_site": 1,
+      "profile": "scenario_M",
+      "starting_soc": 0.15,
+      "frozen_feasible": 1616,
+      "refitted_feasible": 1614,
+      "lost_pairs": 22,
+      "gained_pairs": 20,
+      "net_pairs": -2,
+      "lost_unique_incidents": 22,
+      "gained_unique_incidents": 20,
+      "affected_unique_incidents": 39,
+      "incident_ids_both_lost_and_gained": 3,
+      "lost_incident_ids": [
+        "185647-02102025",
+        "187055-04102025",
+        "188039-05102025",
+        "189610-08102025",
+        "193684-14102025",
+        "198829-22102025",
+        "199215-22102025",
+        "204683-31102025",
+        "205047-31102025",
+        "206564-02112025",
+        "209173-06112025",
+        "213242-13112025",
+        "224723-30112025",
+        "225264-01122025",
+        "227931-05122025",
+        "231995-12122025",
+        "233484-14122025",
+        "235339-17122025",
+        "235647-17122025",
+        "235831-18122025",
+        "237066-20122025",
+        "237185-20122025"
+      ],
+      "gained_incident_ids": [
+        "197364-20102025",
+        "198003-20102025",
+        "198037-21102025",
+        "199215-22102025",
+        "203444-29102025",
+        "206380-02112025",
+        "207209-03112025",
+        "212772-12112025",
+        "214576-14112025",
+        "223757-28112025",
+        "224189-29112025",
+        "224558-30112025",
+        "228819-06122025",
+        "234996-16122025",
+        "235831-18122025",
+        "237066-20122025",
+        "241055-26122025",
+        "241432-27122025",
+        "243804-30122025",
+        "244350-31122025"
+      ],
+      "assignment_changed_stations": 8,
+      "loss_site_categories": {
+        "ASSIGNMENT_REMOVED": 22
+      },
+      "gain_site_categories": {
+        "DIFFERENT_SITE": 20
+      },
+      "station_reconciliation_mismatches": [],
+      "top_loss_stations": [
+        [
+          "Heathrow",
+          17
+        ],
+        [
+          "Stratford",
+          5
+        ]
+      ],
+      "top_gain_stations": [
+        [
+          "Hayes",
+          17
+        ],
+        [
+          "Leytonstone",
+          3
+        ]
+      ],
+      "top_loss_site_transitions": [
+        {
+          "old": "11853896131",
+          "new": "NONE",
+          "pairs": 17
+        },
+        {
+          "old": "5194273592",
+          "new": "NONE",
+          "pairs": 5
+        }
+      ],
+      "top_gain_site_transitions": [
+        {
+          "old": "26198842",
+          "new": "11853896131",
+          "pairs": 17
+        },
+        {
+          "old": "2129413692",
+          "new": "5194273592",
+          "pairs": 3
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "mask_id": "corridor_q75__equal164__rep00",
+      "site_loss_fraction": 0.9,
+      "site_replicate": 3,
+      "ports_per_site": 1,
+      "profile": "scenario_M",
+      "starting_soc": 0.15,
+      "frozen_feasible": 1832,
+      "refitted_feasible": 1817,
+      "lost_pairs": 35,
+      "gained_pairs": 20,
+      "net_pairs": -15,
+      "lost_unique_incidents": 35,
+      "gained_unique_incidents": 20,
+      "affected_unique_incidents": 55,
+      "incident_ids_both_lost_and_gained": 0,
+      "lost_incident_ids": [
+        "185511-02102025",
+        "189781-08102025",
+        "191404-11102025",
+        "192364-12102025",
+        "192772-13102025",
+        "197130-19102025",
+        "197155-19102025",
+        "197615-20102025",
+        "199577-23102025",
+        "200165-24102025",
+        "201060-25102025",
+        "201356-26102025",
+        "203493-29102025",
+        "204779-31102025",
+        "207086-03112025",
+        "207239-03112025",
+        "208466-05112025",
+        "208573-05112025",
+        "209105-06112025",
+        "210414-08112025",
+        "211171-09112025",
+        "213135-12112025",
+        "220421-24112025",
+        "220446-24112025",
+        "220912-24112025",
+        "222164-26112025",
+        "223168-28112025",
+        "224262-29112025",
+        "225017-01122025",
+        "227184-04122025",
+        "230001-08122025",
+        "232202-12122025",
+        "237705-21122025",
+        "238514-22122025",
+        "240478-25122025"
+      ],
+      "gained_incident_ids": [
+        "190049-09102025",
+        "196677-18102025",
+        "199506-23102025",
+        "200848-25102025",
+        "201307-26102025",
+        "207611-04112025",
+        "207848-04112025",
+        "210712-08112025",
+        "211733-10112025",
+        "213466-13112025",
+        "215770-16112025",
+        "225654-02122025",
+        "227561-05122025",
+        "232938-13122025",
+        "234164-15122025",
+        "236144-18122025",
+        "237206-20122025",
+        "241654-27122025",
+        "243108-29122025",
+        "243941-31122025"
+      ],
+      "assignment_changed_stations": 8,
+      "loss_site_categories": {
+        "DIFFERENT_SITE": 13,
+        "ASSIGNMENT_REMOVED": 22
+      },
+      "gain_site_categories": {
+        "NEW_ASSIGNMENT": 11,
+        "DIFFERENT_SITE": 9
+      },
+      "station_reconciliation_mismatches": [],
+      "top_loss_stations": [
+        [
+          "Dockhead",
+          22
+        ],
+        [
+          "Brixton",
+          12
+        ],
+        [
+          "Islington",
+          1
+        ]
+      ],
+      "top_gain_stations": [
+        [
+          "Battersea",
+          11
+        ],
+        [
+          "Forest Hill",
+          6
+        ],
+        [
+          "Peckham",
+          3
+        ]
+      ],
+      "top_loss_site_transitions": [
+        {
+          "old": "9558963385",
+          "new": "NONE",
+          "pairs": 22
+        },
+        {
+          "old": "12331532604",
+          "new": "5756988017",
+          "pairs": 12
+        },
+        {
+          "old": "11530100305",
+          "new": "108474",
+          "pairs": 1
+        }
+      ],
+      "top_gain_site_transitions": [
+        {
+          "old": "NONE",
+          "new": "12331532604",
+          "pairs": 11
+        },
+        {
+          "old": "5756988017",
+          "new": "11204963803",
+          "pairs": 6
+        },
+        {
+          "old": "11204963803",
+          "new": "2072686040",
+          "pairs": 3
+        }
+      ]
+    }
+  ],
+  "global_lost_unique_incidents": 58,
+  "global_gained_unique_incidents": 40,
+  "global_affected_unique_incidents": 95,
+  "limitations": [
+    "The same historical incident can occur at multiple stations.",
+    "Scenario repetitions are not independent missions.",
+    "A changed site is an assignment association, not by itself a causal explanation.",
+    "The outcomes are simulated counterfactuals, not observed EV mission outcomes."
+  ]
+}

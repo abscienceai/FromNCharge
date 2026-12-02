@@ -1,0 +1,39 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.5",
+  "generated_utc": "2026-11-07T20:30:25.655220+00:00",
+  "source_sha256": {
+    "lfb_mobilisations_2025_plus": "e27b79dcc942ceabc8abf9cf47faed69f0b57cbbfe0ecf7573640d0c31bfdfff",
+    "lfb_incidents_2024_plus": "68cfe6d784b77580d71a21d239533411d3c66cce6c202b96a2b8994aab5e5495"
+  },
+  "sqlite_file": "data/processed/london/london_linked.sqlite3",
+  "source_records_modified": false,
+  "synthetic_data_generated": false,
+  "interpretation": "Strict subset supports spatial response-time calibration, not observed mission completion.",
+  "metrics": {
+    "incident_rows": 385142,
+    "mobilisation_rows": 375977,
+    "exact_repeated_rows": 2261,
+    "unique_mobilisation_ids": 373690,
+    "conflicting_mobilisation_ids": 26,
+    "rows_with_conflicting_ids": 69,
+    "geocoded_incidents": 148214,
+    "geocoded_outside_broad_bbox": 578,
+    "matched_mobilisation_rows": 374306,
+    "matched_unique_incidents": 237197,
+    "matched_geocoded_unique_incidents": 90859,
+    "year_mismatched_linked_rows": 0,
+    "strict_spatial_calibration_rows": 123606,
+    "strict_spatial_calibration_unique_incidents": 89990,
+    "strict_rows_by_year": {
+      "2025": 67232,
+      "2026": 56374
+    },
+    "strict_rows_by_incident_group": {
+      "False Alarm": 57951,
+      "Fire": 35671,
+      "NULL": 9,
+      "Special Service": 29975
+    }
+  }
+}

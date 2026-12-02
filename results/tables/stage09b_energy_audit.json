@@ -1,0 +1,430 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.9B",
+  "generated_utc": "2026-11-07T21:17:49.034666+00:00",
+  "epfl": {
+    "Measurement_data.xlsx": {
+      "file": "Measurement_data.xlsx",
+      "status": "STRUCTURE_AUDITED",
+      "sha256": "a0a489e2897ec79235ed914376ab7751ab21c68418543234a60042eaee73a89c",
+      "size_bytes": 23558382,
+      "sheets": [
+        {
+          "name": "CCS1",
+          "xml_row_elements": 646681,
+          "nonempty_rows_including_header": 646681,
+          "rows_with_2plus_values": 646681,
+          "rows_with_5plus_values": 36185,
+          "first_nonempty_rows": [
+            [
+              {
+                "column": "A1",
+                "value": "Date and time"
+              },
+              {
+                "column": "B1",
+                "value": "CCS"
+              },
+              {
+                "column": "C1",
+                "value": "Session"
+              },
+              {
+                "column": "D1",
+                "value": "P (W)"
+              },
+              {
+                "column": "E1",
+                "value": "Pset (W)"
+              },
+              {
+                "column": "F1",
+                "value": "Preq (W)"
+              },
+              {
+                "column": "G1",
+                "value": "TotalCapacity"
+              },
+              {
+                "column": "H1",
+                "value": "RemainingCapacity"
+              },
+              {
+                "column": "I1",
+                "value": "BulkCapacity"
+              },
+              {
+                "column": "J1",
+                "value": "Energy (Wh)"
+              },
+              {
+                "column": "K1",
+                "value": "SOC (%)"
+              },
+              {
+                "column": "L1",
+                "value": "Ctrl_t (0 = False, 1 = True)"
+              },
+              {
+                "column": "M1",
+                "value": "Ctrl_s (0 = False, 1 = True)"
+              }
+            ],
+            [
+              {
+                "column": "A2",
+                "value": "44663"
+              },
+              {
+                "column": "B2",
+                "value": "CCS1"
+              }
+            ],
+            [
+              {
+                "column": "A3",
+                "value": "44663.000694444447"
+              },
+              {
+                "column": "B3",
+                "value": "CCS1"
+              }
+            ]
+          ]
+        },
+        {
+          "name": "CCS2",
+          "xml_row_elements": 646681,
+          "nonempty_rows_including_header": 646681,
+          "rows_with_2plus_values": 646681,
+          "rows_with_5plus_values": 25633,
+          "first_nonempty_rows": [
+            [
+              {
+                "column": "A1",
+                "value": "Date and time"
+              },
+              {
+                "column": "B1",
+                "value": "CCS"
+              },
+              {
+                "column": "C1",
+                "value": "Session"
+              },
+              {
+                "column": "D1",
+                "value": "P (W)"
+              },
+              {
+                "column": "E1",
+                "value": "Pset (W)"
+              },
+              {
+                "column": "F1",
+                "value": "Preq (W)"
+              },
+              {
+                "column": "G1",
+                "value": "TotalCapacity"
+              },
+              {
+                "column": "H1",
+                "value": "RemainingCapacity"
+              },
+              {
+                "column": "I1",
+                "value": "BulkCapacity"
+              },
+              {
+                "column": "J1",
+                "value": "Energy (Wh)"
+              },
+              {
+                "column": "K1",
+                "value": "SOC (%)"
+              },
+              {
+                "column": "L1",
+                "value": "Ctrl_t (0 = False, 1 = True)"
+              },
+              {
+                "column": "M1",
+                "value": "Ctrl_s (0 = False, 1 = True)"
+              }
+            ],
+            [
+              {
+                "column": "A2",
+                "value": "44663"
+              },
+              {
+                "column": "B2",
+                "value": "CCS2"
+              }
+            ],
+            [
+              {
+                "column": "A3",
+                "value": "44663.000694444447"
+              },
+              {
+                "column": "B3",
+                "value": "CCS2"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "Session_data.xlsx": {
+      "file": "Session_data.xlsx",
+      "status": "STRUCTURE_AUDITED",
+      "sha256": "b886943bf86520f24f5a53870886c4c43709d265cbebdd65e1345321e22cc192",
+      "size_bytes": 204514,
+      "sheets": [
+        {
+          "name": "Session_data",
+          "xml_row_elements": 1879,
+          "nonempty_rows_including_header": 1879,
+          "rows_with_2plus_values": 1879,
+          "rows_with_5plus_values": 1879,
+          "first_nonempty_rows": [
+            [
+              {
+                "column": "A1",
+                "value": "Session"
+              },
+              {
+                "column": "B1",
+                "value": "CCS"
+              },
+              {
+                "column": "C1",
+                "value": "Arrival"
+              },
+              {
+                "column": "D1",
+                "value": "Departure"
+              },
+              {
+                "column": "E1",
+                "value": "Stay (min)"
+              },
+              {
+                "column": "F1",
+                "value": "Energy (Wh)"
+              },
+              {
+                "column": "G1",
+                "value": "Pmax (W)"
+              },
+              {
+                "column": "H1",
+                "value": "Preq_max (W)"
+              },
+              {
+                "column": "I1",
+                "value": "Controlled session (0=False, 1=True)"
+              },
+              {
+                "column": "J1",
+                "value": "TotalCapacity"
+              },
+              {
+                "column": "K1",
+                "value": "BulkCapacity"
+              },
+              {
+                "column": "L1",
+                "value": "SOC arrival"
+              },
+              {
+                "column": "M1",
+                "value": "SOC departure"
+              },
+              {
+                "column": "N1",
+                "value": "Energy capacity (Wh)"
+              }
+            ],
+            [
+              {
+                "column": "A2",
+                "value": "278"
+              },
+              {
+                "column": "B2",
+                "value": "CCS1"
+              },
+              {
+                "column": "C2",
+                "value": "44784.981249999997"
+              },
+              {
+                "column": "D2",
+                "value": "44784.984027777777"
+              },
+              {
+                "column": "E2",
+                "value": "5"
+              },
+              {
+                "column": "F2",
+                "value": "9632"
+              },
+              {
+                "column": "G2",
+                "value": "168393"
+              },
+              {
+                "column": "H2",
+                "value": "192417"
+              },
+              {
+                "column": "I2",
+                "value": "1"
+              },
+              {
+                "column": "J2",
+                "value": "79140"
+              },
+              {
+                "column": "K2",
+                "value": "63312"
+              },
+              {
+                "column": "L2",
+                "value": "25.999494566590801"
+              },
+              {
+                "column": "M2",
+                "value": "35.999494566590798"
+              },
+              {
+                "column": "N2",
+                "value": "91504"
+              }
+            ],
+            [
+              {
+                "column": "A3",
+                "value": "897"
+              },
+              {
+                "column": "B3",
+                "value": "CCS1"
+              },
+              {
+                "column": "C3",
+                "value": "45038.406944444447"
+              },
+              {
+                "column": "D3",
+                "value": "45038.409722222219"
+              },
+              {
+                "column": "E3",
+                "value": "5"
+              },
+              {
+                "column": "F3",
+                "value": "3993"
+              },
+              {
+                "column": "G3",
+                "value": "87201"
+              },
+              {
+                "column": "H3",
+                "value": "192417"
+              },
+              {
+                "column": "I3",
+                "value": "1"
+              },
+              {
+                "column": "J3",
+                "value": "75200"
+              },
+              {
+                "column": "K3",
+                "value": "60160"
+              },
+              {
+                "column": "L3",
+                "value": "45"
+              },
+              {
+                "column": "M3",
+                "value": "49"
+              },
+              {
+                "column": "N3",
+                "value": "94833.75"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "kit": {
+    "source": "https://zenodo.org/api/records/17866847",
+    "status": "METADATA_AUDITED",
+    "record_id": 17866847,
+    "metadata_action": "downloaded",
+    "metadata_sha256": "023a88b129b1f7178b72e10e767db3593251157cc68821e2c3240aec181c0b44",
+    "doi": "10.5281/zenodo.17866847",
+    "files": [
+      {
+        "name": "ev-charging_lf.csv.gz",
+        "size_bytes": 688428191,
+        "checksum": "md5:d4cdba96be6bdcacf8de1450acb033f2",
+        "download_status": "not_requested"
+      },
+      {
+        "name": "ev-charging_lf.parquet",
+        "size_bytes": 422470722,
+        "checksum": "md5:0327dae2664c79ecde0bd07166bf6b1d",
+        "download_status": "not_requested"
+      },
+      {
+        "name": "charging.parquet",
+        "size_bytes": 1476,
+        "checksum": "md5:530c62c0cfe9e8ca47905c333c7ba62f",
+        "download_status": "downloaded",
+        "verified": true
+      },
+      {
+        "name": "charging.csv",
+        "size_bytes": 1252,
+        "checksum": "md5:d31d686929a10ed78f5b74fcf036c504",
+        "download_status": "downloaded",
+        "verified": true
+      },
+      {
+        "name": "temperature.csv",
+        "size_bytes": 1460960,
+        "checksum": "md5:b51a2aed2825eda5ff37b74811f335a4",
+        "download_status": "downloaded",
+        "verified": true
+      },
+      {
+        "name": "temperature.parquet",
+        "size_bytes": 31063,
+        "checksum": "md5:24b68d3327a6991e18da9894a573f3dd",
+        "download_status": "downloaded",
+        "verified": true
+      },
+      {
+        "name": "ev-charging_hf.parquet",
+        "size_bytes": 22382024820,
+        "checksum": "md5:dc692e948cb53e0362553be6a64a972a",
+        "download_status": "not_requested"
+      }
+    ]
+  },
+  "synthetic_records_generated": false,
+  "existing_source_files_modified": false
+}

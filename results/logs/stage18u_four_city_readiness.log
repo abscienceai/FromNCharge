@@ -1,0 +1,76 @@
+========== FROMNCHARGE STAGE 0.18U ==========
+SEATTLE_18S_TO_18T_AND_TURKISH_FRAGMENT_SHA256: VERIFIED
+FILES_INSPECTED_BY_NAME: 712
+TEX_FILES_FOUND_IN_ENTIRE_PROJECT: 3
+COMPLETE_TEX_MASTER_CANDIDATES: 0
+TEX_FILE: results/manuscript/stage18o_seattle_validated_results_TR_draft.tex MASTER: False BYTES: 2241
+TEX_FILE: results/manuscript/stage18t_seattle_verified_results_TR.tex MASTER: False BYTES: 4744
+TEX_FILE: results/manuscript_fragments/stage16g_london_equal164_results.tex MASTER: False BYTES: 1983
+CITY_NAMED_EVIDENCE: san_francisco FILES: 73 GROUPS: {'PROCESSED': 1, 'RAW': 17, 'AUDIT_OR_TABLE': 55}
+  CITY_FILE: san_francisco RAW data/raw/charging/san_francisco/afdc_station_snapshot.json
+  CITY_FILE: san_francisco RAW data/raw/hazards/san_francisco/usgs_2025_m1plus.geojson
+  CITY_FILE: san_francisco RAW data/raw/infrastructure/san_francisco/sf_dem_esf4_fire_stations_layer0.json
+  CITY_FILE: san_francisco RAW data/raw/infrastructure/san_francisco/sf_facilities_fsr_20261108.json
+  CITY_FILE: san_francisco RAW data/raw/infrastructure/san_francisco/sfmta_current_permitted_closures.csv
+  CITY_FILE: san_francisco PROCESSED data/processed/roads/san_francisco/san_francisco_roads.sqlite3
+  CITY_FILE: san_francisco AUDIT_OR_TABLE results/tables/san_francisco_charging_road_snap.csv
+  CITY_FILE: san_francisco AUDIT_OR_TABLE results/tables/stage10c_parts/san_francisco_build.json
+  CITY_FILE: san_francisco AUDIT_OR_TABLE results/tables/stage10c_parts/san_francisco_quality.json
+  CITY_FILE: san_francisco AUDIT_OR_TABLE results/tables/stage12a_san_francisco_2025_permit_date_candidates.csv
+  CITY_FILE: san_francisco AUDIT_OR_TABLE results/tables/stage12b_san_francisco_2025_permit_candidates.csv
+CITY_NAMED_EVIDENCE: seattle FILES: 69 GROUPS: {'PROCESSED': 1, 'RAW': 16, 'AUDIT_OR_TABLE': 52}
+  CITY_FILE: seattle RAW data/raw/charging/seattle/afdc_station_snapshot.json
+  CITY_FILE: seattle RAW data/raw/hazards/seattle/usgs_2025_m1plus.geojson
+  CITY_FILE: seattle RAW data/raw/infrastructure/seattle/sdot_current_permitted_closures.csv
+  CITY_FILE: seattle RAW data/raw/seattle/calls_2025/seattle_2025-01.csv
+  CITY_FILE: seattle RAW data/raw/seattle/calls_2025/seattle_2025-02.csv
+  CITY_FILE: seattle PROCESSED data/processed/roads/seattle/seattle_roads.sqlite3
+  CITY_FILE: seattle AUDIT_OR_TABLE results/tables/noaa_2025_seattle_named_zones.csv
+  CITY_FILE: seattle AUDIT_OR_TABLE results/tables/seattle_charging_road_snap.csv
+  CITY_FILE: seattle AUDIT_OR_TABLE results/tables/stage10c_parts/seattle_build.json
+  CITY_FILE: seattle AUDIT_OR_TABLE results/tables/stage10c_parts/seattle_quality.json
+  CITY_FILE: seattle AUDIT_OR_TABLE results/tables/stage12a_seattle_2025_permit_date_candidates.csv
+CITY_NAMED_EVIDENCE: berlin FILES: 18 GROUPS: {'PROCESSED': 1, 'RAW': 4, 'AUDIT_OR_TABLE': 13}
+  CITY_FILE: berlin RAW data/raw/berlin/BFw_mission_data_daily.csv
+  CITY_FILE: berlin RAW data/raw/berlin/BFw_mission_data_monthly.csv
+  CITY_FILE: berlin RAW data/raw/charging/berlin/bna_charging_snapshot.csv
+  CITY_FILE: berlin RAW data/raw/hazards/berlin/tageswerte_KL_00433_19480101_20251231_hist.zip
+  CITY_FILE: berlin PROCESSED data/processed/roads/berlin/berlin_roads.sqlite3
+  CITY_FILE: berlin AUDIT_OR_TABLE results/tables/berlin_charging_road_snap.csv
+  CITY_FILE: berlin AUDIT_OR_TABLE results/tables/berlin_monthly_audit.csv
+  CITY_FILE: berlin AUDIT_OR_TABLE results/tables/berlin_source_audit.json
+  CITY_FILE: berlin AUDIT_OR_TABLE results/tables/stage10c_parts/berlin_build.json
+  CITY_FILE: berlin AUDIT_OR_TABLE results/tables/stage10c_parts/berlin_quality.json
+CITY_NAMED_EVIDENCE: london FILES: 119 GROUPS: {'PROCESSED': 2, 'RAW': 4, 'AUDIT_OR_TABLE': 113}
+  CITY_FILE: london RAW data/raw/charging/london/tfl_rapid_chargers.json
+  CITY_FILE: london RAW data/raw/hazards/london/ea_historic_flood_warnings.zip
+  CITY_FILE: london RAW data/raw/london/LFB_incidents_2024_plus.xlsx
+  CITY_FILE: london RAW data/raw/london/LFB_mobilisations_2025_plus.csv
+  CITY_FILE: london PROCESSED data/processed/london/london_linked.sqlite3
+  CITY_FILE: london PROCESSED data/processed/roads/london/london_roads.sqlite3
+  CITY_FILE: london AUDIT_OR_TABLE results/tables/ea_2025_london_text_candidates.csv
+  CITY_FILE: london AUDIT_OR_TABLE results/tables/london_2025_fire_route_pilot.csv
+  CITY_FILE: london AUDIT_OR_TABLE results/tables/london_2025_fire_routed_dispatches.csv
+  CITY_FILE: london AUDIT_OR_TABLE results/tables/london_2025_fire_station_incident_pairs.csv
+  CITY_FILE: london AUDIT_OR_TABLE results/tables/london_2025_fire_station_incident_pairs_dated.csv
+KNOWN_SOURCE_ANCHOR: sf_afdc PRESENT: True
+KNOWN_SOURCE_ANCHOR: seattle_afdc PRESENT: True
+KNOWN_SOURCE_ANCHOR: seattle_road_graph PRESENT: True
+KNOWN_SOURCE_ANCHOR: berlin_official_charger_snapshot PRESENT: True
+KNOWN_SOURCE_ANCHOR: london_tfl_rapid_chargers PRESENT: True
+KNOWN_SOURCE_ANCHOR: london_station_crosswalk PRESENT: True
+
+========== FINAL 0.18U ==========
+STATUS: FOUR_CITY_EVIDENCE_AND_PRISM_TEX_LOCATION_INVENTORY_AUDITED
+TEX_FILES_FOUND: 3
+STANDALONE_MASTER_CANDIDATES: 0
+EVIDENCE_INVENTORY_ROWS: 279
+SCAN_ERRORS: 0
+INVENTORY_STATUS: CREATED
+AUDIT_STATUS: CREATED
+INVENTORY_SHA256: cec78611b65c716d93ae5b1034c0a877e47438fdd0359fe10b24f0ddc291a05c
+AUDIT_SHA256: fbddf1e25118304b9136f8a6a74bc027eb23c97ea9caeec43102494e08d800fc
+PRIOR_RESULTS_MODIFIED: NO
+ORIGINAL_MANUSCRIPT_MODIFIED: NO
+GITHUB_UPLOAD_PERFORMED: NO
+========== REPORT END ==========

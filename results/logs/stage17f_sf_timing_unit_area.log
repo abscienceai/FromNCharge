@@ -1,0 +1,33 @@
+[LIVE] Unit-area associations completed: 298
+[LIVE] CAD times audited: san_francisco_2025-01.csv | rows: 33196
+[LIVE] CAD times audited: san_francisco_2025-02.csv | rows: 30434
+[LIVE] CAD times audited: san_francisco_2025-03.csv | rows: 30744
+[LIVE] CAD times audited: san_francisco_2025-04.csv | rows: 29347
+[LIVE] CAD times audited: san_francisco_2025-05.csv | rows: 30638
+[LIVE] CAD times audited: san_francisco_2025-06.csv | rows: 29130
+[LIVE] CAD times audited: san_francisco_2025-07.csv | rows: 29681
+[LIVE] CAD times audited: san_francisco_2025-08.csv | rows: 30842
+[LIVE] CAD times audited: san_francisco_2025-09.csv | rows: 30518
+[LIVE] CAD times audited: san_francisco_2025-10.csv | rows: 31845
+[LIVE] CAD times audited: san_francisco_2025-11.csv | rows: 29540
+[LIVE] CAD times audited: san_francisco_2025-12.csv | rows: 33174
+
+===== VERIFIED FROMNCHARGE 0.17F =====
+STATUS: SF_CAD_TIME_COMPONENTS_AND_UNIT_AREA_STABILITY_VERIFIED
+RAW_RESPONSE_ROWS: 369089
+REPRODUCED_17E_ELIGIBLE_RESPONSE_ROWS: 287843
+TIME_CLASSIFICATION: {'raw_response_rows': 369089, 'stage17e_eligible_reproduced': 287843, 'valid_three_timestamp_rows': 287825, 'enroute_timestamp_invalid_order_or_parse': 18}
+CAD_DISPATCH_TO_ENROUTE_MEDIAN_S: 42.0
+CAD_ENROUTE_TO_SCENE_MEDIAN_S: 259.0
+CAD_ENROUTE_TO_SCENE_P90_S: 922.0
+UNITS_WITH_INCIDENT_AREA: 298
+UNITS_MIN_SUPPORT_50_TRAIN_20_HOLDOUT: 189
+SUPPORTED_UNIT_TRAIN_MODAL_AREA_HOLDOUT_MATCH_FRACTION: 0.417361
+UNIT_EVENT_PAIR_COUNTS: {'distinct_unit_incident_area_pairs': 287838, 'missing_unit_incident_or_area': 5}
+UNIT_AREA_SHA256: 87d8900a9304525a862d03f4ead94863dd98c91f86bd0c88ffc67576aff50e76
+CAD_TIMING_SHA256: ebccbfd0878f06ae1ba739a8aa59852eee8db68f68d5b9106f310aed21d6c7d3
+AUDIT: results/tables/stage17f_sf_timing_unit_area_audit.json
+AUDIT_SHA256: 3164e5ee11d8d2849f7eff106e42b72ebf5c5bb8f9a71e45be96e5b3b8db1cc7
+DEPARTURE_STATION_VERIFIED: NO
+PREVIOUS_RESULTS_MODIFIED: NO
+PRISM_MODIFIED: NO

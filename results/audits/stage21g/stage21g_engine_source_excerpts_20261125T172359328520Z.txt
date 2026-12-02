@@ -1,0 +1,212 @@
+FUNCTION exact stage16d_equal164_singlemask.py:86-121
+0086 def exact(valid, finish, slots, gain):
+0087     n, m = valid.shape
+0088     if m == 0:
+0089         return np.full(n, -1, int), np.full(n, -1, int)
+0090 
+0091     permitted = valid & (gain[:, slots] > 0)
+0092     objective = np.where(
+0093         permitted,
+0094         -10000. * gain[:, slots] + finish,
+0095         1e12
+0096     )
+0097     rr, cc = linear_sum_assignment(
+0098         np.hstack((objective, np.zeros((n, n))))
+0099     )
+0100     take = cc < m
+0101     r, c = rr[take], cc[take]
+0102 
+0103     if np.any(~permitted[r, c]):
+0104         raise ValueError('Invalid assignment')
+0105 
+0106     sel = np.full(n, -1, int)
+0107     sidx = np.full(n, -1, int)
+0108     sel[r] = slots[c]
+0109     sidx[r] = c
+0110 
+0111     chk, count, score, cost = strict_assignment(
+0112         valid, finish, slots, gain
+0113     )
+0114     if not (
+0115         np.array_equal(chk, sel)
+0116         and count == len(r)
+0117         and score == int(gain[r, sel[r]].sum())
+0118         and abs(cost - float(finish[r, c].sum())) < 1e-5
+0119     ):
+0120         raise ValueError('Stage15G solver mismatch')
+0121     return sel, sidx
+FUNCTION totals stage16d_equal164_singlemask.py:79-83
+0079 def totals(gain, selected):
+0080     out = np.zeros(len(selected), dtype=int)
+0081     ok = np.flatnonzero(selected >= 0)
+0082     out[ok] = gain[ok, selected[ok]]
+0083     return out
+FUNCTION gains_by_site stage14e_joint_mission_capacity.py:718-793
+0718 def gains_by_site(
+0719     cohort_data,
+0720     profile,
+0721     soc,
+0722     measured_ac,
+0723     outbound,
+0724     returning,
+0725     policy
+0726 ):
+0727     n, m = outbound.shape
+0728 
+0729     battery = float(
+0730         profile['battery_kwh']
+0731     )
+0732 
+0733     traction = float(
+0734         profile['traction_kwh_per_km']
+0735     )
+0736 
+0737     reserve = (
+0738         battery
+0739         * float(
+0740             profile['arrival_reserve_fraction']
+0741         )
+0742     )
+0743 
+0744     initial = battery * soc
+0745 
+0746     at_charger = (
+0747         initial
+0748         - traction * outbound / 1000
+0749     )
+0750 
+0751     after_return = (
+0752         np.minimum(
+0753             battery,
+0754             at_charger + ETA * measured_ac
+0755         )
+0756         - traction * returning / 1000
+0757     )
+0758 
+0759     floor = (
+0760         0.0
+0761         if policy == 'physical_nonnegative'
+0762         else reserve
+0763     )
+0764 
+0765     eligible = (
+0766         np.isfinite(after_return)
+0767         & (at_charger >= floor - EPS)
+0768         & (after_return >= floor - EPS)
+0769     )
+0770 
+0771     gains = np.zeros(
+0772         (n, m),
+0773         dtype=np.int32
+0774     )
+0775 
+0776     for i in range(n):
+0777         completed = np.searchsorted(
+0778             cohort_data['thresholds'][i],
+0779             after_return[i],
+0780             side='right'
+0781         )
+0782 
+0783         gains[i] = np.where(
+0784             eligible[i],
+0785             np.maximum(
+0786                 completed
+0787                 - cohort_data['baseline'][i],
+0788                 0
+0789             ),
+0790             0
+0791         )
+0792 
+0793     return gains
+FUNCTION strict_assignment stage15g_strict_assignment_audit.py:104-151
+0104 def strict_assignment(valid, finish, slot_sites, gains):
+0105     n, slots = valid.shape
+0106     selected = np.full(n, -1, dtype=np.int32)
+0107 
+0108     if slots == 0:
+0109         return selected, 0, 0, 0.0
+0110 
+0111     slot_gain = gains[:, slot_sites]
+0112     eligible = valid & (slot_gain > 0)
+0113 
+0114     objective = np.where(
+0115         eligible,
+0116         -BIG * slot_gain.astype(float) + finish,
+0117         INVALID,
+0118     )
+0119 
+0120     dummy = np.zeros((n, n), dtype=float)
+0121 
+0122     rr, cc = linear_sum_assignment(
+0123         np.hstack((objective, dummy))
+0124     )
+0125 
+0126     real = cc < slots
+0127     taken_r, taken_c = rr[real], cc[real]
+0128 
+0129     if len(taken_r) and not np.all(
+0130         eligible[taken_r, taken_c]
+0131     ):
+0132         raise ValueError(
+0133             'Invalid slot in strict assignment'
+0134         )
+0135 
+0136     selected[taken_r] = slot_sites[taken_c]
+0137 
+0138     gain = int(
+0139         slot_gain[taken_r, taken_c].sum()
+0140     )
+0141 
+0142     total_finish = float(
+0143         finish[taken_r, taken_c].sum()
+0144     )
+0145 
+0146     return (
+0147         selected,
+0148         int(len(taken_r)),
+0149         gain,
+0150         total_finish,
+0151     )
+0519                 policy = 'physical_nonnegative'
+0520 
+0521                 old_train = gains_by_site(
+0522                     original[('train_jan_sep', pname, soc)],
+0523                     profiles[pname], soc, medians[source],
+0524                     out0, back0, policy
+0525                 )
+0526                 old_test = gains_by_site(
+0527                     original[('holdout_oct_dec', pname, soc)],
+0528                     profiles[pname], soc, medians[source],
+0529                     out0, back0, policy
+0530                 )
+0531                 new_train = gains_by_site(
+0532                     new[('train_jan_sep', pname, soc)],
+0533                     profiles[pname], soc, medians[source],
+0534                     out1, back1, policy
+0535                 )
+0536                 new_test = gains_by_site(
+0537                     new[('holdout_oct_dec', pname, soc)],
+0538                     profiles[pname], soc, medians[source],
+0539                     out1, back1, policy
+0540                 )
+0541 
+0542                 old_sel, slot_sel = exact(
+0543                     old_valid, old_finish,
+0544                     old_slots, old_train
+0545                 )
+0546                 ref_sel, _ = exact(
+0547                     valid, finish, slots, new_train
+0548                 )
+0549 
+0550                 old_gain = totals(old_test, old_sel)
+0551                 frozen = totals(new_test, old_sel)
+0552 
+0553                 for i, sl in enumerate(slot_sel):
+0554                     if sl >= 0 and not valid[i, sl]:
+0555                         frozen[i] = 0
+0556 
+0557                 ref_gain = totals(new_test, ref_sel)
+0558 
+0559                 ob = original[
+0560                     ('holdout_oct_dec', pname, soc)
+0561                 ]['baseline']

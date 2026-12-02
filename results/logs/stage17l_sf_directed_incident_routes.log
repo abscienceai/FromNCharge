@@ -1,0 +1,69 @@
+[LIVE] Eligible independent incidents: 172835
+[LIVE] Road nodes verified: 1443008
+[LIVE] Road edges loaded: 600000
+[LIVE] Road edges loaded: 1050000
+[LIVE] Road edges loaded: 1500000
+[LIVE] Road edges loaded: 2100000
+[LIVE] Road edges loaded: 2550000
+[LIVE] Directed graph constructed: (1443008, 1443008) | unique arcs: 2754488
+[LIVE] Incident snap distances p50/p90/p99: 1.945 5.42 30.756
+[LIVE] Strong components: 8511 | largest component nodes: 1392644 | stations in largest component: 40
+[LIVE] Directed routing 1/40 | station: 1 | reachable events: 172476
+[LIVE] Directed routing 2/40 | station: 2 | reachable events: 172476
+[LIVE] Directed routing 3/40 | station: 3 | reachable events: 172476
+[LIVE] Directed routing 4/40 | station: 4 | reachable events: 172476
+[LIVE] Directed routing 5/40 | station: 5 | reachable events: 172476
+[LIVE] Directed routing 6/40 | station: 6 | reachable events: 172476
+[LIVE] Directed routing 7/40 | station: 7 | reachable events: 172476
+[LIVE] Directed routing 8/40 | station: 8 | reachable events: 172476
+[LIVE] Directed routing 9/40 | station: 9 | reachable events: 172476
+[LIVE] Directed routing 10/40 | station: 10 | reachable events: 172476
+[LIVE] Directed routing 11/40 | station: 11 | reachable events: 172476
+[LIVE] Directed routing 12/40 | station: 12 | reachable events: 172476
+[LIVE] Directed routing 13/40 | station: 13 | reachable events: 172476
+[LIVE] Directed routing 14/40 | station: 14 | reachable events: 172476
+[LIVE] Directed routing 15/40 | station: 15 | reachable events: 172476
+[LIVE] Directed routing 16/40 | station: 16 | reachable events: 172476
+[LIVE] Directed routing 17/40 | station: 17 | reachable events: 172476
+[LIVE] Directed routing 18/40 | station: 18 | reachable events: 172476
+[LIVE] Directed routing 19/40 | station: 19 | reachable events: 172476
+[LIVE] Directed routing 20/40 | station: 20 | reachable events: 172476
+[LIVE] Directed routing 21/40 | station: 21 | reachable events: 172476
+[LIVE] Directed routing 22/40 | station: 22 | reachable events: 172476
+[LIVE] Directed routing 23/40 | station: 23 | reachable events: 172476
+[LIVE] Directed routing 24/40 | station: 24 | reachable events: 172476
+[LIVE] Directed routing 25/40 | station: 26 | reachable events: 172476
+[LIVE] Directed routing 26/40 | station: 28 | reachable events: 172476
+[LIVE] Directed routing 27/40 | station: 29 | reachable events: 172476
+[LIVE] Directed routing 28/40 | station: 31 | reachable events: 172476
+[LIVE] Directed routing 29/40 | station: 32 | reachable events: 172476
+[LIVE] Directed routing 30/40 | station: 34 | reachable events: 172476
+[LIVE] Directed routing 31/40 | station: 35 | reachable events: 172476
+[LIVE] Directed routing 32/40 | station: 36 | reachable events: 172476
+[LIVE] Directed routing 33/40 | station: 38 | reachable events: 172476
+[LIVE] Directed routing 34/40 | station: 39 | reachable events: 172476
+[LIVE] Directed routing 35/40 | station: 40 | reachable events: 172476
+[LIVE] Directed routing 36/40 | station: 41 | reachable events: 172476
+[LIVE] Directed routing 37/40 | station: 42 | reachable events: 172476
+[LIVE] Directed routing 38/40 | station: 43 | reachable events: 172476
+[LIVE] Directed routing 39/40 | station: 44 | reachable events: 172476
+[LIVE] Directed routing 40/40 | station: 51 | reachable events: 172476
+
+========== FROMNCHARGE 0.17L ==========
+STATUS: SF_40_STATION_DIRECTIONAL_INCIDENT_ROUTING_VERIFIED
+ROAD_NODE_COUNT: 1443008
+ROAD_EDGE_ROWS: 2754490
+UNIQUE_DIRECTED_NODE_PAIRS: 2754488
+STATION_COUNT: 40
+ELIGIBLE_2025_INCIDENTS: 172835
+CORE_INCIDENT_STATUS_COUNTS: {'DIRECTED_ROUTE_FOUND': 172472, 'NO_DIRECTED_PATH_FROM_ANY_40': 342, 'INCIDENT_SNAP_GT_250M': 21}
+SNAP_THRESHOLD_SENSITIVITY_M: {'100': {'event_count': 172747, 'reachable_any_station': 172407, 'unreachable_all_stations': 340}, '250': {'event_count': 172814, 'reachable_any_station': 172472, 'unreachable_all_stations': 342}, '500': {'event_count': 172815, 'reachable_any_station': 172473, 'unreachable_all_stations': 342}}
+CORE_ROUTABLE_EVENT_COUNT: 172472
+CORE_ROUTE_MEDIAN_M: 820.29
+CORE_ROUTE_P90_M: 1367.451
+STATIONS_IN_LARGEST_STRONG_COMPONENT: 40
+RESULT_SHA256: 0e3458d51767096c480786d1658afe38a6374708c89001de8d23d174a189d24b
+AUDIT_SHA256: 378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784
+ACTUAL_DEPARTURE_STATION_VERIFIED: NO
+SOURCE_DATA_MODIFIED: NO
+PRISM_MODIFIED: NO

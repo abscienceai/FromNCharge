@@ -1,0 +1,438 @@
+{
+  "identity": [
+    "corridor_q25__equal164__rep07",
+    0.9,
+    3,
+    1,
+    "scenario_H",
+    0.25
+  ],
+  "input_hash": "03581a34cf8eda743b8de0bfd02834d1c7448f3f02633cef400993822e8aff29",
+  "cert_hash": "963bbb07c88365de9c9890d4caede5c59fef9f86719c77cc7d696fc5b288cc52",
+  "source_hash": "98d4b978bdcb968ba0b027cafa9729feb2ca63ace7a47ca28bf4a80e356d930e",
+  "script_hash": "310b97ce64218cbadda02ae6c0de9f6da8246bbcfa6f9eee2d3faae43ab9b789",
+  "scenarios": {
+    "gap0_cost1": {
+      "gap": 0,
+      "cost_factor": 1,
+      "classification": "UNAVOIDABLE",
+      "class_label": "UNAVOIDABLE",
+      "tests": {
+        "NO_LOSS": {
+          "HiGHS": {
+            "verdict": "INFEASIBLE",
+            "status": 2
+          },
+          "CP_SAT": {
+            "verdict": "INFEASIBLE",
+            "status": "INFEASIBLE"
+          },
+          "agreement": "INFEASIBLE"
+        },
+        "NO_GAIN": {
+          "HiGHS": {
+            "verdict": "INFEASIBLE",
+            "status": 2
+          },
+          "CP_SAT": {
+            "verdict": "INFEASIBLE",
+            "status": "INFEASIBLE"
+          },
+          "agreement": "INFEASIBLE"
+        }
+      },
+      "class": "UNAVOIDABLE"
+    },
+    "gap0_cost2": {
+      "gap": 0,
+      "cost_factor": 2,
+      "classification": "UNAVOIDABLE",
+      "class_label": "UNAVOIDABLE",
+      "tests": {
+        "NO_LOSS": {
+          "HiGHS": {
+            "verdict": "INFEASIBLE",
+            "status": 2
+          },
+          "CP_SAT": {
+            "verdict": "INFEASIBLE",
+            "status": "INFEASIBLE"
+          },
+          "agreement": "INFEASIBLE"
+        },
+        "NO_GAIN": {
+          "HiGHS": {
+            "verdict": "INFEASIBLE",
+            "status": 2
+          },
+          "CP_SAT": {
+            "verdict": "INFEASIBLE",
+            "status": "INFEASIBLE"
+          },
+          "agreement": "INFEASIBLE"
+        }
+      },
+      "class": "UNAVOIDABLE"
+    },
+    "gap1_cost1": {
+      "gap": 1,
+      "cost_factor": 1,
+      "classification": "AVOIDABLE",
+      "class_label": "nonmixed feasible",
+      "tests": {
+        "NO_LOSS": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 846,
+            "cost": 2264.467947559019,
+            "valid_cost": true,
+            "edges": 55
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 846,
+            "cost": 2278.3872195659633,
+            "valid_cost": true,
+            "edges": 55
+          },
+          "agreement": "WITNESS"
+        },
+        "NO_GAIN": {
+          "HiGHS": {
+            "verdict": "INFEASIBLE",
+            "status": 2
+          },
+          "CP_SAT": {
+            "verdict": "INFEASIBLE",
+            "status": "INFEASIBLE"
+          },
+          "agreement": "INFEASIBLE"
+        }
+      },
+      "class": "AVOIDABLE"
+    },
+    "gap1_cost2": {
+      "gap": 1,
+      "cost_factor": 2,
+      "classification": "AVOIDABLE",
+      "class_label": "nonmixed feasible",
+      "tests": {
+        "NO_LOSS": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 846,
+            "cost": 2278.3872195659633,
+            "valid_cost": true,
+            "edges": 55
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 846,
+            "cost": 2324.6870456382644,
+            "valid_cost": true,
+            "edges": 56
+          },
+          "agreement": "WITNESS"
+        },
+        "NO_GAIN": {
+          "HiGHS": {
+            "verdict": "INFEASIBLE",
+            "status": 2
+          },
+          "CP_SAT": {
+            "verdict": "INFEASIBLE",
+            "status": "INFEASIBLE"
+          },
+          "agreement": "INFEASIBLE"
+        }
+      },
+      "class": "AVOIDABLE"
+    },
+    "gap2_cost1": {
+      "gap": 2,
+      "cost_factor": 1,
+      "classification": "AVOIDABLE",
+      "class_label": "nonmixed feasible",
+      "tests": {
+        "NO_LOSS": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 845,
+            "cost": 2326.106278307302,
+            "valid_cost": true,
+            "edges": 56
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 846,
+            "cost": 2278.3872195659633,
+            "valid_cost": true,
+            "edges": 55
+          },
+          "agreement": "WITNESS"
+        },
+        "NO_GAIN": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 845,
+            "cost": 2343.470996681131,
+            "valid_cost": true,
+            "edges": 56
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 845,
+            "cost": 2328.466840857323,
+            "valid_cost": true,
+            "edges": 56
+          },
+          "agreement": "WITNESS"
+        }
+      },
+      "class": "AVOIDABLE"
+    },
+    "gap2_cost2": {
+      "gap": 2,
+      "cost_factor": 2,
+      "classification": "AVOIDABLE",
+      "class_label": "nonmixed feasible",
+      "tests": {
+        "NO_LOSS": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 845,
+            "cost": 2278.5233696145297,
+            "valid_cost": true,
+            "edges": 55
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 845,
+            "cost": 2323.742467693775,
+            "valid_cost": true,
+            "edges": 56
+          },
+          "agreement": "WITNESS"
+        },
+        "NO_GAIN": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 845,
+            "cost": 2343.470996681131,
+            "valid_cost": true,
+            "edges": 56
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 845,
+            "cost": 2328.466840857323,
+            "valid_cost": true,
+            "edges": 56
+          },
+          "agreement": "WITNESS"
+        }
+      },
+      "class": "AVOIDABLE"
+    },
+    "gap5_cost1": {
+      "gap": 5,
+      "cost_factor": 1,
+      "classification": "AVOIDABLE",
+      "class_label": "nonmixed feasible",
+      "tests": {
+        "NO_LOSS": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 842,
+            "cost": 2246.430818473383,
+            "valid_cost": true,
+            "edges": 54
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 842,
+            "cost": 2277.162786473846,
+            "valid_cost": true,
+            "edges": 55
+          },
+          "agreement": "WITNESS"
+        },
+        "NO_GAIN": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 845,
+            "cost": 2343.470996681131,
+            "valid_cost": true,
+            "edges": 56
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 844,
+            "cost": 2289.3299559958614,
+            "valid_cost": true,
+            "edges": 55
+          },
+          "agreement": "WITNESS"
+        }
+      },
+      "class": "AVOIDABLE"
+    },
+    "gap5_cost2": {
+      "gap": 5,
+      "cost_factor": 2,
+      "classification": "AVOIDABLE",
+      "class_label": "nonmixed feasible",
+      "tests": {
+        "NO_LOSS": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 842,
+            "cost": 2246.430818473383,
+            "valid_cost": true,
+            "edges": 54
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 843,
+            "cost": 2283.308128639978,
+            "valid_cost": true,
+            "edges": 55
+          },
+          "agreement": "WITNESS"
+        },
+        "NO_GAIN": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 845,
+            "cost": 2343.470996681131,
+            "valid_cost": true,
+            "edges": 56
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 844,
+            "cost": 2289.3299559958614,
+            "valid_cost": true,
+            "edges": 55
+          },
+          "agreement": "WITNESS"
+        }
+      },
+      "class": "AVOIDABLE"
+    },
+    "gap10_cost1": {
+      "gap": 10,
+      "cost_factor": 1,
+      "classification": "AVOIDABLE",
+      "class_label": "nonmixed feasible",
+      "tests": {
+        "NO_LOSS": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 838,
+            "cost": 2250.108933018097,
+            "valid_cost": true,
+            "edges": 54
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 838,
+            "cost": 2236.058559635723,
+            "valid_cost": true,
+            "edges": 54
+          },
+          "agreement": "WITNESS"
+        },
+        "NO_GAIN": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 837,
+            "cost": 2237.5669759078855,
+            "valid_cost": true,
+            "edges": 54
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 838,
+            "cost": 2181.777515646039,
+            "valid_cost": true,
+            "edges": 53
+          },
+          "agreement": "WITNESS"
+        }
+      },
+      "class": "AVOIDABLE"
+    },
+    "gap10_cost2": {
+      "gap": 10,
+      "cost_factor": 2,
+      "classification": "AVOIDABLE",
+      "class_label": "nonmixed feasible",
+      "tests": {
+        "NO_LOSS": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 838,
+            "cost": 2250.108933018097,
+            "valid_cost": true,
+            "edges": 54
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 841,
+            "cost": 2287.715213980787,
+            "valid_cost": true,
+            "edges": 55
+          },
+          "agreement": "WITNESS"
+        },
+        "NO_GAIN": {
+          "HiGHS": {
+            "verdict": "WITNESS",
+            "status": 0,
+            "gain": 837,
+            "cost": 2280.87203278478,
+            "valid_cost": true,
+            "edges": 54
+          },
+          "CP_SAT": {
+            "verdict": "WITNESS",
+            "status": "OPTIMAL",
+            "gain": 838,
+            "cost": 2181.777515646039,
+            "valid_cost": true,
+            "edges": 53
+          },
+          "agreement": "WITNESS"
+        }
+      },
+      "class": "AVOIDABLE"
+    }
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "city_scope": [
+    "Seattle",
+    "Berlin"
+  ],
+  "files": [
+    {
+      "bytes": 141996032,
+      "category": "roads",
+      "cities": [
+        "berlin"
+      ],
+      "path": "data/processed/roads/berlin/berlin_roads.sqlite3",
+      "schema_preview": {
+        "tables": [
+          "node_rtree",
+          "node_rtree_node",
+          "node_rtree_parent",
+          "node_rtree_rowid",
+          "road_edges",
+          "road_nodes"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 501780480,
+      "category": "roads",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/processed/roads/seattle/seattle_roads.sqlite3",
+      "schema_preview": {
+        "tables": [
+          "node_rtree",
+          "node_rtree_node",
+          "node_rtree_parent",
+          "node_rtree_rowid",
+          "road_edges",
+          "road_nodes"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 957059,
+      "category": "other",
+      "cities": [
+        "berlin"
+      ],
+      "path": "data/raw/berlin/BFw_mission_data_daily.csv",
+      "sha256": "d762c8513eca879d462702ed19fcc997a8ef21311dc0779b5b571124bef8f32d",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 35452,
+      "category": "other",
+      "cities": [
+        "berlin"
+      ],
+      "path": "data/raw/berlin/BFw_mission_data_monthly.csv",
+      "sha256": "590a1bc69c5c8929843ae768cbd42c1902f672bfab6e34b8bcce0380e8196691",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 55559083,
+      "category": "charging",
+      "cities": [
+        "berlin"
+      ],
+      "path": "data/raw/charging/berlin/bna_charging_snapshot.csv",
+      "schema_preview": {
+        "column_names": [
+          "Ladesäulenregister Bundesnetzagentur;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 5933434,
+      "category": "charging",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/charging/seattle/afdc_station_snapshot.json",
+      "schema_preview": {
+        "status": "METADATA_ONLY"
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 1388997,
+      "category": "other",
+      "cities": [
+        "berlin"
+      ],
+      "path": "data/raw/hazards/berlin/dwd_kl_station_descriptions.txt",
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 703922,
+      "category": "other",
+      "cities": [
+        "berlin"
+      ],
+      "path": "data/raw/hazards/berlin/tageswerte_KL_00433_19480101_20251231_hist.zip",
+      "sha256": "33b26c7013fd3f592291f7544197c25b3cea88d1cfd33d07d015e2fbb0271785",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 222790,
+      "category": "other",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/hazards/seattle/usgs_2025_m1plus.geojson",
+      "sha256": "eed78d871165e49b09b1a92b7665e6b8fc4d323ece8dbff79f04991d16ce8890",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 36235,
+      "category": "other",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/infrastructure/seattle/sdot_current_permitted_closures.csv",
+      "sha256": "325f580f0b7e43db190b0bfa01e403daacd178909a675c7f2ea7b56506c86dfc",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 1444127,
+      "category": "incidents",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/seattle/calls_2025/seattle_2025-01.csv",
+      "schema_preview": {
+        "column_names": [
+          "address",
+          "type",
+          "datetime",
+          "latitude",
+          "longitude",
+          "report_location",
+          "incident_number"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 1359612,
+      "category": "incidents",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/seattle/calls_2025/seattle_2025-02.csv",
+      "schema_preview": {
+        "column_names": [
+          "address",
+          "type",
+          "datetime",
+          "latitude",
+          "longitude",
+          "report_location",
+          "incident_number"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 1459704,
+      "category": "incidents",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/seattle/calls_2025/seattle_2025-03.csv",
+      "schema_preview": {
+        "column_names": [
+          "address",
+          "type",
+          "datetime",
+          "latitude",
+          "longitude",
+          "report_location",
+          "incident_number"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 1391022,
+      "category": "incidents",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/seattle/calls_2025/seattle_2025-04.csv",
+      "schema_preview": {
+        "column_names": [
+          "address",
+          "type",
+          "datetime",
+          "latitude",
+          "longitude",
+          "report_location",
+          "incident_number"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 1424524,
+      "category": "incidents",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/seattle/calls_2025/seattle_2025-05.csv",
+      "schema_preview": {
+        "column_names": [
+          "address",
+          "type",
+          "datetime",
+          "latitude",
+          "longitude",
+          "report_location",
+          "incident_number"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 1290207,
+      "category": "incidents",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/seattle/calls_2025/seattle_2025-06.csv",
+      "schema_preview": {
+        "column_names": [
+          "address",
+          "type",
+          "datetime",
+          "latitude",
+          "longitude",
+          "report_location",
+          "incident_number"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 1383439,
+      "category": "incidents",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/seattle/calls_2025/seattle_2025-07.csv",
+      "schema_preview": {
+        "column_names": [
+          "address",
+          "type",
+          "datetime",
+          "latitude",
+          "longitude",
+          "report_location",
+          "incident_number"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 1329085,
+      "category": "incidents",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/seattle/calls_2025/seattle_2025-08.csv",
+      "schema_preview": {
+        "column_names": [
+          "address",
+          "type",
+          "datetime",
+          "latitude",
+          "longitude",
+          "report_location",
+          "incident_number"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 1242446,
+      "category": "incidents",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/seattle/calls_2025/seattle_2025-09.csv",
+      "schema_preview": {
+        "column_names": [
+          "address",
+          "type",
+          "datetime",
+          "latitude",
+          "longitude",
+          "report_location",
+          "incident_number"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 1287309,
+      "category": "incidents",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/seattle/calls_2025/seattle_2025-10.csv",
+      "schema_preview": {
+        "column_names": [
+          "address",
+          "type",
+          "datetime",
+          "latitude",
+          "longitude",
+          "report_location",
+          "incident_number"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 1191265,
+      "category": "incidents",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/seattle/calls_2025/seattle_2025-11.csv",
+      "schema_preview": {
+        "column_names": [
+          "address",
+          "type",
+          "datetime",
+          "latitude",
+          "longitude",
+          "report_location",
+          "incident_number"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 1222311,
+      "category": "incidents",
+      "cities": [
+        "seattle"
+      ],
+      "path": "data/raw/seattle/calls_2025/seattle_2025-12.csv",
+      "schema_preview": {
+        "column_names": [
+          "address",
+          "type",
+          "datetime",
+          "latitude",
+          "longitude",
+          "report_location",
+          "incident_number"
+        ]
+      },
+      "sha256": null,
+      "sha256_policy": "NOT_HASHED_LARGE_FILE"
+    },
+    {
+      "bytes": 670596,
+      "category": "charging",
+      "cities": [
+        "berlin"
+      ],
+      "path": "results/tables/berlin_charging_road_snap.csv",
+      "schema_preview": {
+        "column_names": [
+          "source_id",
+          "source_type",
+          "latitude",
+          "longitude",
+          "access_code",
+          "source_status",
+          "analysis_access_candidate",
+          "ac_ports",
+          "dc_ports",
+          "power_kw",
+          "commission_date",
+          "nearest_osm_node_id",
+          "straight_line_snap_m",
+          "snap_quality"
+        ]
+      },
+      "sha256": "7f512ae7fec51b214362ffeee1ca8a0c87c7644bf5aa826e52d7341eb1d90eb9",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 3598,
+      "category": "other",
+      "cities": [
+        "berlin"
+      ],
+      "path": "results/tables/berlin_monthly_audit.csv",
+      "sha256": "a48b06ca06d7df1384be56cf44661b5df9b0d96bb49b9b9bbad5df7b09edb28a",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 726,
+      "category": "audits",
+      "cities": [
+        "berlin"
+      ],
+      "path": "results/tables/berlin_source_audit.json",
+      "schema_preview": {
+        "json_keys": [
+          "project",
+          "dataset",
+          "source_url",
+          "snapshot_utc",
+          "raw_file",
+          "sha256",
+          "record_count",
+          "first_month",
+          "last_month",
+          "possible_incomplete_months",
+          "flag_rule",
+          "data_type",
+          "artificial_records_generated"
+        ]
+      },
+      "sha256": "f675dcdc9ce5cc102453232b436e7abc34252378576c1fca0de4b766ab7c6001",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 584,
+      "category": "other",
+      "cities": [
+        "seattle"
+      ],
+      "path": "results/tables/noaa_2025_seattle_named_zones.csv",
+      "sha256": "90b82b16233eedf8fe90c2a583be763b2b267759ffcc78c654a1024c7733a474",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 183863,
+      "category": "charging",
+      "cities": [
+        "seattle"
+      ],
+      "path": "results/tables/seattle_charging_road_snap.csv",
+      "schema_preview": {
+        "column_names": [
+          "source_id",
+          "source_type",
+          "latitude",
+          "longitude",
+          "access_code",
+          "source_status",
+          "analysis_access_candidate",
+          "ac_ports",
+          "dc_ports",
+          "power_kw",
+          "commission_date",
+          "nearest_osm_node_id",
+          "straight_line_snap_m",
+          "snap_quality"
+        ]
+      },
+      "sha256": "3b998d15e2ed065b7ebc380c2c94dfc1a657623feddda4924c32ba411aea7c70",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 976,
+      "category": "other",
+      "cities": [
+        "berlin"
+      ],
+      "path": "results/tables/stage10c_parts/berlin_build.json",
+      "sha256": "8101d17e70f111fc20bd6130f96a7fc9c80fa7690e708bedacd14183c0de6715",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 305,
+      "category": "other",
+      "cities": [
+        "berlin"
+      ],
+      "path": "results/tables/stage10c_parts/berlin_quality.json",
+      "sha256": "4716ca2bfb375a71c3aa7c8c942a662247953eaa4cafcc69b1771a620c42369c",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 1100,
+      "category": "other",
+      "cities": [
+        "seattle"
+      ],
+      "path": "results/tables/stage10c_parts/seattle_build.json",
+      "sha256": "7f7667263680fdbf0d7ed94172f7cb3b74d52c7b100f9e65c8213b5655bcd7df",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 308,
+      "category": "other",
+      "cities": [
+        "seattle"
+      ],
+      "path": "results/tables/stage10c_parts/seattle_quality.json",
+      "sha256": "982845b2101d36d5f36ca4bf2f9688885b5b3f518d4aabe1e5e827f356fd3edc",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 11709,
+      "category": "other",
+      "cities": [
+        "berlin"
+      ],
+      "path": "results/tables/stage11b_berlin_tempelhof_daily_2025.csv",
+      "sha256": "01432590f0b7d4c724223989a63b82e4ff0b15f2f81f68f4e3f3c4081cd778d8",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 188,
+      "category": "other",
+      "cities": [
+        "seattle"
+      ],
+      "path": "results/tables/stage12a_seattle_2025_permit_date_candidates.csv",
+      "sha256": "eca3af919cad94c2738c845a8767364dfbb6d73c08693801402516d693996da0",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 249,
+      "category": "other",
+      "cities": [
+        "seattle"
+      ],
+      "path": "results/tables/stage12b_seattle_2025_permit_candidates.csv",
+      "sha256": "b9965df59052e2d0c9f78f93320bc36085e67aefeaba4f2578a3aa602e28cdcd",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 5369,
+      "category": "scripts",
+      "cities": [
+        "berlin"
+      ],
+      "path": "src/01_berlin_monthly_audit.py",
+      "sha256": "499a84b4b68bb317488e2c0f646b8d673ed898770f7534f37415c187d922eab3",
+      "sha256_policy": "FULL_SMALL_FILE"
+    },
+    {
+      "bytes": 14701,
+      "category": "scripts",
+      "cities": [
+        "seattle",
+        "berlin"
+      ],
+      "path": "src/validation/stage18a_seattle_berlin_readiness.py",
+      "sha256": "5dbd264c2aa3d2817402d88180dead336eeb51ebd5bc8d7ad97d15ed866f5dc9",
+      "sha256_policy": "FULL_SMALL_FILE"
+    }
+  ],
+  "project_root": "/home/msoylu/alper/FromNCharge",
+  "rules": {
+    "data_files_written": false,
+    "energy_simulations_performed": false,
+    "existing_scientific_results_written": false,
+    "large_files_sha256": "DEFERRED",
+    "manuscript_written": false,
+    "observed_vs_modelled": "DISTINGUISHED"
+  },
+  "stage": "0.18A",
+  "status": "SEATTLE_BERLIN_SOURCE_READINESS_INVENTORIED"
+}

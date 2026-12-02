@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'openpyxl'
+Collecting openpyxl==3.1.5
+  Downloading openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting et-xmlfile (from openpyxl==3.1.5)
+  Downloading et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)
+Downloading openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 250.9/250.9 kB 2.5 MB/s eta 0:00:00
+Downloading et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+Installing collected packages: et-xmlfile, openpyxl
+Successfully installed et-xmlfile-2.0.0 openpyxl-3.1.5
+[LIVE] eia_2025: DOWNLOADED_FORMAT_VERIFIED; inspection=XLSX_SCHEMA_INSPECTED
+[LIVE] cpuc_pge_psps_2025: DOWNLOADED_FORMAT_VERIFIED; inspection=XLSX_SCHEMA_INSPECTED
+[LIVE] san_francisco_road_permits: 1.0 MB (unknown%)
+[LIVE] san_francisco_road_permits: DOWNLOADED_FORMAT_VERIFIED; inspection=DATE_OVERLAP_AUDITED
+[LIVE] seattle_road_permits: DOWNLOADED_FORMAT_VERIFIED; inspection=DATE_OVERLAP_AUDITED

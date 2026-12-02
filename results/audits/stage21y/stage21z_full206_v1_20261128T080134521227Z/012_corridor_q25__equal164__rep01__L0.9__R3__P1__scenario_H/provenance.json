@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "identity": "corridor_q25__equal164__rep01|rep=3|loss=0.9|ports=1|profile=scenario_H|SOC=0.25|physical_nonnegative|EPFL|trainJanSep_holdoutOctDec",
+  "risk_source_sha256": "c9b6235c830b14b75ebc177a3bfe7313f6e442ceb1eb991fa24a30324e9a119d",
+  "scenario_source_sha256": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+  "source_sha256": {
+    "stage21h": "eaef2f91c23bd73e1cd60319e50aae30fb2403689784bbc026ef4ecd6c78d297",
+    "stage21x": "b7ac2792146740a4d47cb78c0e1a795af1c27ca07cb4b7719288943eaf3d1cfe",
+    "stage16d": "129c196de6bc0dd8c3101f6bb745746ca6dff62230fedb6326bbf97534360fc8"
+  },
+  "reference_training_gain": 839,
+  "refitted_holdout": 2598,
+  "frozen_holdout": 2594,
+  "site_seed": 20270111,
+  "holdout_used_to_select_assignment": false,
+  "input_sha256": "870ca0be56585469b393cfb87ec42e6461af940ef042e389a96a8b9c3789a783"
+}

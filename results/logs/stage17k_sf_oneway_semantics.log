@@ -1,0 +1,164 @@
+ROAD_INDEXES: {'idx_road_way': ['osm_way_id'], 'idx_road_to': ['to_node'], 'idx_road_from': ['from_node']}
+REVERSE_LOOKUP_INDEX_AVAILABLE: True
+[LIVE] ROAD_ROWS_SCANNED: 1000000
+[LIVE] ROAD_ROWS_SCANNED: 2000000
+
+========== FROMNCHARGE 0.17K ==========
+STATUS: SF_STORED_EDGE_ORIENTATION_DIAGNOSED_NOT_ROUTE_VALIDATED
+ROAD_ROWS: 2754490
+ONEWAY_COUNTS: {'yes': 359220, '<EMPTY>': 2298892, 'no': 95624, '-1': 528, 'alternating': 146, 'reversible': 80}
+SAMPLED_RECIPROCAL_ROWS: {"-1": {"sampled": 528, "reverse_yes": 0, "reverse_no": 528, "reciprocal_fraction": 0.0}, "<EMPTY>": {"sampled": 1533, "reverse_yes": 1531, "reverse_no": 2, "reciprocal_fraction": 0.9987}, "alternating": {"sampled": 146, "reverse_yes": 146, "reverse_no": 0, "reciprocal_fraction": 1.0}, "no": {"sampled": 1472, "reverse_yes": 1472, "reverse_no": 0, "reciprocal_fraction": 1.0}, "reversible": {"sampled": 80, "reverse_yes": 80, "reverse_no": 0, "reciprocal_fraction": 1.0}, "yes": {"sampled": 1437, "reverse_yes": 0, "reverse_no": 1437, "reciprocal_fraction": 0.0}}
+
+CONSTRUCTION_CODE: src/cities/stage10c_graphs.py
+SOURCE_SHA256: a06fdca5b0fe8757c0fc9ff6f8dd2670ec2448ecfb7b4d6acb2bed4e564843c1
+  93:     );
+  94: 
+  95:     CREATE TABLE road_edges(
+  96:         edge_id INTEGER PRIMARY KEY,
+  97:         osm_way_id INTEGER NOT NULL,
+  98:         segment_index INTEGER NOT NULL,
+  99:         from_node INTEGER NOT NULL,
+  100:         to_node INTEGER NOT NULL,
+  101:         length_m REAL NOT NULL,
+  102:         highway TEXT NOT NULL,
+  103:         oneway_tag TEXT,
+  104:         maxspeed_tag TEXT,
+  105:         bridge_tag TEXT,
+  106:         tunnel_tag TEXT
+  107:     );
+  159:             ).fetchone()[0]
+  160:             edges = db.execute(
+  161:                 "SELECT COUNT(*) FROM road_edges"
+  162:             ).fetchone()[0]
+  163:         finally:
+  164:             db.close()
+  165: 
+  224:                 db.executemany(
+  225:                     """
+  226:                     INSERT INTO road_edges(
+  227:                         osm_way_id,segment_index,
+  228:                         from_node,to_node,length_m,
+  229:                         highway,oneway_tag,maxspeed_tag,
+  230:                         bridge_tag,tunnel_tag
+  231:                     ) VALUES (?,?,?,?,?,?,?,?,?,?)
+  232:                     """,
+  233:                     self.edges
+  268:             self.eligible += 1
+  269: 
+  270:             oneway = way.tags.get("oneway", "")
+  271: 
+  272:             if oneway == "-1":
+  273:                 direction = "reverse"
+  274:             elif oneway.lower() in ("yes", "1", "true"):
+  275:                 direction = "forward"
+  276:             elif oneway.lower() in ("no", "0", "false"):
+  277:                 direction = "both"
+  278:             elif (
+  279:                 highway in ("motorway", "motorway_link")
+  280:                 or way.tags.get("junction", "")
+  324: 
+  325:                         common = (
+  326:                             length, highway, oneway,
+  327:                             maxspeed, bridge, tunnel
+  328:                         )
+  329: 
+  330:                         if direction in (
+  388:         db.executescript("""
+  389:         CREATE INDEX idx_road_from
+  390:         ON road_edges(from_node);
+  391: 
+  392:         CREATE INDEX idx_road_to
+  393:         ON road_edges(to_node);
+  394: 
+
+CONSTRUCTION_CODE: src/cities/stage10e_london_incident_pilot.py
+SOURCE_SHA256: c8fb413fd67d81d5b7dba01955caddff60ef5b94a80daefc9930dda80efc3331
+  14: 
+  15: import numpy as np
+  16: from scipy.sparse import csr_matrix
+  17: from scipy.sparse.csgraph import connected_components, dijkstra
+  18: 
+  19: ROOT = Path("/home/msoylu/alper/FromNCharge")
+  20: TABLES = ROOT / "results/tables"
+  21: GRAPH = ROOT / "data/processed/roads/london/london_roads.sqlite3"
+  163: 
+  164:     m = db.execute(
+  165:         "SELECT COUNT(*) FROM road_edges"
+  166:     ).fetchone()[0]
+  167: 
+  168:     if (n, m) != (1035917, 1977740):
+  169:         raise RuntimeError(
+  192:     pos = 0
+  193:     cur = db.execute(
+  194:         "SELECT from_node,to_node,length_m "
+  195:         "FROM road_edges"
+  196:     )
+  197: 
+  198:     while True:
+  199:         batch = cur.fetchmany(100000)
+  237:     )
+  238: 
+  239:     graph = csr_matrix(
+  240:         (
+  241:             weights,
+  242:             (src[starts], dst[starts])
+  243:         ),
+  254:     component_count, labels = connected_components(
+  255:         graph,
+  256:         directed=True,
+  257:         connection="strong"
+  258:     )
+  259: 
+  260:     sizes = np.bincount(
+  266:     info = {
+  267:         "road_nodes": n,
+  268:         "original_directed_edges": m,
+  269:         "unique_directed_node_pairs":
+  270:             int(unique_edges),
+  271:         "largest_strong_component_nodes":
+  272:             int(sizes[largest]),
+  273:         "largest_strong_component_fraction":
+  782: 
+  783:         print(
+  784:             f"[LIVE] Directed routing "
+  785:             f"{position}/{len(station_order)}",
+  786:             flush=True
+  787:         )
+  788: 
+  789:         road_distances = dijkstra(
+  790:             graph,
+  791:             indices=station["index"],
+  792:             directed=True,
+  793:             return_predecessors=False
+  794:         )
+  795: 
+  796:         for (
+  828:                 "observed_travel_seconds":
+  829:                     round(seconds, 3),
+  830:                 "directed_route_distance_m":
+  831:                     round(distance_m, 3),
+  832:                 "station_to_incident_straight_m":
+  833:                     round(direct, 3)
+  834:                     if direct is not None else "",
+  850:         "station_name",
+  851:         "observed_travel_seconds",
+  852:         "directed_route_distance_m",
+  853:         "station_to_incident_straight_m",
+  854:         "implied_effective_speed_kmh",
+  855:         "incident_snap_distance_m",
+  856:         "note",
+  894:             if results else None
+  895:         ),
+  896:         "median_directed_route_m": (
+  897:             statistics.median([
+  898:                 row["directed_route_distance_m"]
+  899:                 for row in results
+  900:             ])
+  901:             if results else None
+  902:         ),
+RESULT_CSV_SHA256: a37b372c125e5e23e71f78e3e57fa7c2743de399350ee6a5849921865794296a
+AUDIT_JSON: results/tables/stage17k_sf_road_orientation_audit.json
+AUDIT_SHA256: d690ee2edd3d7f4ff228785e4668baa5ade638df4cee12c47cbc0e642c9111dd
+DIRECTED_ROUTABILITY_VERIFIED: NO
+HISTORICAL_DEPARTURES_VERIFIED: NO
+PRISM_MODIFIED: NO

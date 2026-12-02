@@ -1,0 +1,75 @@
+level,group,scenario_rows,distinct_masks,positive,zero,negative,mean_pp,median_pp,min_pp,max_pp,both_gain_and_loss_scenarios,positive_with_station_losses,negative_with_station_gains
+overall,ALL_33_MASKS,1056,33,732,302,22,0.329451247,0.161498708,-0.516795866,3.359173127,210,179,15
+road_variant,corridor_q25,256,8,183,66,7,0.224836483,0.129198966,-0.032299742,1.582687339,62,55,0
+road_variant,corridor_q50,256,8,183,73,0,0.163391271,0.129198966,0.0,0.678294574,40,40,0
+road_variant,corridor_q50_repeat,32,1,22,10,0,0.163517442,0.145348837,0.0,0.645994832,4,4,0
+road_variant,corridor_q75,256,8,160,81,15,0.76812823,0.387596899,-0.516795866,3.359173127,71,47,15
+road_variant,original101,256,8,184,72,0,0.18219073,0.161498708,0.0,0.645994832,33,33,0
+site_loss_fraction,0.0,132,33,132,0,0,0.740691802,0.290697674,0.096899225,3.326873385,9,9,0
+site_loss_fraction,0.5,396,33,370,19,7,0.490368804,0.19379845,-0.032299742,3.359173127,32,32,0
+site_loss_fraction,0.9,396,33,230,151,15,0.141270587,0.032299742,-0.516795866,1.582687339,169,138,15
+site_loss_fraction,1.0,132,33,0,132,0,0.0,0.0,0.0,0.0,0,0,0
+ports_per_site,1,528,33,375,138,15,0.341349542,0.161498708,-0.516795866,3.359173127,141,116,15
+ports_per_site,2,528,33,357,164,7,0.317552952,0.129198966,-0.032299742,3.359173127,69,63,0
+vehicle_profile,scenario_H,528,33,304,217,7,0.138497377,0.064599483,-0.032299742,0.839793282,48,34,0
+vehicle_profile,scenario_M,528,33,428,85,15,0.520405117,0.258397933,-0.516795866,3.359173127,162,145,15
+road_and_loss,corridor_q25 | 0.0,32,8,32,0,0,0.48247739,0.371447028,0.096899225,0.904392765,1,1,0
+road_and_loss,corridor_q25 | 0.5,96,8,70,19,7,0.150732127,0.096899225,-0.032299742,0.645994832,0,0,0
+road_and_loss,corridor_q25 | 0.9,96,8,81,15,0,0.288006029,0.19379845,0.0,1.582687339,61,54,0
+road_and_loss,corridor_q25 | 1.0,32,8,0,32,0,0.0,0.0,0.0,0.0,0,0,0
+road_and_loss,corridor_q50 | 0.0,32,8,32,0,0,0.274547804,0.258397933,0.19379845,0.322997416,0,0,0
+road_and_loss,corridor_q50 | 0.5,96,8,96,0,0,0.243593885,0.161498708,0.032299742,0.678294574,8,8,0
+road_and_loss,corridor_q50 | 0.9,96,8,55,41,0,0.100600237,0.032299742,0.0,0.452196382,32,32,0
+road_and_loss,corridor_q50 | 1.0,32,8,0,32,0,0.0,0.0,0.0,0.0,0,0,0
+road_and_loss,corridor_q50_repeat | 0.0,4,1,4,0,0,0.258397933,0.258397933,0.226098191,0.290697674,0,0,0
+road_and_loss,corridor_q50_repeat | 0.5,12,1,12,0,0,0.244939707,0.177648579,0.032299742,0.645994832,1,1,0
+road_and_loss,corridor_q50_repeat | 0.9,12,1,6,6,0,0.10497416,0.016149871,0.0,0.452196382,3,3,0
+road_and_loss,corridor_q50_repeat | 1.0,4,1,0,4,0,0.0,0.0,0.0,0.0,0,0,0
+road_and_loss,corridor_q75 | 0.0,32,8,32,0,0,1.991480943,1.889534884,0.484496124,3.326873385,8,8,0
+road_and_loss,corridor_q75 | 0.5,96,8,96,0,0,1.33942991,0.936692506,0.387596899,3.359173127,15,15,0
+road_and_loss,corridor_q75 | 0.9,96,8,32,49,15,0.045085056,0.0,-0.516795866,0.872093023,48,24,15
+road_and_loss,corridor_q75 | 1.0,32,8,0,32,0,0.0,0.0,0.0,0.0,0,0,0
+road_and_loss,original101 | 0.0,32,8,32,0,0,0.274547804,0.290697674,0.226098191,0.290697674,0,0,0
+road_and_loss,original101 | 0.5,96,8,96,0,0,0.258397933,0.177648579,0.064599483,0.645994832,8,8,0
+road_and_loss,original101 | 0.9,96,8,56,40,0,0.135928079,0.064599483,0.0,0.452196382,25,25,0
+road_and_loss,original101 | 1.0,32,8,0,32,0,0.0,0.0,0.0,0.0,0,0,0
+road_loss_and_profile,corridor_q25 | 0.0 | scenario_H,16,8,16,0,0,0.185723514,0.20994832,0.096899225,0.226098191,1,1,0
+road_loss_and_profile,corridor_q25 | 0.0 | scenario_M,16,8,16,0,0,0.779231266,0.839793282,0.516795866,0.904392765,0,0,0
+road_loss_and_profile,corridor_q25 | 0.5 | scenario_H,48,8,22,19,7,0.032972653,0.0,-0.032299742,0.129198966,0,0,0
+road_loss_and_profile,corridor_q25 | 0.5 | scenario_M,48,8,48,0,0,0.268491602,0.20994832,0.032299742,0.645994832,0,0,0
+road_loss_and_profile,corridor_q25 | 0.9 | scenario_H,48,8,34,14,0,0.12045112,0.129198966,0.0,0.258397933,22,16,0
+road_loss_and_profile,corridor_q25 | 0.9 | scenario_M,48,8,47,1,0,0.455560939,0.355297158,0.0,1.582687339,39,38,0
+road_loss_and_profile,corridor_q25 | 1.0 | scenario_H,16,8,0,16,0,0.0,0.0,0.0,0.0,0,0,0
+road_loss_and_profile,corridor_q25 | 1.0 | scenario_M,16,8,0,16,0,0.0,0.0,0.0,0.0,0,0,0
+road_loss_and_profile,corridor_q50 | 0.0 | scenario_H,16,8,16,0,0,0.270510336,0.242248062,0.226098191,0.322997416,0,0,0
+road_loss_and_profile,corridor_q50 | 0.0 | scenario_M,16,8,16,0,0,0.278585271,0.258397933,0.19379845,0.322997416,0,0,0
+road_loss_and_profile,corridor_q50 | 0.5 | scenario_H,48,8,48,0,0,0.133236434,0.161498708,0.032299742,0.19379845,0,0,0
+road_loss_and_profile,corridor_q50 | 0.5 | scenario_M,48,8,48,0,0,0.353951335,0.258397933,0.064599483,0.678294574,8,8,0
+road_loss_and_profile,corridor_q50 | 0.9 | scenario_H,48,8,15,33,0,0.028935185,0.0,0.0,0.161498708,8,8,0
+road_loss_and_profile,corridor_q50 | 0.9 | scenario_M,48,8,40,8,0,0.172265289,0.096899225,0.0,0.452196382,24,24,0
+road_loss_and_profile,corridor_q50 | 1.0 | scenario_H,16,8,0,16,0,0.0,0.0,0.0,0.0,0,0,0
+road_loss_and_profile,corridor_q50 | 1.0 | scenario_M,16,8,0,16,0,0.0,0.0,0.0,0.0,0,0,0
+road_loss_and_profile,corridor_q50_repeat | 0.0 | scenario_H,2,1,2,0,0,0.258397933,0.258397933,0.226098191,0.290697674,0,0,0
+road_loss_and_profile,corridor_q50_repeat | 0.0 | scenario_M,2,1,2,0,0,0.258397933,0.258397933,0.258397933,0.258397933,0,0,0
+road_loss_and_profile,corridor_q50_repeat | 0.5 | scenario_H,6,1,6,0,0,0.129198966,0.161498708,0.032299742,0.19379845,0,0,0
+road_loss_and_profile,corridor_q50_repeat | 0.5 | scenario_M,6,1,6,0,0,0.360680448,0.355297158,0.096899225,0.645994832,1,1,0
+road_loss_and_profile,corridor_q50_repeat | 0.9 | scenario_H,6,1,1,5,0,0.00538329,0.0,0.0,0.032299742,1,1,0
+road_loss_and_profile,corridor_q50_repeat | 0.9 | scenario_M,6,1,5,1,0,0.20456503,0.161498708,0.0,0.452196382,2,2,0
+road_loss_and_profile,corridor_q50_repeat | 1.0 | scenario_H,2,1,0,2,0,0.0,0.0,0.0,0.0,0,0,0
+road_loss_and_profile,corridor_q50_repeat | 1.0 | scenario_M,2,1,0,2,0,0.0,0.0,0.0,0.0,0,0,0
+road_loss_and_profile,corridor_q75 | 0.0 | scenario_H,16,8,16,0,0,0.759043928,0.742894057,0.484496124,0.839793282,0,0,0
+road_loss_and_profile,corridor_q75 | 0.0 | scenario_M,16,8,16,0,0,3.223917959,3.22997416,2.939276486,3.326873385,8,8,0
+road_loss_and_profile,corridor_q75 | 0.5 | scenario_H,48,8,48,0,0,0.527562446,0.484496124,0.387596899,0.710594315,0,0,0
+road_loss_and_profile,corridor_q75 | 0.5 | scenario_M,48,8,48,0,0,2.151297373,1.582687339,1.162790698,3.359173127,15,15,0
+road_loss_and_profile,corridor_q75 | 0.9 | scenario_H,48,8,8,40,0,0.021533161,0.0,0.0,0.129198966,8,0,0
+road_loss_and_profile,corridor_q75 | 0.9 | scenario_M,48,8,24,9,15,0.068636951,0.016149871,-0.516795866,0.872093023,40,24,15
+road_loss_and_profile,corridor_q75 | 1.0 | scenario_H,16,8,0,16,0,0.0,0.0,0.0,0.0,0,0,0
+road_loss_and_profile,corridor_q75 | 1.0 | scenario_M,16,8,0,16,0,0.0,0.0,0.0,0.0,0,0,0
+road_loss_and_profile,original101 | 0.0 | scenario_H,16,8,16,0,0,0.258397933,0.258397933,0.226098191,0.290697674,0,0,0
+road_loss_and_profile,original101 | 0.0 | scenario_M,16,8,16,0,0,0.290697674,0.290697674,0.290697674,0.290697674,0,0,0
+road_loss_and_profile,original101 | 0.5 | scenario_H,48,8,48,0,0,0.134582257,0.161498708,0.064599483,0.19379845,0,0,0
+road_loss_and_profile,original101 | 0.5 | scenario_M,48,8,48,0,0,0.382213609,0.419896641,0.096899225,0.645994832,8,8,0
+road_loss_and_profile,original101 | 0.9 | scenario_H,48,8,8,40,0,0.00538329,0.0,0.0,0.032299742,8,8,0
+road_loss_and_profile,original101 | 0.9 | scenario_M,48,8,48,0,0,0.266472868,0.19379845,0.096899225,0.452196382,17,17,0
+road_loss_and_profile,original101 | 1.0 | scenario_H,16,8,0,16,0,0.0,0.0,0.0,0.0,0,0,0
+road_loss_and_profile,original101 | 1.0 | scenario_M,16,8,0,16,0,0.0,0.0,0.0,0.0,0,0,0

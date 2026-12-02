@@ -1,0 +1,71 @@
+{
+  "stage": "21Y-10",
+  "status": "PASS",
+  "case": {
+    "mask": "original101__equal164__rep00",
+    "replicate": 1
+  },
+  "rows": [
+    {
+      "mask_id": "original101__equal164__rep00",
+      "site_replicate": 1,
+      "soc": 0.17,
+      "standard_train_gain": 4856,
+      "minimax_train_gain": 4856,
+      "standard_train_worst_loss": 0,
+      "minimax_train_worst_loss": 0,
+      "standard_holdout_total": 1606,
+      "minimax_holdout_total": 1606,
+      "frozen_holdout_total": 1594,
+      "standard_holdout_worst_loss": 0,
+      "minimax_holdout_worst_loss": 0,
+      "standard_holdout_gross_loss": 0,
+      "minimax_holdout_gross_loss": 0,
+      "standard_holdout_gross_gain": 12,
+      "minimax_holdout_gross_gain": 12,
+      "standard_training_cost": 1700.908087,
+      "minimax_training_cost": 1700.908087,
+      "changed_station_sites": 0
+    },
+    {
+      "mask_id": "original101__equal164__rep00",
+      "site_replicate": 1,
+      "soc": 0.18,
+      "standard_train_gain": 4386,
+      "minimax_train_gain": 4386,
+      "standard_train_worst_loss": 84,
+      "minimax_train_worst_loss": 84,
+      "standard_holdout_total": 2404,
+      "minimax_holdout_total": 2404,
+      "frozen_holdout_total": 2364,
+      "standard_holdout_worst_loss": 20,
+      "minimax_holdout_worst_loss": 20,
+      "standard_holdout_gross_loss": 21,
+      "minimax_holdout_gross_loss": 21,
+      "standard_holdout_gross_gain": 61,
+      "minimax_holdout_gross_gain": 61,
+      "standard_training_cost": 2883.218861,
+      "minimax_training_cost": 2883.218861,
+      "changed_station_sites": 2
+    }
+  ],
+  "original_source_sha256": {
+    "stage21h": "eaef2f91c23bd73e1cd60319e50aae30fb2403689784bbc026ef4ecd6c78d297",
+    "stage21x": "b7ac2792146740a4d47cb78c0e1a795af1c27ca07cb4b7719288943eaf3d1cfe",
+    "stage16d": "129c196de6bc0dd8c3101f6bb745746ca6dff62230fedb6326bbf97534360fc8",
+    "scenarios": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0"
+  },
+  "shadow_h_sha256": "9c955739f29ecdf2c5b475c3e7b2b2ee758e6dcd763249fe9934a4331c8d1ac3",
+  "engine_patch_counts": {
+    "H": 1,
+    "OUTPUT_STRING": 1,
+    "PILOT_IDENTITY": 1,
+    "SOC_VALUES": 1,
+    "LOSS_VALUES": 1,
+    "POLICIES": 1,
+    "REPLICATE_FILTER": 1,
+    "HOOK": 1
+  },
+  "holdout_used_for_policy_selection": false,
+  "interpretation": "Exploratory within-2025 multi-mask sensitivity, not independent incidents"
+}

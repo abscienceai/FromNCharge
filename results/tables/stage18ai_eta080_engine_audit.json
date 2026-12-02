@@ -1,0 +1,76 @@
+{
+  "directed_return_csv": "results/tables/stage18ai_eta080_seattle_dc_to_station_directed_returns.csv",
+  "directed_return_sha256": "a81737ee52bd8497dbd889cd7a2a2daf6ed34802b33e51a0b3e429d14adc36cf",
+  "epfl_session_csv": "results/tables/stage18ai_eta080_epfl_session_median_15min_energy.csv",
+  "epfl_session_sha256": "1c6d8249ddb00e5f973dc75ff074e92acf03e37dbdb607faae9558a31d0a87a4",
+  "geometry_return_rows": 33957,
+  "independent_18m_arrival_and_18l_direct_replays": 8568,
+  "joint_scenario_split_rows": 8568,
+  "modelled_capacity_eligibility_test_reuses": 3048620,
+  "observed_15min_windows": 751,
+  "qualified_epfl_sessions": 447,
+  "road_return_route_summary": {
+    "ROAD_0000BP_R00": {
+      "dc_station_pairs_reachable": 4851
+    },
+    "ROAD_0010BP_R00": {
+      "dc_station_pairs_reachable": 4851
+    },
+    "ROAD_0010BP_R01": {
+      "dc_station_pairs_reachable": 4818
+    },
+    "ROAD_0010BP_R02": {
+      "dc_station_pairs_reachable": 4851
+    },
+    "ROAD_0050BP_R00": {
+      "dc_station_pairs_reachable": 4818
+    },
+    "ROAD_0050BP_R01": {
+      "dc_station_pairs_reachable": 4818
+    },
+    "ROAD_0050BP_R02": {
+      "dc_station_pairs_reachable": 4686
+    }
+  },
+  "scientific_contract": {
+    "447_measured_sessions_selected_by_15min_coverage_not_representative_of_all_1878": true,
+    "battery_headroom_and_reserve_floor_enforced": true,
+    "charging_auxiliary_energy": "not modelled; zero additional charging-dwell load assumption",
+    "charging_availability_connector_compatibility_queueing_uncertainty_not_verified": true,
+    "charging_further_than_one_window_not_modelled": true,
+    "energy": "30/90-min scene auxiliary plus traction and one measured 15-min EPFL AC session-median envelope times eta=0.80",
+    "fixed_incident_cohort_not_city_population_estimate": true,
+    "manuscript_modified": false,
+    "measured_session_median_not_actual_emergency_ev_charge": true,
+    "outbound_route": "0.18M nearest available DC after 0.18L station selection",
+    "prior_results_modified": false,
+    "raw_data_modified": false,
+    "return_route": "directed DC to same selected station, recomputed per road mask",
+    "selected_nearest_dc_not_necessarily_globally_optimal_for_completion": true
+  },
+  "session_median_modelled_battery_kwh_eta80": {
+    "p10": 3.853468,
+    "p50": 6.75726,
+    "p90": 8.753588
+  },
+  "source_17r2_sha256": "e990815e4ff7041f1226dcd75b863ecf919aba34117f157caf2b1e8c1d50a7bc",
+  "source_18q_sha256": "ec927e9627b9c4d9af2fd3867c673cd64717cbe579637ac58892e7691173c5b1",
+  "source_epfl_session_coverage_csv_sha256": "e6201182ca7ecc3a31014e5bb9633544bc5d0a81fe8ff5fc50dc03963466d1c6",
+  "source_epfl_window_csv_sha256": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+  "source_road_db_sha256": "bc2c228e58c9ef002417cbfb0cc9c31a5a6a30684bdba366d94f2cde0302ca39",
+  "stage": "0.18R",
+  "status": "SEATTLE_EPFL_SESSION_WEIGHTED_15MIN_STOP_AND_DIRECTED_RETURN_AUDITED",
+  "summary_csv": "results/tables/stage18ai_eta080_seattle_measured_window_completion_summary.csv",
+  "summary_sha256": "7fceb416ad683e80f877caacc79db5b16ff5d626d1d7cd99aa3e6493f5710e09",
+  "upstream_audit_sha256": {
+    "g": "a8620fe8b10485bf1e00a1bada6f103e183d199e755184681730675a3635079a",
+    "h": "48680caacb825fce0484434b0945788126fe563eac318c8d9ff16101e8717fb5",
+    "j": "79b848eb6dbc0581c7f28038f74bed99d3c906f86816ac02fbc1a3493fdb187e",
+    "k": "0df567162084e88abc28b14755431824b94fb2cc16d231bbf3b140241a4198c6",
+    "l": "9e26076385276d8abf3830ee071e8d0348d21a20c82bbe19e4b26da6ad673e84",
+    "m": "6523f1ca427192b6573102f55a3a3064611806d040fa14ed695aa30a09942c96",
+    "n": "8ec6d9d0e5bdde22df38101937688a4ac66ab44f7c7947b7baba4ba4e2a003ed",
+    "o": "2df72e6bb1757928ea07e97c587b97d9ebebfe5c328b31ac288e7f50842605af"
+  },
+  "verified_epfl_sessions": 1878
+}

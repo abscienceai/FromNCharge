@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "method": "Exact training-gain MILP; randomized training-cost objective; nonuniform alternative search; site-map exclusion",
+  "holdout_used_in_candidate_selection": false,
+  "input": "/home/msoylu/alper/FromNCharge/results/audits/stage21y/stage21z_primary32_exactgain_20261128T053201105293Z/corridor_q25__equal164__rep06_site1/input.npz",
+  "input_sha256": "278da078e8329adf0092072d527c5b4fb1351073a262eb2ceabcdf13076c0dc0",
+  "n_stations": 101,
+  "n_slots": 144,
+  "n_eligible_edges": 750,
+  "seed": 20261134,
+  "trials_requested": 6,
+  "trials_solved": 6,
+  "stop_reason": "TRIAL_LIMIT",
+  "reference_training_gain": 6561,
+  "reference_cost": 2741.101527,
+  "cost_cap": 2878.156603,
+  "frozen_holdout_total": 1557,
+  "baseline": {
+    "training_gain": 6561,
+    "holdout_total": 1570,
+    "holdout_net_gain": 13,
+    "gross_loss": 19,
+    "worst_loss": 9,
+    "mixed": true,
+    "stations_with_loss": 3,
+    "site_map_digest": "236cb36a9d4729fb1ec5a2686bdf6d72816cd8eb9e48728bc547c47cdd9e711d",
+    "outcome_digest": "f6f6aa9983d4a3f206077df35c7afb937fe965f66ff62f39ccc3b997f4481052",
+    "worst_stations": [
+      "Woodside"
+    ]
+  },
+  "alternative_maps": 6,
+  "different_station_effect_patterns": 2,
+  "mixed_alternatives": 6,
+  "alternatives": [
+    {
+      "training_gain": 6561,
+      "holdout_total": 1569,
+      "holdout_net_gain": 12,
+      "gross_loss": 20,
+      "worst_loss": 9,
+      "mixed": true,
+      "stations_with_loss": 4,
+      "site_map_digest": "01667efb16b8b80c42319a74e420b7eea76d3a2326b68532defa36274633bc00",
+      "outcome_digest": "bc31aba0dbb11ecb08283633e4a073ee9e118251362074633d5ff57c025a6ca4",
+      "worst_stations": [
+        "Woodside"
+      ],
+      "training_cost": 2741.101527
+    },
+    {
+      "training_gain": 6561,
+      "holdout_total": 1569,
+      "holdout_net_gain": 12,
+      "gross_loss": 20,
+      "worst_loss": 9,
+      "mixed": true,
+      "stations_with_loss": 4,
+      "site_map_digest": "20bd1725a26af62eb23c34e7cf7764257d3db759939a4415d527c04b418161b1",
+      "outcome_digest": "bc31aba0dbb11ecb08283633e4a073ee9e118251362074633d5ff57c025a6ca4",
+      "worst_stations": [
+        "Woodside"
+      ],
+      "training_cost": 2743.575312
+    },
+    {
+      "training_gain": 6561,
+      "holdout_total": 1569,
+      "holdout_net_gain": 12,
+      "gross_loss": 20,
+      "worst_loss": 9,
+      "mixed": true,
+      "stations_with_loss": 4,
+      "site_map_digest": "c4c82bf9b94447e07b046c7e785f1f8aad79be61c4b5249b12a5d41373983c01",
+      "outcome_digest": "bc31aba0dbb11ecb08283633e4a073ee9e118251362074633d5ff57c025a6ca4",
+      "worst_stations": [
+        "Woodside"
+      ],
+      "training_cost": 2771.11728
+    },
+    {
+      "training_gain": 6561,
+      "holdout_total": 1570,
+      "holdout_net_gain": 13,
+      "gross_loss": 19,
+      "worst_loss": 9,
+      "mixed": true,
+      "stations_with_loss": 3,
+      "site_map_digest": "f63f1da38bb7977c76645a6ee7eb53a03494b55317f8f95df6de6068bf4dc66a",
+      "outcome_digest": "f6f6aa9983d4a3f206077df35c7afb937fe965f66ff62f39ccc3b997f4481052",
+      "worst_stations": [
+        "Woodside"
+      ],
+      "training_cost": 2743.575312
+    },
+    {
+      "training_gain": 6561,
+      "holdout_total": 1569,
+      "holdout_net_gain": 12,
+      "gross_loss": 20,
+      "worst_loss": 9,
+      "mixed": true,
+      "stations_with_loss": 4,
+      "site_map_digest": "374d1a4da9ec5498c8fc86bb91537ad4292c5069696b4ecdf28400c704e7a74c",
+      "outcome_digest": "bc31aba0dbb11ecb08283633e4a073ee9e118251362074633d5ff57c025a6ca4",
+      "worst_stations": [
+        "Woodside"
+      ],
+      "training_cost": 2758.591066
+    },
+    {
+      "training_gain": 6561,
+      "holdout_total": 1570,
+      "holdout_net_gain": 13,
+      "gross_loss": 19,
+      "worst_loss": 9,
+      "mixed": true,
+      "stations_with_loss": 3,
+      "site_map_digest": "c488171646258b1c4fb86beea1e36843eff0b5223dc33cb235c39ab28c800e3b",
+      "outcome_digest": "f6f6aa9983d4a3f206077df35c7afb937fe965f66ff62f39ccc3b997f4481052",
+      "worst_stations": [
+        "Woodside"
+      ],
+      "training_cost": 2756.085773
+    }
+  ],
+  "mask_id": "corridor_q25__equal164__rep06",
+  "road_variant": "corridor_q25",
+  "original_source_sha256": {
+    "results/audits/stage21e/stage21e_scenario_risk_20261125T172032443962Z.csv": "c9b6235c830b14b75ebc177a3bfe7313f6e442ceb1eb991fa24a30324e9a119d",
+    "src/audits/stage21z_primary_export_32mask.py": "a4536d33b9de6c30772dd01c2f890a2b6c007e2e3c0f8e3c5d2d761cdcf44991",
+    "src/audits/stage21z_matched_gain_reference_v2.py": "2a602a14fa356c6cd31e59bb1aded519e54bd9ca16f38d6739dae9bc86dd0c9d"
+  }
+}

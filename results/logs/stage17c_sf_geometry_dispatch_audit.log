@@ -1,0 +1,41 @@
+[LIVE] Audited: san_francisco_2025-01.csv | rows: 33196 | geocoded: 33191 | valid dispatch-scene: 25660
+[LIVE] Audited: san_francisco_2025-02.csv | rows: 30434 | geocoded: 30434 | valid dispatch-scene: 23608
+[LIVE] Audited: san_francisco_2025-03.csv | rows: 30744 | geocoded: 30744 | valid dispatch-scene: 24237
+[LIVE] Audited: san_francisco_2025-04.csv | rows: 29347 | geocoded: 29347 | valid dispatch-scene: 22857
+[LIVE] Audited: san_francisco_2025-05.csv | rows: 30638 | geocoded: 30637 | valid dispatch-scene: 23844
+[LIVE] Audited: san_francisco_2025-06.csv | rows: 29130 | geocoded: 29129 | valid dispatch-scene: 22815
+[LIVE] Audited: san_francisco_2025-07.csv | rows: 29681 | geocoded: 29681 | valid dispatch-scene: 23311
+[LIVE] Audited: san_francisco_2025-08.csv | rows: 30842 | geocoded: 30840 | valid dispatch-scene: 24029
+[LIVE] Audited: san_francisco_2025-09.csv | rows: 30518 | geocoded: 30518 | valid dispatch-scene: 23700
+[LIVE] Audited: san_francisco_2025-10.csv | rows: 31845 | geocoded: 31844 | valid dispatch-scene: 24572
+[LIVE] Audited: san_francisco_2025-11.csv | rows: 29540 | geocoded: 29537 | valid dispatch-scene: 23162
+[LIVE] Audited: san_francisco_2025-12.csv | rows: 33174 | geocoded: 33173 | valid dispatch-scene: 26059
+
+===== VERIFIED STAGE 0.17C =====
+STATUS: SF_LOCATION_AND_DISPATCH_TIME_AUDITED
+VERIFIED_SF_MONTHLY_FILES: 12
+SF_RECORDS: 369089
+SF_CASE_LOCATION_FORMATS: {'wkt_point': 369075, 'empty': 14}
+SF_REGIONALLY_PLAUSIBLE_GEOCODED_ROWS: 369075
+SF_OUTSIDE_REGION_COORDINATE_ROWS: 0
+SF_INCIDENTS_WITH_GEOCODED_ROWS: 183314
+SF_INCIDENTS_WITH_CONFLICTING_ROUNDED_POSITIONS: 0
+SF_UNIQUE_UNIT_IDS: 307
+SF_UNIQUE_STATION_AREAS: 45
+SF_DISPATCH_SCENE_PAIRS_PRESENT: 287886
+SF_DISPATCH_SCENE_DURATION_CATEGORIES: {'valid_0_to_2h': 287854, 'missing_one_or_both': 81203, 'over_2h': 12, 'negative': 20}
+SF_VALID_DISPATCH_SCENE_0_TO_2H: 287854
+SF_VALID_GEOCODED_AND_DISPATCH_SCENE: 287843
+SF_DISPATCH_SCENE_DURATION_SECONDS_MEDIAN: 331.0
+SF_DISPATCH_SCENE_DURATION_SECONDS_P90: 960.0
+SF_INDEPENDENT_STATION_ORIGIN_PROVEN: False
+SEATTLE_2025_GEOCODED_ROWS_FROM_STAGE17B: 119098
+POTENTIAL_STATION_REFERENCE_PATHS: ['data/raw/london/england_fire_stations_2025_official.ods', 'results/tables/london_2025_fire_station_incident_pairs.csv', 'results/tables/london_2025_fire_station_incident_pairs_dated.csv', 'results/tables/london_station_crosswalk.csv']
+MONTHLY_CSV: results/tables/stage17c_sf_monthly_quality.csv
+MONTHLY_SHA256: 2fa6b56a846c0f6c7141054981ef50872c489d90f2ab55ce3ea5c965b1422793
+AUDIT: results/tables/stage17c_sf_geometry_dispatch_audit.json
+AUDIT_SHA256: 9cfab55d9be0b981c9a203f8dd31df72740d21fc4fb289462855797b1fc51038
+INPUTS_MODIFIED: NO
+PRIOR_RESULTS_MODIFIED: NO
+PRISM_MODIFIED: NO
+SEMANTIC_VALIDATION: PASSED

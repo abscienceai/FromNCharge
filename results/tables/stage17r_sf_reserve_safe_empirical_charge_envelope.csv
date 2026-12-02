@@ -1,0 +1,6 @@
+incident_number,origin_station_number,selected_dc_proxy_source_id,battery_energy_needed_kwh,ac_input_kwh_needed_at_eta_0_90,theoretical_battery_kwh_cap_50kw_15min_eta_0_90,theoretical_limit_satisfied,epfl_qc_accepted_windows,epfl_qc_accepted_sessions,epfl_windows_energy_at_least_requirement,epfl_windows_matching_fraction,epfl_session_medians_at_least_requirement,epfl_session_median_matching_fraction,measurement_evidence_status,reserve_policy_preserved_before_charging,charger_availability_verified,vehicle_compatibility_verified,delivered_charging_at_sf_site_verified,actual_emergency_ev_mission_completed
+25142228,19,AFDC:167543,1.828776,2.031973,11.250000,YES,0,0,0,,0,,NO_EXPLICITLY_QUALIFIED_EPFL_WINDOWS,YES,NO,NO,NO,NO
+25143119,19,AFDC:228229,3.882479,4.313866,11.250000,YES,0,0,0,,0,,NO_EXPLICITLY_QUALIFIED_EPFL_WINDOWS,YES,NO,NO,NO,NO
+25169982,19,AFDC:167543,1.828776,2.031973,11.250000,YES,0,0,0,,0,,NO_EXPLICITLY_QUALIFIED_EPFL_WINDOWS,YES,NO,NO,NO,NO
+25173886,19,AFDC:228229,3.882479,4.313866,11.250000,YES,0,0,0,,0,,NO_EXPLICITLY_QUALIFIED_EPFL_WINDOWS,YES,NO,NO,NO,NO
+25185036,19,AFDC:167543,1.828776,2.031973,11.250000,YES,0,0,0,,0,,NO_EXPLICITLY_QUALIFIED_EPFL_WINDOWS,YES,NO,NO,NO,NO

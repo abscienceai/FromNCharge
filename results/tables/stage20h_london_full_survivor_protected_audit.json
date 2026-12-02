@@ -1,0 +1,90 @@
+{
+  "all_paired_repeated_configuration_metrics": {
+    "full_above_reoptimized": 184,
+    "full_above_restricted": 0,
+    "full_adverse": 0,
+    "full_below_reoptimized": 4949,
+    "full_below_restricted": 0,
+    "full_equal_reoptimized": 19059,
+    "full_equal_restricted": 24192,
+    "original_adverse": 184,
+    "pairs": 24192,
+    "restricted_above_reoptimized": 184
+  },
+  "base_one_port_station_site_wait_allocations_frozen": true,
+  "cohort_repeated_configuration_metrics": {
+    "all_2025": {
+      "full_above_reoptimized": 114,
+      "full_above_restricted": 0,
+      "full_below_reoptimized": 2955,
+      "full_below_restricted": 0,
+      "original_adverse": 114,
+      "pairs": 12096
+    },
+    "holdout_oct_dec": {
+      "full_above_reoptimized": 70,
+      "full_above_restricted": 0,
+      "full_below_reoptimized": 1994,
+      "full_below_restricted": 0,
+      "original_adverse": 70,
+      "pairs": 12096
+    }
+  },
+  "distance_unit": "km",
+  "full_survivor_candidate_sites_are_modelled_road_nodes_not_verified_live_chargers": true,
+  "full_survivor_candidates_from_original_14b": true,
+  "full_survivor_masks_exactly_reconstructed": 84,
+  "full_survivor_new_assignments_over_masks": 29,
+  "holdout_repeated_configuration_metrics": {
+    "configs": 12096,
+    "full_adverse": 0,
+    "full_improved": 80,
+    "full_score_sum": 24262619,
+    "limited_adverse": 0,
+    "limited_improved": 80,
+    "limited_score_sum": 24262619,
+    "one_adverse": 0,
+    "one_improved": 0,
+    "one_score_sum": 24262019,
+    "reoptimized_adverse": 70,
+    "reoptimized_improved": 2054,
+    "reoptimized_score_sum": 24295259,
+    "train_mask_adverse": 70,
+    "train_mask_improved": 2054,
+    "train_mask_profile_adverse": 32,
+    "train_mask_profile_improved": 2040,
+    "train_mask_profile_score_sum": 24295289,
+    "train_mask_score_sum": 24295259
+  },
+  "manuscript_modified": false,
+  "mask_csv": "results/tables/stage20h_london_full_survivor_mask_summary.csv",
+  "mask_sha256": "68e9c2d1f91e01bc44cc0c1947fbb0fc40ec106186fa001245cf12d4b5437d03",
+  "observed_charger_queue_or_emergency_ev_field_outcomes": false,
+  "output_csv": "results/tables/stage20h_london_full_survivor_protected_policy.csv",
+  "output_sha256": "8ee66893a229c712f846a1cb0a985ed7ac700d27e7fa1b51b78299d8c62ed8fc",
+  "previous_results_modified": false,
+  "raw_data_modified": false,
+  "repeated_configurations_independent_field_missions": false,
+  "restricted_new_assignments_over_masks": 29,
+  "restricted_policy_exact_replay_rows": 24192,
+  "service_time_limit_min": 60,
+  "source14b_assignment_sha256": "095d13d0b2a6c8a1a0eb72133ecaf746e9346c68ceba2c47cc3374bc09e77445",
+  "source14b_audit_sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+  "source14b_code_sha256": "4ea1e1e643feb7dcfbf62c711ce1ff0e4e48e2a59593982bfd0f57334bbbaa5c",
+  "source14b_stress_sha256": "4fe30835afb3894420e0a017e1bbc8c9b3ee2fd8fad8f8bf6e6cc2b25e52ba2e",
+  "source14c_audit_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+  "source14c_code_sha256": "0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359",
+  "source14c_results_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "source20g_result_sha256": "8b3a20ec3d635b0ab10aa5a1984f0f6cfd3433e9409eee69e4807d8eb6bdf228",
+  "source20g_sha256": "1d4d364689328c8dd6fb5460efb875609c906351f30632aedcc5c5145b864b5f",
+  "stage": "0.20H",
+  "status": "LONDON_FULL_14B_SURVIVOR_SITE_PROTECTED_POLICY_AND_TRAIN_HOLDOUT_AUDITED",
+  "train_only_selection_uses_holdout_outcomes": false,
+  "train_selected_mask_policies": {
+    "reoptimized": 84
+  },
+  "train_selected_mask_profile_policies": {
+    "full": 5,
+    "reoptimized": 247
+  }
+}

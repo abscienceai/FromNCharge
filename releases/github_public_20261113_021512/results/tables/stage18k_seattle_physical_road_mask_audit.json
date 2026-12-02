@@ -1,0 +1,33 @@
+{
+  "charger_detours_computed": false,
+  "charger_live_availability_observed": false,
+  "dc_site_mask_count": 17,
+  "manuscript_modified": false,
+  "mask_file": "results/tables/stage18k_seattle_physical_road_masks.json",
+  "mask_file_sha256": "d52fddaa5e804487e49e8cb65d96d70179c64d72d75070cd8a472599b371a53b",
+  "mask_source_uses_actual_road_graph_only": true,
+  "physical_road_mask_count": 7,
+  "physical_road_segment_counts": {
+    "arcs_per_physical_1": 211990,
+    "arcs_per_physical_2": 1696894,
+    "distinct_physical_segment_keys": 1908884,
+    "mask_eligible_directed_edge_rows": 3605778,
+    "mask_eligible_physical_segments": 1908884,
+    "physical_segments_with_both_recorded_directions": 1696894,
+    "physical_segments_with_one_recorded_direction": 211990
+  },
+  "planned_joint_mask_combinations": 119,
+  "previous_results_modified": false,
+  "raw_source_data_modified": false,
+  "real_dispatch_origins_observed": false,
+  "road_disruptions_are_counterfactual": true,
+  "road_routes_under_closure_computed": false,
+  "source_18f_audit_sha256": "018e00484d5c43798b83fdd8d6d8f2a16dafc43ad3e4117ae47dfa16d1c3d530",
+  "source_18g_audit_sha256": "a8620fe8b10485bf1e00a1bada6f103e183d199e755184681730675a3635079a",
+  "source_18i_audit_sha256": "4261129e73c8527807a93eb94065d313cb137a14f1f3015b3b506ea48523c892",
+  "source_18j_audit_sha256": "79b848eb6dbc0581c7f28038f74bed99d3c906f86816ac02fbc1a3493fdb187e",
+  "source_18j_site_masks_sha256": "cf565f50c8b7bae6a8aad770017ce29daece02906f4762c4ed17b764bd0f4cbb",
+  "source_road_sqlite_sha256": "bc2c228e58c9ef002417cbfb0cc9c31a5a6a30684bdba366d94f2cde0302ca39",
+  "stage": "0.18K",
+  "status": "SEATTLE_PHYSICAL_ROAD_MASK_DESIGN_AUDITED"
+}

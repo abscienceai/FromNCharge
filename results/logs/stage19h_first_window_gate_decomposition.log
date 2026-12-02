@@ -1,0 +1,16 @@
+========== FROMNCHARGE STAGE 0.19H ==========
+FIRST_WINDOW_POLICY_COUNTS: {"at_least_14min_overlap": 158, "endpoint_observed_valid": 447, "exact_same_interval": 147, "first15_all_at_least50": 116, "first15_any_over50": 299, "first15_gate_pass": 148, "full16_gate_pass": 147, "no_interval_overlap": 220, "positive_time_interval_overlap": 227}
+ENERGY_DECOMPOSITION: exact_match_trapezoid_minus_seattle {"maximum": 0.0, "median": 0.0, "minimum": 0.0, "n": 147, "p10": 0.0, "p90": 0.0}
+ENERGY_DECOMPOSITION: left_hold_minus_trapezoid_first_interval {"maximum": 0.3588416666666667, "median": 0.0, "minimum": -0.41666666666666785, "n": 447, "p10": -0.400621666666666, "p90": 0.07617166666666582}
+ENERGY_DECOMPOSITION: nominal_12p5_minus_london_first {"maximum": 10.4429, "median": 0.8333333333333339, "minimum": 0.0, "n": 447, "p10": 0.0, "p90": 6.17145}
+ENERGY_DECOMPOSITION: unaligned_london_minus_seattle_median {"maximum": 9.882200000000001, "median": 2.1691666666666674, "minimum": -1.3725120000000004, "n": 447, "p10": -0.17147500000000057, "p90": 5.8621702}
+EXACT_MATCH_MISMATCH_COUNT: 0
+========== FINAL STAGE 0.19H ==========
+STATUS: EPFL_FIRST_WINDOW_CAP_GATE_AND_SAME_INTERVAL_AUDIT_COMPLETE
+DETAIL: CREATED SHA256: 18d3b553ec69bf6aade912dd81e0d16d489cddd5e08e9843feb7ca94e481a837
+AUDIT: CREATED SHA256: 0ad8764874d2d336d13db8bd4618bb287551067c9bba4e51005bb49e6a2bf454
+MISSION_SIMULATIONS_RUN: NO
+RAW_FILES_MODIFIED: NO
+PREVIOUS_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

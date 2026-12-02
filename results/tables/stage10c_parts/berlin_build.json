@@ -1,0 +1,38 @@
+{
+  "status": "BUILT",
+  "road_nodes": 529618,
+  "directed_edges": 1011184,
+  "physical_segments": 554393,
+  "physical_length_km": 9917.782,
+  "ways_scanned": 1296265,
+  "eligible_ways": 174363,
+  "selected_ways": 174363,
+  "access_excluded_ways": 25705,
+  "invalid_location_refs": 0,
+  "zero_length_segments": 0,
+  "direction_counts": {
+    "both": 145662,
+    "forward": 28692,
+    "reverse": 9
+  },
+  "class_counts": {
+    "residential": 49225,
+    "primary": 5098,
+    "secondary": 15214,
+    "motorway": 680,
+    "living_street": 2948,
+    "tertiary": 9923,
+    "service": 88288,
+    "unclassified": 1746,
+    "motorway_link": 670,
+    "trunk": 68,
+    "secondary_link": 266,
+    "trunk_link": 13,
+    "primary_link": 157,
+    "tertiary_link": 67
+  },
+  "source_sha256": "9a5dff3801473f7d59dc41cad2224c6f590d7d0cb9d8dc0789970902f13c6e94",
+  "scope_bbox_wgs84": null,
+  "sqlite_file": "data/processed/roads/berlin/berlin_roads.sqlite3",
+  "sqlite_size_bytes": 141996032
+}

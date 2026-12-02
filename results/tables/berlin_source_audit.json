@@ -1,0 +1,17 @@
+{
+  "project": "FromNCharge",
+  "dataset": "Berlin Fire Brigade Monthly Mission Data",
+  "source_url": "https://raw.githubusercontent.com/Berliner-Feuerwehr/BF-Open-Data/main/Datasets/Daily_Data/BFw_mission_data_monthly.csv",
+  "snapshot_utc": "2026-11-07T19:55:23.878925+00:00",
+  "raw_file": "data/raw/berlin/BFw_mission_data_monthly.csv",
+  "sha256": "590a1bc69c5c8929843ae768cbd42c1902f672bfab6e34b8bcce0380e8196691",
+  "record_count": 107,
+  "first_month": "2018-01",
+  "last_month": "2026-11",
+  "possible_incomplete_months": [
+    "2026-11"
+  ],
+  "flag_rule": "Monthly total below 50 percent of the preceding three-month median.",
+  "data_type": "observed_monthly_aggregates",
+  "artificial_records_generated": false
+}

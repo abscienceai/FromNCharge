@@ -1,0 +1,96 @@
+mask_id,road_variant,site_loss_fraction,ports_per_site,vehicle_profile,starting_soc,station_name,frozen_feasible,refitted_feasible,delta
+corridor_q25__equal164__rep00,corridor_q25,0.5,2,scenario_H,0.25,Feltham,43,42,-1
+corridor_q25__equal164__rep01,corridor_q25,0.5,2,scenario_H,0.25,Feltham,43,42,-1
+corridor_q25__equal164__rep02,corridor_q25,0.5,2,scenario_H,0.25,Feltham,43,42,-1
+corridor_q25__equal164__rep03,corridor_q25,0.5,2,scenario_H,0.25,Feltham,43,42,-1
+corridor_q25__equal164__rep05,corridor_q25,0.5,2,scenario_H,0.25,Feltham,43,42,-1
+corridor_q25__equal164__rep06,corridor_q25,0.5,2,scenario_H,0.25,Feltham,43,42,-1
+corridor_q25__equal164__rep07,corridor_q25,0.5,2,scenario_H,0.25,Feltham,43,42,-1
+corridor_q75__equal164__rep00,corridor_q75,0.9,1,scenario_M,0.15,Hayes,0,17,17
+corridor_q75__equal164__rep00,corridor_q75,0.9,1,scenario_M,0.15,Heathrow,17,0,-17
+corridor_q75__equal164__rep00,corridor_q75,0.9,1,scenario_M,0.15,Leytonstone,1,4,3
+corridor_q75__equal164__rep00,corridor_q75,0.9,1,scenario_M,0.15,Stratford,5,0,-5
+corridor_q75__equal164__rep00,corridor_q75,0.9,1,scenario_M,0.15,Battersea,0,11,11
+corridor_q75__equal164__rep00,corridor_q75,0.9,1,scenario_M,0.15,Brixton,47,35,-12
+corridor_q75__equal164__rep00,corridor_q75,0.9,1,scenario_M,0.15,Dockhead,22,0,-22
+corridor_q75__equal164__rep00,corridor_q75,0.9,1,scenario_M,0.15,Forest Hill,15,21,6
+corridor_q75__equal164__rep00,corridor_q75,0.9,1,scenario_M,0.15,Islington,51,50,-1
+corridor_q75__equal164__rep00,corridor_q75,0.9,1,scenario_M,0.15,Peckham,26,29,3
+corridor_q75__equal164__rep01,corridor_q75,0.9,1,scenario_M,0.15,Battersea,0,11,11
+corridor_q75__equal164__rep01,corridor_q75,0.9,1,scenario_M,0.15,Brixton,47,35,-12
+corridor_q75__equal164__rep01,corridor_q75,0.9,1,scenario_M,0.15,Dockhead,22,0,-22
+corridor_q75__equal164__rep01,corridor_q75,0.9,1,scenario_M,0.15,Forest Hill,15,21,6
+corridor_q75__equal164__rep01,corridor_q75,0.9,1,scenario_M,0.15,Islington,51,50,-1
+corridor_q75__equal164__rep01,corridor_q75,0.9,1,scenario_M,0.15,Peckham,26,29,3
+corridor_q75__equal164__rep02,corridor_q75,0.9,1,scenario_M,0.15,Hayes,0,17,17
+corridor_q75__equal164__rep02,corridor_q75,0.9,1,scenario_M,0.15,Heathrow,17,0,-17
+corridor_q75__equal164__rep02,corridor_q75,0.9,1,scenario_M,0.15,Leytonstone,1,4,3
+corridor_q75__equal164__rep02,corridor_q75,0.9,1,scenario_M,0.15,Stratford,5,0,-5
+corridor_q75__equal164__rep02,corridor_q75,0.9,1,scenario_M,0.15,Battersea,0,11,11
+corridor_q75__equal164__rep02,corridor_q75,0.9,1,scenario_M,0.15,Brixton,47,35,-12
+corridor_q75__equal164__rep02,corridor_q75,0.9,1,scenario_M,0.15,Dockhead,22,0,-22
+corridor_q75__equal164__rep02,corridor_q75,0.9,1,scenario_M,0.15,Forest Hill,15,21,6
+corridor_q75__equal164__rep02,corridor_q75,0.9,1,scenario_M,0.15,Islington,51,50,-1
+corridor_q75__equal164__rep02,corridor_q75,0.9,1,scenario_M,0.15,Peckham,26,29,3
+corridor_q75__equal164__rep02,corridor_q75,0.9,1,scenario_M,0.15,Purley,1,0,-1
+corridor_q75__equal164__rep03,corridor_q75,0.9,1,scenario_M,0.15,Hayes,0,17,17
+corridor_q75__equal164__rep03,corridor_q75,0.9,1,scenario_M,0.15,Heathrow,17,0,-17
+corridor_q75__equal164__rep03,corridor_q75,0.9,1,scenario_M,0.15,Leytonstone,1,4,3
+corridor_q75__equal164__rep03,corridor_q75,0.9,1,scenario_M,0.15,Stratford,5,0,-5
+corridor_q75__equal164__rep03,corridor_q75,0.9,1,scenario_M,0.15,Battersea,0,11,11
+corridor_q75__equal164__rep03,corridor_q75,0.9,1,scenario_M,0.15,Brixton,47,35,-12
+corridor_q75__equal164__rep03,corridor_q75,0.9,1,scenario_M,0.15,Dockhead,22,0,-22
+corridor_q75__equal164__rep03,corridor_q75,0.9,1,scenario_M,0.15,Forest Hill,15,21,6
+corridor_q75__equal164__rep03,corridor_q75,0.9,1,scenario_M,0.15,Peckham,26,29,3
+corridor_q75__equal164__rep03,corridor_q75,0.9,1,scenario_M,0.15,Purley,1,0,-1
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Battersea,10,13,3
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Dowgate,32,31,-1
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Hayes,0,17,17
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Heathrow,17,0,-17
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Lambeth,52,51,-1
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Leytonstone,1,4,3
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Norbury,17,0,-17
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Shoreditch,40,34,-6
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Stoke Newington,0,20,20
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Stratford,5,0,-5
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Tooting,11,14,3
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Battersea,0,11,11
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Brixton,47,35,-12
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Dockhead,22,0,-22
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Forest Hill,15,21,6
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Islington,51,50,-1
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Peckham,26,29,3
+corridor_q75__equal164__rep04,corridor_q75,0.9,1,scenario_M,0.15,Purley,1,0,-1
+corridor_q75__equal164__rep05,corridor_q75,0.9,1,scenario_M,0.15,Hayes,0,17,17
+corridor_q75__equal164__rep05,corridor_q75,0.9,1,scenario_M,0.15,Heathrow,17,0,-17
+corridor_q75__equal164__rep05,corridor_q75,0.9,1,scenario_M,0.15,Leytonstone,1,4,3
+corridor_q75__equal164__rep05,corridor_q75,0.9,1,scenario_M,0.15,Stratford,5,0,-5
+corridor_q75__equal164__rep05,corridor_q75,0.9,1,scenario_M,0.15,Battersea,0,11,11
+corridor_q75__equal164__rep05,corridor_q75,0.9,1,scenario_M,0.15,Brixton,47,35,-12
+corridor_q75__equal164__rep05,corridor_q75,0.9,1,scenario_M,0.15,Dockhead,22,0,-22
+corridor_q75__equal164__rep05,corridor_q75,0.9,1,scenario_M,0.15,Forest Hill,15,21,6
+corridor_q75__equal164__rep05,corridor_q75,0.9,1,scenario_M,0.15,Islington,51,50,-1
+corridor_q75__equal164__rep05,corridor_q75,0.9,1,scenario_M,0.15,Peckham,26,29,3
+corridor_q75__equal164__rep05,corridor_q75,0.9,1,scenario_M,0.15,Purley,1,0,-1
+corridor_q75__equal164__rep06,corridor_q75,0.9,1,scenario_M,0.15,Hayes,0,17,17
+corridor_q75__equal164__rep06,corridor_q75,0.9,1,scenario_M,0.15,Heathrow,17,0,-17
+corridor_q75__equal164__rep06,corridor_q75,0.9,1,scenario_M,0.15,Leytonstone,1,4,3
+corridor_q75__equal164__rep06,corridor_q75,0.9,1,scenario_M,0.15,Stratford,5,0,-5
+corridor_q75__equal164__rep06,corridor_q75,0.9,1,scenario_M,0.15,Battersea,0,11,11
+corridor_q75__equal164__rep06,corridor_q75,0.9,1,scenario_M,0.15,Brixton,47,35,-12
+corridor_q75__equal164__rep06,corridor_q75,0.9,1,scenario_M,0.15,Dockhead,22,0,-22
+corridor_q75__equal164__rep06,corridor_q75,0.9,1,scenario_M,0.15,Forest Hill,15,21,6
+corridor_q75__equal164__rep06,corridor_q75,0.9,1,scenario_M,0.15,Islington,51,50,-1
+corridor_q75__equal164__rep06,corridor_q75,0.9,1,scenario_M,0.15,Peckham,26,29,3
+corridor_q75__equal164__rep06,corridor_q75,0.9,1,scenario_M,0.15,Purley,1,0,-1
+corridor_q75__equal164__rep07,corridor_q75,0.9,1,scenario_M,0.15,Hayes,0,17,17
+corridor_q75__equal164__rep07,corridor_q75,0.9,1,scenario_M,0.15,Heathrow,17,0,-17
+corridor_q75__equal164__rep07,corridor_q75,0.9,1,scenario_M,0.15,Leytonstone,1,4,3
+corridor_q75__equal164__rep07,corridor_q75,0.9,1,scenario_M,0.15,Stratford,5,0,-5
+corridor_q75__equal164__rep07,corridor_q75,0.9,1,scenario_M,0.15,Battersea,0,11,11
+corridor_q75__equal164__rep07,corridor_q75,0.9,1,scenario_M,0.15,Brixton,47,35,-12
+corridor_q75__equal164__rep07,corridor_q75,0.9,1,scenario_M,0.15,Dockhead,22,0,-22
+corridor_q75__equal164__rep07,corridor_q75,0.9,1,scenario_M,0.15,Forest Hill,15,21,6
+corridor_q75__equal164__rep07,corridor_q75,0.9,1,scenario_M,0.15,Islington,51,50,-1
+corridor_q75__equal164__rep07,corridor_q75,0.9,1,scenario_M,0.15,Peckham,26,29,3
+corridor_q75__equal164__rep07,corridor_q75,0.9,1,scenario_M,0.15,Purley,1,0,-1

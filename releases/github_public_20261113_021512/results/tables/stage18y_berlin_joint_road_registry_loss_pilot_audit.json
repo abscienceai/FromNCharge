@@ -1,0 +1,31 @@
+{
+  "directed_edges": 1011176,
+  "intact_road_18x_result_replay": true,
+  "joint_cell_count": 35,
+  "result_csv": "results/tables/stage18y_berlin_joint_road_registry_loss_pilot.csv",
+  "result_csv_sha256": "3ff6d00afbf0a90fc61ce7e8c0ff4b28bb77846b4be30f362167232efb720b65",
+  "road_mask_count": 7,
+  "road_nodes": 529618,
+  "scientific_limits": {
+    "endpoint_pairs_are_physical_road_segment_proxies_not_verified_unique_street_segments": true,
+    "live_dc_status_verified": false,
+    "manuscript_modified": false,
+    "measured_emergency_vehicle_missions": false,
+    "paired_road_extra_is_only_among_jointly_reachable_nodes": true,
+    "prior_outputs_modified": false,
+    "registry_access_flag_zero_for_all_fast_sources": true,
+    "road_closures_are_hypothetical_not_historical": true,
+    "road_node_coverage_is_not_population_or_ems_incident_coverage": true,
+    "source_files_modified": false,
+    "source_site_outages_are_hypothetical": true
+  },
+  "site_mask_count": 5,
+  "snap_valid_fast_registry_records": 693,
+  "source_18x_audit_sha256": "9074300a401aa370a112f9dcca4c459bd4853c04203f8fc59579dcb632325cd6",
+  "source_18x_result_csv_sha256": "12eca0e2dec0b7387c7643b16ad471197b76b3539c5e7a3df67030dff1e7ad4a",
+  "source_fast_snap_sha256": "7f512ae7fec51b214362ffeee1ca8a0c87c7644bf5aa826e52d7341eb1d90eb9",
+  "source_road_sqlite_sha256": "11fe6b67a095eaa4aa3a3611a0af92db6bf93130d46b1d54d473fa756b2c329d",
+  "stage": "0.18Y",
+  "status": "BERLIN_35_PAIRED_ROAD_ENDPOINT_AND_FAST_REGISTRY_SITE_MASKS_AUDITED",
+  "undirected_endpoint_pair_proxy_count": 554389
+}

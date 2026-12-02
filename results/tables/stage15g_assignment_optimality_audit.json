@@ -1,0 +1,38 @@
+{
+  "stage": "0.15G",
+  "status": "STRICT_LEXICOGRAPHIC_ASSIGNMENT_AUDIT_COMPLETED",
+  "generated_utc": "2026-11-08T04:49:55.640200+00:00",
+  "stations": 101,
+  "holdout_pairs": 3096,
+  "scenario_rows": 640,
+  "stage15e_weighted_reproductions": 640,
+  "stage15e_refitted_reproductions": 640,
+  "stage15d_nocharge_checks": 40,
+  "strict_big_m": 10000.0,
+  "max_total_finish_span_minutes": 6060,
+  "strict_old_train_gain_improved_cases": 0,
+  "strict_new_train_gain_improved_cases": 0,
+  "strict_old_holdout_effect_sign_counts": {
+    "same": 639,
+    "better": 1
+  },
+  "strict_new_holdout_effect_sign_counts": {
+    "same": 635,
+    "better": 5
+  },
+  "input_stage15e_audit_sha256": "0829696bf7b0e7aea68fe669fb0d0cdcdd5bee6c0bb8fdb35dd46bddd168576f",
+  "input_stage15a_audit_sha256": "ea2651a0433cc63daec4d693984cb3731ce6242301583d3dbc07d72100a178aa",
+  "original_graph_distance_error_m": 0.0004999984485039022,
+  "output_csv": "results/tables/stage15g_strict_assignment_comparison.csv",
+  "output_sha256": "f63d6135283e251da80d123bb4c637c285702e06f6ab893858ea3a71b4e0934d",
+  "algorithm_note": "10000 exceeds 101*60; integer training gain is primary, aggregate finish time secondary.",
+  "limitations": [
+    "Train optimality does not establish holdout superiority.",
+    "Optimality applies to fixed assumed charging slots and travel times.",
+    "Vehicle profiles and infrastructure failures are hypothetical.",
+    "Real electric emergency fleet performance not observed.",
+    "Clustered statistical uncertainty not yet calculated."
+  ],
+  "previous_results_modified": false,
+  "manuscript_modified": false
+}

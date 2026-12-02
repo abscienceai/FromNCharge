@@ -1,0 +1,63 @@
+{
+  "stage": "0.17P",
+  "status": "SF_H_HOLDOUT_DC_PROXY_DETOUR_GEOMETRY_AUDITED",
+  "project_root": ".",
+  "generated_utc": "2026-11-08T20:27:47.901386+00:00",
+  "upstream_17o_sha256": "6811f981ed8c1225556640609afff4a3037c226ad6324d73dafcedcd9b2af969",
+  "upstream_17n_sha256": "adae126196d391d4be0bbdc1c2482778a841b96fc956d47956747d17fdfa0f09",
+  "upstream_17m_sha256": "b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50",
+  "upstream_17l_sha256": "378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784",
+  "charger_snapshot_path": "data/raw/charging/san_francisco/afdc_station_snapshot.json",
+  "charger_snapshot_sha256": "26ffc2c19331cab48802bcccb85737eef6d6a1c8a3f4b1dd28c5b4abbb0c9fe0",
+  "charger_snapshot_fuel_stations_count": 3244,
+  "charger_snapshot_total_results": 3244,
+  "charger_snap_csv_path": "results/tables/san_francisco_charging_road_snap.csv",
+  "charger_snap_csv_sha256": "34b7216a14ec8e1f623be8e401d1906336a5df7edb1d13cbb3eaed61cb7b385e",
+  "charger_qc": {
+    "all_rows": 3244,
+    "excluded_access_flag": 200,
+    "excluded_no_dc_ports": 2770,
+    "strict_proxy_rows": 274,
+    "strict_unique_nodes": 243
+  },
+  "charger_access_flag_counts": {
+    "0": 200,
+    "1": 3044
+  },
+  "charger_status_counts": {
+    "E": 3198,
+    "T": 35,
+    "P": 11
+  },
+  "charger_snap_quality_counts": {
+    "LE_150M": 3203,
+    "LE_500M": 39,
+    "GT_500M": 2
+  },
+  "incident_targets": 101,
+  "station_origins_used": 4,
+  "case_status_counts": {
+    "PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER": 96,
+    "RESERVE_SAFE_CHARGER_PATH_EXISTS": 5
+  },
+  "reserve_preserved_precharge_kwh": 12.0,
+  "vehicle_capacity_kwh": 240.0,
+  "initial_soc": 0.25,
+  "reserve_soc": 0.2,
+  "scene_dwell_min": 30,
+  "traction_kwh_per_km": 1.2,
+  "scene_aux_kwh": 2.5,
+  "outputs_csv": "results/tables/stage17p_sf_h_holdout_directed_charger_detours.csv",
+  "outputs_sha256": "eea012b710932f05c8521a453eef3824d113401f88ef412b0ef58770308ffec0",
+  "qc_csv": "results/tables/stage17p_sf_charger_filter_qc.csv",
+  "qc_sha256": "a59a21c650104431de90ff52c5de47e313e9df4e53dc03e411b8959654423cdc",
+  "charging_delivered_or_scheduled": false,
+  "charger_real_time_available": false,
+  "charger_compatibility_verified": false,
+  "failure_simulation_performed": false,
+  "actual_emergency_ev_vehicle_departure_known": false,
+  "existing_results_modified": false,
+  "source_data_modified": false,
+  "prism_modified": false,
+  "limitations": "Charger proxies use registry access-flag, status and DC-port filters. Routes are station to incident to charger to the same station. Real-time occupancy, compatibility, power delivery and departure origins are not verified. The original minimum-roundtrip station is held fixed."
+}

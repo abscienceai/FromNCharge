@@ -1,0 +1,30 @@
+========== FROMNCHARGE STAGE 0.18AB ==========
+AUDIT_STATUS_SHA256_VERIFIED: sf_s
+AUDIT_STATUS_SHA256_VERIFIED: sf_t
+AUDIT_STATUS_SHA256_VERIFIED: sea_r
+AUDIT_STATUS_SHA256_VERIFIED: sea_s
+AUDIT_STATUS_SHA256_VERIFIED: lon_d
+AUDIT_STATUS_SHA256_VERIFIED: lon_v
+AUDIT_STATUS_SHA256_VERIFIED: ber_x
+AUDIT_STATUS_SHA256_VERIFIED: ber_y
+AUDIT_STATUS_SHA256_VERIFIED: ber_z
+AUDIT_STATUS_SHA256_VERIFIED: ber_aa
+SOURCE_CSV_VERIFIED: results/tables/stage17t_sf_joint_road_site_scenarios.csv ROWS: 119
+SOURCE_CSV_VERIFIED: results/tables/stage17t_sf_joint_road_site_event_outcomes.csv ROWS: 12019
+SOURCE_CSV_VERIFIED: results/tables/stage18r_seattle_measured_window_completion_summary.csv ROWS: 8568
+SOURCE_CSV_VERIFIED: results/tables/stage18s_seattle_charge_essential_focus_summary.csv ROWS: 70
+SOURCE_CSV_VERIFIED: results/tables/stage16d_london_equal164_charge_mission_scenarios.csv ROWS: 1056
+SOURCE_CSV_VERIFIED: results/tables/stage16d_london_equal164_station_outcomes.csv ROWS: 106656
+SOURCE_CSV_VERIFIED: results/tables/stage18y_berlin_joint_road_registry_loss_pilot.csv ROWS: 35
+SOURCE_CSV_VERIFIED: results/tables/stage18z_berlin_interaction_18_pairs.csv ROWS: 18
+SOURCE_CSV_VERIFIED: results/tables/stage18aa_berlin_independent_bfs_replay.csv ROWS: 35
+FOUR_CITY_DIFFERENT_ESTIMANDS_AND_DENOMINATORS: VERIFIED
+COMMON_POOLED_MISSION_SUCCESS_PERCENTAGE: NOT_ALLOWED
+CITY_EVIDENCE_ROWS: 4
+SOURCE_CSV_FILES_SHA256_AND_ROWS_VERIFIED: 9
+STATUS: FOUR_CITY_SOURCE_VERIFIED_NONPOOLABLE_OUTCOME_MATRIX_AUDITED
+MATRIX_STATUS: CREATED SHA256: c9a1edfddbbcec9c433923f4894df9a4524aad6470730d4e73205858a97a00e2
+AUDIT_STATUS: CREATED SHA256: f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0
+MANUSCRIPT_MODIFIED: NO
+RAW_DATA_MODIFIED: NO
+========== REPORT END =========

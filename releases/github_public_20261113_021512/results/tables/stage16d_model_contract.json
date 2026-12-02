@@ -1,0 +1,1450 @@
+{
+  "stage": "0.16C-D-MODEL-CONTRACT",
+  "created_utc": "2026-11-08T23:00:36.697760+00:00",
+  "root": ".",
+  "audits": {
+    "stage16cc_london_equal164_mission_route_audit.json": {
+      "stage": "0.16C-C",
+      "status": "LONDON_EQUAL164_HOLDOUT_DIRECTED_ROUTES_AUDITED",
+      "project_root": ".",
+      "generated_utc": "2026-11-08T22:41:02.740502+00:00",
+      "mask_audit_sha256": "4430003bc6018d4d458662670022b3b237c35c377dca7f6581ec54d33581aef9",
+      "preflight_sha256": "ece19abe0b8cdbdfbd28abade8ff70c2a9cba17df1add32cfcfb7e2e54ea7673",
+      "road_sqlite_sha256": "44dee039f0d5c78be20b1b52e30d5e0c37ebd6d3f3197ab46852d7e0e20b5966",
+      "mission_pairs_sha256": "d45de1dbf986e2caec11b47987269212ab2036d3b15c28565e79fcef7663bd12",
+      "holdout_manifest_sha256": "b002d21997832490660a0a3a9b8b6bab96d47d0c3660b67f1cc900b1d4354f42",
+      "dated_mission_pairs_sha256": "cfac0eb81eaaa51d1ff3a2a168d2682acdc76ee998892a70e76fc89984453d49",
+      "incident_snap_sha256": "1cb18da06ab62374046b750c08e87f9b5b488f0ee3fb92f8064207389cff7319",
+      "station_source": "results/tables/london_station_road_snap.csv",
+      "station_source_sha256": "c4b40333352b8d90534805a62e567b25e9c1150b2aceb728b3727d93cd301284",
+      "incident_index_column": "nearest_node_id",
+      "incident_index_kind": "osm",
+      "original_outbound_max_abs_error_m": 0.0,
+      "holdout_pairs": 3096,
+      "station_count": 101,
+      "mask_count": 33,
+      "arcs_removed_per_mask": 164,
+      "summary_csv": "results/tables/stage16cc_london_equal164_mission_route_sensitivity.csv",
+      "summary_sha256": "45aa65d7cf70d93c7231477106bf1fde8c44527319d2ddd6e725ee9d244e79e5",
+      "checkpoint_dir": "results/tables/stage16cc_london_equal164_checkpoints",
+      "source_data_modified": false,
+      "previous_results_modified": false,
+      "prism_modified": false,
+      "observed_road_outages": false,
+      "observed_ev_missions": false
+    },
+    "stage16cb_london_equal164_closure_audit.json": {
+      "stage": "0.16C-B",
+      "status": "LONDON_EQUAL_164_DIRECTED_ARC_CLOSURE_MASKS_VERIFIED",
+      "project_root": ".",
+      "generated_utc": "2026-11-08T21:50:19.799254+00:00",
+      "upstream_sha256": {
+        "stage16a_anchor_mask_audit.json": "bbedd98b2011d3ea7898ebaef0e03c1adbe36649117e9d6ed08f1acc26034b07",
+        "stage16b_topology_mechanism_audit.json": "2c43469d06ba50a08af57b44361b8ea9783ff8ab2342b7732c578ac5cb9dfed0",
+        "stage16c_london_edge_budget_source_preflight_audit.json": "ece19abe0b8cdbdfbd28abade8ff70c2a9cba17df1add32cfcfb7e2e54ea7673",
+        "stage16b_road_network_diagnostics.csv": "1b29ba600876aa4624a0637ed30c1c97ca255db4772cbe68216ef865655985ae",
+        "stage15a_full_london_targeted_arcs.csv": "2f09296e51fe71b97f11430656589756757018bd0d9c176293110b0416af1d2b"
+      },
+      "road_sqlite_bytes": 278581248,
+      "road_sqlite_sha256": "44dee039f0d5c78be20b1b52e30d5e0c37ebd6d3f3197ab46852d7e0e20b5966",
+      "reconstructed_stage16b_directed_arcs": {
+        "corridor_q25": 175,
+        "corridor_q50": 167,
+        "corridor_q75": 173,
+        "corridor_q50_repeat": 164,
+        "original101": 168
+      },
+      "graph_node_index_order": "Sorted road_nodes.osm_id; Stage16B edge counts independently reproduced",
+      "candidate_artifacts": {
+        "results/tables/stage16a_alternative_corridor_arcs.csv": {
+          "corridor_q25": 101,
+          "corridor_q50": 101,
+          "corridor_q75": 101,
+          "corridor_q50_repeat": 101
+        }
+      },
+      "equal_directed_arc_budget": 164,
+      "scenario_masks": 33,
+      "mask_csv": "results/tables/stage16cb_london_equal164_closure_masks.csv",
+      "mask_csv_sha256": "850d5de96e7744c02e445cf9faf50e74d9dfe680733478f1d5b2032786d5b9b2",
+      "summary_csv": "results/tables/stage16cb_london_equal164_closure_summary.csv",
+      "summary_sha256": "7114ecae5508723cafa0ee8d820325ec55da28e4f717ccca3de568ef442a6b25",
+      "road_routes_recomputed": false,
+      "real_outages_observed": false,
+      "original_data_modified": false,
+      "earlier_stage_outputs_modified": false,
+      "prism_modified": false
+    },
+    "stage16a_anchor_mask_audit.json": {
+      "stage": "0.16A",
+      "status": "ALTERNATE_ROAD_ANCHOR_AND_SITE_MASK_SENSITIVITY_VERIFIED",
+      "created_utc": "2026-11-08T05:40:25.638479+00:00",
+      "fire_stations": 101,
+      "full_station_incident_pairs": 16480,
+      "holdout_pairs": 3096,
+      "road_variants": 6,
+      "alternative_target_road_variants": 4,
+      "target_arcs_per_failed_road_variant": 101,
+      "charger_site_masks": 26,
+      "scenario_results": 624,
+      "paired_road_summaries": 80,
+      "exact_stage15g_scenario_controls": 64,
+      "exact_stage15d_baseline_controls": 16,
+      "graph_matrix_error_m": 0.0004999984485039022,
+      "input_stage15a_audit_sha256": "ea2651a0433cc63daec4d693984cb3731ce6242301583d3dbc07d72100a178aa",
+      "input_stage15d_audit_sha256": "89617788b19730017ca6f2d5719e6a791050fb3fc21ca5c74b2c19a0a60aa3db",
+      "input_stage15g_audit_sha256": "68f27f21acc5b54cd0e59a9d3c258f60c4003442cd440d2fe1d3398a131ef125",
+      "input_stage15i_audit_sha256": "7b12945154be4e897892b3568bebf539ec287f8c7619129929ae5c6f56b89582",
+      "script_sha256": "e8d9e423a899530d033ad7b94044a19ff33efaf48274d28e5c47f16cc7efa892",
+      "alternatives_csv": "results/tables/stage16a_alternative_corridor_arcs.csv",
+      "alternatives_sha256": "fa4d43b223096781ddbc8bcaf9323ae3277d4c9514f18beb6c4889103c1d370a",
+      "site_masks_csv": "results/tables/stage16a_site_mask_manifest.csv",
+      "site_masks_sha256": "a4765e66e8dea73dad31f5b9bf780e1e596211c90d12d095bafd0f59bd02165c",
+      "scenarios_csv": "results/tables/stage16a_anchor_mask_sensitivity.csv",
+      "scenarios_sha256": "2bc77eb00834c4f0e1a8d78948794c97793b817cb5747d5a64c58bb10652c0de",
+      "summary_csv": "results/tables/stage16a_paired_road_effects.csv",
+      "summary_sha256": "3d7e753e57e978441061b253c4bd9e955531cd832388842e5fd40b40c85ff49f",
+      "scientific_caveats": [
+        "Alternative links are selected along charging corridors, not matched on network criticality.",
+        "Road closures and charger losses are hypothetical.",
+        "Only EPFL 50kW and physical_nonnegative are analyzed.",
+        "Twelve loss masks are descriptive stress draws, not confidence intervals.",
+        "2025 events are combined with unverified 2026 charger proxies.",
+        "Emergency vehicle batteries and charger capacities are assumptions.",
+        "Charging assignments are optimized on training data only.",
+        "Results are not observations of emergency EV fleet success."
+      ],
+      "source_data_modified": false,
+      "previous_results_modified": false,
+      "manuscript_modified": false
+    },
+    "stage16b_topology_mechanism_audit.json": {
+      "stage": "0.16B",
+      "status": "ROAD_TOPOLOGY_AND_PAIRED_MECHANISMS_VERIFIED",
+      "utc": "2026-11-08T06:02:28.721363+00:00",
+      "stations": 101,
+      "holdout_pairs": 3096,
+      "road_variants": 6,
+      "scenario_cells_reused": 624,
+      "paired_decomposition_groups": 80,
+      "exact_stage16a_summary_checks": 80,
+      "stage15d_incident_geometry_checks": 3096,
+      "original_mission_distance_max_error_m": 0.0,
+      "original_station_site_matrix_max_error_m": 0.0004999984485039022,
+      "source_stage16a_audit_sha256": "bbedd98b2011d3ea7898ebaef0e03c1adbe36649117e9d6ed08f1acc26034b07",
+      "network_csv": "results/tables/stage16b_road_network_diagnostics.csv",
+      "network_sha256": "1b29ba600876aa4624a0637ed30c1c97ca255db4772cbe68216ef865655985ae",
+      "mechanisms_csv": "results/tables/stage16b_paired_road_mechanisms.csv",
+      "mechanisms_sha256": "8a086918733bc918aefe728a8d6e3f78061ba25392bc731c9c5957ce8f1d4228",
+      "limitations": [
+        "Road sets are constructed corridor scenarios, not observed failures.",
+        "Degrees and detours are descriptions, not causal explanations.",
+        "Five closure sets do not establish a population relationship with corridor position.",
+        "Loss masks are fixed descriptive draws, not independent outage-rate observations.",
+        "Real operational status of charger proxies is unverified.",
+        "Vehicle and route timing assumptions are hypothetical."
+      ],
+      "raw_sources_modified": false,
+      "earlier_results_modified": false,
+      "manuscript_modified": false
+    },
+    "stage15h_station_cluster_audit.json": {
+      "stage": "0.15H",
+      "status": "STATION_CLUSTER_PAIRED_BOOTSTRAP_COMPLETED",
+      "created_utc": "2026-11-08T04:59:54.960359+00:00",
+      "stations": 101,
+      "holdout_pairs": 3096,
+      "input_scenarios": 640,
+      "weighted_stage15e_reproductions": 640,
+      "strict_stage15g_reproductions": 640,
+      "stage15d_baseline_checks": 40,
+      "station_outcome_rows": 64640,
+      "paired_contrasts": 32,
+      "bootstrap_replications": 2000,
+      "bootstrap_seed": 20261108,
+      "station_cluster_count": 101,
+      "quantile_interval": [
+        0.025,
+        0.975
+      ],
+      "fixed_loss_mask_repetitions_at_90pct": 3,
+      "effect_aggregation_across_fixed_masks": "paired mean, not pooled mask samples",
+      "source_stage15e_sha256": "0829696bf7b0e7aea68fe669fb0d0cdcdd5bee6c0bb8fdb35dd46bddd168576f",
+      "source_stage15g_sha256": "68f27f21acc5b54cd0e59a9d3c258f60c4003442cd440d2fe1d3398a131ef125",
+      "station_csv": "results/tables/stage15h_station_level_coupled_outcomes.csv",
+      "station_sha256": "4baa68f080a6a39de7ec154eb295a1552bedfb400b8f88c757bc7a5af03c0f65",
+      "contrasts_csv": "results/tables/stage15h_station_cluster_bootstrap.csv",
+      "contrasts_sha256": "cb8501213e7272ddb2b08eef99699339f989f9d3519e23b944a93b9a06de614f",
+      "original_road_distance_error_m": 0.0004999984485039022,
+      "caveats": [
+        "Station-bootstrap intervals describe station resampling conditional on the scenario model and fixed outage masks.",
+        "These are not 95% confidence intervals for actual London infrastructure reliability.",
+        "One incident can be represented by multiple stations, so dependence across stations remains unaddressed.",
+        "Three outage masks do not support outage-distribution confidence intervals.",
+        "Station-incident pairs are not independent real EV deployments.",
+        "Charger sites are unverified 2026 road-node proxies, matched with 2025 dispatches.",
+        "Vehicle parameters, road closures, charging slots, power and efficiency are assumptions.",
+        "Strict lexicographic assignment is optimized on train only; holdout is evaluation only."
+      ],
+      "raw_files_modified": false,
+      "previous_results_modified": false,
+      "manuscript_modified": false
+    },
+    "stage14b_london_capacity_audit.json": {
+      "stage": "0.14B",
+      "status": "SIMULTANEOUS_SITE_CAPACITY_STRESS_COMPLETED",
+      "generated_utc": "2026-11-08T02:34:19.153150+00:00",
+      "real_station_incident_pair_weights": 16480,
+      "fire_stations_with_hypothetical_requests": 101,
+      "charger_registry_year": 2026,
+      "routable_registry_rows": 578,
+      "road_node_site_proxies": 357,
+      "candidate_qc": {
+        "source_rows": 583,
+        "access_0": 583,
+        "status_not_live_verified": 583,
+        "outside_main_scc": 5,
+        "routable_rows": 578,
+        "road_node_proxies": 357
+      },
+      "assumed_simultaneous_requests": 101,
+      "assumed_ports_per_proxy": [
+        1,
+        2
+      ],
+      "assumed_speed_kmh": 30.0,
+      "assumed_charge_minutes": 15.0,
+      "queue_start_minutes": [
+        0,
+        15,
+        30,
+        45
+      ],
+      "maximum_service_minutes": 60.0,
+      "loss_units": [
+        "record",
+        "road_node_proxy"
+      ],
+      "loss_fractions": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.9,
+        1.0
+      ],
+      "intermediate_loss_repetitions": 10,
+      "stress_configurations": 168,
+      "station_assignment_rows": 16968,
+      "station_site_matrix_file": "results/tables/stage14b_station_site_bidirectional_matrix.csv",
+      "station_site_matrix_sha256": "af5345776e14191c457f6abde2ea5300df96115229ebc998525ab9a7fc6804ec",
+      "stress_csv": "results/tables/stage14b_site_capacity_stress.csv",
+      "stress_csv_sha256": "4fe30835afb3894420e0a017e1bbc8c9b3ee2fd8fad8f8bf6e6cc2b25e52ba2e",
+      "assignment_csv": "results/tables/stage14b_station_assignments.csv",
+      "assignment_csv_sha256": "095d13d0b2a6c8a1a0eb72133ecaf746e9346c68ceba2c47cc3374bc09e77445",
+      "stage14a_audit_sha256": "3664f1ad123270c2683f95047791f5c1a6f1f44037df2aebadf42ca9990c9f2b",
+      "limitations": [
+        "2026 chargers combined with 2025 station data.",
+        "All charger access flags are unverified.",
+        "Road-node proxies are not verified physical sites.",
+        "One simultaneous hypothetical request per station.",
+        "One or two ports per site are assumptions.",
+        "Charging duration fixed at 15 minutes.",
+        "Transit speed 30 km/h is an assumption.",
+        "No observed real charger queues.",
+        "No actual vehicle-to-charger compatibility validation.",
+        "Road-node failures are correlated scenario assumptions.",
+        "Ten random replicates are not confidence intervals.",
+        "Pair-weighted results are not observed mission success.",
+        "Battery SOC and mission energy not yet coupled.",
+        "Road network remains fully functional.",
+        "No historical power outages reconstructed."
+      ],
+      "raw_data_modified": false,
+      "road_graph_modified": false,
+      "empirical_missions_modified": false
+    },
+    "stage14d_joint_road_site_audit.json": {
+      "stage": "0.14D",
+      "status": "HYPOTHETICAL_ROAD_AND_SITE_FAILURE_PILOT_COMPLETED",
+      "generated_utc": "2026-11-08T02:54:27.842066+00:00",
+      "pilot_stations": [
+        "Barking",
+        "Beckenham",
+        "Biggin Hill",
+        "Brixton",
+        "Dowgate",
+        "East Greenwich",
+        "Erith",
+        "Feltham",
+        "Finchley",
+        "Hillingdon",
+        "Lewisham",
+        "Leyton",
+        "Millwall",
+        "Norbury",
+        "North Kensington",
+        "Park Royal",
+        "Ruislip",
+        "Shoreditch",
+        "Wennington",
+        "Wimbledon"
+      ],
+      "station_selection": "20 evenly spaced ranks by 2026 nearest-charger distance",
+      "selected_2025_station_incident_pair_weight": 3080,
+      "full_2025_station_incident_pairs": 16480,
+      "site_proxies": 357,
+      "anchor_directed_arcs": 20,
+      "road_graph_variants": 5,
+      "paired_site_loss_masks": 8,
+      "paired_geography_scenarios": 40,
+      "energy_scenario_rows": 160,
+      "station_diagnostic_rows": 800,
+      "input_stage14b_sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+      "input_stage14c_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+      "graph_baseline_matrix_max_abs_error_m": 0.0004999735101591796,
+      "source_median_ac_50kw_cap_kwh": {
+        "EPFL": 12.5,
+        "KIT": 1.44963
+      },
+      "assumed_speed_kmh": 30,
+      "assumed_charge_minutes": 15,
+      "assumed_service_limit_minutes": 60,
+      "measured_emergency_ev_charging": false,
+      "real_outage_or_road_closure": false,
+      "modeled_queues": false,
+      "mission_completion_recomputed": false,
+      "raw_sources_modified": false,
+      "original_road_graph_modified": false,
+      "caveats": [
+        "20-station targeted corridor pilot, not citywide cascade evidence.",
+        "Selected shortest-path arcs are hypothetical failures.",
+        "Reverse directed arc removed where present.",
+        "2026 chargers are not verified as available or compatible.",
+        "Site loss masks are paired across road configurations.",
+        "Passenger-car AC profiles use assumed 90% conversion.",
+        "Best-site access excludes queues and simultaneous competition.",
+        "Net positive energy does not establish mission completion.",
+        "Pilot weighting is not a confidence interval."
+      ],
+      "anchor_csv": "results/tables/stage14d_targeted_road_arcs.csv",
+      "anchor_sha256": "bed0571a2e94d379b5c16ff0dcad3042cb0378781bfd8040925acfd84107021b",
+      "summary_csv": "results/tables/stage14d_joint_road_site_stress.csv",
+      "summary_sha256": "2b7b8b2a972ff47d7c54c316e09a29a7a521007ac1e85a20f3acebf2dd59ae12",
+      "station_csv": "results/tables/stage14d_station_route_changes.csv",
+      "station_sha256": "a62ea153a3baf4c27af4d644bebaa2b25d4d1d846ef9c19e70d1118e9c8e7005"
+    },
+    "stage13a_london_mission_energy_envelope.json": {
+      "stage": "0.13A",
+      "status": "COUNTERFACTUAL_ENERGY_ENVELOPE_COMPUTED",
+      "created_utc": "2026-11-08T00:24:51.994617+00:00",
+      "verified_pairs": 16480,
+      "unique_incident_ids": 13328,
+      "stations": 101,
+      "train_pairs": 13384,
+      "test_pairs": 3096,
+      "graph": {
+        "road_nodes": 1035917,
+        "original_directed_edges": 1977740,
+        "unique_directed_node_pairs": 1977740,
+        "largest_strong_component_nodes": 1009373,
+        "largest_strong_component_fraction": 0.974376
+      },
+      "road_quality_flags": {
+        "return_over_four_times_outbound": 10,
+        "pairs_with_zero_oneway_distance": 7
+      },
+      "observed_outbound_time_available": true,
+      "observed_return_time_available": false,
+      "return_time_proxy_intercept_s": 100.81394,
+      "return_time_proxy_slope_s_per_km": 67.02065,
+      "median_outbound_km": 2.4596,
+      "median_inbound_km": 2.468,
+      "median_roundtrip_km": 4.9311,
+      "p90_roundtrip_km": 10.0683,
+      "max_roundtrip_km": 34.0611,
+      "scenario_rows": 432,
+      "profiles": [
+        {
+          "label": "scenario_L",
+          "battery_kwh": 80.0,
+          "traction_kwh_per_km": 0.3,
+          "scene_aux_kw": 1.0,
+          "arrival_reserve_fraction": 0.1
+        },
+        {
+          "label": "scenario_M",
+          "battery_kwh": 140.0,
+          "traction_kwh_per_km": 0.65,
+          "scene_aux_kw": 2.5,
+          "arrival_reserve_fraction": 0.15
+        },
+        {
+          "label": "scenario_H",
+          "battery_kwh": 240.0,
+          "traction_kwh_per_km": 1.2,
+          "scene_aux_kw": 5.0,
+          "arrival_reserve_fraction": 0.2
+        }
+      ],
+      "starting_soc_fractions": [
+        0.1,
+        0.15,
+        0.25,
+        0.5
+      ],
+      "scene_duration_minutes": [
+        30,
+        90
+      ],
+      "deadline_minutes": [
+        60,
+        120
+      ],
+      "reserved_power_kw": [
+        0.0,
+        11.0,
+        50.0
+      ],
+      "pre_event_charge_minutes": 15.0,
+      "assumed_charge_efficiency": 0.9,
+      "roundtrip_csv": "results/tables/stage13a_london_fire_roundtrip_geometry.csv",
+      "roundtrip_csv_sha256": "8c22d58169bcfbe3ac37fe2e4f49f276588ae0ba1857ca8b28d826a615d0144a",
+      "sensitivity_csv": "results/tables/stage13a_london_energy_feasibility_sensitivity.csv",
+      "sensitivity_csv_sha256": "01d40369ce3187a2ae9f13da81f2761f306683f847f4fdff1c209d37fa49aca9",
+      "empirical_pair_input_sha256": "cfac0eb81eaaa51d1ff3a2a168d2682acdc76ee998892a70e76fc89984453d49",
+      "limitations": [
+        "No observed electric emergency fleet",
+        "Vehicle and charger parameters hypothetical",
+        "Actual return journeys unobserved",
+        "Return duration inferred from outbound model",
+        "Pre-event backup charger assumed available",
+        "Charging power is an optimistic upper bound",
+        "Charger access and grid connection unverified",
+        "Real traffic, road failures and outage timelines absent",
+        "No vehicle-level multi-mission scheduling",
+        "Not an observed mission completion rate"
+      ],
+      "raw_source_files_modified": false,
+      "existing_road_graph_modified": false,
+      "synthetic_empirical_records_generated": false,
+      "counterfactual_scenario_results_generated": true
+    }
+  },
+  "sources": [
+    {
+      "path": "src/simulation/stage13a_london_energy.py",
+      "bytes": 21453,
+      "sha256": "bf5409714aa50b440e189c7a5c6004811e5f259cc4321244ade1d10293469235",
+      "functions": [
+        {
+          "name": "checksum",
+          "line": 96,
+          "end_line": 105
+        },
+        {
+          "name": "atomic_csv",
+          "line": 108,
+          "end_line": 126
+        },
+        {
+          "name": "load_verified_inputs",
+          "line": 129,
+          "end_line": 295
+        },
+        {
+          "name": "calculate_directed_returns",
+          "line": 298,
+          "end_line": 433
+        },
+        {
+          "name": "sensitivity_analysis",
+          "line": 436,
+          "end_line": 610
+        },
+        {
+          "name": "main",
+          "line": 613,
+          "end_line": 758
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/simulation/stage14b_london_capacity.py",
+      "bytes": 21829,
+      "sha256": "4ea1e1e643feb7dcfbf62c711ce1ff0e4e48e2a59593982bfd0f57334bbbaa5c",
+      "functions": [
+        {
+          "name": "digest",
+          "line": 56,
+          "end_line": 65
+        },
+        {
+          "name": "checked",
+          "line": 68,
+          "end_line": 75
+        },
+        {
+          "name": "write_csv",
+          "line": 78,
+          "end_line": 98
+        },
+        {
+          "name": "load_previous",
+          "line": 101,
+          "end_line": 169
+        },
+        {
+          "name": "load_candidate_sites",
+          "line": 172,
+          "end_line": 255
+        },
+        {
+          "name": "build_distance_matrix",
+          "line": 258,
+          "end_line": 357
+        },
+        {
+          "name": "survivor_sites",
+          "line": 360,
+          "end_line": 428
+        },
+        {
+          "name": "allocate",
+          "line": 431,
+          "end_line": 619
+        },
+        {
+          "name": "main",
+          "line": 622,
+          "end_line": 888
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/simulation/stage14c_energy_capacity.py",
+      "bytes": 27085,
+      "sha256": "0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 37,
+          "end_line": 42
+        },
+        {
+          "name": "check_csv",
+          "line": 45,
+          "end_line": 49
+        },
+        {
+          "name": "finite",
+          "line": 52,
+          "end_line": 56
+        },
+        {
+          "name": "read_csv",
+          "line": 59,
+          "end_line": 61
+        },
+        {
+          "name": "validated_inputs",
+          "line": 64,
+          "end_line": 123
+        },
+        {
+          "name": "load_site_matrix",
+          "line": 126,
+          "end_line": 171
+        },
+        {
+          "name": "load_assignments",
+          "line": 174,
+          "end_line": 264
+        },
+        {
+          "name": "load_measured_energy",
+          "line": 267,
+          "end_line": 336
+        },
+        {
+          "name": "load_missions",
+          "line": 339,
+          "end_line": 401
+        },
+        {
+          "name": "load_original_baselines",
+          "line": 404,
+          "end_line": 436
+        },
+        {
+          "name": "build_mission_thresholds",
+          "line": 439,
+          "end_line": 526
+        },
+        {
+          "name": "precompute_feasibility",
+          "line": 529,
+          "end_line": 616
+        },
+        {
+          "name": "main",
+          "line": 619,
+          "end_line": 929
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/simulation/stage14d_joint_road_site.py",
+      "bytes": 27413,
+      "sha256": "4d75af53bcc8a2fd35fb36d4983a8b713ebbe3e6895a0756ded5ed531d1bef23",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 37,
+          "end_line": 46
+        },
+        {
+          "name": "trusted",
+          "line": 49,
+          "end_line": 60
+        },
+        {
+          "name": "rows",
+          "line": 63,
+          "end_line": 68
+        },
+        {
+          "name": "write",
+          "line": 71,
+          "end_line": 94
+        },
+        {
+          "name": "distances",
+          "line": 97,
+          "end_line": 139
+        },
+        {
+          "name": "anchor_path",
+          "line": 142,
+          "end_line": 160
+        },
+        {
+          "name": "blocked_graph",
+          "line": 163,
+          "end_line": 194
+        },
+        {
+          "name": "nearest",
+          "line": 197,
+          "end_line": 224
+        },
+        {
+          "name": "energy",
+          "line": 227,
+          "end_line": 293
+        },
+        {
+          "name": "main",
+          "line": 296,
+          "end_line": 1057
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/simulation/stage15d_dispatch_routes.py",
+      "bytes": 24696,
+      "sha256": "b1b9e554cc0f74d60be2e4471818ef2e7c4d92734ed7966236526ec405793caf",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 47,
+          "end_line": 54
+        },
+        {
+          "name": "rows",
+          "line": 57,
+          "end_line": 61
+        },
+        {
+          "name": "checked",
+          "line": 64,
+          "end_line": 75
+        },
+        {
+          "name": "write",
+          "line": 78,
+          "end_line": 99
+        },
+        {
+          "name": "multi_routes",
+          "line": 102,
+          "end_line": 156
+        },
+        {
+          "name": "main",
+          "line": 159,
+          "end_line": 975
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/simulation/stage15e_joint_dispatch_charge.py",
+      "bytes": 33866,
+      "sha256": "1a2a87e69453d2365b4dcfc5320f78a9c96ae6a576aa46a2c29a82b6998d8c63",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 75,
+          "end_line": 84
+        },
+        {
+          "name": "source",
+          "line": 87,
+          "end_line": 98
+        },
+        {
+          "name": "read",
+          "line": 101,
+          "end_line": 107
+        },
+        {
+          "name": "write",
+          "line": 110,
+          "end_line": 132
+        },
+        {
+          "name": "mission_tables",
+          "line": 135,
+          "end_line": 184
+        },
+        {
+          "name": "read_dispatch",
+          "line": 187,
+          "end_line": 286
+        },
+        {
+          "name": "disrupted_thresholds",
+          "line": 289,
+          "end_line": 404
+        },
+        {
+          "name": "stage15a_index",
+          "line": 407,
+          "end_line": 439
+        },
+        {
+          "name": "main",
+          "line": 442,
+          "end_line": 1232
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/simulation/stage15g_strict_assignment_audit.py",
+      "bytes": 29340,
+      "sha256": "061e0ea8148c337d224eeda366e59adb069e9101cc62e12007b41b0e3a51a475",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 58,
+          "end_line": 63
+        },
+        {
+          "name": "checked",
+          "line": 66,
+          "end_line": 72
+        },
+        {
+          "name": "rows",
+          "line": 75,
+          "end_line": 79
+        },
+        {
+          "name": "write",
+          "line": 82,
+          "end_line": 101
+        },
+        {
+          "name": "strict_assignment",
+          "line": 104,
+          "end_line": 151
+        },
+        {
+          "name": "weighted_finish",
+          "line": 154,
+          "end_line": 189
+        },
+        {
+          "name": "additional_gain",
+          "line": 192,
+          "end_line": 197
+        },
+        {
+          "name": "refkey",
+          "line": 200,
+          "end_line": 211
+        },
+        {
+          "name": "main",
+          "line": 214,
+          "end_line": 984
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/simulation/stage15h_cluster_bootstrap.py",
+      "bytes": 24080,
+      "sha256": "ab341f7e4c54472bc63b21a2341f0a0a4ba796d6d6e56b95a20a07eac561371c",
+      "functions": [
+        {
+          "name": "digest",
+          "line": 49,
+          "end_line": 54
+        },
+        {
+          "name": "validated_file",
+          "line": 57,
+          "end_line": 61
+        },
+        {
+          "name": "table_rows",
+          "line": 64,
+          "end_line": 66
+        },
+        {
+          "name": "write_table",
+          "line": 69,
+          "end_line": 80
+        },
+        {
+          "name": "scenario_key",
+          "line": 83,
+          "end_line": 98
+        },
+        {
+          "name": "per_station_values",
+          "line": 101,
+          "end_line": 106
+        },
+        {
+          "name": "exact",
+          "line": 109,
+          "end_line": 115
+        },
+        {
+          "name": "main",
+          "line": 118,
+          "end_line": 466
+        },
+        {
+          "name": "outcome",
+          "line": 355,
+          "end_line": 357
+        },
+        {
+          "name": "do_contrast",
+          "line": 359,
+          "end_line": 408
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/simulation/stage15i_incident_cluster_robustness.py",
+      "bytes": 25594,
+      "sha256": "478a8bc2aac65c28bad7683ab0c8b30510249552d27ce3669ff733f9dbce124f",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 34,
+          "end_line": 39
+        },
+        {
+          "name": "verified",
+          "line": 42,
+          "end_line": 46
+        },
+        {
+          "name": "get_rows",
+          "line": 49,
+          "end_line": 51
+        },
+        {
+          "name": "write_csv",
+          "line": 54,
+          "end_line": 73
+        },
+        {
+          "name": "case_key",
+          "line": 76,
+          "end_line": 87
+        },
+        {
+          "name": "main",
+          "line": 90,
+          "end_line": 1009
+        },
+        {
+          "name": "select",
+          "line": 702,
+          "end_line": 712
+        },
+        {
+          "name": "calculate",
+          "line": 714,
+          "end_line": 893
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/simulation/stage16a_anchor_mask_robustness.py",
+      "bytes": 38988,
+      "sha256": "e8d9e423a899530d033ad7b94044a19ff33efaf48274d28e5c47f16cc7efa892",
+      "functions": [
+        {
+          "name": "verified",
+          "line": 59,
+          "end_line": 65
+        },
+        {
+          "name": "save",
+          "line": 68,
+          "end_line": 84
+        },
+        {
+          "name": "arc_norm",
+          "line": 87,
+          "end_line": 88
+        },
+        {
+          "name": "make_alternatives",
+          "line": 91,
+          "end_line": 253
+        },
+        {
+          "name": "extended_masks",
+          "line": 256,
+          "end_line": 349
+        },
+        {
+          "name": "incident_details",
+          "line": 352,
+          "end_line": 475
+        },
+        {
+          "name": "gain_sum",
+          "line": 478,
+          "end_line": 483
+        },
+        {
+          "name": "original_index",
+          "line": 486,
+          "end_line": 520
+        },
+        {
+          "name": "main",
+          "line": 523,
+          "end_line": 1443
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/simulation/stage16b_topology_mechanisms.py",
+      "bytes": 23195,
+      "sha256": "b8487f21838fc3457185184ae65e4200ce741585103477546d3684d5be8e1b62",
+      "functions": [
+        {
+          "name": "digest",
+          "line": 35,
+          "end_line": 40
+        },
+        {
+          "name": "read",
+          "line": 43,
+          "end_line": 45
+        },
+        {
+          "name": "verify",
+          "line": 48,
+          "end_line": 52
+        },
+        {
+          "name": "save",
+          "line": 55,
+          "end_line": 66
+        },
+        {
+          "name": "key",
+          "line": 69,
+          "end_line": 76
+        },
+        {
+          "name": "pp",
+          "line": 79,
+          "end_line": 80
+        },
+        {
+          "name": "main",
+          "line": 83,
+          "end_line": 855
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/validation/stage16c_london_edge_budget_preflight.py",
+      "bytes": 10561,
+      "sha256": "f3cbbb7e6c62545d720144c7c7eedb06713fb922fba78d7f85a983ebd1ad8c69",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 56,
+          "end_line": 66
+        },
+        {
+          "name": "summarize_csv",
+          "line": 69,
+          "end_line": 102
+        },
+        {
+          "name": "summarize_json",
+          "line": 105,
+          "end_line": 147
+        },
+        {
+          "name": "identify_python",
+          "line": 150,
+          "end_line": 209
+        },
+        {
+          "name": "identify_roads",
+          "line": 212,
+          "end_line": 283
+        },
+        {
+          "name": "main",
+          "line": 286,
+          "end_line": 471
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/validation/stage16cb_london_equal_budget.py",
+      "bytes": 19214,
+      "sha256": "bf05e8f38c0b47d1748c84c0b4cd7faa265c7fc5740d173b75036d217d0e3e06",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 56,
+          "end_line": 63
+        },
+        {
+          "name": "read",
+          "line": 66,
+          "end_line": 71
+        },
+        {
+          "name": "save",
+          "line": 74,
+          "end_line": 89
+        },
+        {
+          "name": "findpaths",
+          "line": 92,
+          "end_line": 105
+        },
+        {
+          "name": "variant_label",
+          "line": 108,
+          "end_line": 128
+        },
+        {
+          "name": "alternatives",
+          "line": 131,
+          "end_line": 262
+        },
+        {
+          "name": "main",
+          "line": 265,
+          "end_line": 738
+        },
+        {
+          "name": "weight",
+          "line": 422,
+          "end_line": 424
+        }
+      ],
+      "parse_error": null
+    },
+    {
+      "path": "src/validation/stage16cc_london_equal164_routes.py",
+      "bytes": 25300,
+      "sha256": "053ee550a678a58a3a608bbb2a738415c928bba91292a922781c863835aca883",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 34,
+          "end_line": 39
+        },
+        {
+          "name": "read",
+          "line": 42,
+          "end_line": 44
+        },
+        {
+          "name": "columns",
+          "line": 47,
+          "end_line": 49
+        },
+        {
+          "name": "save",
+          "line": 52,
+          "end_line": 61
+        },
+        {
+          "name": "col",
+          "line": 64,
+          "end_line": 69
+        },
+        {
+          "name": "norm",
+          "line": 72,
+          "end_line": 73
+        },
+        {
+          "name": "node_column",
+          "line": 76,
+          "end_line": 99
+        },
+        {
+          "name": "index_value",
+          "line": 102,
+          "end_line": 109
+        },
+        {
+          "name": "graph_from_sqlite",
+          "line": 112,
+          "end_line": 183
+        },
+        {
+          "name": "incident_indices",
+          "line": 186,
+          "end_line": 209
+        },
+        {
+          "name": "station_sources",
+          "line": 212,
+          "end_line": 273
+        },
+        {
+          "name": "select_station_mapping",
+          "line": 276,
+          "end_line": 338
+        },
+        {
+          "name": "main",
+          "line": 341,
+          "end_line": 753
+        }
+      ],
+      "parse_error": null
+    }
+  ],
+  "tables": {
+    "stage16cb_london_equal164_closure_summary.csv": {
+      "columns": [
+        "mask_id",
+        "road_variant",
+        "replicate",
+        "seed",
+        "original_target_pairs",
+        "original_directed_arcs",
+        "kept_target_pairs",
+        "dropped_target_pairs",
+        "equal_directed_arc_budget",
+        "one_way_kept",
+        "two_way_kept",
+        "kept_endpoint_pairs_sha256",
+        "routing_recomputed"
+      ],
+      "first_row": {
+        "mask_id": "original101__equal164__rep00",
+        "road_variant": "original101",
+        "replicate": "0",
+        "seed": "20261109",
+        "original_target_pairs": "101",
+        "original_directed_arcs": "168",
+        "kept_target_pairs": "99",
+        "dropped_target_pairs": "2",
+        "equal_directed_arc_budget": "164",
+        "one_way_kept": "34",
+        "two_way_kept": "65",
+        "kept_endpoint_pairs_sha256": "e0511654552babbd033857203c81b8368b381660d897b07840a4fd343bf19124",
+        "routing_recomputed": "NO"
+      },
+      "bytes": 5036
+    },
+    "stage16cb_london_equal164_closure_masks.csv": {
+      "columns": [
+        "mask_id",
+        "road_variant",
+        "replicate",
+        "source_graph_node_index",
+        "target_graph_node_index",
+        "station_name",
+        "directed_arc_count_at_pair",
+        "observed_closure"
+      ],
+      "first_row": {
+        "mask_id": "original101__equal164__rep00",
+        "road_variant": "original101",
+        "replicate": "0",
+        "source_graph_node_index": "190",
+        "target_graph_node_index": "810971",
+        "station_name": "Lambeth",
+        "directed_arc_count_at_pair": "2",
+        "observed_closure": "NO"
+      },
+      "bytes": 237932
+    },
+    "stage16cc_london_equal164_mission_route_sensitivity.csv": {
+      "columns": [
+        "mask_id",
+        "road_variant",
+        "replicate",
+        "retained_target_pairs",
+        "removed_directed_arcs",
+        "holdout_pairs",
+        "newly_unreachable",
+        "detoured_gt10m",
+        "median_extra_km_reachable",
+        "p95_extra_km_reachable",
+        "checkpoint_sha256"
+      ],
+      "first_row": {
+        "mask_id": "original101__equal164__rep00",
+        "road_variant": "original101",
+        "replicate": "0",
+        "retained_target_pairs": "99",
+        "removed_directed_arcs": "164",
+        "holdout_pairs": "3096",
+        "newly_unreachable": "21",
+        "detoured_gt10m": "706",
+        "median_extra_km_reachable": "0.0",
+        "p95_extra_km_reachable": "0.953292",
+        "checkpoint_sha256": "d82c3b956703f64bce171826335c76c9eccea2f6537925eb6ab34ae77cef4194"
+      },
+      "bytes": 4888
+    },
+    "stage16cc_london_holdout_identity_manifest.csv": {
+      "columns": [
+        "incident_number",
+        "station_name",
+        "dated_source_date",
+        "dated_source_split",
+        "crosswalk_method"
+      ],
+      "first_row": {
+        "incident_number": "184644-01102025",
+        "station_name": "Southall",
+        "dated_source_date": "2025-10-01",
+        "dated_source_split": "holdout",
+        "crosswalk_method": "VERIFIED_2025_Q4_DATE"
+      },
+      "bytes": 208681
+    },
+    "stage14b_station_assignments.csv": {
+      "columns": [
+        "loss_unit",
+        "loss_fraction",
+        "replicate",
+        "seed",
+        "assumed_ports_per_proxy",
+        "remaining_proxy_sites",
+        "remaining_registry_rows",
+        "removed_units",
+        "station_name",
+        "historical_pair_weight",
+        "assigned",
+        "site_position",
+        "roundtrip_km",
+        "queue_wait_min",
+        "service_finish_min"
+      ],
+      "first_row": {
+        "loss_unit": "record",
+        "loss_fraction": "0",
+        "replicate": "1",
+        "seed": "20261109",
+        "assumed_ports_per_proxy": "1",
+        "remaining_proxy_sites": "357",
+        "remaining_registry_rows": "578",
+        "removed_units": "0",
+        "station_name": "Acton",
+        "historical_pair_weight": "160",
+        "assigned": "1",
+        "site_position": "34",
+        "roundtrip_km": "0.07045",
+        "queue_wait_min": "0.0",
+        "service_finish_min": "15.1409"
+      },
+      "bytes": 1347229
+    },
+    "stage14b_station_site_bidirectional_matrix.csv": {
+      "columns": [
+        "station_name",
+        "charger_road_node_osm_id",
+        "station_to_site_km",
+        "site_to_station_km",
+        "same_site_roundtrip_km",
+        "charger_operational_verified"
+      ],
+      "first_row": {
+        "station_name": "Acton",
+        "charger_road_node_osm_id": "108474",
+        "station_to_site_km": "15.51575",
+        "site_to_station_km": "15.912278",
+        "same_site_roundtrip_km": "31.428028",
+        "charger_operational_verified": "0"
+      },
+      "bytes": 1891566
+    },
+    "stage13a_london_fire_roundtrip_geometry.csv": {
+      "columns": [
+        "incident_number",
+        "station_name",
+        "date",
+        "split",
+        "dispatch_count",
+        "observed_outbound_travel_s",
+        "outbound_distance_m",
+        "return_distance_m",
+        "roundtrip_distance_m"
+      ],
+      "first_row": {
+        "incident_number": "000007-01012025",
+        "station_name": "Stanmore",
+        "date": "2025-01-01",
+        "split": "train",
+        "dispatch_count": "1",
+        "observed_outbound_travel_s": "230.0",
+        "outbound_distance_m": "2813.5699932578864",
+        "return_distance_m": "2757.8537856757794",
+        "roundtrip_distance_m": "5571.423778933666"
+      },
+      "bytes": 1759395
+    },
+    "stage15h_station_level_coupled_outcomes.csv": {
+      "columns": [
+        "road_case",
+        "road_replicate",
+        "site_loss_fraction",
+        "site_replicate",
+        "ports_per_site",
+        "vehicle_profile",
+        "starting_soc",
+        "measured_source",
+        "reserve_policy",
+        "station_name",
+        "holdout_pairs_at_station",
+        "strict_old_geometry_feasible",
+        "strict_disrupted_frozen_feasible",
+        "strict_disrupted_refitted_feasible"
+      ],
+      "first_row": {
+        "road_case": "all_anchor_arcs",
+        "road_replicate": "1",
+        "site_loss_fraction": "0.0",
+        "site_replicate": "1",
+        "ports_per_site": "1",
+        "vehicle_profile": "scenario_H",
+        "starting_soc": "0.25",
+        "measured_source": "EPFL",
+        "reserve_policy": "physical_nonnegative",
+        "station_name": "Acton",
+        "holdout_pairs_at_station": "21",
+        "strict_old_geometry_feasible": "19",
+        "strict_disrupted_frozen_feasible": "0",
+        "strict_disrupted_refitted_feasible": "0"
+      },
+      "bytes": 5646748
+    }
+  },
+  "checkpoints": {
+    "directory": "./results/tables/stage16cc_london_equal164_checkpoints",
+    "exists": true,
+    "file_count": 66,
+    "examples": [
+      {
+        "name": "corridor_q25__equal164__rep00.csv",
+        "bytes": 425058
+      },
+      {
+        "name": "corridor_q25__equal164__rep00.json",
+        "bytes": 244,
+        "json_keys": [
+          "mask_id",
+          "source_signature",
+          "csv_sha256",
+          "row_count"
+        ]
+      },
+      {
+        "name": "corridor_q25__equal164__rep01.csv",
+        "bytes": 425490
+      },
+      {
+        "name": "corridor_q25__equal164__rep01.json",
+        "bytes": 244,
+        "json_keys": [
+          "mask_id",
+          "source_signature",
+          "csv_sha256",
+          "row_count"
+        ]
+      },
+      {
+        "name": "corridor_q25__equal164__rep02.csv",
+        "bytes": 425497
+      },
+      {
+        "name": "corridor_q25__equal164__rep02.json",
+        "bytes": 244,
+        "json_keys": [
+          "mask_id",
+          "source_signature",
+          "csv_sha256",
+          "row_count"
+        ]
+      },
+      {
+        "name": "corridor_q25__equal164__rep03.csv",
+        "bytes": 425698
+      },
+      {
+        "name": "corridor_q25__equal164__rep03.json",
+        "bytes": 244,
+        "json_keys": [
+          "mask_id",
+          "source_signature",
+          "csv_sha256",
+          "row_count"
+        ]
+      }
+    ]
+  },
+  "mission_simulation_performed": false,
+  "raw_data_modified": false,
+  "previous_results_modified": false,
+  "manuscript_modified": false
+}

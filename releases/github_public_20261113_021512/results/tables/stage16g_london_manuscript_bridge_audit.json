@@ -1,0 +1,17 @@
+{
+  "stage": "0.16C-G",
+  "status": "AUDITED_LATEX_FRAGMENT_PREPARED",
+  "source_16d_sha256": "7509f0f5cfcfdd00109d8cccfa83c09a246514dfd8d86e6a1b3883cc72dfd93b",
+  "source_16e_sha256": "c55296379e0deac8cb0dec54f772c864b969bf460edef5fea5a98ed2f73bce6d",
+  "source_16f_sha256": "8cd73f5b102bdef54159e2e3d4864d303ef05a7619f294c4cfc8b3d798c01466",
+  "source_16f_csv_sha256": "a8dc7de8d17576e28800b65a56e179b43f57f0b09301f6483e72a9b483f79bfa",
+  "primary_masks": 32,
+  "primary_scenarios": 1024,
+  "station_clusters": 101,
+  "latex_fragment": "results/manuscript_fragments/stage16g_london_equal164_results.tex",
+  "latex_sha256": "a4c24a434010248020a32d06c139f7df290763f24fa04307cecfb5f5e9377cf5",
+  "manuscript_candidates": [],
+  "raw_data_modified": false,
+  "previous_results_modified": false,
+  "prism_manuscript_modified": false
+}

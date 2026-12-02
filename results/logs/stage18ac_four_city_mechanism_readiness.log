@@ -1,0 +1,26 @@
+========== FROMNCHARGE STAGE 0.18AC ==========
+SOURCE_VERIFIED: sf_joint_cases ROWS: 119
+SOURCE_VERIFIED: sf_events ROWS: 12019
+SOURCE_VERIFIED: seattle_energy_splits ROWS: 8568
+SOURCE_VERIFIED: seattle_focal ROWS: 70
+SOURCE_VERIFIED: london_scenarios ROWS: 1056
+SOURCE_VERIFIED: berlin_interactions ROWS: 18
+LONDON_OVERALL_POS_ZERO_NEG: 732 302 22
+LONDON_STRATIFICATION_ROWS: 23
+BERLIN_18_CONTRASTS_POS_ZERO_NEG: 14 4 0
+BERLIN_SEVERITY: 10 N: 9 POS_ZERO_NEG: 5 4 0 MEAN_EXTRA_NODES: 4.777778
+BERLIN_SEVERITY: 50 N: 9 POS_ZERO_NEG: 9 0 0 MEAN_EXTRA_NODES: 805.333333
+BERLIN_SEVERITY: ALL N: 18 POS_ZERO_NEG: 14 4 0 MEAN_EXTRA_NODES: 405.055556
+NEXT_FIGURE_SCHEMA: sf_joint_cases ["joint_case_id", "road_mask_id", "site_mask_id", "road_loss_fraction", "site_loss_fraction", "road_seed", "site_seed", "physical_segments_removed", "directed_arcs_removed", "source_sites_removed", "reserve_safe", "physical_only_reserve_breached", "no_physical_dc_route", "no_outbound_route", "reserve_safe_epfl_reference_match", "observed_mission_success"]
+NEXT_FIGURE_SCHEMA: sf_events ["joint_case_id", "road_mask_id", "site_mask_id", "road_loss_fraction", "site_loss_fraction", "incident_number", "origin_station_number", "outage_class", "selected_dc_source_id", "battery_at_charger_kwh", "minimum_battery_charge_needed_kwh", "epfl_reference_windows_meeting_requirement", "actual_dispatch_origin_observed", "site_availability_observed", "observed_ev_mission_completion"]
+NEXT_FIGURE_SCHEMA: seattle_energy_splits ["road_mask_id", "site_mask_id", "profile", "initial_soc_fraction", "scene_dwell_min", "temporal_split", "events", "dc_topology_opportunities", "reserve_safe_dc_arrivals", "return_leg_reachable_with_capacity", "dc_stops_requiring_charge", "dc_stops_not_requiring_charge", "direct_nocharge_reserve_safe", "one_15min_session_p10_completion", "one_15min_session_p50_completion", "one_15min_session_p90_completion", "direct_or_one_15min_p50_completion", "mean_completion_count_across_447_session_medians", "needed_battery_kwh_median_given_charge_required", "accepted_measured_epfl_sessions", "eta_battery_from_meter_ac_assumed", "charger_live_compatibility_observed", "real_emergency_ev_mission_observed"]
+NEXT_FIGURE_SCHEMA: seattle_focal ["road_mask_id", "dc_site_mask_id", "profile", "starting_soc_fraction", "scene_dwell_minutes", "fixed_incident_count", "dc_topology_opportunity", "reserve_safe_arrival", "direct_nocharge_safe", "via_dc_nocharge_safe", "positive_charge_required_for_dc_return", "dc_p10_completion", "dc_p50_completion", "dc_p90_completion", "direct_or_dc_p50_completion", "incremental_p50_over_direct", "positive_charging_essential_incremental_p50", "no_charge_detour_incremental", "median_positive_battery_charge_required_kwh", "assumed_ac_to_battery_efficiency", "postcharge_success_observed"]
+
+========== FINAL STAGE 0.18AC ==========
+STATUS: FOUR_CITY_MECHANISM_SCHEMA_AND_LONDON_BERLIN_STRATA_AUDITED
+LONDON_STRATA_CSV: CREATED SHA256: 793b2876fcd35d171a6223f9c6f62f542df4f3169241a2fca0be6d867bd6bf30
+BERLIN_SEVERITY_CSV: CREATED SHA256: 03f4089ee960aa231041a19645d34afe16b12bd9379598f59128fcc266702ae9
+AUDIT: CREATED SHA256: 5d4c4ac5630dcc6968b6a4f240243f267b77af112129656a683beac9f9d162b5
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

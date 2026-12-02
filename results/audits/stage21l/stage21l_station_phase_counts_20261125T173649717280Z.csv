@@ -1,0 +1,102 @@
+station_name,train_jan_jun,validation_jul_sep,assessment_oct_dec
+Acton,90,49,21
+Addington,46,42,11
+Barking,124,65,35
+Barnet,42,28,15
+Battersea,56,32,16
+Beckenham,53,30,23
+Bethnal Green,101,43,42
+Bexley,84,48,21
+Biggin Hill,21,7,1
+Brixton,103,76,49
+Bromley,86,74,25
+Chelsea,66,43,31
+Chingford,34,33,20
+Chiswick,72,27,17
+Clapham,75,47,36
+Croydon,110,46,45
+Dagenham,216,108,70
+Deptford,40,14,16
+Dockhead,57,25,23
+Dowgate,102,45,37
+Ealing,66,52,28
+East Greenwich,98,59,21
+East Ham,110,75,33
+Edmonton,109,57,33
+Eltham,75,46,24
+Enfield,113,69,34
+Erith,108,66,26
+Euston,118,60,66
+Feltham,108,86,45
+Finchley,74,42,34
+Forest Hill,44,35,22
+Fulham,70,25,17
+Greenwich,49,21,18
+Hainault,31,31,20
+Hammersmith,93,46,28
+Harrow,66,37,31
+Hayes,72,41,34
+Heathrow,52,26,24
+Hendon,91,51,33
+Heston,93,50,37
+Hillingdon,92,62,39
+Holloway,121,49,48
+Homerton,79,42,28
+Hornchurch,60,51,20
+Hornsey,97,43,31
+Ilford,150,92,56
+Islington,86,51,51
+Kensington,66,28,14
+Kentish Town,115,42,47
+Kingston,38,31,14
+Lambeth,122,71,52
+Lee Green,63,34,13
+Lewisham,51,39,16
+Leyton,83,57,20
+Leytonstone,98,81,40
+Mill Hill,55,27,20
+Millwall,36,19,26
+Mitcham,58,40,16
+New Cross,46,32,15
+New Malden,46,31,15
+Norbury,72,50,27
+North Kensington,92,42,34
+Northolt,95,66,35
+Old Kent Road,84,48,33
+Orpington,123,75,58
+Paddington,141,60,41
+Park Royal,55,52,29
+Peckham,68,44,36
+Plaistow,117,75,53
+Plumstead,180,102,56
+Poplar,116,44,39
+Purley,34,14,15
+Richmond,43,30,18
+Romford,64,43,31
+Ruislip,44,23,10
+Shadwell,56,32,38
+Shoreditch,111,57,41
+Sidcup,90,47,22
+Soho,232,98,75
+Southall,112,74,44
+Southgate,70,45,24
+Stanmore,80,43,19
+Stoke Newington,111,43,37
+Stratford,131,71,55
+Surbiton,59,38,23
+Sutton,63,37,21
+Tooting,102,54,29
+Tottenham,164,95,60
+Twickenham,55,37,18
+Wallington,42,29,13
+Walthamstow,115,65,29
+Wandsworth,69,38,21
+Wembley,102,65,33
+Wennington,66,59,18
+West Hampstead,136,51,59
+West Norwood,76,46,23
+Whitechapel,79,47,47
+Willesden,85,66,36
+Wimbledon,67,34,19
+Woodford,45,35,12
+Woodside,61,44,22

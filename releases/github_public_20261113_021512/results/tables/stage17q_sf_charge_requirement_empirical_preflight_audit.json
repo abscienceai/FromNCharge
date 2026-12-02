@@ -1,0 +1,131 @@
+{
+  "stage": "0.17Q",
+  "status": "SF_CHARGER_15MIN_REQUIREMENTS_AND_MEASURED_SOURCE_PREFLIGHT_AUDITED",
+  "project_root": ".",
+  "created_utc": "2026-11-08T20:33:42.185752+00:00",
+  "source_17p_sha256": "12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088",
+  "source_17o_sha256": "6811f981ed8c1225556640609afff4a3037c226ad6324d73dafcedcd9b2af969",
+  "source_17n_sha256": "adae126196d391d4be0bbdc1c2482778a841b96fc956d47956747d17fdfa0f09",
+  "source_17p_csv_sha256": "eea012b710932f05c8521a453eef3824d113401f88ef412b0ef58770308ffec0",
+  "target_holdout_incidents": 101,
+  "reserve_safe_before_charging": 5,
+  "physical_only_reserve_breached_before_charging": 96,
+  "access_category_counts": {
+    "PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER": 96,
+    "RESERVE_SAFE_CHARGER_PATH_EXISTS": 5
+  },
+  "origin_station_counts": {
+    "35": 85,
+    "19": 5,
+    "51": 5,
+    "9": 6
+  },
+  "reserve_deficit_at_charger_kwh_by_class": {
+    "PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER": {
+      "count": 96,
+      "minimum": 0.812629,
+      "median": 10.166082,
+      "p90": 10.848166,
+      "maximum": 10.848166
+    },
+    "RESERVE_SAFE_CHARGER_PATH_EXISTS": {
+      "count": 5,
+      "minimum": 0.0,
+      "median": 0.0,
+      "p90": 0.0,
+      "maximum": 0.0
+    }
+  },
+  "minimum_battery_side_charge_needed_kwh_by_class": {
+    "PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER": {
+      "count": 96,
+      "minimum": 2.965696,
+      "median": 10.931731,
+      "p90": 11.613815,
+      "maximum": 11.613815
+    },
+    "RESERVE_SAFE_CHARGER_PATH_EXISTS": {
+      "count": 5,
+      "minimum": 1.828776,
+      "median": 1.828776,
+      "p90": 3.882479,
+      "maximum": 3.882479
+    }
+  },
+  "required_avg_battery_side_kw_15min_by_class": {
+    "PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER": {
+      "count": 96,
+      "minimum": 11.862784,
+      "median": 43.726924,
+      "p90": 46.45526,
+      "maximum": 46.45526
+    },
+    "RESERVE_SAFE_CHARGER_PATH_EXISTS": {
+      "count": 5,
+      "minimum": 7.315104,
+      "median": 7.315104,
+      "p90": 15.529916,
+      "maximum": 15.529916
+    }
+  },
+  "empirical_window_source_preflight": {
+    "metadata_file": "results/tables/stage13b_empirical_charging_envelopes.json",
+    "metadata_exists": true,
+    "metadata_sha256": "438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e",
+    "metadata_stage": "0.13B",
+    "source_tasks_keys": [
+      "epfl",
+      "kit"
+    ],
+    "theoretical_15min_battery_gain_eta_090_kwh": {
+      "11kw": 2.475,
+      "50kw": 11.25
+    },
+    "windows_csv": "results/tables/stage13b_measured_ac_15min_windows.csv",
+    "windows_sha256_expected": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+    "windows_sha256_actual": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+    "windows_checksum_verified": true,
+    "windows_rows": 1668,
+    "window_columns": [
+      "source",
+      "session_key",
+      "sample_resolution",
+      "observed_bins",
+      "observed_interval_min",
+      "observed_ac_kwh_uncapped",
+      "observed_ac_kwh_cap_11kw",
+      "observed_ac_kwh_cap_50kw",
+      "coverage_status",
+      "peak_measured_kw"
+    ],
+    "window_energy_candidate_columns": [
+      "observed_ac_kwh_uncapped",
+      "observed_ac_kwh_cap_11kw",
+      "observed_ac_kwh_cap_50kw"
+    ],
+    "window_source_type_counts": {
+      "EPFL_DC_AC_INPUT": 1650,
+      "KIT_LF_AC_PHASE_POWER": 18
+    },
+    "error": null,
+    "empirical_energy_units_verified": false,
+    "measured_sufficiency_test_performed": false
+  },
+  "output_csv": "results/tables/stage17q_sf_15min_charge_requirement.csv",
+  "output_csv_sha256": "a4b8a31fd333671cd77fce44a1c80f487bb2b55b1e20acd7ec722220dc9aea01",
+  "measurement_to_case_15min_feasibility_claimed": false,
+  "observed_ev_charging_or_mission_success": false,
+  "charger_real_time_availability_verified": false,
+  "vehicle_charger_compatibility_verified": false,
+  "initial_SOC_fraction": 0.25,
+  "reserve_SOC_fraction": 0.2,
+  "assumed_scene_duration_min": 30,
+  "initial_energy_kwh": 60,
+  "reserve_energy_kwh": 48,
+  "theoretical_charger_conversion_efficiency": 0.9,
+  "battery_side_power_kw_formula": "4 * required_battery_energy_kWh for 15 minutes",
+  "limitations": "Fixed hypothetical origin station, DC registry proxies, no measured occupancy or compatibility; no driving or charging auxiliary demand; no observed 2025 emergency EV outcomes. Conversion efficiency 0.90 is an assumption.",
+  "previous_results_modified": false,
+  "source_data_modified": false,
+  "prism_modified": false
+}

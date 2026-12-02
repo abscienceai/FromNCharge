@@ -1,0 +1,379 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.6",
+  "generated_utc": "2026-11-07T20:43:23.661953+00:00",
+  "metrics": {
+    "all_incidents": 385142,
+    "all_mobilisations": 375977,
+    "strict_rows": 123606,
+    "strict_unique_incidents": 89990,
+    "strict_outside_bbox_rows": 411,
+    "strict_inside_bbox_rows": 123195,
+    "strict_distinct_station_names": 105,
+    "all_distinct_station_names": 114,
+    "incidents_by_group": [
+      {
+        "group": "False Alarm",
+        "total": 175806,
+        "geocoded": 67283,
+        "inside_bbox": 67073,
+        "geocoded_pct": 38.27
+      },
+      {
+        "group": "Special Service",
+        "total": 155937,
+        "geocoded": 41768,
+        "inside_bbox": 41450,
+        "geocoded_pct": 26.79
+      },
+      {
+        "group": "Fire",
+        "total": 53224,
+        "geocoded": 39059,
+        "inside_bbox": 39009,
+        "geocoded_pct": 73.39
+      },
+      {
+        "group": "NULL",
+        "total": 175,
+        "geocoded": 104,
+        "inside_bbox": 104,
+        "geocoded_pct": 59.43
+      }
+    ],
+    "strict_by_group": [
+      {
+        "group": "False Alarm",
+        "rows": 57951,
+        "unique_incidents": 38969
+      },
+      {
+        "group": "Fire",
+        "rows": 35671,
+        "unique_incidents": 27159
+      },
+      {
+        "group": "Special Service",
+        "rows": 29975,
+        "unique_incidents": 23853
+      },
+      {
+        "group": "NULL",
+        "rows": 9,
+        "unique_incidents": 9
+      }
+    ],
+    "top_10_deployed_stations": [
+      {
+        "name": "Soho",
+        "rows": 10119
+      },
+      {
+        "name": "Paddington",
+        "rows": 8510
+      },
+      {
+        "name": "Lambeth",
+        "rows": 7900
+      },
+      {
+        "name": "North Kensington",
+        "rows": 7865
+      },
+      {
+        "name": "West Hampstead",
+        "rows": 6945
+      },
+      {
+        "name": "Hammersmith",
+        "rows": 6837
+      },
+      {
+        "name": "Brixton",
+        "rows": 6701
+      },
+      {
+        "name": "Kentish Town",
+        "rows": 6533
+      },
+      {
+        "name": "Euston",
+        "rows": 6378
+      },
+      {
+        "name": "Tottenham",
+        "rows": 6243
+      }
+    ],
+    "top_coordinate_repeat_counts": [
+      578,
+      39,
+      33,
+      33,
+      30
+    ],
+    "unique_coordinate_pairs": 138830
+  },
+  "deployment": {
+    "rows": 375977,
+    "deployment_types": [
+      [
+        "Home Station",
+        362122
+      ],
+      [
+        "Other Station",
+        13301
+      ],
+      [
+        "NULL",
+        554
+      ]
+    ]
+  },
+  "official_stations": {
+    "status": "downloaded",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6a5e777813cf36b2315a5ee8/Stations.ods",
+    "sha256": "2ea6a30f6fbf2cd3e8f16c9c4da04625492a051d5c279981f41f4073a9d18ffc",
+    "size_bytes": 216495,
+    "source_snapshot_date": "2025-12-31",
+    "schema_detected": false
+  },
+  "station_matching": {
+    "official_london_station_rows": 0,
+    "matched_unique_deployed_station_names": 0,
+    "matched_mobilisation_rows": 0,
+    "ambiguous_station_names": [],
+    "top_15_unmatched_station_names": [
+      {
+        "name": "Soho",
+        "rows": 10119
+      },
+      {
+        "name": "Paddington",
+        "rows": 8510
+      },
+      {
+        "name": "Lambeth",
+        "rows": 7900
+      },
+      {
+        "name": "North Kensington",
+        "rows": 7865
+      },
+      {
+        "name": "West Hampstead",
+        "rows": 6945
+      },
+      {
+        "name": "Hammersmith",
+        "rows": 6837
+      },
+      {
+        "name": "Brixton",
+        "rows": 6701
+      },
+      {
+        "name": "Kentish Town",
+        "rows": 6533
+      },
+      {
+        "name": "Euston",
+        "rows": 6378
+      },
+      {
+        "name": "Tottenham",
+        "rows": 6243
+      },
+      {
+        "name": "Croydon",
+        "rows": 5662
+      },
+      {
+        "name": "Stoke Newington",
+        "rows": 5615
+      },
+      {
+        "name": "Shoreditch",
+        "rows": 5502
+      },
+      {
+        "name": "Ilford",
+        "rows": 5353
+      },
+      {
+        "name": "Chelsea",
+        "rows": 5294
+      }
+    ],
+    "match_method": "normalized_name_exact",
+    "coordinates_assigned_to_incidents": false
+  },
+  "ods_preview": [
+    {
+      "sheet_name": "Cover_sheet",
+      "nonempty_rows": 14,
+      "first_three_rows": [
+        [
+          "Fire and rescue incident level dataset",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "England, year ending March 2026",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Fire Stations",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "sheet_name": "Datasheet",
+      "nonempty_rows": 1399,
+      "first_three_rows": [
+        [
+          "FRS_FULLNAME",
+          "E_CODE",
+          "STATION_NAME",
+          "STATION_ADDRESS",
+          "STATION_POSTCODE",
+          "STATION_EASTING",
+          "STATION_NORTHING",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Avon",
+          "E31000001",
+          "Avonmouth Fire Station",
+          "St Andrew'S Road Avonmouth Bristol",
+          "BS11 9HQ",
+          "351719",
+          "178596",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Avon",
+          "E31000001",
+          "Bath Fire Station",
+          "Bath Fire Station Cleveland Bridge Bath",
+          "BA2 6PU",
+          "375404",
+          "165596",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "sheet_name": "config",
+      "nonempty_rows": 7,
+      "first_three_rows": [
+        [
+          "Pubdate",
+          "22 July 2026",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Upcoming date",
+          "N/A",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Datacut date",
+          "12-May-26",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "synthetic_records_generated": false,
+  "source_incidents_modified": false,
+  "spatial_routing_performed": false
+}

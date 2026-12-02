@@ -1,0 +1,169 @@
+{
+  "stage": "0.12C",
+  "generated_utc": "2026-11-08T00:18:07.865235+00:00",
+  "tasks": {
+    "psps_geography": {
+      "status": "FULLY_AUDITED",
+      "source_sha256": "6dc4b1ebbe520da2d90c96f74f56f458c3455eb3c94d03b34ae6a03be29a6ae0",
+      "source_worksheet": "Response",
+      "source_counts": {
+        "psps_source_rows": 75,
+        "valid_psps_tract_rows": 75
+      },
+      "geoid_normalization": {
+        "LEADING_ZERO_RESTORED": 75
+      },
+      "county_row_counts": {
+        "06001": 1,
+        "06011": 2,
+        "06013": 6,
+        "06019": 2,
+        "06021": 2,
+        "06029": 15,
+        "06031": 1,
+        "06047": 2,
+        "06053": 7,
+        "06069": 2,
+        "06077": 5,
+        "06079": 3,
+        "06083": 6,
+        "06085": 1,
+        "06089": 12,
+        "06099": 1,
+        "06101": 2,
+        "06103": 4,
+        "06105": 1
+      },
+      "distinct_psps_events": 4,
+      "distinct_census_tracts": 65,
+      "distinct_counties": 19,
+      "san_francisco_county_fips": "06075",
+      "san_francisco_tract_rows": 0,
+      "san_francisco_distinct_events": 0,
+      "san_francisco_customer_account_tract_event_sum": 0,
+      "kern_county_fips": "06029",
+      "kern_county_tract_rows": 15,
+      "example_events": [
+        {
+          "event_id": "PSPS_01132025",
+          "event_begin": "2025-01-12",
+          "event_end": "2025-01-15",
+          "tract_rows": 4,
+          "distinct_tracts": 4,
+          "distinct_counties": 1,
+          "county_fips_list": "06029",
+          "sf_county_tract_rows": 0,
+          "sum_reported_affected_accounts_by_tract": 583,
+          "median_of_reported_tract_median_minutes": 3895.0
+        },
+        {
+          "event_id": "PSPS_01202025",
+          "event_begin": "2025-01-20",
+          "event_end": "2025-01-21",
+          "tract_rows": 4,
+          "distinct_tracts": 4,
+          "distinct_counties": 1,
+          "county_fips_list": "06029",
+          "sf_county_tract_rows": 0,
+          "sum_reported_affected_accounts_by_tract": 582,
+          "median_of_reported_tract_median_minutes": 1471.5
+        },
+        {
+          "event_id": "PSPS_01222025",
+          "event_begin": "2025-01-22",
+          "event_end": "2025-01-24",
+          "tract_rows": 4,
+          "distinct_tracts": 4,
+          "distinct_counties": 1,
+          "county_fips_list": "06029",
+          "sf_county_tract_rows": 0,
+          "sum_reported_affected_accounts_by_tract": 579,
+          "median_of_reported_tract_median_minutes": 2427.5
+        },
+        {
+          "event_id": "PSPS_06192025",
+          "event_begin": "2025-06-18",
+          "event_end": "2025-06-22",
+          "tract_rows": 63,
+          "distinct_tracts": 63,
+          "distinct_counties": 19,
+          "county_fips_list": "06001;06011;06013;06019;06021;06029;06031;06047;06053;06069;06077;06079;06083;06085;06089;06099;06101;06103;06105",
+          "sf_county_tract_rows": 0,
+          "sum_reported_affected_accounts_by_tract": 16223,
+          "median_of_reported_tract_median_minutes": 1375.0
+        }
+      ],
+      "rejected_samples": [],
+      "duplicate_event_tract_pairs": 0,
+      "tract_csv": "results/tables/stage12c_psps_2025_tracts.csv",
+      "tract_csv_sha256": "222837b23275318ab78cfb0f42172e58519abe71132b9090aec1a4fec2dc04b6",
+      "event_csv": "results/tables/stage12c_psps_2025_by_event.csv",
+      "event_csv_sha256": "47ad602a2291bc96b3ff45aae7ec4f8185ee56bb52055924430fba187c116549",
+      "limitations": [
+        "PSPS tract data are utility-submitted.",
+        "Event periods are not per-tract switch timestamps.",
+        "Tract median outage is not charger outage duration.",
+        "Affected customer-account sums across events do not represent unique customers.",
+        "Tract records do not show which charging stations lost power."
+      ]
+    },
+    "eia_utility_baselines": {
+      "status": "REVERIFIED",
+      "utilities": {
+        "14328": {
+          "label": "PG&E broad-service-area reference",
+          "name": "Pacific Gas & Electric Co.",
+          "utility_id": "14328",
+          "state": "CA",
+          "saidi_all_min_per_customer_year": 272.6,
+          "saifi_all_per_customer_year": 1.63,
+          "saidi_without_major_days": 207.8,
+          "reported_customers": 5633083.0
+        },
+        "15500": {
+          "label": "Puget Sound Energy comparison only",
+          "name": "Puget Sound Energy Inc",
+          "utility_id": "15500",
+          "state": "WA",
+          "saidi_all_min_per_customer_year": 580.0,
+          "saifi_all_per_customer_year": 1.6,
+          "saidi_without_major_days": 178.0,
+          "reported_customers": 1258468.0
+        },
+        "16868": {
+          "label": "Seattle City Light reference",
+          "name": "City of Seattle - (WA)",
+          "utility_id": "16868",
+          "state": "WA",
+          "saidi_all_min_per_customer_year": 157.8,
+          "saifi_all_per_customer_year": 1.038,
+          "saidi_without_major_days": 129.3,
+          "reported_customers": 527764.0
+        }
+      }
+    },
+    "seattle_unparsed_permit": {
+      "status": "UNPARSED_ROW_IDENTIFIED",
+      "source_rows": 59,
+      "unparsed_rows": 1,
+      "examples": [
+        {
+          "permit_number": "SUFUN0004771",
+          "start_date": "2924 Jun 16 12:00:00 AM",
+          "end_date": "2924 Jun 16 12:00:00 AM",
+          "start_parse_mode": "UNSUPPORTED_FORMAT",
+          "end_parse_mode": "UNSUPPORTED_FORMAT"
+        }
+      ],
+      "2025_complete_historical_inventory": false
+    }
+  },
+  "raw_source_files_modified": false,
+  "road_graphs_modified": false,
+  "synthetic_empirical_records_generated": false,
+  "evidence_matrix": {
+    "file": "results/tables/stage12c_four_city_evidence_matrix.csv",
+    "sha256": "69144c711fab3c19a765433e385fc794208d24afb24524bc2bdc56daac851cad",
+    "city_count": 4
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "mask": "corridor_q25__equal164__rep00",
+  "rep": 1,
+  "soc": 0.17,
+  "outcome_fingerprint": "0cbf7cd7ca3e7af6d403b927122c8f91a66dbbea597d7b97fd33868def4ba5a7",
+  "outcome_changes": [
+    [
+      "Lee Green",
+      -71,
+      -10
+    ],
+    [
+      "Lewisham",
+      70,
+      15
+    ]
+  ],
+  "station_details": [
+    {
+      "station": "Lee Green",
+      "standard_site": 48,
+      "minimax_site": -1,
+      "frozen_train": 0,
+      "standard_train": 71,
+      "minimax_train": 0,
+      "frozen_holdout": 0,
+      "standard_holdout": 10,
+      "minimax_holdout": 0,
+      "train_delta": -71,
+      "holdout_delta": -10,
+      "standard_loss": 0,
+      "minimax_loss": 0
+    },
+    {
+      "station": "Lewisham",
+      "standard_site": -1,
+      "minimax_site": 48,
+      "frozen_train": 70,
+      "standard_train": 0,
+      "minimax_train": 70,
+      "frozen_holdout": 15,
+      "standard_holdout": 0,
+      "minimax_holdout": 15,
+      "train_delta": 70,
+      "holdout_delta": 15,
+      "standard_loss": 15,
+      "minimax_loss": 0
+    }
+  ],
+  "standard_worst_stations": [
+    "Lewisham"
+  ],
+  "minimax_worst_stations": []
+}

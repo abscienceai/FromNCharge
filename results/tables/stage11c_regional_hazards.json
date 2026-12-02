@@ -1,0 +1,210 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.11C",
+  "generated_utc": "2026-11-08T00:02:05.737629+00:00",
+  "sources": {
+    "london_flood_warnings": {
+      "status": "2025_WARNINGS_EXTRACTED",
+      "source_xml_row_elements": 85984,
+      "2025_national_warning_rows": 4249,
+      "2025_distinct_date_code_type_keys": 4249,
+      "distinct_warning_area_codes": 1279,
+      "london_text_candidate_rows": 247,
+      "london_text_candidate_codes": 72,
+      "thames_text_candidate_rows": 299,
+      "2025_months": {
+        "2025-01": 1393,
+        "2025-02": 256,
+        "2025-03": 181,
+        "2025-04": 57,
+        "2025-05": 39,
+        "2025-06": 72,
+        "2025-07": 69,
+        "2025-08": 10,
+        "2025-09": 284,
+        "2025-10": 257,
+        "2025-11": 748,
+        "2025-12": 883
+      },
+      "2025_warning_types": {
+        "Flood Warning": 713,
+        "Flood Alert": 1564,
+        "Update Flood Alert": 217,
+        "Update Flood Warning": 16,
+        "Severe Flood Warning": 1,
+        "Flood alert": 1367,
+        "Flood warning": 371
+      },
+      "top_operational_areas": [
+        [
+          "West Midlands - East",
+          383
+        ],
+        [
+          "West Midlands - West",
+          339
+        ],
+        [
+          "Yorkshire - North and East",
+          304
+        ],
+        [
+          "Solent and South Downs",
+          285
+        ],
+        [
+          "East Midlands",
+          283
+        ],
+        [
+          "Wessex - South",
+          263
+        ],
+        [
+          "Cumbria and Lancashire - Cumbria",
+          258
+        ],
+        [
+          "East Anglia - Essex, Norfolk and Suffolk",
+          255
+        ],
+        [
+          "Wessex - North",
+          235
+        ],
+        [
+          "Thames",
+          223
+        ],
+        [
+          "Devon and Cornwall - Devon",
+          218
+        ],
+        [
+          "Kent S London and E Sussex",
+          185
+        ],
+        [
+          "Devon and Cornwall - Cornwall and IOS",
+          183
+        ],
+        [
+          "Gtr Mancs Mersey and Ches",
+          177
+        ],
+        [
+          "Lincs and Northants",
+          137
+        ],
+        [
+          "Yorkshire - South and West",
+          133
+        ],
+        [
+          "East Anglia - Cambridgeshire and Bedfordshire",
+          127
+        ],
+        [
+          "Cumbria and Lancashire - Lancashire",
+          106
+        ]
+      ],
+      "london_candidate_area_examples": [
+        [
+          "Kent S London and E Sussex",
+          185
+        ],
+        [
+          "Herts and North London",
+          60
+        ],
+        [
+          "East Anglia - Essex, Norfolk and Suffolk",
+          2
+        ]
+      ],
+      "london_candidate_name_examples": [
+        "Tidal Thames riverside from Putney Bridge to Teddington Weir",
+        "Isle of Sheppey and coast from Kemsley to Seasalter",
+        "River Beult from Pluckley and Bethersden to Stilebridge",
+        "Lower River Medway",
+        "Tidal Thames riverside from the Thames Barrier to Putney Bridge",
+        "Coast from Whitstable to Margate",
+        "Tidal Medway, Medway estuary and Isle of Grain",
+        "Coast from Dartford to Allhallows",
+        "Upper River Stour",
+        "Rivers Tillingham and Brede",
+        "River Rother and its tributaries from Turks Bridge to the Royal Military Canal",
+        "Upper River Medway"
+      ],
+      "unparsed_2025_dates": 0,
+      "repeated_date_rows_needing_review": 1,
+      "national_csv": "results/tables/ea_all_2025_warning_rows.csv",
+      "national_sha256": "07d3fe1edca6b5fe55f62ceb53f419980dc76677718866b9acaf5745b17c6ef9",
+      "london_candidate_csv": "results/tables/ea_2025_london_text_candidates.csv",
+      "london_candidate_sha256": "47a2cbfb8352e5fbc0e82a35f7f7b2ac68ff42454045a4e0415a79c68b150c73",
+      "london_boundary_validated": false,
+      "warning_to_actual_flood_validated": false,
+      "note": "Operational AREA labels do not define Greater London geography. Text matches are provisional candidates only."
+    },
+    "seattle_noaa_zones": {
+      "status": "SEATTLE_ZONE_LABELS_AUDITED",
+      "washington_zone_records": 149,
+      "seattle_named_zone_records": 4,
+      "regional_broad_zone_records": 4,
+      "seattle_named_zone_names": {
+        "SEATTLE AND VICINITY": 3,
+        "CITY OF SEATTLE": 1
+      },
+      "seattle_named_event_types": {
+        "High Wind": 1,
+        "Strong Wind": 1,
+        "Winter Weather": 1,
+        "Heat": 1
+      },
+      "seattle_named_event_ids": [
+        "1236116",
+        "1236125",
+        "1236073",
+        "1294922"
+      ],
+      "all_washington_zone_types": {
+        "Wildfire": 38,
+        "Heavy Snow": 36,
+        "High Wind": 33,
+        "Winter Storm": 1,
+        "Winter Weather": 22,
+        "Strong Wind": 9,
+        "Avalanche": 2,
+        "Dust Storm": 2,
+        "Frost/Freeze": 3,
+        "Heat": 2,
+        "Coastal Flood": 1
+      },
+      "all_washington_zone_months": {
+        "2025-01": 9,
+        "2025-02": 56,
+        "2025-03": 5,
+        "2025-04": 6,
+        "2025-05": 3,
+        "2025-06": 1,
+        "2025-07": 11,
+        "2025-08": 14,
+        "2025-09": 10,
+        "2025-10": 10,
+        "2025-11": 9,
+        "2025-12": 15
+      },
+      "date_parse_failures": 0,
+      "exact_named_zone_csv": "results/tables/noaa_2025_seattle_named_zones.csv",
+      "exact_named_zone_sha256": "90b82b16233eedf8fe90c2a583be763b2b267759ffcc78c654a1024c7733a474",
+      "seattle_city_polygon_validated": false,
+      "observed_road_damage_validated": false,
+      "note": "NOAA named forecast zones have their own boundaries; do not treat them as Seattle city administrative limits."
+    }
+  },
+  "observed_power_outages_established": false,
+  "observed_road_closures_established": false,
+  "synthetic_records_created": false,
+  "raw_sources_modified": false
+}

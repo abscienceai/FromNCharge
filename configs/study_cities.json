@@ -1,0 +1,30 @@
+[
+  {
+    "id": "san_francisco",
+    "city": "San Francisco",
+    "country": "USA",
+    "primary_hazard": "earthquake",
+    "status": "data_audit_pending"
+  },
+  {
+    "id": "seattle",
+    "city": "Seattle",
+    "country": "USA",
+    "primary_hazard": "severe_storm",
+    "status": "data_audit_pending"
+  },
+  {
+    "id": "berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "primary_hazard": "compound_infrastructure_failure",
+    "status": "monthly_source_audited"
+  },
+  {
+    "id": "london",
+    "city": "London",
+    "country": "United Kingdom",
+    "primary_hazard": "urban_flooding",
+    "status": "data_audit_pending"
+  }
+]

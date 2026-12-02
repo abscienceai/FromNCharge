@@ -1,0 +1,132 @@
+{
+  "stage": "0.14A",
+  "status": "CROSS_YEAR_CHARGER_ACCESS_STRESS_COMPUTED",
+  "created_utc": "2026-11-08T02:20:23.777501+00:00",
+  "empirical_2025_station_incident_pairs": 16480,
+  "distinct_2025_incidents": 13328,
+  "fire_stations": 101,
+  "split_counts": {
+    "train": 13384,
+    "holdout": 3096
+  },
+  "charger_registry_snapshot_year": 2026,
+  "charger_registry_complete_for_london": false,
+  "charger_registry_source": "TfL rapid charging subset",
+  "charger_qc": {
+    "source_rows": 583,
+    "outside_largest_scc": 5,
+    "routing_candidates": 578,
+    "candidate_unique_road_nodes": 357,
+    "duplicate_source_id_values": 0
+  },
+  "access_flag_values": {
+    "0": 583
+  },
+  "status_flag_values": {
+    "not_live_verified": 583
+  },
+  "snap_quality_values": {
+    "LE_150M": 582,
+    "LE_500M": 1
+  },
+  "road_graph": {
+    "road_nodes": 1035917,
+    "original_directed_edges": 1977740,
+    "unique_directed_node_pairs": 1977740,
+    "largest_strong_component_nodes": 1009373,
+    "largest_strong_component_fraction": 0.974376
+  },
+  "baseline": {
+    "station_to_candidate_charger": {
+      "n": 101,
+      "reachable_n": 101,
+      "reachable_fraction": 1.0,
+      "within_2km_fraction": 0.732673,
+      "within_5km_fraction": 0.990099,
+      "within_10km_fraction": 1.0,
+      "median_reachable_km": 1.3885,
+      "p90_reachable_km": 3.0232
+    },
+    "incident_to_candidate_charger": {
+      "n": 13328,
+      "reachable_n": 13328,
+      "reachable_fraction": 1.0,
+      "within_2km_fraction": 0.632053,
+      "within_5km_fraction": 0.968187,
+      "within_10km_fraction": 0.999775,
+      "median_reachable_km": 1.5534,
+      "p90_reachable_km": 3.7463
+    },
+    "candidate_charger_to_station": {
+      "n": 101,
+      "reachable_n": 101,
+      "reachable_fraction": 1.0,
+      "within_2km_fraction": 0.742574,
+      "within_5km_fraction": 0.990099,
+      "within_10km_fraction": 1.0,
+      "median_reachable_km": 1.3752,
+      "p90_reachable_km": 2.8784
+    },
+    "candidate_charger_to_incident": {
+      "n": 13328,
+      "reachable_n": 13328,
+      "reachable_fraction": 1.0,
+      "within_2km_fraction": 0.633028,
+      "within_5km_fraction": 0.969013,
+      "within_10km_fraction": 0.999775,
+      "median_reachable_km": 1.5587,
+      "p90_reachable_km": 3.6951
+    }
+  },
+  "stress_runs": 14,
+  "stress_design": [
+    [
+      0.0,
+      1
+    ],
+    [
+      0.25,
+      3
+    ],
+    [
+      0.5,
+      3
+    ],
+    [
+      0.75,
+      3
+    ],
+    [
+      0.9,
+      3
+    ],
+    [
+      1.0,
+      1
+    ]
+  ],
+  "station_csv": "results/tables/stage14a_london_station_charger_access.csv",
+  "station_csv_sha256": "4c55f985d357fc0c46cb3a30218316dfd710d3083cf5752042e0103da3eb0e7d",
+  "incident_csv": "results/tables/stage14a_london_incident_charger_access.csv",
+  "incident_csv_sha256": "5ae00422fb173403916b96ac205c8547580e84344ffdc281893011f478356f05",
+  "stress_csv": "results/tables/stage14a_london_charger_loss_stress.csv",
+  "stress_csv_sha256": "d2897effc7d548c8fb548e24659bd2626b5a566bb76bf9b5bedd9660b358a238",
+  "charger_input_sha256": "61de2b86c7406e6735715ba453a0c820f702b7a3ed6d36cc733a1457e0c11a18",
+  "incident_input_sha256": "1cb18da06ab62374046b750c08e87f9b5b488f0ee3fb92f8064207389cff7319",
+  "real_routes_input_sha256": "8c22d58169bcfbe3ac37fe2e4f49f276588ae0ba1857ca8b28d826a615d0144a",
+  "limitations": [
+    "Overlay combines 2025 missions with a 2026 charging registry.",
+    "Listed chargers are not verified available or operational.",
+    "Charging registry is a subset, not all London chargers.",
+    "Random charger losses are counterfactual, not historical outages.",
+    "Road connections remain intact in this stage.",
+    "Nearest charger access does not establish charging detour feasibility.",
+    "Charger capacity, queues and power supply are unverified.",
+    "Outward and return nearest-charger calculations may select different sites.",
+    "No emergency EV mission completion is observed."
+  ],
+  "raw_sources_modified": false,
+  "existing_road_graphs_modified": false,
+  "empirical_measurements_modified": false,
+  "counterfactual_scenario_results_generated": true
+}

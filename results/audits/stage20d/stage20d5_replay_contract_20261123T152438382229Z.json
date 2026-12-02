@@ -1,0 +1,375 @@
+{
+  "stage": "0.20D-5",
+  "status": "INSPECTION_ONLY",
+  "engine_sha256": "129c196de6bc0dd8c3101f6bb745746ca6dff62230fedb6326bbf97534360fc8",
+  "scenarios_sha256": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+  "negative_scenarios": 22,
+  "distinct_condition_groups": 3,
+  "representatives": [
+    {
+      "mask_id": "corridor_q25__equal164__rep00",
+      "road_variant": "corridor_q25",
+      "site_loss_fraction": "0.5",
+      "site_replicate": "2",
+      "site_seed": "20266110",
+      "ports_per_site": "2",
+      "vehicle_profile": "scenario_H",
+      "starting_soc": "0.25",
+      "measured_source": "EPFL",
+      "reserve_policy": "physical_nonnegative",
+      "holdout_pairs": "3096",
+      "unreachable_pairs": "75",
+      "old_nocharge_feasible": "2467",
+      "new_nocharge_feasible": "2364",
+      "old_charging_feasible": "2970",
+      "frozen_charging_feasible": "2854",
+      "refitted_charging_feasible": "2853",
+      "frozen_vs_old_pp": "-3.74677",
+      "refit_vs_old_pp": "-3.77907",
+      "refit_vs_frozen_pp": "-0.0323",
+      "holdout_used_for_fit": "0",
+      "observed_outage": "0"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "road_variant": "corridor_q75",
+      "site_loss_fraction": "0.9",
+      "site_replicate": "2",
+      "site_seed": "20270110",
+      "ports_per_site": "1",
+      "vehicle_profile": "scenario_M",
+      "starting_soc": "0.15",
+      "measured_source": "EPFL",
+      "reserve_policy": "physical_nonnegative",
+      "holdout_pairs": "3096",
+      "unreachable_pairs": "0",
+      "old_nocharge_feasible": "0",
+      "new_nocharge_feasible": "0",
+      "old_charging_feasible": "1698",
+      "frozen_charging_feasible": "1616",
+      "refitted_charging_feasible": "1614",
+      "frozen_vs_old_pp": "-2.648579",
+      "refit_vs_old_pp": "-2.713178",
+      "refit_vs_frozen_pp": "-0.064599",
+      "holdout_used_for_fit": "0",
+      "observed_outage": "0"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "road_variant": "corridor_q75",
+      "site_loss_fraction": "0.9",
+      "site_replicate": "3",
+      "site_seed": "20270111",
+      "ports_per_site": "1",
+      "vehicle_profile": "scenario_M",
+      "starting_soc": "0.15",
+      "measured_source": "EPFL",
+      "reserve_policy": "physical_nonnegative",
+      "holdout_pairs": "3096",
+      "unreachable_pairs": "0",
+      "old_nocharge_feasible": "0",
+      "new_nocharge_feasible": "0",
+      "old_charging_feasible": "1856",
+      "frozen_charging_feasible": "1832",
+      "refitted_charging_feasible": "1817",
+      "frozen_vs_old_pp": "-0.775194",
+      "refit_vs_old_pp": "-1.25969",
+      "refit_vs_frozen_pp": "-0.484496",
+      "holdout_used_for_fit": "0",
+      "observed_outage": "0"
+    }
+  ],
+  "checkpoint_report": [
+    {
+      "mask_id": "corridor_q25__equal164__rep00",
+      "files": {
+        "routes": {
+          "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep00.csv",
+          "exists": true,
+          "sha256": "5c1bd2a584ede77eed0ccb3fbce6dd4c60112b1b4e7c62b9c87dbe23cdf457e9"
+        },
+        "scenario_checkpoint": {
+          "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep00_scenarios.csv",
+          "exists": true,
+          "sha256": "64e45f92dfcc47aad7d8da01e64fb399cab1a84b030cc30ff4d122e1ad701e4c"
+        },
+        "station_checkpoint": {
+          "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep00_stations.csv",
+          "exists": true,
+          "sha256": "abc1d1fb075a8ec17a722b17f0bc35d26bfd5f4cbeeae5851022a38280b3f560"
+        },
+        "checkpoint_audit": {
+          "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep00_audit.json",
+          "exists": true,
+          "sha256": "cd66bc97d42cc7de1e3726c61b8b70e8b5b063949e8107408c63b819df2f0480"
+        }
+      }
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "files": {
+        "routes": {
+          "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep00.csv",
+          "exists": true,
+          "sha256": "09ac7f34053d9013eb26489232b502f3f4d68a5bd9b9970522c854c5f009610a"
+        },
+        "scenario_checkpoint": {
+          "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q75__equal164__rep00_scenarios.csv",
+          "exists": true,
+          "sha256": "531ac170912c4d3f75f1a144364e6e33573b7b909fc2ba4acdce40bf68570b12"
+        },
+        "station_checkpoint": {
+          "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q75__equal164__rep00_stations.csv",
+          "exists": true,
+          "sha256": "8329b33bfae35f68b7b7080b8f65ac4706106c77f4340475658f81740ffccde8"
+        },
+        "checkpoint_audit": {
+          "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q75__equal164__rep00_audit.json",
+          "exists": true,
+          "sha256": "58202178c8c446c7acf36a61f264c18f37fd373a861b223174c44bec33029c97"
+        }
+      }
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "files": {
+        "routes": {
+          "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep00.csv",
+          "exists": true,
+          "sha256": "09ac7f34053d9013eb26489232b502f3f4d68a5bd9b9970522c854c5f009610a"
+        },
+        "scenario_checkpoint": {
+          "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q75__equal164__rep00_scenarios.csv",
+          "exists": true,
+          "sha256": "531ac170912c4d3f75f1a144364e6e33573b7b909fc2ba4acdce40bf68570b12"
+        },
+        "station_checkpoint": {
+          "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q75__equal164__rep00_stations.csv",
+          "exists": true,
+          "sha256": "8329b33bfae35f68b7b7080b8f65ac4706106c77f4340475658f81740ffccde8"
+        },
+        "checkpoint_audit": {
+          "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q75__equal164__rep00_audit.json",
+          "exists": true,
+          "sha256": "58202178c8c446c7acf36a61f264c18f37fd373a861b223174c44bec33029c97"
+        }
+      }
+    }
+  ],
+  "imports": [
+    "import os",
+    "import csv",
+    "import hashlib",
+    "import json",
+    "import math",
+    "import sys",
+    "from collections import Counter",
+    "from pathlib import Path",
+    "import numpy as np",
+    "from scipy.optimize import linear_sum_assignment",
+    "from stage10e_london_incident_pilot import (\n    read_db, load_graph, load_stations\n)",
+    "from stage15a_full_london_joint import verify_load",
+    "from stage14e_joint_mission_capacity import (\n    build_thresholds, gains_by_site, slot_matrix,\n    remove_arcs, reroute, site_masks\n)",
+    "from stage15e_joint_dispatch_charge import (\n    mission_tables, disrupted_thresholds\n)",
+    "from stage15g_strict_assignment_audit import strict_assignment"
+  ],
+  "function_definitions": [
+    {
+      "function": "build_thresholds",
+      "file": "src/simulation/stage14e_joint_mission_capacity.py",
+      "first_line": 376,
+      "last_line": 481
+    },
+    {
+      "function": "slot_matrix",
+      "file": "src/simulation/stage14e_joint_mission_capacity.py",
+      "first_line": 627,
+      "last_line": 682
+    },
+    {
+      "function": "gains_by_site",
+      "file": "src/simulation/stage14e_joint_mission_capacity.py",
+      "first_line": 718,
+      "last_line": 793
+    },
+    {
+      "function": "mission_tables",
+      "file": "src/simulation/stage15e_joint_dispatch_charge.py",
+      "first_line": 135,
+      "last_line": 184
+    },
+    {
+      "function": "disrupted_thresholds",
+      "file": "src/simulation/stage15e_joint_dispatch_charge.py",
+      "first_line": 289,
+      "last_line": 404
+    },
+    {
+      "function": "strict_assignment",
+      "file": "src/simulation/stage15g_strict_assignment_audit.py",
+      "first_line": 104,
+      "last_line": 151
+    },
+    {
+      "function": "exact",
+      "file": "src/simulation/stage15h_cluster_bootstrap.py",
+      "first_line": 109,
+      "last_line": 115
+    },
+    {
+      "function": "totals",
+      "file": "src/simulation/stage16d_equal164_pilot.py",
+      "first_line": 78,
+      "last_line": 82
+    },
+    {
+      "function": "exact",
+      "file": "src/simulation/stage16d_equal164_pilot.py",
+      "first_line": 85,
+      "last_line": 120
+    },
+    {
+      "function": "totals",
+      "file": "src/simulation/stage16d_equal164_singlemask.py",
+      "first_line": 79,
+      "last_line": 83
+    },
+    {
+      "function": "exact",
+      "file": "src/simulation/stage16d_equal164_singlemask.py",
+      "first_line": 86,
+      "last_line": 121
+    },
+    {
+      "function": "exact",
+      "file": "src/validation/stage19a_epfl_cohort_preflight.py",
+      "first_line": 62,
+      "last_line": 68
+    },
+    {
+      "function": "exact",
+      "file": "src/validation/stage19c_epfl_distribution_lineage.py",
+      "first_line": 46,
+      "last_line": 52
+    }
+  ],
+  "event_data_wiring_lines": [
+    "0029 from stage15a_full_london_joint import verify_load",
+    "0030 from stage14e_joint_mission_capacity import (",
+    "0031     build_thresholds, gains_by_site, slot_matrix,",
+    "0032     remove_arcs, reroute, site_masks",
+    "0033 )",
+    "0034 from stage15e_joint_dispatch_charge import (",
+    "0035     mission_tables, disrupted_thresholds",
+    "0036 )",
+    "0037 from stage15g_strict_assignment_audit import strict_assignment",
+    "0038 ",
+    "0039 ",
+    "0071     tmp = p.with_suffix(p.suffix + '.tmp')",
+    "0072     with tmp.open('w', encoding='utf-8', newline='') as f:",
+    "0073         w = csv.DictWriter(f, fieldnames=list(data[0]))",
+    "0074         w.writeheader()",
+    "0075         w.writerows(data)",
+    "0109     sidx[r] = c",
+    "0110 ",
+    "0111     chk, count, score, cost = strict_assignment(",
+    "0112         valid, finish, slots, gain",
+    "0113     )",
+    "0183     ) = verify_load()",
+    "0184 ",
+    "0185     names = list(names)",
+    "0186     if len(names) != 101 or len(site_osm) != 357:",
+    "0187         raise ValueError('Station/charger cohort mismatch')",
+    "0190         a, 'roundtrip_csv', 'roundtrip_csv_sha256'",
+    "0191     )",
+    "0192     tasks, ids = mission_tables(mission_file, set(names))",
+    "0193     original = build_thresholds(a, names, tasks, profiles)",
+    "0194 ",
+    "0195     pairs = {",
+    "0203         (name, incident)",
+    "0204         for name in names",
+    "0205         for incident, split in ids[name]",
+    "0206         if split == 'holdout'",
+    "0207     }",
+    "0241     }[mid]",
+    "0242 ",
+    "0243     route = R / d['checkpoint_dir'] / (mid + '.csv')",
+    "0244     meta = route.with_suffix('.json')",
+    "0245     if not route.is_file() or not meta.is_file():",
+    "0342         raise ValueError('Mission threshold input incomplete')",
+    "0343 ",
+    "0344     new = disrupted_thresholds(",
+    "0345         names, tasks, ids, alt, profiles",
+    "0346     )",
+    "0359         )",
+    "0360 ",
+    "0361     intact_thresholds = disrupted_thresholds(",
+    "0362         names, tasks, ids, reference, profiles",
+    "0363     )",
+    "0364 ",
+    "0365     for cohort in ('train_jan_sep', 'holdout_oct_dec'):",
+    "0366         for pname, soc in (",
+    "0367             ('scenario_M', .15), ('scenario_H', .25)",
+    "0502 ",
+    "0503         for ports in (1, 2):",
+    "0504             old_valid, old_finish, old_slots = slot_matrix(",
+    "0505                 out0, back0, retained, ports",
+    "0506             )",
+    "0507             valid, finish, slots = slot_matrix(",
+    "0508                 out1, back1, retained, ports",
+    "0509             )",
+    "0519                 policy = 'physical_nonnegative'",
+    "0520 ",
+    "0521                 old_train = gains_by_site(",
+    "0522                     original[('train_jan_sep', pname, soc)],",
+    "0523                     profiles[pname], soc, medians[source],",
+    "0524                     out0, back0, policy",
+    "0525                 )",
+    "0526                 old_test = gains_by_site(",
+    "0527                     original[('holdout_oct_dec', pname, soc)],",
+    "0528                     profiles[pname], soc, medians[source],",
+    "0529                     out0, back0, policy",
+    "0530                 )",
+    "0531                 new_train = gains_by_site(",
+    "0532                     new[('train_jan_sep', pname, soc)],",
+    "0533                     profiles[pname], soc, medians[source],",
+    "0534                     out1, back1, policy",
+    "0535                 )",
+    "0536                 new_test = gains_by_site(",
+    "0537                     new[('holdout_oct_dec', pname, soc)],",
+    "0538                     profiles[pname], soc, medians[source],",
+    "0539                     out1, back1, policy",
+    "0540                 )",
+    "0541 ",
+    "0542                 old_sel, slot_sel = exact(",
+    "0543                     old_valid, old_finish,",
+    "0544                     old_slots, old_train",
+    "0545                 )",
+    "0546                 ref_sel, _ = exact(",
+    "0547                     valid, finish, slots, new_train",
+    "0548                 )",
+    "0549 ",
+    "0550                 old_gain = totals(old_test, old_sel)",
+    "0551                 frozen = totals(new_test, old_sel)",
+    "0552 ",
+    "0553                 for i, sl in enumerate(slot_sel):",
+    "0555                         frozen[i] = 0",
+    "0556 ",
+    "0557                 ref_gain = totals(new_test, ref_sel)",
+    "0558 ",
+    "0559                 ob = original[",
+    "0560                     ('holdout_oct_dec', pname, soc)",
+    "0561                 ]['baseline']",
+    "0562                 nb = new[",
+    "0563                     ('holdout_oct_dec', pname, soc)",
+    "0564                 ]['baseline']",
+    "0565 ",
+    "0619                         holdout_pairs=sum(",
+    "0620                             split == 'holdout'",
+    "0621                             for _, split in ids[name]",
+    "0622                         ),",
+    "0623                         old_feasible=int("
+  ],
+  "simulation_executed": false,
+  "existing_results_modified": false
+}

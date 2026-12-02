@@ -1,0 +1,33 @@
+{
+  "epfl_eta90_battery_kwh_percentiles": {
+    "p10": 4.3351516,
+    "p50": 7.601917,
+    "p90": 9.847786800000002
+  },
+  "epfl_sessions": 447,
+  "focal_csv": "results/tables/stage18s_seattle_charge_essential_focus_summary.csv",
+  "focal_csv_sha256": "ac3297975005ecdb26fb1bc732c908c6a8be113c1699d1f2dd8631449920e516",
+  "focal_mechanism_rows": 70,
+  "joint_scenario_split_rows_replayed": 8568,
+  "near_p50_threshold_focal_comparisons": 0,
+  "nocharge_dc_detour_incremental_cases": 0,
+  "road_site_cells_replayed": 119,
+  "scientific_contract": {
+    "battery_energy_eta90_assumed": true,
+    "charge_rescue_requires_positive_energy": true,
+    "charger_compatibility_verified": false,
+    "charger_queue_and_idle_auxiliary_modelled": false,
+    "direct_return_must_be_infeasible_for_rescue": true,
+    "existing_turkish_manuscript_modified": false,
+    "nearest_dc_not_optimized_for_completion": true,
+    "observed_emergency_ev_charging": false,
+    "pilot_not_citywide_population": true,
+    "prior_results_modified": false,
+    "source_data_modified": false
+  },
+  "stage": "0.18S",
+  "status": "SEATTLE_8568_EPFL_MEASURED_RETURN_AND_CHARGE_ESSENTIAL_GAINS_INDEPENDENTLY_AUDITED",
+  "upstream_18m_audit_sha256": "6523f1ca427192b6573102f55a3a3064611806d040fa14ed695aa30a09942c96",
+  "upstream_18q_audit_sha256": "ec927e9627b9c4d9af2fd3867c673cd64717cbe579637ac58892e7691173c5b1",
+  "upstream_18r_audit_sha256": "056c65e21b49ef1919660aeef375db2418f95ed4d9b406ecba6ce26c182b088c"
+}

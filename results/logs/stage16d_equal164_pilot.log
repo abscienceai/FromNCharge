@@ -1,0 +1,35 @@
+========== FROMNCHARGE 0.16C-D PILOT ==========
+[LIVE] Upstream SHA256 and 33 masks verified
+[LIVE] Pilot mask: original101__equal164__rep00 | Holdout routes: 3096
+[LIVE] Unreachable: 21 | Detoured >10m: 706
+[LIVE] Loading London graph and SCC labels
+[LIVE] Charger baseline max error m: 0.0005
+[LIVE] Charger routes recomputed; directed arcs removed: 164
+[LIVE] Completed site mask: 0.0 rep 1 | scenarios: 4
+[LIVE] Completed site mask: 0.5 rep 1 | scenarios: 8
+[LIVE] Completed site mask: 0.5 rep 2 | scenarios: 12
+[LIVE] Completed site mask: 0.5 rep 3 | scenarios: 16
+[LIVE] Completed site mask: 0.9 rep 1 | scenarios: 20
+[LIVE] Completed site mask: 0.9 rep 2 | scenarios: 24
+[LIVE] Completed site mask: 0.9 rep 3 | scenarios: 28
+[LIVE] Completed site mask: 1.0 rep 1 | scenarios: 32
+
+========== FINAL 0.16C-D PILOT ==========
+STATUS: PILOT_COMPUTED_NOT_FULL_33
+MASK_ID: original101__equal164__rep00
+DIRECTED_ARCS_REMOVED: 164
+SCENARIOS: 32
+STATION_ROWS: 3232
+HOLDOUT_PAIRS: 3096
+HOLDOUT_NEWLY_UNREACHABLE: 21
+HOLDOUT_DETOURED_GT10M: 706
+SCENARIO_SHA256: 25cb39f0dae82ca1ed96b0db6ed47f2da738657dd0acb4823bb7d05e3d4b2e21
+STATION_SHA256: 185733ea0214a6409da8630d7a01a45663446ec0f655c3ed1e97fbcfcec3f722
+BEST_REFIT_MINUS_FROZEN_PP: 0.645995
+WORST_REFIT_MINUS_FROZEN_PP: 0.0
+AUDIT_SHA256: d7934e9416719ca69c170b3eadda22ffde133dc25cfce1bc8bc89f867d046748
+RAW_DATA_MODIFIED: NO
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+FULL_33_MASKS_COMPLETED: NO
+========== REPORT END ==========

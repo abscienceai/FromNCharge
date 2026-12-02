@@ -1,0 +1,90 @@
+{
+  "stage": "21Y-0",
+  "status": "PASS_STATIC_CHECKS",
+  "source_report": "results/audits/stage21x/stage21x_soc_reserve_sensitivity_20261125T213905483215Z.json",
+  "source_sha256": "9c9dc5d81025f2370381a6aacd8b58191794978ea354e20dca646156e28e2cd1",
+  "source_fingerprints": {
+    "src/simulation/stage15e_joint_dispatch_charge.py": "1a2a87e69453d2365b4dcfc5320f78a9c96ae6a576aa46a2c29a82b6998d8c63",
+    "results/audits/stage21x/stage21x_soc_reserve.py": "b7ac2792146740a4d47cb78c0e1a795af1c27ca07cb4b7719288943eaf3d1cfe"
+  },
+  "result_rows": 12,
+  "paired_configurations": 6,
+  "comparisons": [
+    {
+      "site_loss": 0.5,
+      "site_replicate": 1,
+      "initial_soc": 0.15,
+      "ports": 1,
+      "physical_holdout": 2715,
+      "reserve_holdout": 0,
+      "reserve_minus_physical": -2715,
+      "physical_minimax_holdout": 2715,
+      "reserve_minimax_holdout": 0
+    },
+    {
+      "site_loss": 0.5,
+      "site_replicate": 1,
+      "initial_soc": 0.2,
+      "ports": 1,
+      "physical_holdout": 3079,
+      "reserve_holdout": 3079,
+      "reserve_minus_physical": 0,
+      "physical_minimax_holdout": 3079,
+      "reserve_minimax_holdout": 3079
+    },
+    {
+      "site_loss": 0.5,
+      "site_replicate": 1,
+      "initial_soc": 0.25,
+      "ports": 1,
+      "physical_holdout": 3092,
+      "reserve_holdout": 3092,
+      "reserve_minus_physical": 0,
+      "physical_minimax_holdout": 3092,
+      "reserve_minimax_holdout": 3092
+    },
+    {
+      "site_loss": 0.9,
+      "site_replicate": 1,
+      "initial_soc": 0.15,
+      "ports": 1,
+      "physical_holdout": 1594,
+      "reserve_holdout": 0,
+      "reserve_minus_physical": -1594,
+      "physical_minimax_holdout": 1593,
+      "reserve_minimax_holdout": 0
+    },
+    {
+      "site_loss": 0.9,
+      "site_replicate": 1,
+      "initial_soc": 0.2,
+      "ports": 1,
+      "physical_holdout": 2900,
+      "reserve_holdout": 2900,
+      "reserve_minus_physical": 0,
+      "physical_minimax_holdout": 2900,
+      "reserve_minimax_holdout": 2900
+    },
+    {
+      "site_loss": 0.9,
+      "site_replicate": 1,
+      "initial_soc": 0.25,
+      "ports": 1,
+      "physical_holdout": 3087,
+      "reserve_holdout": 3087,
+      "reserve_minus_physical": 0,
+      "physical_minimax_holdout": 3087,
+      "reserve_minimax_holdout": 3087
+    }
+  ],
+  "issues": [],
+  "warnings": [
+    "Zero completion at SOC=0.15: (0.5, 1, 0.15, 1)",
+    "Identical policy totals above SOC=0.15: (0.5, 1, 0.2, 1)",
+    "Identical policy totals above SOC=0.15: (0.5, 1, 0.25, 1)",
+    "Zero completion at SOC=0.15: (0.9, 1, 0.15, 1)",
+    "Identical policy totals above SOC=0.15: (0.9, 1, 0.2, 1)",
+    "Identical policy totals above SOC=0.15: (0.9, 1, 0.25, 1)"
+  ],
+  "note": "Static checks only. Passing does not prove correct physical implementation or scientific validity."
+}

@@ -1,0 +1,148 @@
+{
+  "stage": "0.20C-3",
+  "status": "PASS",
+  "input_sha256": {
+    "decisions": "87fae369a41e1262fb5ce39d2f4fdea5d808384fc2a1964a3a0268dddfc476c1",
+    "reference": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+    "sessions": "4e7987b57629749092f7717bc1e28c391150bb1d5b717e04c81a111f4ac4a6cd",
+    "audit20b2": "b72b1035757335b8cbec07b44ae49a08a8bdd57693c4368c7ab496db4b454616",
+    "pairs": "0930a041f85283f36f6b3fb84aaee1a865b7a7ea6017314c3a163926aca26e94",
+    "audit20c2": "2695a2a99a8e4af48778ef4d4f35a4b88296314fff54d29a73117d4a56848ccb",
+    "frozen_rules": "16fcdfd133c66b9bd99b930f678e2e748247669b7bd4b4de95c37579ce929763"
+  },
+  "validation_checks": {
+    "scenario_total": true,
+    "holdout_incidents": true,
+    "charge_essential_cells": true,
+    "charge_essential_incidents": true,
+    "historical_p50_flags": true,
+    "baseline_false_safe_counts": true,
+    "baseline_false_safe_unique_incidents": true
+  },
+  "unique_holdout_incidents": 512,
+  "eligible_nominal_charge_dependent_cells": 3212,
+  "eligible_nominal_charge_dependent_incidents": 46,
+  "cohorts": {
+    "EXCLUDE_447": {
+      "P10": {
+        "reference_kwh": 4.335151499849495,
+        "false_safe_cells": 109,
+        "distinct_incidents": 2,
+        "distinct_incidents_margin_ge_0p5kwh": 2,
+        "incident_counts": {
+          "F250162485": 99,
+          "F250148413": 10
+        },
+        "margin_ge_0p5_incident_ids": [
+          "F250148413",
+          "F250162485"
+        ],
+        "fraction_of_3212_eligible_cells": 0.033935242839352425
+      },
+      "P50": {
+        "reference_kwh": 7.601917499878463,
+        "false_safe_cells": 2,
+        "distinct_incidents": 1,
+        "distinct_incidents_margin_ge_0p5kwh": 1,
+        "incident_counts": {
+          "F250162485": 2
+        },
+        "margin_ge_0p5_incident_ids": [
+          "F250162485"
+        ],
+        "fraction_of_3212_eligible_cells": 0.0006226650062266501
+      },
+      "P90": {
+        "reference_kwh": 9.847786500006588,
+        "false_safe_cells": 1,
+        "distinct_incidents": 1,
+        "distinct_incidents_margin_ge_0p5kwh": 0,
+        "incident_counts": {
+          "F250162485": 1
+        },
+        "margin_ge_0p5_incident_ids": [],
+        "fraction_of_3212_eligible_cells": 0.00031133250311332503
+      }
+    },
+    "CLIP_SAME_447": {
+      "P10": {
+        "reference_kwh": 5.24312100091822,
+        "false_safe_cells": 37,
+        "distinct_incidents": 2,
+        "distinct_incidents_margin_ge_0p5kwh": 2,
+        "incident_counts": {
+          "F250162485": 27,
+          "F250148413": 10
+        },
+        "margin_ge_0p5_incident_ids": [
+          "F250148413",
+          "F250162485"
+        ],
+        "fraction_of_3212_eligible_cells": 0.011519302615193025
+      },
+      "P50": {
+        "reference_kwh": 9.456266250272158,
+        "false_safe_cells": 1,
+        "distinct_incidents": 1,
+        "distinct_incidents_margin_ge_0p5kwh": 1,
+        "incident_counts": {
+          "F250162485": 1
+        },
+        "margin_ge_0p5_incident_ids": [
+          "F250162485"
+        ],
+        "fraction_of_3212_eligible_cells": 0.00031133250311332503
+      },
+      "P90": {
+        "reference_kwh": 11.236164750005532,
+        "false_safe_cells": 0,
+        "distinct_incidents": 0,
+        "distinct_incidents_margin_ge_0p5kwh": 0,
+        "incident_counts": {},
+        "margin_ge_0p5_incident_ids": [],
+        "fraction_of_3212_eligible_cells": 0.0
+      }
+    },
+    "CLIP_ALL_1620": {
+      "P10": {
+        "reference_kwh": 8.17213950287206,
+        "false_safe_cells": 1,
+        "distinct_incidents": 1,
+        "distinct_incidents_margin_ge_0p5kwh": 1,
+        "incident_counts": {
+          "F250162485": 1
+        },
+        "margin_ge_0p5_incident_ids": [
+          "F250162485"
+        ],
+        "fraction_of_3212_eligible_cells": 0.00031133250311332503
+      },
+      "P50": {
+        "reference_kwh": 11.140162499971769,
+        "false_safe_cells": 0,
+        "distinct_incidents": 0,
+        "distinct_incidents_margin_ge_0p5kwh": 0,
+        "incident_counts": {},
+        "margin_ge_0p5_incident_ids": [],
+        "fraction_of_3212_eligible_cells": 0.0
+      },
+      "P90": {
+        "reference_kwh": 11.25,
+        "false_safe_cells": 0,
+        "distinct_incidents": 0,
+        "distinct_incidents_margin_ge_0p5kwh": 0,
+        "incident_counts": {},
+        "margin_ge_0p5_incident_ids": [],
+        "fraction_of_3212_eligible_cells": 0.0
+      }
+    }
+  },
+  "warnings": [
+    "50 kW clipping is a counterfactual processing rule.",
+    "The expanded 1620-session cohort is selected.",
+    "Scenario cells are not independent real missions.",
+    "Observed emergency EV charging is unavailable.",
+    "P10/P50/P90 are descriptive charging-energy quantiles."
+  ],
+  "original_manuscript_modified": false
+}

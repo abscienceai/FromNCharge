@@ -1,0 +1,5 @@
+PATCH_VALIDATED
+SOURCE_BACKUP: src/cities/stage10c_graphs.py.pre_10c_fix
+[london] Component audit: 1,035,917 nodes, 1,977,740 edges
+[london] quality: COMPONENTS_AUDITED
+LONDON_COMPONENT_AUDIT_VERIFIED

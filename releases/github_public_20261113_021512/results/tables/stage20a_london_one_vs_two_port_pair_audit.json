@@ -1,0 +1,365 @@
+{
+  "adverse_by_cohort": {
+    "all_2025": 114,
+    "holdout_oct_dec": 70
+  },
+  "adverse_by_loss_unit": {
+    "record": 60,
+    "road_node_proxy": 124
+  },
+  "adverse_mask_descriptors": [
+    {
+      "adverse_pairs": 22,
+      "cohort": "all_2025",
+      "loss_fraction": "0.9",
+      "loss_unit": "record",
+      "replicate": "3"
+    },
+    {
+      "adverse_pairs": 18,
+      "cohort": "holdout_oct_dec",
+      "loss_fraction": "0.9",
+      "loss_unit": "record",
+      "replicate": "3"
+    },
+    {
+      "adverse_pairs": 16,
+      "cohort": "all_2025",
+      "loss_fraction": "0.9",
+      "loss_unit": "road_node_proxy",
+      "replicate": "7"
+    },
+    {
+      "adverse_pairs": 14,
+      "cohort": "all_2025",
+      "loss_fraction": "0.9",
+      "loss_unit": "road_node_proxy",
+      "replicate": "5"
+    },
+    {
+      "adverse_pairs": 12,
+      "cohort": "all_2025",
+      "loss_fraction": "0.9",
+      "loss_unit": "road_node_proxy",
+      "replicate": "4"
+    },
+    {
+      "adverse_pairs": 12,
+      "cohort": "holdout_oct_dec",
+      "loss_fraction": "0.9",
+      "loss_unit": "road_node_proxy",
+      "replicate": "4"
+    },
+    {
+      "adverse_pairs": 12,
+      "cohort": "holdout_oct_dec",
+      "loss_fraction": "0.9",
+      "loss_unit": "road_node_proxy",
+      "replicate": "7"
+    },
+    {
+      "adverse_pairs": 10,
+      "cohort": "holdout_oct_dec",
+      "loss_fraction": "0.9",
+      "loss_unit": "road_node_proxy",
+      "replicate": "5"
+    },
+    {
+      "adverse_pairs": 8,
+      "cohort": "all_2025",
+      "loss_fraction": "0.9",
+      "loss_unit": "road_node_proxy",
+      "replicate": "2"
+    },
+    {
+      "adverse_pairs": 8,
+      "cohort": "all_2025",
+      "loss_fraction": "0.9",
+      "loss_unit": "road_node_proxy",
+      "replicate": "8"
+    },
+    {
+      "adverse_pairs": 8,
+      "cohort": "holdout_oct_dec",
+      "loss_fraction": "0.75",
+      "loss_unit": "road_node_proxy",
+      "replicate": "8"
+    },
+    {
+      "adverse_pairs": 6,
+      "cohort": "all_2025",
+      "loss_fraction": "0.9",
+      "loss_unit": "record",
+      "replicate": "5"
+    },
+    {
+      "adverse_pairs": 6,
+      "cohort": "all_2025",
+      "loss_fraction": "0.9",
+      "loss_unit": "road_node_proxy",
+      "replicate": "6"
+    },
+    {
+      "adverse_pairs": 6,
+      "cohort": "holdout_oct_dec",
+      "loss_fraction": "0.9",
+      "loss_unit": "road_node_proxy",
+      "replicate": "1"
+    },
+    {
+      "adverse_pairs": 4,
+      "cohort": "all_2025",
+      "loss_fraction": "0.75",
+      "loss_unit": "record",
+      "replicate": "8"
+    },
+    {
+      "adverse_pairs": 4,
+      "cohort": "all_2025",
+      "loss_fraction": "0.9",
+      "loss_unit": "record",
+      "replicate": "10"
+    },
+    {
+      "adverse_pairs": 4,
+      "cohort": "all_2025",
+      "loss_fraction": "0.75",
+      "loss_unit": "road_node_proxy",
+      "replicate": "9"
+    },
+    {
+      "adverse_pairs": 4,
+      "cohort": "all_2025",
+      "loss_fraction": "0.9",
+      "loss_unit": "road_node_proxy",
+      "replicate": "10"
+    },
+    {
+      "adverse_pairs": 4,
+      "cohort": "all_2025",
+      "loss_fraction": "0.9",
+      "loss_unit": "road_node_proxy",
+      "replicate": "9"
+    },
+    {
+      "adverse_pairs": 4,
+      "cohort": "holdout_oct_dec",
+      "loss_fraction": "0.9",
+      "loss_unit": "record",
+      "replicate": "10"
+    },
+    {
+      "adverse_pairs": 2,
+      "cohort": "all_2025",
+      "loss_fraction": "0.9",
+      "loss_unit": "record",
+      "replicate": "4"
+    }
+  ],
+  "adverse_pairs": 184,
+  "adverse_pairs_csv": "results/tables/stage20a_london_adverse_port_pairs.csv",
+  "adverse_pairs_service_feasible_direction": {
+    "decrease": 184
+  },
+  "adverse_pairs_sha256": "3288fe13da3db967ee90096a02afe6e1e6040e81c40f146f7113918a6eca4b70",
+  "assignment_identity_changes_directly_verified": false,
+  "frozen_assignment_counterfactual_performed": false,
+  "increase_in_capacity_proven_to_cause_harm": false,
+  "manuscript_modified": false,
+  "matching_condition_columns": [
+    "cohort",
+    "loss_unit",
+    "loss_fraction",
+    "replicate",
+    "vehicle_profile_assumed",
+    "initial_soc_assumed",
+    "reserve_policy",
+    "measured_charging_group",
+    "measured_charging_sessions",
+    "power_cap_kw",
+    "energy_quantile",
+    "ac_energy_15min_kwh",
+    "assumed_battery_energy_eta_090_kwh",
+    "service_limit_minutes_assumed",
+    "scene_minutes_assumed",
+    "mission_deadline_minutes_assumed"
+  ],
+  "max_abs_gain_identity_error": 0.0,
+  "metrics_matching_previous_counts": [
+    "mission_pair_gain_count",
+    "service_constrained_feasible_pairs",
+    "gain_percentage_points",
+    "service_constrained_feasible_fraction"
+  ],
+  "original_engine_excerpts": [
+    "0019 C13 = T / 'stage13c_empirical_transfer_audit.json'",
+    "0020 B14 = T / 'stage14b_london_capacity_audit.json'",
+    "0021 ",
+    "0022 OUT = T / 'stage14c_energy_capacity_coupling.csv'",
+    "0023 AUDIT = T / 'stage14c_energy_capacity_coupling_audit.json'",
+    "0024 ",
+    "0025 GROUPS = ('EPFL_ALL', 'KIT_AC')",
+    "0075 ",
+    "0076     if d['status'] != 'SIMULTANEOUS_SITE_CAPACITY_STRESS_COMPLETED':",
+    "0077         raise ValueError('Stage 14B incomplete')",
+    "0078 ",
+    "0097 ",
+    "0098     assignments = check_csv(",
+    "0099         d, 'assignment_csv', 'assignment_csv_sha256'",
+    "0100     )",
+    "0101 ",
+    "0106     distance = check_csv(",
+    "0107         d, 'station_site_matrix_file',",
+    "0108         'station_site_matrix_sha256'",
+    "0109     )",
+    "0110 ",
+    "0112         int(d['road_node_site_proxies']) != 357",
+    "0113         or int(d['fire_stations_with_hypothetical_requests']) != 101",
+    "0114     ):",
+    "0115         raise ValueError('Stage 14B dimensions changed')",
+    "0121         a, b, c, d, routes, original,",
+    "0122         measured, assignments, stress, distance",
+    "0123     )",
+    "0124 ",
+    "0129     for row in read_csv(path):",
+    "0130         grouped[row['station_name']].append((",
+    "0131             row['charger_road_node_osm_id'],",
+    "0132             finite(row['station_to_site_km'], 'outbound distance'),",
+    "0133             finite(row['site_to_station_km'], 'return distance')",
+    "0134         ))",
+    "0135 ",
+    "0138     if len(names) != 101:",
+    "0139         raise ValueError('Expected 101 fire stations')",
+    "0140 ",
+    "0141     if any(len(grouped[name]) != 357 for name in names):",
+    "0142         raise ValueError('Incomplete station-site distance matrix')",
+    "0143 ",
+    "0144     nodes = [r[0] for r in grouped[names[0]]]",
+    "0168     ):",
+    "0169         raise ValueError('Invalid station-site distances')",
+    "0170 ",
+    "0171     return names, outbound, returning",
+    "0173 ",
+    "0174 def load_assignments(path, stress_path, names, outbound, returning, expected):",
+    "0175     station_index = {",
+    "0176         name: i for i, name in enumerate(names)",
+    "0177     }",
+    "0185             int(row['replicate']),",
+    "0186             int(row['assumed_ports_per_proxy'])",
+    "0187         )",
+    "0188 ",
+    "0195         item = scenarios[key]",
+    "0196         i = station_index[row['station_name']]",
+    "0197 ",
+    "0198         if item['seen'][i]:",
+    "0199             raise ValueError('Duplicate station assignment')",
+    "0200 ",
+    "0201         item['seen'][i] = True",
+    "0202 ",
+    "0203         assigned = int(row['assigned'])",
+    "0204 ",
+    "0205         if assigned not in (0, 1):",
+    "0206             raise ValueError('Invalid assigned flag')",
+    "0207 ",
+    "0208         if not assigned:",
+    "0209             continue",
+    "0210 ",
+    "0218         if abs(float(row['roundtrip_km']) - expected_km) > 0.0001:",
+    "0219             raise ValueError('Assigned site distance mismatch')",
+    "0220 ",
+    "0221         wait = float(row['queue_wait_min'])",
+    "0228         ):",
+    "0229             raise ValueError('Invalid service-time assignment')",
+    "0230 ",
+    "0231         item['site'][i] = j",
+    "0234         if not item['seen'].all():",
+    "0235             raise ValueError(f'Incomplete assignments: {key}')",
+    "0236         del item['seen']",
+    "0237 ",
+    "0247             int(row['replicate']),",
+    "0248             int(row['assumed_ports_per_proxy'])",
+    "0249         )",
+    "0250 ",
+    "0251         if key in stress_rows or key not in scenarios:",
+    "0252             raise ValueError('Capacity stress join mismatch')",
+    "0253 ",
+    "0254         served = int(np.sum(scenarios[key]['site'] >= 0))",
+    "0255 ",
+    "0256         if served != int(row['served_stations']):",
+    "0257             raise ValueError('Capacity assignment count mismatch')",
+    "0258 ",
+    "0259         stress_rows[key] = row",
+    "0261     if set(stress_rows) != set(scenarios):",
+    "0262         raise ValueError('Missing capacity stress scenarios')",
+    "0263 ",
+    "0264     return scenarios",
+    "0348     for row in read_csv(path):",
+    "0349         station = row['station_name']",
+    "0350 ",
+    "0351         if station not in lookup:",
+    "0352             raise ValueError('Unknown station in mission file')",
+    "0353 ",
+    "0354         key = (",
+    "0355             row['incident_number'],",
+    "0356             station"
+  ],
+  "overall_service_feasibility_decrease_pairs": 184,
+  "port_contrast_metric": "mission_pair_gain_count",
+  "port_contrast_sign_counts_by_metric": {
+    "assigned_stations_from_14b": {
+      "equal": 20448,
+      "improve": 3744,
+      "worsen": 0
+    },
+    "energy_reachable_assigned_stations": {
+      "equal": 19730,
+      "improve": 4446,
+      "worsen": 16
+    },
+    "gain_percentage_points": {
+      "equal": 18961,
+      "improve": 5047,
+      "worsen": 184
+    },
+    "mission_pair_gain_count": {
+      "equal": 18961,
+      "improve": 5047,
+      "worsen": 184
+    },
+    "net_positive_precharge_stations": {
+      "equal": 14086,
+      "improve": 9786,
+      "worsen": 320
+    },
+    "no_precharge_feasible_fraction": {
+      "equal": 24192,
+      "improve": 0,
+      "worsen": 0
+    },
+    "no_precharge_feasible_pairs": {
+      "equal": 24192,
+      "improve": 0,
+      "worsen": 0
+    },
+    "service_constrained_feasible_fraction": {
+      "equal": 18961,
+      "improve": 5047,
+      "worsen": 184
+    },
+    "service_constrained_feasible_pairs": {
+      "equal": 18961,
+      "improve": 5047,
+      "worsen": 184
+    }
+  },
+  "previous_results_modified": false,
+  "raw_data_modified": false,
+  "rows": 48384,
+  "source14c_audit_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+  "source14c_csv_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "source14c_engine_sha256": "0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359",
+  "source19n_sha256": "48645a081cb4b4a901e28ba9b13748a867691f976aced181e32706dc7399f19b",
+  "stage": "0.20A",
+  "status": "LONDON_24192_PORT_PAIRS_AND_184_ADVERSE_CONTRASTS_DECOMPOSED",
+  "verified_pairs": 24192
+}

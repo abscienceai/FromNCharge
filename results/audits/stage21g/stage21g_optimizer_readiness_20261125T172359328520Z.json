@@ -1,0 +1,258 @@
+{
+  "stage": "0.21G",
+  "status": "PASS",
+  "source_sha256": {
+    "results/tables/stage16d_london_equal164_charge_mission_scenarios.csv": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+    "results/tables/stage16d_london_equal164_station_outcomes.csv": "ea37b0965174fc867a3e01e2e1f74c41feea63feacb0c1f58de09a3b1605466c",
+    "results/audits/stage21f/stage21f_hidden_local_risk_20261125T172212278302Z.json": "f6c3992bbda48d3307c6573a17b7e302b98abfc15d4b8786b052ef89949550ab",
+    "src/simulation/stage16d_equal164_singlemask.py": "129c196de6bc0dd8c3101f6bb745746ca6dff62230fedb6326bbf97534360fc8",
+    "src/simulation/stage14e_joint_mission_capacity.py": "b10dc33281a784665615f6d1a9c4aa177bcf561aab490844b67134ae2cfa97eb",
+    "src/simulation/stage15g_strict_assignment_audit.py": "061e0ea8148c337d224eeda366e59adb069e9101cc62e12007b41b0e3a51a475"
+  },
+  "high_risk_positive_configurations": 53,
+  "unique_full_station_effect_patterns": 15,
+  "unique_loss_patterns": 12,
+  "road_family_counts": {
+    "corridor_q25": 20,
+    "corridor_q50": 8,
+    "corridor_q75": 8,
+    "original101": 17
+  },
+  "site_seed_counts": {
+    "20270110": 13,
+    "20270111": 24,
+    "20270109": 16
+  },
+  "top_repeated_patterns": [
+    {
+      "fingerprint": "3ae3db4657cb745d",
+      "repetitions": 8,
+      "mask_count": 8,
+      "example": {
+        "mask_id": "original101__equal164__rep00",
+        "road_variant": "original101",
+        "site_replicate": 2,
+        "ports_per_site": 1,
+        "vehicle_profile": "scenario_M",
+        "site_seed": "20270110",
+        "net_gain_pairs": 5,
+        "full_station_effect_fingerprint": "3ae3db4657cb745d",
+        "loss_fingerprint": "cdde02141457f662",
+        "max_station_loss": 7
+      }
+    },
+    {
+      "fingerprint": "8c1cd61febee8d53",
+      "repetitions": 8,
+      "mask_count": 8,
+      "example": {
+        "mask_id": "original101__equal164__rep00",
+        "road_variant": "original101",
+        "site_replicate": 3,
+        "ports_per_site": 1,
+        "vehicle_profile": "scenario_M",
+        "site_seed": "20270111",
+        "net_gain_pairs": 13,
+        "full_station_effect_fingerprint": "8c1cd61febee8d53",
+        "loss_fingerprint": "87ccd025f30b912e",
+        "max_station_loss": 8
+      }
+    },
+    {
+      "fingerprint": "2b11c53b023c79a2",
+      "repetitions": 7,
+      "mask_count": 7,
+      "example": {
+        "mask_id": "corridor_q50__equal164__rep00",
+        "road_variant": "corridor_q50",
+        "site_replicate": 3,
+        "ports_per_site": 1,
+        "vehicle_profile": "scenario_M",
+        "site_seed": "20270111",
+        "net_gain_pairs": 13,
+        "full_station_effect_fingerprint": "2b11c53b023c79a2",
+        "loss_fingerprint": "254e06701bd58a3b",
+        "max_station_loss": 8
+      }
+    },
+    {
+      "fingerprint": "d5b319ec15d349bb",
+      "repetitions": 7,
+      "mask_count": 7,
+      "example": {
+        "mask_id": "corridor_q75__equal164__rep00",
+        "road_variant": "corridor_q75",
+        "site_replicate": 1,
+        "ports_per_site": 1,
+        "vehicle_profile": "scenario_M",
+        "site_seed": "20270109",
+        "net_gain_pairs": 3,
+        "full_station_effect_fingerprint": "d5b319ec15d349bb",
+        "loss_fingerprint": "e2ad9919f90dada5",
+        "max_station_loss": 11
+      }
+    },
+    {
+      "fingerprint": "544434e44515e3b5",
+      "repetitions": 5,
+      "mask_count": 5,
+      "example": {
+        "mask_id": "corridor_q25__equal164__rep01",
+        "road_variant": "corridor_q25",
+        "site_replicate": 1,
+        "ports_per_site": 1,
+        "vehicle_profile": "scenario_M",
+        "site_seed": "20270109",
+        "net_gain_pairs": 13,
+        "full_station_effect_fingerprint": "544434e44515e3b5",
+        "loss_fingerprint": "5b256889d93c8b8f",
+        "max_station_loss": 9
+      }
+    },
+    {
+      "fingerprint": "1fab39048a321fc0",
+      "repetitions": 4,
+      "mask_count": 4,
+      "example": {
+        "mask_id": "corridor_q25__equal164__rep00",
+        "road_variant": "corridor_q25",
+        "site_replicate": 3,
+        "ports_per_site": 1,
+        "vehicle_profile": "scenario_M",
+        "site_seed": "20270111",
+        "net_gain_pairs": 49,
+        "full_station_effect_fingerprint": "1fab39048a321fc0",
+        "loss_fingerprint": "347b4069be131f78",
+        "max_station_loss": 8
+      }
+    },
+    {
+      "fingerprint": "3523423d4d348125",
+      "repetitions": 4,
+      "mask_count": 4,
+      "example": {
+        "mask_id": "corridor_q25__equal164__rep01",
+        "road_variant": "corridor_q25",
+        "site_replicate": 2,
+        "ports_per_site": 1,
+        "vehicle_profile": "scenario_M",
+        "site_seed": "20270110",
+        "net_gain_pairs": 5,
+        "full_station_effect_fingerprint": "3523423d4d348125",
+        "loss_fingerprint": "fa4eb76c2741b685",
+        "max_station_loss": 5
+      }
+    },
+    {
+      "fingerprint": "c1f9dd6c2eba6d3c",
+      "repetitions": 3,
+      "mask_count": 3,
+      "example": {
+        "mask_id": "corridor_q25__equal164__rep01",
+        "road_variant": "corridor_q25",
+        "site_replicate": 3,
+        "ports_per_site": 1,
+        "vehicle_profile": "scenario_M",
+        "site_seed": "20270111",
+        "net_gain_pairs": 45,
+        "full_station_effect_fingerprint": "c1f9dd6c2eba6d3c",
+        "loss_fingerprint": "7fdcbfea070d5cde",
+        "max_station_loss": 6
+      }
+    },
+    {
+      "fingerprint": "328340ac9c5dc9c4",
+      "repetitions": 1,
+      "mask_count": 1,
+      "example": {
+        "mask_id": "corridor_q25__equal164__rep00",
+        "road_variant": "corridor_q25",
+        "site_replicate": 2,
+        "ports_per_site": 1,
+        "vehicle_profile": "scenario_M",
+        "site_seed": "20270110",
+        "net_gain_pairs": 6,
+        "full_station_effect_fingerprint": "328340ac9c5dc9c4",
+        "loss_fingerprint": "3e4d5a6303a6210e",
+        "max_station_loss": 5
+      }
+    },
+    {
+      "fingerprint": "923c4e8840321b31",
+      "repetitions": 1,
+      "mask_count": 1,
+      "example": {
+        "mask_id": "corridor_q75__equal164__rep07",
+        "road_variant": "corridor_q75",
+        "site_replicate": 1,
+        "ports_per_site": 1,
+        "vehicle_profile": "scenario_M",
+        "site_seed": "20270109",
+        "net_gain_pairs": 1,
+        "full_station_effect_fingerprint": "923c4e8840321b31",
+        "loss_fingerprint": "e2ad9919f90dada5",
+        "max_station_loss": 11
+      }
+    }
+  ],
+  "new_cross_11_pair_loss_cases": [
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "holdout_pairs": 15,
+      "frozen": 11,
+      "refitted": 0,
+      "site_seed": "20270109"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep01",
+      "holdout_pairs": 15,
+      "frozen": 11,
+      "refitted": 0,
+      "site_seed": "20270109"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep02",
+      "holdout_pairs": 15,
+      "frozen": 11,
+      "refitted": 0,
+      "site_seed": "20270109"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep03",
+      "holdout_pairs": 15,
+      "frozen": 11,
+      "refitted": 0,
+      "site_seed": "20270109"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep04",
+      "holdout_pairs": 15,
+      "frozen": 11,
+      "refitted": 0,
+      "site_seed": "20270109"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep05",
+      "holdout_pairs": 15,
+      "frozen": 11,
+      "refitted": 0,
+      "site_seed": "20270109"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep06",
+      "holdout_pairs": 15,
+      "frozen": 11,
+      "refitted": 0,
+      "site_seed": "20270109"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep07",
+      "holdout_pairs": 15,
+      "frozen": 11,
+      "refitted": 0,
+      "site_seed": "20270109"
+    }
+  ],
+  "original_sources_unchanged": true,
+  "simulation_executed": false
+}

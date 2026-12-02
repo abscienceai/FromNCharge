@@ -1,0 +1,8 @@
+road_mask_id,road_loss_fraction,replicate,removed_physical_segments,removed_directed_arc_rows,remaining_directed_node_pairs,station_event_pairs,outbound_reachable_pairs,return_reachable_pairs,bidirectional_pairs,incidents_with_any_bidirectional_station,incidents_without_bidirectional_station,incidents_frozen_station_unreachable,incidents_recovered_by_station_reassignment,incidents_station_proxy_changed,mean_adapted_distance_increase_m,median_adapted_distance_increase_m,p90_adapted_distance_increase_m,mean_station_adaptation_saving_m
+ROAD_0000BP_R00,0.0,0,0,0,3605776,33792,33792,33792,33792,1024,0,0,0,0,0.000003,-0.000007,0.000389,0.000000
+ROAD_0010BP_R00,0.001,0,1909,3606,3602170,33792,33627,33792,33627,1019,5,5,0,0,8.267213,0.000041,0.000468,0.000000
+ROAD_0010BP_R01,0.001,1,1909,3614,3602162,33792,33792,33759,33759,1023,1,1,0,3,8.444166,0.000065,0.000495,0.966898
+ROAD_0010BP_R02,0.001,2,1909,3586,3602190,33792,33792,33792,33792,1024,0,0,0,5,19.538644,0.000119,36.721864,0.269858
+ROAD_0050BP_R00,0.005,0,9544,18049,3587727,33792,33528,33660,33429,1013,11,11,0,6,52.725115,0.000212,124.287432,2.190074
+ROAD_0050BP_R01,0.005,1,9544,18071,3587705,33792,33594,33726,33561,1017,7,7,0,15,57.416368,0.000253,100.293035,6.733824
+ROAD_0050BP_R02,0.005,2,9544,17991,3587785,33792,33660,33693,33561,1017,7,7,0,14,59.507623,0.000313,177.678726,4.023243

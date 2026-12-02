@@ -1,0 +1,102 @@
+mask_id,site_loss_fraction,site_replicate,ports_per_site,vehicle_profile,station_name,holdout_pairs,old_feasible,frozen_feasible,refitted_feasible
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Acton,21,21,19,19
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Addington,11,10,10,10
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Barking,35,30,16,16
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Barnet,15,14,14,14
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Battersea,16,16,16,16
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Beckenham,23,23,23,23
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Bethnal Green,42,42,42,42
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Bexley,21,20,20,20
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Biggin Hill,1,1,1,1
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Brixton,49,49,49,49
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Bromley,25,24,24,24
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Chelsea,31,30,30,30
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Chingford,20,20,20,20
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Chiswick,17,15,15,15
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Clapham,36,35,35,35
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Croydon,45,45,45,45
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Dagenham,70,67,65,65
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Deptford,16,16,16,16
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Dockhead,23,23,23,23
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Dowgate,37,37,37,37
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Ealing,28,27,26,26
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,East Greenwich,21,14,14,14
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,East Ham,33,30,30,30
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Edmonton,33,32,32,32
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Eltham,24,21,21,21
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Enfield,34,34,34,34
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Erith,26,17,17,17
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Euston,66,66,66,66
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Feltham,45,45,43,42
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Finchley,34,32,32,32
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Forest Hill,22,21,21,21
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Fulham,17,17,17,17
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Greenwich,18,17,17,17
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Hainault,20,18,18,18
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Hammersmith,28,27,26,26
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Harrow,31,31,31,31
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Hayes,34,33,29,29
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Heathrow,24,22,22,22
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Hendon,33,32,32,32
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Heston,37,34,34,34
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Hillingdon,39,38,38,38
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Holloway,48,48,48,48
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Homerton,28,27,27,27
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Hornchurch,20,20,19,19
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Hornsey,31,31,31,31
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Ilford,56,55,55,55
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Islington,51,51,51,51
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Kensington,14,13,13,13
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Kentish Town,47,47,47,47
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Kingston,14,10,10,10
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Lambeth,52,52,52,52
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Lee Green,13,10,10,10
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Lewisham,16,16,15,15
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Leyton,20,19,19,19
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Leytonstone,40,40,40,40
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Mill Hill,20,18,18,18
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Millwall,26,24,23,23
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Mitcham,16,15,15,15
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,New Cross,15,15,14,14
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,New Malden,15,14,14,14
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Norbury,27,27,27,27
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,North Kensington,34,33,33,33
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Northolt,35,34,34,34
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Old Kent Road,33,33,33,33
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Orpington,58,56,56,56
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Paddington,41,41,41,41
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Park Royal,29,29,28,28
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Peckham,36,35,35,35
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Plaistow,53,53,53,53
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Plumstead,56,55,55,55
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Poplar,39,38,38,38
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Purley,15,15,0,0
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Richmond,18,18,18,18
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Romford,31,27,25,25
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Ruislip,10,5,5,5
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Shadwell,38,37,37,37
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Shoreditch,41,40,40,40
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Sidcup,22,20,19,19
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Soho,75,75,75,75
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Southall,44,39,33,33
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Southgate,24,24,23,23
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Stanmore,19,18,18,18
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Stoke Newington,37,37,2,2
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Stratford,55,48,48,48
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Surbiton,23,23,0,0
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Sutton,21,21,21,21
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Tooting,29,29,29,29
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Tottenham,60,59,58,58
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Twickenham,18,12,12,12
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Wallington,13,12,12,12
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Walthamstow,29,29,29,29
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Wandsworth,21,21,21,21
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Wembley,33,32,32,32
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Wennington,18,8,8,8
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,West Hampstead,59,58,57,57
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,West Norwood,23,23,23,23
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Whitechapel,47,47,47,47
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Willesden,36,36,36,36
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Wimbledon,19,19,19,19
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Woodford,12,12,12,12
+corridor_q25__equal164__rep00,0.5,2,2,scenario_H,Woodside,22,21,21,21

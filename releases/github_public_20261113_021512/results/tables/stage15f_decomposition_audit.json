@@ -1,0 +1,40 @@
+{
+  "stage": "0.15F",
+  "status": "PAIRED_DISPATCH_AND_CHARGING_DECOMPOSITION_VALIDATED",
+  "generated_utc": "2026-11-08T04:39:12.877124+00:00",
+  "london_stations": 101,
+  "real_station_incident_pairs": 16480,
+  "holdout_pairs": 3096,
+  "upstream_scenarios_checked": 640,
+  "paired_decomposition_rows": 640,
+  "summary_rows": 192,
+  "refitting_holdout_directions": {
+    "refit_equal_on_holdout": 590,
+    "refit_worse_on_holdout": 26,
+    "refit_better_on_holdout": 24
+  },
+  "refitting_training_gain_directions": {
+    "zero": 581,
+    "positive": 59
+  },
+  "stage15a_audit_sha256": "ea2651a0433cc63daec4d693984cb3731ce6242301583d3dbc07d72100a178aa",
+  "stage15d_audit_sha256": "89617788b19730017ca6f2d5719e6a791050fb3fc21ca5c74b2c19a0a60aa3db",
+  "stage15e_audit_sha256": "0829696bf7b0e7aea68fe669fb0d0cdcdd5bee6c0bb8fdb35dd46bddd168576f",
+  "decomposition_csv": "results/tables/stage15f_paired_route_energy_decomposition.csv",
+  "decomposition_sha256": "44bff359aaaab72c577cd051d4d3c5a37e4c1b59151b2eb93e8aa8af6141c108",
+  "summary_csv": "results/tables/stage15f_paired_decomposition_summary.csv",
+  "summary_sha256": "a96bdef3856fff6809372701e0b7be0a6105fd033a745f5b8f6222ad01be151d",
+  "limitations": [
+    "Paired count contrasts, not causal estimates.",
+    "Three masks at 50% and 90% are not confidence intervals.",
+    "This stage does not estimate clustered uncertainty.",
+    "The existing assignment minimizes a finite weighted objective.",
+    "Strict lexicographic optimality has not been established.",
+    "2026 charger locations are not operationally verified.",
+    "No real observed road or charger failures.",
+    "No real electric fire-vehicle mission outcomes."
+  ],
+  "prior_results_modified": false,
+  "manuscript_modified": false,
+  "raw_data_modified": false
+}

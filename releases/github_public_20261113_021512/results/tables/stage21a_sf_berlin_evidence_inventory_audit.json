@@ -1,0 +1,3496 @@
+{
+  "city_candidates": {
+    "berlin": {
+      "candidate_file_count": 47,
+      "candidate_files": [
+        {
+          "audit_metadata_preview": {
+            "official_city_boundaries_applied": false,
+            "real_time_charger_occupancy_known": false,
+            "stage": "0.10D"
+          },
+          "categories": [
+            "charging",
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage10d_charger_graph_audit.json",
+          "sha256": "b01027db7f1b4b69bb2cee5e2d50b46e13b6acebd445afb2f46520bac885cee3",
+          "size_bytes": 4633
+        },
+        {
+          "audit_metadata_preview": {
+            "source_registry_sha256": "7f512ae7fec51b214362ffeee1ca8a0c87c7644bf5aa826e52d7341eb1d90eb9",
+            "source_road_sha256": "11fe6b67a095eaa4aa3a3611a0af92db6bf93130d46b1d54d473fa756b2c329d",
+            "stage": "0.18AA",
+            "stage18x_audit_sha256": "9074300a401aa370a112f9dcca4c459bd4853c04203f8fc59579dcb632325cd6",
+            "stage18y_audit_sha256": "2fdbc2c81cde47f4a7898f02e99f9932d81f85df86fecfa9b4babd07c4b86f41",
+            "stage18z_audit_sha256": "3fbd9fd56bea950af8ab284e0a4db9569ff75cf90f4d439901b34c9982ad9b93",
+            "status": "BERLIN_35_BFS_REACHABILITY_AND_4_HEAP_DISTANCE_CASES_INDEPENDENTLY_REPLAYED"
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage18aa_berlin_independent_graph_replay_audit.json",
+          "sha256": "b9e5d9c0cc31705435c8c68fcd580fb711f1c4d6f5edb84cf1b3a50137151c67",
+          "size_bytes": 1391
+        },
+        {
+          "audit_metadata_preview": {
+            "joint_cell_count": 35,
+            "road_mask_count": 7,
+            "site_mask_count": 5,
+            "source_18x_audit_sha256": "9074300a401aa370a112f9dcca4c459bd4853c04203f8fc59579dcb632325cd6",
+            "source_18x_result_csv_sha256": "12eca0e2dec0b7387c7643b16ad471197b76b3539c5e7a3df67030dff1e7ad4a",
+            "source_fast_snap_sha256": "7f512ae7fec51b214362ffeee1ca8a0c87c7644bf5aa826e52d7341eb1d90eb9",
+            "source_road_sqlite_sha256": "11fe6b67a095eaa4aa3a3611a0af92db6bf93130d46b1d54d473fa756b2c329d",
+            "stage": "0.18Y",
+            "status": "BERLIN_35_PAIRED_ROAD_ENDPOINT_AND_FAST_REGISTRY_SITE_MASKS_AUDITED",
+            "undirected_endpoint_pair_proxy_count": 554389
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage18y_berlin_joint_road_registry_loss_pilot_audit.json",
+          "sha256": "2fdbc2c81cde47f4a7898f02e99f9932d81f85df86fecfa9b4babd07c4b86f41",
+          "size_bytes": 1573
+        },
+        {
+          "audit_metadata_preview": {
+            "stage": "0.8"
+          },
+          "categories": [
+            "charging",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage08_charging_audit.json",
+          "sha256": "079b158a5a82dbea15216aeadb1989b63d38af890a02ca5fce3324d4f73f298a",
+          "size_bytes": 3963
+        },
+        {
+          "categories": [
+            "charging",
+            "road_or_route"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "Ladesäulenregister Bundesnetzagentur;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/charging/berlin/bna_charging_snapshot.csv",
+          "size_bytes": 55559083
+        },
+        {
+          "categories": [
+            "charging",
+            "road_or_route"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "source_id",
+            "source_type",
+            "latitude",
+            "longitude",
+            "access_code",
+            "source_status",
+            "analysis_access_candidate",
+            "ac_ports",
+            "dc_ports",
+            "power_kw",
+            "commission_date",
+            "nearest_osm_node_id",
+            "straight_line_snap_m",
+            "snap_quality"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/berlin_charging_road_snap.csv",
+          "sha256": "7f512ae7fec51b214362ffeee1ca8a0c87c7644bf5aa826e52d7341eb1d90eb9",
+          "size_bytes": 670596
+        },
+        {
+          "audit_metadata_preview": {
+            "city_boundaries_clipped": false,
+            "data_reference": "2025-year-end road network approximation",
+            "historical_road_closures_verified": false,
+            "source": "Geofabrik OpenStreetMap extracts",
+            "stage": "0.10A",
+            "verified_cities": 4
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage10a_osm_audit.json",
+          "sha256": "80e53b9da084b1bcbba455d51da5f183ed799d623fcca70b39c844ed94828282",
+          "size_bytes": 3188
+        },
+        {
+          "audit_metadata_preview": {
+            "official_city_boundaries_applied": false,
+            "stage": "0.10C",
+            "synthetic_data_generated": false
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage10c_four_city_graph_audit.json",
+          "sha256": "18f6d54d405b747196273c3599e235da98ca28b3bef03be36b0b7d3a355d2e57",
+          "size_bytes": 5628
+        },
+        {
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "road_mask_id",
+            "road_endpoint_pair_loss_basis_points",
+            "road_mask_replicate",
+            "removed_endpoint_pair_proxies",
+            "removed_directed_arcs",
+            "site_mask_id",
+            "registry_fast_source_loss_percent",
+            "site_mask_replicate",
+            "surviving_registry_sources",
+            "unique_surviving_road_nodes",
+            "road_nodes",
+            "nodes_with_directional_path",
+            "nodes_without_directional_path",
+            "nodes_within_5km",
+            "nodes_within_10km",
+            "median_distance_reachable_m",
+            "p90_distance_reachable_m",
+            "newly_unreachable_vs_intact_road_same_site_mask",
+            "paired_median_road_extra_distance_m",
+            "operational_charger_service_observed",
+            "actual_emergency_missions_observed"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage18y_berlin_joint_road_registry_loss_pilot.csv",
+          "sha256": "3ff6d00afbf0a90fc61ce7e8c0ff4b28bb77846b4be30f362167232efb720b65",
+          "size_bytes": 4444
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "month",
+            "all_missions",
+            "ems",
+            "fire",
+            "technical_rescue",
+            "possible_incomplete_period"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/berlin_monthly_audit.csv",
+          "sha256": "a48b06ca06d7df1384be56cf44661b5df9b0d96bb49b9b9bbad5df7b09edb28a",
+          "size_bytes": 3598
+        },
+        {
+          "audit_metadata_preview": {
+            "data_type": "observed_monthly_aggregates",
+            "dataset": "Berlin Fire Brigade Monthly Mission Data",
+            "record_count": 107,
+            "source_url": "https://raw.githubusercontent.com/Berliner-Feuerwehr/BF-Open-Data/main/Datasets/Daily_Data/BFw_mission_data_monthly.csv"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/berlin_source_audit.json",
+          "sha256": "f675dcdc9ce5cc102453232b436e7abc34252378576c1fca0de4b766ab7c6001",
+          "size_bytes": 726
+        },
+        {
+          "audit_metadata_preview": {
+            "charger_flagged_over_500m": 7,
+            "raw_sources_modified": false,
+            "stage": "0.10E",
+            "station_count": 101
+          },
+          "categories": [
+            "incident_or_mission",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage10e_london_incident_pilot.json",
+          "sha256": "6f6287b3d8887b3d670b0e9d81161873a7d6e5b439ce175c6ba14db0cee99fc9",
+          "size_bytes": 3563
+        },
+        {
+          "audit_metadata_preview": {
+            "raw_data_modified": false,
+            "seattle_source_rows": 119299,
+            "stage": "0.18C",
+            "status": "SEATTLE_CANDIDATE_COHORT_BERLIN_AGGREGATES_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage18c_seattle_berlin_cohort_audit.json",
+          "sha256": "593d50335515e3e5f43567546633e2cd0eb0251cfb3e6a0b3195ad9349a89fbe",
+          "size_bytes": 8634
+        },
+        {
+          "audit_metadata_preview": {
+            "charging_availability_verified": false,
+            "existing_raw_sources_modified": false,
+            "historical_electric_vehicle_fleet_verified": false,
+            "seattle_official_feature_count": 36,
+            "seattle_official_source_url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Fire_Stations/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CSTNID%2CADDRESS&returnGeometry=true&outSR=4326&f=json",
+            "seattle_source_catalog_last_updated": "2023-11-30",
+            "seattle_station_locations_2025_verified": false,
+            "seattle_station_snap_csv": "results/tables/stage18d_seattle_official_station_road_snaps.csv",
+            "seattle_station_snap_sha256": "06e9b43fe359a64f9c1f42e2bcca74af2b4676d8dc307effd9917a1faa1f30cb",
+            "stage": "0.18D",
+            "status": "STATION_REFERENCE_AND_BERLIN_BASELINE_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage18d_seattle_berlin_reference_audit.json",
+          "sha256": "b5707684ec3011ee7a7bd9cdb6784b2990287e4397800e9e3c2d5edae2baeed6",
+          "size_bytes": 1942
+        },
+        {
+          "audit_metadata_preview": {
+            "stage": "0.18W",
+            "status": "BERLIN_REAL_SOURCE_SCHEMAS_AND_LONDON_LINEAGE_INVENTORIED",
+            "verified_london_18v2_audit_sha256": "ceec9b483b1dcd5633e750a4fcd0c158faec5e4c8d66a24c4726bc915ed2e7e3"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage18w_berlin_source_preflight_audit.json",
+          "sha256": "51e6f38ee52b4e62be4166e3e46aa05a0e9ae539758b232349d43681d22a280c",
+          "size_bytes": 21148
+        },
+        {
+          "audit_metadata_preview": {
+            "processed_registry_rows": 4953,
+            "registered_fast_rows": 694,
+            "stage": "0.18X",
+            "status": "BERLIN_17_REGISTERED_FAST_SITE_LOSS_DIRECTED_ACCESS_SCENARIOS_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage18x_berlin_fast_registry_site_loss_audit.json",
+          "sha256": "9074300a401aa370a112f9dcca4c459bd4853c04203f8fc59579dcb632325cd6",
+          "size_bytes": 1566
+        },
+        {
+          "audit_metadata_preview": {
+            "source_18x_audit_sha256": "9074300a401aa370a112f9dcca4c459bd4853c04203f8fc59579dcb632325cd6",
+            "source_18x_csv_sha256": "12eca0e2dec0b7387c7643b16ad471197b76b3539c5e7a3df67030dff1e7ad4a",
+            "source_18y_audit_sha256": "2fdbc2c81cde47f4a7898f02e99f9932d81f85df86fecfa9b4babd07c4b86f41",
+            "source_18y_csv_sha256": "3ff6d00afbf0a90fc61ce7e8c0ff4b28bb77846b4be30f362167232efb720b65",
+            "source_out_csv": "results/tables/stage18z_berlin_interaction_18_pairs.csv",
+            "source_out_sha256": "70a5990f65d8562add4120c2a1e89324d6da3a229d2e1baf3f1f86c0ba38013a",
+            "stage": "0.18Z",
+            "status": "BERLIN_35_CSV_JOINT_CELLS_AND_18_INTERACTION_CONTRASTS_RECONCILED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage18z_berlin_joint_independent_audit.json",
+          "sha256": "3fbd9fd56bea950af8ab284e0a4db9569ff75cf90f4d439901b34c9982ad9b93",
+          "size_bytes": 1248
+        },
+        {
+          "categories": [
+            "incident_or_mission"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "mission_created_date",
+            "mission_count_all",
+            "mission_count_ems",
+            "mission_count_ems_critical",
+            "mission_count_ems_critical_cpr",
+            "mission_count_fire",
+            "mission_count_technical_rescue",
+            "mission_count_rd1",
+            "mission_count_rd2",
+            "mission_count_rd3",
+            "mission_count_rd4",
+            "mission_count_rd5",
+            "response_time_ems_critical_mean",
+            "response_time_ems_critical_median",
+            "response_time_ems_critical_std",
+            "response_time_ems_critical_cpr_mean",
+            "response_time_ems_critical_cpr_median",
+            "response_time_ems_critical_cpr_std",
+            "response_time_fire_time_to_first_pump_mean",
+            "response_time_fire_time_to_first_pump_median",
+            "response_time_fire_time_to_first_pump_std",
+            "response_time_fire_time_to_first_ladder_mean",
+            "response_time_fire_time_to_first_ladder_median",
+            "response_time_fire_time_to_first_ladder_std",
+            "response_time_fire_time_to_full_crew_mean",
+            "response_time_fire_time_to_full_crew_median",
+            "response_time_fire_time_to_full_crew_std",
+            "response_time_technical_rescue_mean",
+            "response_time_technical_rescue_median",
+            "response_time_technical_rescue_std"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/berlin/BFw_mission_data_daily.csv",
+          "sha256": "d762c8513eca879d462702ed19fcc997a8ef21311dc0779b5b571124bef8f32d",
+          "size_bytes": 957059
+        },
+        {
+          "categories": [
+            "incident_or_mission"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "mission_created_month",
+            "mission_count_all",
+            "mission_count_ems",
+            "mission_count_ems_critical",
+            "mission_count_ems_critical_cpr",
+            "mission_count_fire",
+            "mission_count_technical_rescue",
+            "mission_count_rd1",
+            "mission_count_rd2",
+            "mission_count_rd3",
+            "mission_count_rd4",
+            "mission_count_rd5",
+            "response_time_ems_critical_mean",
+            "response_time_ems_critical_median",
+            "response_time_ems_critical_std",
+            "response_time_ems_critical_cpr_mean",
+            "response_time_ems_critical_cpr_median",
+            "response_time_ems_critical_cpr_std",
+            "response_time_fire_time_to_first_pump_mean",
+            "response_time_fire_time_to_first_pump_median",
+            "response_time_fire_time_to_first_pump_std",
+            "response_time_fire_time_to_first_ladder_mean",
+            "response_time_fire_time_to_first_ladder_median",
+            "response_time_fire_time_to_first_ladder_std",
+            "response_time_fire_time_to_full_crew_mean",
+            "response_time_fire_time_to_full_crew_median",
+            "response_time_fire_time_to_full_crew_std",
+            "response_time_technical_rescue_mean",
+            "response_time_technical_rescue_median",
+            "response_time_technical_rescue_std"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/berlin/BFw_mission_data_monthly.csv",
+          "sha256": "590a1bc69c5c8929843ae768cbd42c1902f672bfab6e34b8bcce0380e8196691",
+          "size_bytes": 35452
+        },
+        {
+          "audit_metadata_preview": {
+            "original_data_modified": false,
+            "synthetic_data_generated": false
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage08b_09a_audit.json",
+          "sha256": "9bd774fd2fd789c6626ab20b3a0ce35bc691a56576afa3306838f20e55e8dcb7",
+          "size_bytes": 3962
+        },
+        {
+          "audit_metadata_preview": {
+            "historical_power_outages_verified": false,
+            "historical_road_closures_verified": false,
+            "raw_sources_modified": false,
+            "stage": "0.11B"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage11b_hazard_content_audit.json",
+          "sha256": "e5e7a24610a5e06e1c4eb1f86d109e6c401599c6315a56b45801aed5be5c002d",
+          "size_bytes": 9428
+        },
+        {
+          "audit_metadata_preview": {
+            "source_file_count": 27,
+            "source_files_modified": false,
+            "source_inventory_sha256": "1c3cc0fb6a1d5383075fd6befbfb598784a0c233ecfca64a58c99b96e5226742",
+            "stage": "0.17B",
+            "status": "FOUR_CITY_READINESS_AUDITED_NOT_ALL_MODELS_VALIDATED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage17b_four_city_readiness_audit.json",
+          "sha256": "98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a",
+          "size_bytes": 17267
+        },
+        {
+          "audit_metadata_preview": {
+            "source_csv_files": 9,
+            "stage": "0.18AB",
+            "status": "FOUR_CITY_SOURCE_VERIFIED_NONPOOLABLE_OUTCOME_MATRIX_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18ab_four_city_comparability_audit.json",
+          "sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+          "size_bytes": 9772
+        },
+        {
+          "audit_metadata_preview": {
+            "source_18ab_audit_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+            "stage": "0.18AC",
+            "status": "FOUR_CITY_MECHANISM_SCHEMA_AND_LONDON_BERLIN_STRATA_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18ac_four_city_mechanism_readiness_audit.json",
+          "sha256": "5d4c4ac5630dcc6968b6a4f240243f267b77af112129656a683beac9f9d162b5",
+          "size_bytes": 6038
+        },
+        {
+          "audit_metadata_preview": {
+            "city_specific_figures": 4,
+            "seattle_focal_rows": 70,
+            "stage": "0.18AD",
+            "status": "FOUR_CITY_SEPARATE_ESTIMAND_PUBLICATION_FIGURES_CREATED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18ad_four_city_figures_audit.json",
+          "sha256": "6b2f40dabda7c741244c9c74ce2d4df0dacc4d2e48414733a9e44b9c1ce1b6f8",
+          "size_bytes": 4495
+        },
+        {
+          "audit_metadata_preview": {
+            "contrast_rows": 17,
+            "london_13a_rows": 432,
+            "stage": "0.18AF",
+            "stage13a_audit_sha256": "b5b61155c8f668a2a0ab64caa304f55383d84a4dc7c948fa938f70f5bbc2dffc",
+            "stage13a_sensitivity_sha256": "01d40369ce3187a2ae9f13da81f2761f306683f847f4fdff1c209d37fa49aca9",
+            "stage18ab_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+            "stage18ac_sha256": "5d4c4ac5630dcc6968b6a4f240243f267b77af112129656a683beac9f9d162b5",
+            "status": "FOUR_CITY_EXISTING_ENERGY_SOC_AND_TOPOLOGY_SENSITIVITY_COVERAGE_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18af_existing_sensitivity_evidence_audit.json",
+          "sha256": "273013460915d558798426a497a1355ebe557f9a299f4ed11c4510867685bdbb",
+          "size_bytes": 2022
+        },
+        {
+          "audit_metadata_preview": {
+            "source_18s_audit_sha256": "578ace98cdcc8dc75b53334bb6281649d5a7078455ea51aa275e9d8305efd06c",
+            "source_18t_audit_sha256": "081ae6a423743c88b414d14c07507dffa32beafcbe17b7bd61f1175467105162",
+            "source_18t_turkish_fragment_sha256": "a4615d0a3beb2192cafb91295c71375d3d3a3b3ccb0cd642778d76e23506d1a5",
+            "stage": "0.18U",
+            "standalone_master_candidate_count": 0,
+            "status": "FOUR_CITY_EVIDENCE_AND_PRISM_TEX_LOCATION_INVENTORY_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18u_four_city_and_manuscript_readiness_audit.json",
+          "sha256": "fbddf1e25118304b9136f8a6a74bc027eb23c97ea9caeec43102494e08d800fc",
+          "size_bytes": 9162
+        },
+        {
+          "audit_metadata_preview": {
+            "source_sha256": "9a5dff3801473f7d59dc41cad2224c6f590d7d0cb9d8dc0789970902f13c6e94",
+            "status": "BUILT"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage10c_parts/berlin_build.json",
+          "sha256": "8101d17e70f111fc20bd6130f96a7fc9c80fa7690e708bedacd14183c0de6715",
+          "size_bytes": 976
+        },
+        {
+          "audit_metadata_preview": {
+            "status": "COMPONENTS_AUDITED",
+            "strong_component_count": 4778,
+            "weak_component_count": 1108
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage10c_parts/berlin_quality.json",
+          "sha256": "4716ca2bfb375a71c3aa7c8c942a662247953eaa4cafcc69b1771a620c42369c",
+          "size_bytes": 305
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "date",
+            "precipitation_mm",
+            "mean_temp_c",
+            "max_temp_c",
+            "min_temp_c",
+            "quality_level"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage11b_berlin_tempelhof_daily_2025.csv",
+          "sha256": "01432590f0b7d4c724223989a63b82e4ff0b15f2f81f68f4e3f3c4081cd778d8",
+          "size_bytes": 11709
+        },
+        {
+          "audit_metadata_preview": {
+            "stage": "0.18A",
+            "status": "SEATTLE_BERLIN_SOURCE_READINESS_INVENTORIED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage18a_seattle_berlin_readiness_inventory.json",
+          "sha256": "e7e5555f6be2b5cb8924a10661968f70170d77641ee733c27f82ced71092dab1",
+          "size_bytes": 15147
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "road_mask_id",
+            "site_mask_id",
+            "independent_bfs_reachable",
+            "stored_18y_reachable",
+            "removed_directed_arcs",
+            "heap_distances_verified"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage18aa_berlin_independent_bfs_replay.csv",
+          "sha256": "ab157dc48923d0b4d3ac1e9549007f848da20fc546911dcf45c093f7f9f4973c",
+          "size_bytes": 1644
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "road_loss_basis_points",
+            "paired_road_site_masks",
+            "positive_contrasts",
+            "zero_contrasts",
+            "negative_contrasts",
+            "mean_extra_nodes",
+            "median_extra_nodes",
+            "minimum_extra_nodes",
+            "maximum_extra_nodes",
+            "independent_samples",
+            "operational_dc_service_claimed"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage18ac_berlin_interaction_by_severity.csv",
+          "sha256": "03f4089ee960aa231041a19645d34afe16b12bd9379598f59128fcc266702ae9",
+          "size_bytes": 403
+        },
+        {
+          "audit_metadata_preview": {
+            "raw_data_modified": false,
+            "stage": "0.18B",
+            "status": "SEATTLE_BERLIN_SEMANTIC_GATE_COMPLETED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage18b_seattle_berlin_semantic_gate.json",
+          "sha256": "f593f5a717901525f9b92efcaa29f2c616357d2a017030500b4eb1cdc6d0d391",
+          "size_bytes": 30852
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "month",
+            "unique_daily_dates",
+            "expected_calendar_dates",
+            "daily_calendar_coverage_complete",
+            "official_monthly_row_available",
+            "sum_daily_mission_count_all",
+            "monthly_mission_count_all",
+            "difference_mission_count_all",
+            "sum_daily_mission_count_ems",
+            "monthly_mission_count_ems",
+            "difference_mission_count_ems",
+            "sum_daily_mission_count_ems_critical",
+            "monthly_mission_count_ems_critical",
+            "difference_mission_count_ems_critical",
+            "sum_daily_mission_count_fire",
+            "monthly_mission_count_fire",
+            "difference_mission_count_fire",
+            "sum_daily_mission_count_technical_rescue",
+            "monthly_mission_count_technical_rescue",
+            "difference_mission_count_technical_rescue",
+            "reconciliation_status",
+            "different_fields"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage18c_berlin_daily_monthly_reconciliation.csv",
+          "sha256": "ce3c00b5603923082b79cd7e32a2ec9582acc07045cefd621b6766422876e9df",
+          "size_bytes": 15147
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "month",
+            "unique_daily_dates",
+            "expected_calendar_dates",
+            "daily_calendar_coverage_complete",
+            "official_monthly_row_available",
+            "sum_daily_mission_count_all",
+            "monthly_mission_count_all",
+            "difference_mission_count_all",
+            "sum_daily_mission_count_ems",
+            "monthly_mission_count_ems",
+            "difference_mission_count_ems",
+            "sum_daily_mission_count_ems_critical",
+            "monthly_mission_count_ems_critical",
+            "difference_mission_count_ems_critical",
+            "sum_daily_mission_count_fire",
+            "monthly_mission_count_fire",
+            "difference_mission_count_fire",
+            "sum_daily_mission_count_technical_rescue",
+            "monthly_mission_count_technical_rescue",
+            "difference_mission_count_technical_rescue",
+            "reconciliation_status",
+            "different_fields"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage18d_berlin_2018_2025_monthly_baseline.csv",
+          "sha256": "eafe916f3a3030a3a3c8b0a7f2a3b5163ab3ff5e3252ba27b1a51cb100f85869",
+          "size_bytes": 11480
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "month",
+            "unique_daily_dates",
+            "expected_calendar_dates",
+            "daily_calendar_coverage_complete",
+            "official_monthly_row_available",
+            "sum_daily_mission_count_all",
+            "monthly_mission_count_all",
+            "difference_mission_count_all",
+            "sum_daily_mission_count_ems",
+            "monthly_mission_count_ems",
+            "difference_mission_count_ems",
+            "sum_daily_mission_count_ems_critical",
+            "monthly_mission_count_ems_critical",
+            "difference_mission_count_ems_critical",
+            "sum_daily_mission_count_fire",
+            "monthly_mission_count_fire",
+            "difference_mission_count_fire",
+            "sum_daily_mission_count_technical_rescue",
+            "monthly_mission_count_technical_rescue",
+            "difference_mission_count_technical_rescue",
+            "reconciliation_status",
+            "different_fields"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage18d_berlin_2026_quality_exceptions.csv",
+          "sha256": "e7fd12eb1c899fc40e769090ea445ada3f6004e078b1ff6ec9b9896e8ebc07de",
+          "size_bytes": 4303
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "mask_id",
+            "fast_registry_source_loss_percent",
+            "replicate",
+            "registered_fast_sources_validly_snapped",
+            "hypothetical_surviving_sites",
+            "unique_surviving_road_nodes",
+            "directed_road_edges",
+            "total_road_nodes",
+            "nodes_that_can_reach_fast_registry_proxy",
+            "nodes_without_directed_access",
+            "reachable_node_percent",
+            "nodes_within_5km_directed",
+            "nodes_within_10km_directed",
+            "median_m_among_reachable",
+            "p90_m_among_reachable",
+            "network_nodes_not_population_or_incidents",
+            "live_charger_availability_verified",
+            "road_closures_included"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage18x_berlin_fast_registry_site_loss_access.csv",
+          "sha256": "12eca0e2dec0b7387c7643b16ad471197b76b3539c5e7a3df67030dff1e7ad4a",
+          "size_bytes": 2241
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "road_loss_bp",
+            "road_rep",
+            "site_loss_percent",
+            "site_rep",
+            "road_only_loss",
+            "site_only_loss",
+            "joint_loss",
+            "excess_vs_additive_nodes"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage18z_berlin_interaction_18_pairs.csv",
+          "sha256": "70a5990f65d8562add4120c2a1e89324d6da3a229d2e1baf3f1f86c0ba38013a",
+          "size_bytes": 602
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".py",
+          "linkage": "path",
+          "relative_path": "src/simulation/stage18x_berlin_fast_registry_access.py",
+          "sha256": "8ffc16129d0d45a2e2f5963e17bf1bdef3207bb5f4197981903be1bd98b5171c",
+          "size_bytes": 14635
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".py",
+          "linkage": "path",
+          "relative_path": "src/simulation/stage18y_berlin_joint_pilot.py",
+          "sha256": "27aafd6fa2dc4313323556e5ac3f85885aadcb896c6b4ac9e2f039be49f5eb64",
+          "size_bytes": 17197
+        },
+        {
+          "categories": [
+            "road_or_route"
+          ],
+          "extension": ".sqlite3",
+          "linkage": "path",
+          "relative_path": "data/processed/roads/berlin/berlin_roads.sqlite3",
+          "size_bytes": 141996032
+        },
+        {
+          "audit_metadata_preview": {
+            "original_london_database_modified": false,
+            "stage": "0.7"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage07_acquisition_report.json",
+          "sha256": "b54f5759b5f2b26e63f1b6f7875ab112f26b6a703f9f3ec1da68cb673e526cf0",
+          "size_bytes": 34117
+        },
+        {
+          "audit_metadata_preview": {
+            "stage": "0.11A"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage11a_historical_hazard_sources.json",
+          "sha256": "19a6c53bf1aab8dc6c0462bdf39df4b48703e670d0b4e9f15fb03d98c42d6222",
+          "size_bytes": 6970
+        },
+        {
+          "audit_metadata_preview": {
+            "stage": "0.17A",
+            "unclassified_count": 81
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage17a_multicity_inventory.json",
+          "sha256": "1c3cc0fb6a1d5383075fd6befbfb598784a0c233ecfca64a58c99b96e5226742",
+          "size_bytes": 45550
+        },
+        {
+          "audit_metadata_preview": {
+            "source_csvs": 9,
+            "source_data_modified": false,
+            "stage": "0.18AR",
+            "status": "FOUR_CITY_SCIENTIFIC_EVIDENCE_LOCKED_WITH_NONPOOLABLE_AND_HEURISTIC_LIMITATIONS"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18ar_four_city_evidence_release_gate.json",
+          "sha256": "79705e0ca817d29d5a0cc1bf0f5794a99f93621666c6f9d1a41659448fc943a2",
+          "size_bytes": 4193
+        },
+        {
+          "categories": [],
+          "extension": ".zip",
+          "linkage": "path",
+          "relative_path": "data/raw/hazards/berlin/tageswerte_KL_00433_19480101_20251231_hist.zip",
+          "size_bytes": 703922
+        }
+      ],
+      "category_occurrences": {
+        "charging": 4,
+        "experiment_or_result": 41,
+        "incident_or_mission": 3,
+        "road_or_route": 9
+      },
+      "path_linked": 30,
+      "text_linked_only": 17
+    },
+    "san_francisco": {
+      "candidate_file_count": 105,
+      "candidate_files": [
+        {
+          "audit_metadata_preview": {
+            "official_city_boundaries_applied": false,
+            "real_time_charger_occupancy_known": false,
+            "stage": "0.10D"
+          },
+          "categories": [
+            "charging",
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage10d_charger_graph_audit.json",
+          "sha256": "b01027db7f1b4b69bb2cee5e2d50b46e13b6acebd445afb2f46520bac885cee3",
+          "size_bytes": 4633
+        },
+        {
+          "categories": [
+            "incident_or_mission",
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "incident_number",
+            "cohort",
+            "incident_latitude",
+            "incident_longitude",
+            "incident_road_node_osm_id",
+            "incident_snap_distance_m",
+            "nearest_hypothetical_station_number",
+            "station_to_incident_directed_route_m",
+            "road_graph_reachability",
+            "observed_min_dispatch_to_scene_s",
+            "observed_median_dispatch_to_scene_s",
+            "real_vehicle_departure_station_verified"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17l_sf_hypothetical_station_incident_routes.csv",
+          "sha256": "0e3458d51767096c480786d1658afe38a6374708c89001de8d23d174a189d24b",
+          "size_bytes": 17456325
+        },
+        {
+          "categories": [
+            "incident_or_mission",
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".py",
+          "linkage": "path",
+          "relative_path": "src/simulation/stage17l_sf_directed_incident_routes.py",
+          "sha256": "684e483272161d18d1b636884e3c7e90b44de19935ce59c695dfa01caf700f38",
+          "size_bytes": 18874
+        },
+        {
+          "audit_metadata_preview": {
+            "berlin_incident_level_validation_available": false,
+            "seattle_2025_geocoded_rows_from_stage17b": 119098,
+            "sf_incidents_with_conflicting_rounded_positions": 0,
+            "sf_incidents_with_geocoded_rows": 183314,
+            "sf_independent_station_origin_proven": false,
+            "sf_outside_region_coordinate_rows": 0,
+            "sf_regionally_plausible_geocoded_rows": 369075,
+            "sf_station_area_rows": 369075,
+            "sf_unique_station_areas": 45,
+            "sf_unit_id_rows": 369089,
+            "source_17b_audit_sha256": "98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a",
+            "source_data_modified": false,
+            "stage": "0.17C",
+            "status": "SF_LOCATION_AND_DISPATCH_TIME_AUDITED",
+            "verified_sf_monthly_files": 12
+          },
+          "categories": [
+            "incident_or_mission",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17c_sf_geometry_dispatch_audit.json",
+          "sha256": "9cfab55d9be0b981c9a203f8dd31df72740d21fc4fb289462855797b1fc51038",
+          "size_bytes": 2485
+        },
+        {
+          "audit_metadata_preview": {
+            "distinct_unit_ids_in_source": 307,
+            "incident_areas_from_17c": 45,
+            "max_response_rows_per_incident": 59,
+            "missing_incident_id_rows": 0,
+            "official_station_coordinates_loaded": false,
+            "source_17b_audit_sha256": "98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a",
+            "source_17c_audit_sha256": "9cfab55d9be0b981c9a203f8dd31df72740d21fc4fb289462855797b1fc51038",
+            "source_files_modified": false,
+            "source_files_sha256_checked": 12,
+            "stage": "0.17D",
+            "station_area_official_meaning": "Fire Station First Response Area associated with incident address",
+            "station_area_proves_dispatch_origin": false,
+            "status": "SF_RESPONSE_UNIT_AND_INCIDENT_STRUCTURE_VERIFIED",
+            "unit_ids_with_nonempty_incident_area": 305,
+            "unit_incident_area_sha256": "c3da2813bb470a5a7723ca195d7f6983b7fe857a0b5669f2121d1c1390eb8cc7",
+            "unit_incident_area_table": "results/tables/stage17d_sf_unit_area_summary.csv"
+          },
+          "categories": [
+            "incident_or_mission",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17d_sf_response_unit_structure_audit.json",
+          "sha256": "9a099ded5afa3d70af3fd2c8ae00ea2050b631c0b8fd65e3cdcf2ea1275620fb",
+          "size_bytes": 3086
+        },
+        {
+          "audit_metadata_preview": {
+            "all_2025_independent_incidents": 183325,
+            "core_routable_event_count": 172472,
+            "eligible_2025_incidents": 172835,
+            "incident_snap_max_m": 2218.082,
+            "incident_snap_median_m": 1.945,
+            "incident_snap_p90_m": 5.42,
+            "incident_snap_p99_m": 30.756,
+            "original_sources_modified": false,
+            "road_edge_rows": 2754490,
+            "road_node_count": 1443008,
+            "route_travel_time_observed_from_assigned_station": false,
+            "source_17e_audit_sha256": "4226bf0e3a7432622a17bdc232962f294b0853dc71d1919bec8f03d9ae7b217e",
+            "source_17i_audit_sha256": "233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3",
+            "source_17j_audit_sha256": "66f8e04062f31b2a3d0f6047e0287ba6fc74cd5bcf2a912543a2bb0c3d20630c",
+            "source_17k_audit_sha256": "d690ee2edd3d7f4ff228785e4668baa5ade638df4cee12c47cbc0e642c9111dd",
+            "stage": "0.17L",
+            "station_count": 40,
+            "stations_in_largest_strong_component": 40,
+            "status": "SF_40_STATION_DIRECTIONAL_INCIDENT_ROUTING_VERIFIED",
+            "strongly_connected_component_count": 8511
+          },
+          "categories": [
+            "incident_or_mission",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17l_sf_directed_incident_accessibility_audit.json",
+          "sha256": "378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784",
+          "size_bytes": 3350
+        },
+        {
+          "audit_metadata_preview": {
+            "charger_outage_simulated": false,
+            "charging_sources_are_verified_operational": false,
+            "stage": "0.17O",
+            "stage17l_audit_sha256": "378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784",
+            "stage17m_audit_sha256": "b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50",
+            "stage17n_audit_sha256": "adae126196d391d4be0bbdc1c2482778a841b96fc956d47956747d17fdfa0f09",
+            "status": "SF_ENERGY_TAIL_AND_CHARGING_SOURCE_DISCOVERY_AUDITED"
+          },
+          "categories": [
+            "charging",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17o_sf_energy_tail_charging_source_audit.json",
+          "sha256": "6811f981ed8c1225556640609afff4a3037c226ad6324d73dafcedcd9b2af969",
+          "size_bytes": 2197
+        },
+        {
+          "audit_metadata_preview": {
+            "charger_compatibility_verified": false,
+            "charger_real_time_available": false,
+            "charger_snap_csv_path": "results/tables/san_francisco_charging_road_snap.csv",
+            "charger_snap_csv_sha256": "34b7216a14ec8e1f623be8e401d1906336a5df7edb1d13cbb3eaed61cb7b385e",
+            "charger_snapshot_fuel_stations_count": 3244,
+            "charger_snapshot_path": "data/raw/charging/san_francisco/afdc_station_snapshot.json",
+            "charger_snapshot_sha256": "26ffc2c19331cab48802bcccb85737eef6d6a1c8a3f4b1dd28c5b4abbb0c9fe0",
+            "charger_snapshot_total_results": 3244,
+            "incident_targets": 101,
+            "source_data_modified": false,
+            "stage": "0.17P",
+            "station_origins_used": 4,
+            "status": "SF_H_HOLDOUT_DC_PROXY_DETOUR_GEOMETRY_AUDITED",
+            "vehicle_capacity_kwh": 240.0
+          },
+          "categories": [
+            "charging",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17p_sf_charger_detour_audit.json",
+          "sha256": "12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088",
+          "size_bytes": 2756
+        },
+        {
+          "audit_metadata_preview": {
+            "geographically_corroborated_station_count": 40,
+            "raw_sources_modified": false,
+            "reference_station_count": 45,
+            "road_database_bytes": 387612672,
+            "road_node_rows_geographically_plausible": 1443008,
+            "road_node_rows_scanned": 1443008,
+            "source_arcgis_snapshot_sha256": "13644c97234f02969d481463a303844ecbc0ebf830ec1049086246de77cf823c",
+            "source_stage17h_audit_sha256": "dd3c712845e092d0e627424b8a0ca1c04b4e9f1ee68409786444d1f34ee81652",
+            "source_stage17h_csv_sha256": "9aff74ff85a99441ada8114042d4b314101ea2ed055851154243f3864e70f3d4",
+            "stage": "0.17I",
+            "stations_unique_nearest_nodes": 40,
+            "status": "SF_STATION_TO_ROAD_NODE_PROXIMITY_AUDITED",
+            "unresolved_station_count": 5
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17i_sf_station_road_snap_audit.json",
+          "sha256": "233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3",
+          "size_bytes": 1740
+        },
+        {
+          "audit_metadata_preview": {
+            "directed_station_to_incident_routes_validated": false,
+            "edge_rows_scanned": 2754490,
+            "raw_sources_modified": false,
+            "road_graph_database_bytes": 387612672,
+            "self_loop_edge_rows": 0,
+            "stage": "0.17J",
+            "stage17i_audit_sha256": "233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3",
+            "stage17i_snap_sha256": "82b78357b12ee91ed15bcc86ce09ae02cafe8a04b6ed8dee8448aa7a082b3aae",
+            "station_endpoint_incidence_total": 159,
+            "stations_inspected": 40,
+            "stations_with_incoming_edges": 40,
+            "stations_with_outgoing_edges": 40,
+            "status": "SF_STATION_DIRECTED_EDGE_INCIDENCE_AUDITED"
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17j_sf_directed_graph_preflight_audit.json",
+          "sha256": "66f8e04062f31b2a3d0f6047e0287ba6fc74cd5bcf2a912543a2bb0c3d20630c",
+          "size_bytes": 2889
+        },
+        {
+          "audit_metadata_preview": {
+            "raw_sources_modified": false,
+            "road_rows": 2754490,
+            "stage": "0.17K",
+            "stage17j_audit_sha256": "66f8e04062f31b2a3d0f6047e0287ba6fc74cd5bcf2a912543a2bb0c3d20630c",
+            "status": "SF_STORED_EDGE_ORIENTATION_DIAGNOSED_NOT_ROUTE_VALIDATED"
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17k_sf_road_orientation_audit.json",
+          "sha256": "d690ee2edd3d7f4ff228785e4668baa5ade638df4cee12c47cbc0e642c9111dd",
+          "size_bytes": 8887
+        },
+        {
+          "audit_metadata_preview": {
+            "charger_current_availability_verified": false,
+            "charger_snapshot_sha256": "34b7216a14ec8e1f623be8e401d1906336a5df7edb1d13cbb3eaed61cb7b385e",
+            "dc_proxy_rows": 274,
+            "dc_unique_source_ids": 274,
+            "event_csv": "results/tables/stage17t_sf_joint_road_site_event_outcomes.csv",
+            "event_scenario_rows": 12019,
+            "event_sha256": "1dee2df827ff6b9d0d585800c1d3f67fa6f2d5ddb82dbd2f9f374849583dad2f",
+            "incident_count": 101,
+            "joint_scenario_count": 119,
+            "road_mask_count": 7,
+            "site_mask_count": 17,
+            "source_data_modified": false,
+            "stage": "0.17T",
+            "stage17s_replayed_event_scenarios_exact": 1717,
+            "station_origins_fixed": 4,
+            "status": "SF_PAIRED_RANDOM_ROAD_SEGMENT_AND_DC_SITE_LOSS_AUDITED",
+            "vehicle_connector_compatibility_verified": false
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17t_sf_joint_road_site_loss_audit.json",
+          "sha256": "0bcd8df28721fc2ee9e1154d884b882d6561fa0075aa4ca251fe4cbac7027911",
+          "size_bytes": 11273
+        },
+        {
+          "audit_metadata_preview": {
+            "stage": "0.8"
+          },
+          "categories": [
+            "charging",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage08_charging_audit.json",
+          "sha256": "079b158a5a82dbea15216aeadb1989b63d38af890a02ca5fce3324d4f73f298a",
+          "size_bytes": 3963
+        },
+        {
+          "audit_metadata_preview": null,
+          "categories": [
+            "charging",
+            "road_or_route"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "data/raw/charging/san_francisco/afdc_station_snapshot.json",
+          "sha256": "26ffc2c19331cab48802bcccb85737eef6d6a1c8a3f4b1dd28c5b4abbb0c9fe0",
+          "size_bytes": 10643466
+        },
+        {
+          "categories": [
+            "charging",
+            "road_or_route"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "source_id",
+            "source_type",
+            "latitude",
+            "longitude",
+            "access_code",
+            "source_status",
+            "analysis_access_candidate",
+            "ac_ports",
+            "dc_ports",
+            "power_kw",
+            "commission_date",
+            "nearest_osm_node_id",
+            "straight_line_snap_m",
+            "snap_quality"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/san_francisco_charging_road_snap.csv",
+          "sha256": "34b7216a14ec8e1f623be8e401d1906336a5df7edb1d13cbb3eaed61cb7b385e",
+          "size_bytes": 327131
+        },
+        {
+          "audit_metadata_preview": {
+            "city_boundaries_clipped": false,
+            "data_reference": "2025-year-end road network approximation",
+            "historical_road_closures_verified": false,
+            "source": "Geofabrik OpenStreetMap extracts",
+            "stage": "0.10A",
+            "verified_cities": 4
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage10a_osm_audit.json",
+          "sha256": "80e53b9da084b1bcbba455d51da5f183ed799d623fcca70b39c844ed94828282",
+          "size_bytes": 3188
+        },
+        {
+          "audit_metadata_preview": {
+            "official_city_boundaries_applied": false,
+            "stage": "0.10C",
+            "synthetic_data_generated": false
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage10c_four_city_graph_audit.json",
+          "sha256": "18f6d54d405b747196273c3599e235da98ca28b3bef03be36b0b7d3a355d2e57",
+          "size_bytes": 5628
+        },
+        {
+          "audit_metadata_preview": {
+            "raw_source_files_modified": false,
+            "stage": "0.12C"
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage12c_psps_geography_audit.json",
+          "sha256": "347d5370df686f4203c96f1725dde6c0a9fa3d59b3f404b02e33fca316fd185d",
+          "size_bytes": 5854
+        },
+        {
+          "categories": [
+            "incident_or_mission",
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "incident_number",
+            "cohort",
+            "first_recorded_month",
+            "last_recorded_month",
+            "response_rows",
+            "unique_unit_ids",
+            "distinct_incident_first_response_areas",
+            "unique_call_numbers",
+            "geocoded_response_rows",
+            "valid_time_response_rows",
+            "geocoded_valid_time_response_rows",
+            "incident_latitude",
+            "incident_longitude",
+            "geocoded_coordinate_consistent",
+            "minimum_observed_dispatch_to_scene_seconds",
+            "median_observed_dispatch_to_scene_seconds",
+            "maximum_observed_dispatch_to_scene_seconds",
+            "verified_departure_station"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17e_sf_incident_cohorts.csv",
+          "sha256": "1fefa578fdc7372b8a0a5e21f1118c23433500a3362791f7721ee0f4cc52175b",
+          "size_bytes": 16600770
+        },
+        {
+          "categories": [
+            "incident_or_mission",
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "incident_number",
+            "call_number",
+            "call_date",
+            "split",
+            "unit_id",
+            "unit_type",
+            "call_type_group",
+            "incident_first_response_area",
+            "incident_latitude",
+            "incident_longitude",
+            "dispatch_dttm",
+            "on_scene_dttm",
+            "observed_dispatch_to_scene_seconds",
+            "unit_code_prefix",
+            "unit_code_number_token",
+            "verified_departure_station"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17e_sf_measured_unit_responses.csv",
+          "size_bytes": 49301719
+        },
+        {
+          "categories": [
+            "incident_or_mission",
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "incident_number",
+            "cohort",
+            "incident_snap_distance_m",
+            "route_status",
+            "nearest_outbound_station_number",
+            "shortest_outbound_m",
+            "outbound_station_return_m",
+            "minimum_roundtrip_station_number",
+            "roundtrip_outbound_m",
+            "roundtrip_return_m",
+            "minimum_same_station_roundtrip_m",
+            "return_to_same_station_required",
+            "actual_2025_departure_station_verified"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17m_sf_directed_roundtrip_mission_geometry.csv",
+          "sha256": "61e7b99075f9174e3a0b5ee1ecef91fc008683a4ec14c1f635ed1011ad4bf6b0",
+          "size_bytes": 18263813
+        },
+        {
+          "categories": [
+            "charging",
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "relative_path",
+            "size_bytes",
+            "format",
+            "schema_preview_status",
+            "schema_or_first_record_keys_json",
+            "sha256_if_at_most_64mb",
+            "charging_station_or_port_count_verified_here",
+            "operational_status_verified_here"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17o_sf_charging_candidate_source_inventory.csv",
+          "sha256": "b0e314a146c3edde9d5f95c6c016917a701bcab77831b3c76e6df9d16b632ca4",
+          "size_bytes": 8258
+        },
+        {
+          "categories": [
+            "charging",
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "filter_metric",
+            "value"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17p_sf_charger_filter_qc.csv",
+          "sha256": "a59a21c650104431de90ff52c5de47e313e9df4e53dc03e411b8959654423cdc",
+          "size_bytes": 314
+        },
+        {
+          "categories": [
+            "charging",
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "incident_number",
+            "cohort",
+            "min_roundtrip_origin_station_number",
+            "direct_station_to_incident_m",
+            "direct_incident_to_station_m",
+            "direct_same_station_roundtrip_m",
+            "routable_dc_proxy_rows",
+            "reserve_safe_precharge_proxy_rows",
+            "physically_reachable_proxy_rows",
+            "hypothetical_access_status",
+            "selected_2026_charger_source_id",
+            "selected_charger_dc_ports_reported",
+            "incident_to_selected_charger_m",
+            "selected_charger_to_same_station_m",
+            "energy_at_charger_arrival_kwh",
+            "minimum_battery_side_charge_needed_kwh",
+            "reserve_preserved_before_charger",
+            "charging_power_and_availability_verified",
+            "specific_2025_dispatch_origin_verified",
+            "actual_electric_mission_outcome_observed"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17p_sf_h_holdout_directed_charger_detours.csv",
+          "sha256": "eea012b710932f05c8521a453eef3824d113401f88ef412b0ef58770308ffec0",
+          "size_bytes": 17496
+        },
+        {
+          "audit_metadata_preview": {
+            "event_csv": "results/tables/stage18l_seattle_mask_incident_route_summary.csv",
+            "event_sha256": "641bae7349a11685c2e4ed0032af7e41b2726ef64b30fbb1fa4ff4bd54de1d75",
+            "incident_route_summary_rows": 7168,
+            "pair_route_rows": 236544,
+            "pilot_real_incident_count": 1024,
+            "road_mask_count": 7,
+            "road_mask_summary_rows": 7,
+            "scenario_summary_rows": 504,
+            "stage": "0.18L",
+            "station_reference_count": 33,
+            "status": "SEATTLE_SEVEN_PHYSICAL_ROAD_MASK_DIRECTED_ENERGY_PILOT_AUDITED"
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18l_seattle_road_disruption_audit.json",
+          "sha256": "9e26076385276d8abf3830ee071e8d0348d21a20c82bbe19e4b26da6ad673e84",
+          "size_bytes": 8675
+        },
+        {
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "station_number",
+            "official_list_address",
+            "arcgis_latitude",
+            "arcgis_longitude",
+            "nearest_osm_node_id",
+            "nearest_node_latitude",
+            "nearest_node_longitude",
+            "straight_line_snap_m",
+            "geometric_snap_quality",
+            "directed_graph_reachability_proven",
+            "historical_2025_unit_departure_proven"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17i_sf_station_nearest_road_nodes.csv",
+          "sha256": "82b78357b12ee91ed15bcc86ce09ae02cafe8a04b6ed8dee8448aa7a082b3aae",
+          "size_bytes": 4423
+        },
+        {
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "joint_case_id",
+            "road_mask_id",
+            "site_mask_id",
+            "road_loss_fraction",
+            "site_loss_fraction",
+            "incident_number",
+            "origin_station_number",
+            "outage_class",
+            "selected_dc_source_id",
+            "battery_at_charger_kwh",
+            "minimum_battery_charge_needed_kwh",
+            "epfl_reference_windows_meeting_requirement",
+            "actual_dispatch_origin_observed",
+            "site_availability_observed",
+            "observed_ev_mission_completion"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17t_sf_joint_road_site_event_outcomes.csv",
+          "sha256": "1dee2df827ff6b9d0d585800c1d3f67fa6f2d5ddb82dbd2f9f374849583dad2f",
+          "size_bytes": 1846591
+        },
+        {
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "joint_case_id",
+            "road_mask_id",
+            "site_mask_id",
+            "road_loss_fraction",
+            "site_loss_fraction",
+            "road_seed",
+            "site_seed",
+            "physical_segments_removed",
+            "directed_arcs_removed",
+            "source_sites_removed",
+            "reserve_safe",
+            "physical_only_reserve_breached",
+            "no_physical_dc_route",
+            "no_outbound_route",
+            "reserve_safe_epfl_reference_match",
+            "observed_mission_success"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17t_sf_joint_road_site_scenarios.csv",
+          "sha256": "882975f2b0cfaf1dd4a06720441ee85605ae7d8058adfd8ec9183a4e7063c9d4",
+          "size_bytes": 13331
+        },
+        {
+          "audit_metadata_preview": {
+            "charger_flagged_over_500m": 7,
+            "raw_sources_modified": false,
+            "stage": "0.10E",
+            "station_count": 101
+          },
+          "categories": [
+            "incident_or_mission",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage10e_london_incident_pilot.json",
+          "sha256": "6f6287b3d8887b3d670b0e9d81161873a7d6e5b439ce175c6ba14db0cee99fc9",
+          "size_bytes": 3563
+        },
+        {
+          "audit_metadata_preview": {
+            "incident_table": "results/tables/stage17e_sf_incident_cohorts.csv",
+            "incident_table_sha256": "1fefa578fdc7372b8a0a5e21f1118c23433500a3362791f7721ee0f4cc52175b",
+            "source_files_modified": false,
+            "source_months_verified_sha256": 12,
+            "source_stage17b_sha256": "98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a",
+            "source_stage17c_sha256": "9cfab55d9be0b981c9a203f8dd31df72740d21fc4fb289462855797b1fc51038",
+            "source_stage17d_sha256": "9a099ded5afa3d70af3fd2c8ae00ea2050b631c0b8fd65e3cdcf2ea1275620fb",
+            "stage": "0.17E",
+            "station_area_is_incident_first_response_area": true,
+            "status": "SF_INCIDENT_AND_RESPONSE_COHORTS_VERIFIED",
+            "unit_code_numbers_are_not_proven_station_origins": true,
+            "verified_departure_stations": 0
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17e_sf_canonical_cohorts_audit.json",
+          "sha256": "4226bf0e3a7432622a17bdc232962f294b0853dc71d1919bec8f03d9ae7b217e",
+          "size_bytes": 2794
+        },
+        {
+          "audit_metadata_preview": {
+            "departure_station_verified": false,
+            "original_sources_modified": false,
+            "raw_response_rows": 369089,
+            "reproduced_17e_eligible_response_rows": 287843,
+            "source_17b_sha256": "98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a",
+            "source_17c_sha256": "9cfab55d9be0b981c9a203f8dd31df72740d21fc4fb289462855797b1fc51038",
+            "source_17d_sha256": "9a099ded5afa3d70af3fd2c8ae00ea2050b631c0b8fd65e3cdcf2ea1275620fb",
+            "source_17e_sha256": "4226bf0e3a7432622a17bdc232962f294b0853dc71d1919bec8f03d9ae7b217e",
+            "stage": "0.17F",
+            "station_area_is_incident_area_not_origin": true,
+            "status": "SF_CAD_TIME_COMPONENTS_AND_UNIT_AREA_STABILITY_VERIFIED",
+            "units_with_incident_area": 298,
+            "verified_2025_source_months": 12
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17f_sf_timing_unit_area_audit.json",
+          "sha256": "3164e5ee11d8d2849f7eff106e42b72ebf5c5bb8f9a71e45be96e5b3b8db1cc7",
+          "size_bytes": 2009
+        },
+        {
+          "audit_metadata_preview": {
+            "current_geocoded_city_facility_matches": 0,
+            "current_official_listed_stations": 45,
+            "facility_rows_received": 500,
+            "naming_only_unit_station_candidates": 64,
+            "official_facility_dataset_url": "https://data.sf.gov/City-Infrastructure/Map-Fire-and-Police-Facilities/nevm-hcgs",
+            "official_station_reference_url": "https://sf-fire.org/fire-station-locations",
+            "official_station_registry_csv": "results/tables/stage17g_sf_official_station_registry.csv",
+            "official_station_registry_sha256": "5c2224def1deeea34e37e2671c47acff7d25ab7b034fd44626b91dc7149f678f",
+            "original_city_CAD_data_modified": false,
+            "source_stage17e_sha256": "4226bf0e3a7432622a17bdc232962f294b0853dc71d1919bec8f03d9ae7b217e",
+            "source_stage17f_sha256": "3164e5ee11d8d2849f7eff106e42b72ebf5c5bb8f9a71e45be96e5b3b8db1cc7",
+            "stage": "0.17G",
+            "stations_with_multiple_geo_matches": 0,
+            "stations_without_unique_geo_match": 45,
+            "status": "SF_PRESENT_DAY_STATION_REGISTRY_EVIDENCE_AUDITED",
+            "verified_2025_unit_departure_stations": 0
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17g_sf_station_origin_evidence_audit.json",
+          "sha256": "551eb89a0a863afc14fe67748890f6aa82537df37752d85f66314e4aa8c2f36f",
+          "size_bytes": 1965
+        },
+        {
+          "audit_metadata_preview": {
+            "independently_geocoded_stations": 40,
+            "prior_stage_results_modified": false,
+            "source_CAD_data_modified": false,
+            "stage": "0.17H",
+            "stage17g_audit_sha256": "551eb89a0a863afc14fe67748890f6aa82537df37752d85f66314e4aa8c2f36f",
+            "stage17g_registry_sha256": "5c2224def1deeea34e37e2671c47acff7d25ab7b034fd44626b91dc7149f678f",
+            "station_reference_count": 45,
+            "status": "SF_INDEPENDENT_STATION_GEO_EVIDENCE_AUDITED",
+            "verified_2025_departure_origins": 0
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17h_sf_station_geocoding_audit.json",
+          "sha256": "dd3c712845e092d0e627424b8a0ca1c04b4e9f1ee68409786444d1f34ee81652",
+          "size_bytes": 2254
+        },
+        {
+          "audit_metadata_preview": {
+            "different_station_min_roundtrip_vs_min_outbound": 12684,
+            "eligible_incidents": 172835,
+            "outbound_minimum_station_has_return_route": 172472,
+            "raw_data_modified": false,
+            "roundtrip_routable_incidents": 172472,
+            "same_station_return_required": true,
+            "stage": "0.17M",
+            "stage17i_sha256": "233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3",
+            "stage17l_csv_sha256": "0e3458d51767096c480786d1658afe38a6374708c89001de8d23d174a189d24b",
+            "stage17l_sha256": "378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784",
+            "station_count": 40,
+            "status": "SF_SAME_STATION_DIRECTED_ROUNDTRIP_GEOMETRY_VERIFIED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17m_sf_directed_roundtrip_geometry_audit.json",
+          "sha256": "b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50",
+          "size_bytes": 7459
+        },
+        {
+          "audit_metadata_preview": {
+            "chargers_simulated": false,
+            "eligible_incidents": 172835,
+            "observed_departure_station": false,
+            "reference_event_csv": "results/tables/stage17n_sf_reference_event_energy.csv",
+            "reference_event_row_count": 345670,
+            "reference_event_sha256": "7e9ef49e2c313be46d0caeed3bac0acb9688376ceebfc9b7a76e93670d5a7644",
+            "routable_incidents": 172472,
+            "source_incidents_synthetic": false,
+            "source_roundtrip_csv_sha256": "61e7b99075f9174e3a0b5ee1ecef91fc008683a4ec14c1f635ed1011ad4bf6b0",
+            "stage": "0.17N",
+            "stage17l_audit_sha256": "378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784",
+            "stage17m_audit_sha256": "b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50",
+            "status": "SF_COUNTERFACTUAL_PRECHARGE_ENERGY_ENVELOPE_VERIFIED",
+            "summary_row_count": 72
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17n_sf_precharge_energy_feasibility_audit.json",
+          "sha256": "adae126196d391d4be0bbdc1c2482778a841b96fc956d47956747d17fdfa0f09",
+          "size_bytes": 2682
+        },
+        {
+          "audit_metadata_preview": {
+            "charger_real_time_availability_verified": false,
+            "source_17n_sha256": "adae126196d391d4be0bbdc1c2482778a841b96fc956d47956747d17fdfa0f09",
+            "source_17o_sha256": "6811f981ed8c1225556640609afff4a3037c226ad6324d73dafcedcd9b2af969",
+            "source_17p_csv_sha256": "eea012b710932f05c8521a453eef3824d113401f88ef412b0ef58770308ffec0",
+            "source_17p_sha256": "12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088",
+            "source_data_modified": false,
+            "stage": "0.17Q",
+            "status": "SF_CHARGER_15MIN_REQUIREMENTS_AND_MEASURED_SOURCE_PREFLIGHT_AUDITED",
+            "target_holdout_incidents": 101,
+            "theoretical_charger_conversion_efficiency": 0.9,
+            "vehicle_charger_compatibility_verified": false
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17q_sf_charge_requirement_empirical_preflight_audit.json",
+          "sha256": "fbae69223baea343fcaf3f9b98d6d3e0b0aaee95fc25d3aa228da13726adb850",
+          "size_bytes": 4596
+        },
+        {
+          "audit_metadata_preview": {
+            "charger_availability_verified": false,
+            "charger_compatibility_verified": false,
+            "original_sources_modified": false,
+            "previous_stage_outputs_modified": false,
+            "source_stage13b_sha256": "438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e",
+            "source_stage17q_sha256": "fbae69223baea343fcaf3f9b98d6d3e0b0aaee95fc25d3aa228da13726adb850",
+            "source_stage17r_sha256": "e41fbba0ed65e93d53ded4289e179953bec4ef2baa89126bee459f84fe992571",
+            "source_window_path": "results/tables/stage13b_measured_ac_15min_windows.csv",
+            "source_windows_sha256": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+            "stage": "0.17R2",
+            "status": "SF_EPFL_EXPLICIT_COVERAGE_CORRECTED_COMPARISON_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17r2_sf_epfl_coverage_correction_audit.json",
+          "sha256": "e990815e4ff7041f1226dcd75b863ecf919aba34117f157caf2b1e8c1d50a7bc",
+          "size_bytes": 2239
+        },
+        {
+          "audit_metadata_preview": {
+            "charger_real_time_availability_verified": false,
+            "empirical_site_specific_transfer_verified": false,
+            "measured_windows_source_path": "results/tables/stage13b_measured_ac_15min_windows.csv",
+            "measured_windows_source_sha256": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+            "per_event_csv": "results/tables/stage17r_sf_reserve_safe_empirical_charge_envelope.csv",
+            "per_event_csv_sha256": "aa4688a8e23a679a341a50643f910f7b04f6fc6fa62e328deb7791044300fb46",
+            "reserve_breached_precharge_events_excluded": 96,
+            "reserve_safe_events_compared": 5,
+            "source_files_modified": false,
+            "source_stage13b_sha256": "438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e",
+            "source_stage17p_sha256": "12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088",
+            "source_stage17q_sha256": "fbae69223baea343fcaf3f9b98d6d3e0b0aaee95fc25d3aa228da13726adb850",
+            "stage": "0.17R",
+            "status": "SF_EPFL_COVERAGE_GATE_UNRESOLVED_NO_CAPACITY_COMPARISON",
+            "vehicle_charger_compatibility_verified": false
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17r_sf_epfl_15min_envelope_audit.json",
+          "sha256": "e41fbba0ed65e93d53ded4289e179953bec4ef2baa89126bee459f84fe992571",
+          "size_bytes": 2792
+        },
+        {
+          "audit_metadata_preview": {
+            "charger_snap_sha256": "34b7216a14ec8e1f623be8e401d1906336a5df7edb1d13cbb3eaed61cb7b385e",
+            "event_scenario_rows": 16362,
+            "incident_count": 101,
+            "incident_scenario_csv": "results/tables/stage17s_sf_site_loss_event_outcomes.csv",
+            "incident_scenario_sha256": "1ef75c5364e45ecb279d68f99cbfc1512595da668da2c2e94b7da79f1606f2fb",
+            "outage_site_count": 274,
+            "raw_data_modified": false,
+            "real_time_availability_verified": false,
+            "scenario_count": 162,
+            "stage": "0.17S",
+            "stage17i_audit_sha256": "233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3",
+            "stage17l_audit_sha256": "378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784",
+            "stage17m_audit_sha256": "b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50",
+            "stage17p_audit_sha256": "12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088",
+            "stage17q_audit_sha256": "fbae69223baea343fcaf3f9b98d6d3e0b0aaee95fc25d3aa228da13726adb850",
+            "stage17r2_audit_sha256": "e990815e4ff7041f1226dcd75b863ecf919aba34117f157caf2b1e8c1d50a7bc",
+            "status": "SF_RANDOM_DC_SITE_LOSS_ALTERNATIVE_REROUTING_AUDITED",
+            "strict_dc_proxy_rows": 274,
+            "vehicle_compatibility_verified": false
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage17s_sf_dc_site_loss_sensitivity_audit.json",
+          "sha256": "668e3834e30793b15c75aefbe857f35aead89431052764015033b7b6f13c1b5a",
+          "size_bytes": 3423
+        },
+        {
+          "audit_metadata_preview": {
+            "event_rows_17s": 16362,
+            "event_rows_17t": 12019,
+            "raw_sources_modified": false,
+            "source_17s_audit_sha256": "668e3834e30793b15c75aefbe857f35aead89431052764015033b7b6f13c1b5a",
+            "source_17s_event_sha256": "1ef75c5364e45ecb279d68f99cbfc1512595da668da2c2e94b7da79f1606f2fb",
+            "source_17s_summary_sha256": "401da2a4f3d6c406a516af6263e2b3258f770d7133eaf15f6a0d212f500be40a",
+            "source_17t_audit_sha256": "0bcd8df28721fc2ee9e1154d884b882d6561fa0075aa4ca251fe4cbac7027911",
+            "source_17t_event_sha256": "1dee2df827ff6b9d0d585800c1d3f67fa6f2d5ddb82dbd2f9f374849583dad2f",
+            "source_17t_summary_sha256": "882975f2b0cfaf1dd4a06720441ee85605ae7d8058adfd8ec9183a4e7063c9d4",
+            "stage": "FIG-14-15B",
+            "status": "SF_FIG14_FIG15_AUDITED_PDF_CREATED",
+            "zero_road_replay_events": 1717
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage_fig14_15_sf_pdf_audit.json",
+          "sha256": "c92cfd4e55e9ef1a464e5db03181c83c22b9249722d9324fd8311958ddd6be5b",
+          "size_bytes": 1314
+        },
+        {
+          "audit_metadata_preview": {
+            "2025_citywide_road_closure_history_proven_complete": false,
+            "stage": "0.12A"
+          },
+          "categories": [
+            "road_or_route",
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage12a_outage_road_evidence.json",
+          "sha256": "baea9bff31fff78787a9e20c62ab224006f751779c01dad68e55fffca6e65d38",
+          "size_bytes": 20549
+        },
+        {
+          "audit_metadata_preview": {},
+          "categories": [
+            "incident_or_mission"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "data/raw/infrastructure/san_francisco/sf_dem_esf4_fire_stations_layer0.json",
+          "sha256": "13644c97234f02969d481463a303844ecbc0ebf830ec1049086246de77cf823c",
+          "size_bytes": 29309
+        },
+        {
+          "audit_metadata_preview": {
+            "historical_power_outages_verified": false,
+            "historical_road_closures_verified": false,
+            "raw_sources_modified": false,
+            "stage": "0.11B"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage11b_hazard_content_audit.json",
+          "sha256": "e5e7a24610a5e06e1c4eb1f86d109e6c401599c6315a56b45801aed5be5c002d",
+          "size_bytes": 9428
+        },
+        {
+          "audit_metadata_preview": {
+            "source_file_count": 27,
+            "source_files_modified": false,
+            "source_inventory_sha256": "1c3cc0fb6a1d5383075fd6befbfb598784a0c233ecfca64a58c99b96e5226742",
+            "stage": "0.17B",
+            "status": "FOUR_CITY_READINESS_AUDITED_NOT_ALL_MODELS_VALIDATED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage17b_four_city_readiness_audit.json",
+          "sha256": "98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a",
+          "size_bytes": 17267
+        },
+        {
+          "audit_metadata_preview": {
+            "source_csv_files": 9,
+            "stage": "0.18AB",
+            "status": "FOUR_CITY_SOURCE_VERIFIED_NONPOOLABLE_OUTCOME_MATRIX_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18ab_four_city_comparability_audit.json",
+          "sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+          "size_bytes": 9772
+        },
+        {
+          "audit_metadata_preview": {
+            "source_18ab_audit_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+            "stage": "0.18AC",
+            "status": "FOUR_CITY_MECHANISM_SCHEMA_AND_LONDON_BERLIN_STRATA_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18ac_four_city_mechanism_readiness_audit.json",
+          "sha256": "5d4c4ac5630dcc6968b6a4f240243f267b77af112129656a683beac9f9d162b5",
+          "size_bytes": 6038
+        },
+        {
+          "audit_metadata_preview": {
+            "city_specific_figures": 4,
+            "seattle_focal_rows": 70,
+            "stage": "0.18AD",
+            "status": "FOUR_CITY_SEPARATE_ESTIMAND_PUBLICATION_FIGURES_CREATED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18ad_four_city_figures_audit.json",
+          "sha256": "6b2f40dabda7c741244c9c74ce2d4df0dacc4d2e48414733a9e44b9c1ce1b6f8",
+          "size_bytes": 4495
+        },
+        {
+          "audit_metadata_preview": {
+            "contrast_rows": 17,
+            "london_13a_rows": 432,
+            "stage": "0.18AF",
+            "stage13a_audit_sha256": "b5b61155c8f668a2a0ab64caa304f55383d84a4dc7c948fa938f70f5bbc2dffc",
+            "stage13a_sensitivity_sha256": "01d40369ce3187a2ae9f13da81f2761f306683f847f4fdff1c209d37fa49aca9",
+            "stage18ab_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+            "stage18ac_sha256": "5d4c4ac5630dcc6968b6a4f240243f267b77af112129656a683beac9f9d162b5",
+            "status": "FOUR_CITY_EXISTING_ENERGY_SOC_AND_TOPOLOGY_SENSITIVITY_COVERAGE_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18af_existing_sensitivity_evidence_audit.json",
+          "sha256": "273013460915d558798426a497a1355ebe557f9a299f4ed11c4510867685bdbb",
+          "size_bytes": 2022
+        },
+        {
+          "audit_metadata_preview": {
+            "candidate_station_proxies": 33,
+            "event_csv": "results/tables/stage18h_seattle_energy_event_scenarios.csv",
+            "event_csv_sha256": "85c076d19d64bf9d9b2321f75fe031dbec3abefc1395281e9550cd1848d7d331",
+            "event_scenario_rows": 24576,
+            "pilot_incidents": 1024,
+            "scenario_count": 24,
+            "source_17n_audit_sha256": "adae126196d391d4be0bbdc1c2482778a841b96fc956d47956747d17fdfa0f09",
+            "source_18g_audit_sha256": "a8620fe8b10485bf1e00a1bada6f103e183d199e755184681730675a3635079a",
+            "source_route_events_sha256": "bd691f455fcd3f9e607e47d9a55cb8e85f45833f4c1c573b84fdbed8115e7dcb",
+            "source_sf_reference_events_sha256": "7e9ef49e2c313be46d0caeed3bac0acb9688376ceebfc9b7a76e93670d5a7644",
+            "source_sf_scenario_summary_sha256": "550d1971ea57700604907db8fdbc42c47af8796c0812685ab5bc35bc2be28af8",
+            "stage": "0.18H",
+            "station_assignment_changed_events": 52,
+            "status": "SEATTLE_24_SCENARIO_TRANSFERRED_ENERGY_ENVELOPE_PILOT_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18h_seattle_energy_envelope_audit.json",
+          "sha256": "48680caacb825fce0484434b0945788126fe563eac318c8d9ff16101e8717fb5",
+          "size_bytes": 2670
+        },
+        {
+          "audit_metadata_preview": {
+            "dc_site_loss_mask_count": 17,
+            "modelled_pilot_incidents": 1024,
+            "road_mask_planned_count": 7,
+            "source_charger_rows": 1814,
+            "stage": "0.18J",
+            "status": "SEATTLE_DC_PROXY_AND_PAIRED_DISRUPTION_DESIGN_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18j_seattle_disruption_design_audit.json",
+          "sha256": "79b848eb6dbc0581c7f28038f74bed99d3c906f86816ac02fbc1a3493fdb187e",
+          "size_bytes": 2630
+        },
+        {
+          "audit_metadata_preview": {
+            "power_measurement_rows": 61816,
+            "source_18n_sha256": "8ec6d9d0e5bdde22df38101937688a4ac66ab44f7c7947b7baba4ba4e2a003ed",
+            "source_18o_sha256": "2df72e6bb1757928ea07e97c587b97d9ebebfe5c328b31ac288e7f50842605af",
+            "source_18p_sha256": "8894dd81ce73efff5ff832f7ec119acfeb99f8f8e28f18fcc725d6006cc4f0c0",
+            "stage": "0.18Q",
+            "stage09f_status": null,
+            "stage17r2_status": "SF_EPFL_EXPLICIT_COVERAGE_CORRECTED_COMPARISON_AUDITED",
+            "status": "EPFL_VERIFIED_SESSION_15MIN_MEASURED_AC_WINDOW_COVERAGE_AUDITED",
+            "verified_crosswalk_sessions": 1878,
+            "verified_sessions_without_power": 0
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18q_epfl_measured_15min_coverage_audit.json",
+          "sha256": "ec927e9627b9c4d9af2fd3867c673cd64717cbe579637ac58892e7691173c5b1",
+          "size_bytes": 2827
+        },
+        {
+          "audit_metadata_preview": {
+            "source_18s_audit_sha256": "578ace98cdcc8dc75b53334bb6281649d5a7078455ea51aa275e9d8305efd06c",
+            "source_18t_audit_sha256": "081ae6a423743c88b414d14c07507dffa32beafcbe17b7bd61f1175467105162",
+            "source_18t_turkish_fragment_sha256": "a4615d0a3beb2192cafb91295c71375d3d3a3b3ccb0cd642778d76e23506d1a5",
+            "stage": "0.18U",
+            "standalone_master_candidate_count": 0,
+            "status": "FOUR_CITY_EVIDENCE_AND_PRISM_TEX_LOCATION_INVENTORY_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage18u_four_city_and_manuscript_readiness_audit.json",
+          "sha256": "fbddf1e25118304b9136f8a6a74bc027eb23c97ea9caeec43102494e08d800fc",
+          "size_bytes": 9162
+        },
+        {
+          "audit_metadata_preview": {
+            "independent_source_reintegration_completed": false,
+            "original_sources_modified": false,
+            "stage": "0.19C",
+            "stage09f_audit_sha256": "512d1af27a15c0e8b113a0801722538374d4b661d2f677e95e7e286f9b53ef9e",
+            "stage09f_crosswalk_rows": 1878,
+            "stage09f_crosswalk_sha256": "09662aa7dbb7a41d4c77687998a8d11cd1695f047e3c209b3b4f37311af4de25",
+            "stage09f_crosswalk_sha_referenced_in_audit": true,
+            "stage13b_audit_sha256": "438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e",
+            "stage13b_windows_sha256": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+            "stage18q_windows_sha256": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+            "stage18r_medians_sha256": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+            "stage19b_audit_sha256": "a2bc0c6176841f54c9c451ca58848c531d4a68f4d9d74416ad5f9359ce4fe9ee",
+            "status": "EPFL_COHORT_DISTRIBUTIONS_CAP_SATURATION_AND_PROVENANCE_EXAMINED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage19c_epfl_distribution_lineage_audit.json",
+          "sha256": "2fb9171afc6c4ef3ada2e8b20dff88115b02e2595d4cfc700818311d6f233309",
+          "size_bytes": 55107
+        },
+        {
+          "audit_metadata_preview": {
+            "common_source_sessions": 447,
+            "source19b_audit_sha256": "a2bc0c6176841f54c9c451ca58848c531d4a68f4d9d74416ad5f9359ce4fe9ee",
+            "source19d_audit_sha256": "89fb4c15269f089b9c80a07fa4a0c563e859463f9ce3efece108c02a9b606275",
+            "source19d_paired_csv_sha256": "d82b73d9827c41cc881f87dbd401fd2296743fb07afeda89f6edc9262b8d0458",
+            "source_data_modified": false,
+            "stage": "0.19E",
+            "status": "EPFL_447_COMMON_SESSIONS_TIMESTAMP_SOURCE_READINESS_AUDITED"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage19e_epfl_timestamp_preflight_audit.json",
+          "sha256": "193cedda28da7d111384e24e947c36095dcd9c4bd0a57dae1cadf905b7508194",
+          "size_bytes": 28596
+        },
+        {
+          "audit_metadata_preview": {
+            "source_sha256": "2823f1f5f3fe68969805f68b024f8125a93cf2283ee6d122caf9ff74f0473693",
+            "status": "BUILT"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage10c_parts/san_francisco_build.json",
+          "sha256": "7660f0277f6de8440da0ee8147d7d46cddc5d6b813c7c823e5971d550c2259f2",
+          "size_bytes": 1102
+        },
+        {
+          "audit_metadata_preview": {
+            "status": "COMPONENTS_AUDITED",
+            "strong_component_count": 8511,
+            "weak_component_count": 3200
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "results/tables/stage10c_parts/san_francisco_quality.json",
+          "sha256": "5e78ca360e5ffbf90440052842c900ea4b95e35d5fe85baecee958c3ce464275",
+          "size_bytes": 308
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "objectid",
+            "case_num",
+            "case_name",
+            "type",
+            "status",
+            "start_date",
+            "start_time",
+            "start_dt",
+            "end_date",
+            "end_time",
+            "end_dt",
+            "loc_desc",
+            "cnn",
+            "street",
+            "from_st",
+            "to_st",
+            "direction",
+            "veh_imp",
+            "info",
+            "start_utc",
+            "end_utc",
+            "shape",
+            "data_as_of",
+            "data_loaded_at",
+            "created_date",
+            "last_edited_date"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage12a_san_francisco_2025_permit_date_candidates.csv",
+          "sha256": "7f419dcfb8f1774d4751a6e60bce4739d24e6ef680c6b3a24ecc19bb2952b1eb",
+          "size_bytes": 234
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "objectid",
+            "case_num",
+            "case_name",
+            "type",
+            "status",
+            "start_date",
+            "start_time",
+            "start_dt",
+            "end_date",
+            "end_time",
+            "end_dt",
+            "loc_desc",
+            "cnn",
+            "street",
+            "from_st",
+            "to_st",
+            "direction",
+            "veh_imp",
+            "info",
+            "start_utc",
+            "end_utc",
+            "shape",
+            "data_as_of",
+            "data_loaded_at",
+            "created_date",
+            "last_edited_date",
+            "qc_start_date",
+            "qc_end_date",
+            "qc_2025_overlap",
+            "qc_source_snapshot"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage12b_san_francisco_2025_permit_candidates.csv",
+          "sha256": "9967bf0406e4ebe0e71c4491666d15accee720bf1f1db475b8a10ec1a1badfd8",
+          "size_bytes": 295
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "month",
+            "source_rows",
+            "geocoded_regional",
+            "both_dispatch_scene_times",
+            "valid_dispatch_to_scene_0_to_2h",
+            "geocoded_and_valid_time",
+            "location_format_counts_json",
+            "source_sha256"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17c_sf_monthly_quality.csv",
+          "sha256": "2fa6b56a846c0f6c7141054981ef50872c489d90f2ab55ce3ea5c965b1422793",
+          "size_bytes": 1807
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "unit_id",
+            "response_rows_with_area",
+            "unique_incident_areas",
+            "most_frequent_incident_area",
+            "most_frequent_incident_area_share",
+            "verified_departure_station",
+            "interpretation"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17d_sf_unit_area_summary.csv",
+          "sha256": "c3da2813bb470a5a7723ca195d7f6983b7fe857a0b5669f2121d1c1390eb8cc7",
+          "size_bytes": 17781
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "unit_type",
+            "eligible_response_rows",
+            "missing_enroute_rows",
+            "invalid_enroute_rows",
+            "valid_three_timestamp_rows",
+            "dispatch_to_enroute_median_s",
+            "enroute_to_scene_p10_s",
+            "enroute_to_scene_median_s",
+            "enroute_to_scene_p90_s",
+            "dispatch_to_scene_median_triplet_s",
+            "departure_station_verified"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17f_sf_cad_timing_by_unit_type.csv",
+          "sha256": "ebccbfd0878f06ae1ba739a8aa59852eee8db68f68d5b9106f310aed21d6c7d3",
+          "size_bytes": 918
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "unit_id",
+            "train_unique_unit_incident_pairs",
+            "holdout_unique_unit_incident_pairs",
+            "train_distinct_incident_areas",
+            "holdout_distinct_incident_areas",
+            "train_modal_incident_area",
+            "train_modal_share",
+            "holdout_matches_train_modal_incident_area",
+            "holdout_modal_match_share",
+            "numeric_unit_token",
+            "train_area_equals_unit_number",
+            "holdout_area_equals_unit_number",
+            "minimum_support_met",
+            "departure_station_verified"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17f_sf_unit_area_train_holdout.csv",
+          "sha256": "87d8900a9304525a862d03f4ead94863dd98c91f86bd0c88ffc67576aff50e76",
+          "size_bytes": 15773
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "station_number",
+            "listed_address",
+            "latitude",
+            "longitude",
+            "city_fsr_record_matches",
+            "city_fsr_unique_usable_points",
+            "geolocation_evidence",
+            "reference_scope",
+            "official_station_listing_url",
+            "municipal_facilities_url",
+            "independent_2025_address_confirmation",
+            "2025_CAD_departure_station_proven"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17g_sf_official_station_registry.csv",
+          "sha256": "5c2224def1deeea34e37e2671c47acff7d25ab7b034fd44626b91dc7149f678f",
+          "size_bytes": 10385
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "unit_id",
+            "naming_hypothesis_station_number",
+            "unit_code_group",
+            "official_station_reference_address",
+            "train_unit_incident_pairs",
+            "holdout_unit_incident_pairs",
+            "train_modal_incident_area",
+            "holdout_modal_area_match_fraction",
+            "evidence",
+            "geographic_origin_confirmed",
+            "specific_2025_dispatch_origin_confirmed"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17g_sf_unit_station_number_candidates.csv",
+          "sha256": "72e8f4fbe6c422ecde519d0ef4774ce37e919e275680495e93210346dfb593ae",
+          "size_bytes": 5912
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "station_number",
+            "sffd_current_address",
+            "independent_layer_feature_count",
+            "address_corrob_matching_features",
+            "latitude",
+            "longitude",
+            "geographical_evidence_status",
+            "verified_2025_departure_origin",
+            "station_point_validated_as_of_2025",
+            "geographic_source"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17h_sf_independent_station_geocoding.csv",
+          "sha256": "9aff74ff85a99441ada8114042d4b314101ea2ed055851154243f3864e70f3d4",
+          "size_bytes": 8897
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "station_number",
+            "official_list_address",
+            "previous_evidence_status",
+            "arcgis_candidate_count",
+            "arcgis_candidate_fields_json",
+            "verified_2025_departure"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17i_sf_unresolved_station_evidence.csv",
+          "sha256": "07298629c2bc35ba36261bca425fc57a4bf85400faf56efa0f03a32227fc3d98",
+          "size_bytes": 970
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "station_number",
+            "nearest_osm_node_id",
+            "station_point_snap_m",
+            "outgoing_edge_rows",
+            "incoming_edge_rows",
+            "edge_connectivity_status",
+            "directed_route_to_incident_verified",
+            "observed_2025_departure_verified"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17j_sf_station_directed_degree.csv",
+          "sha256": "20a34ac7d53c45f45c098089d3a59c9b8083b5e43dba8cf71b8e474e987b978a",
+          "size_bytes": 2488
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "from_node",
+            "to_node",
+            "oneway_tag",
+            "reverse_row_present"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17k_sf_reverse_edge_sample.csv",
+          "sha256": "a37b372c125e5e23e71f78e3e57fa7c2743de399350ee6a5849921865794296a",
+          "size_bytes": 162417
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "vehicle_profile",
+            "initial_soc_fraction",
+            "reserve_soc_fraction",
+            "scene_dwell_minutes",
+            "cohort",
+            "eligible_incidents",
+            "directed_roundtrip_routable",
+            "no_outbound_route",
+            "incident_snap_gt_250m",
+            "physical_zero_floor_feasible",
+            "reserve_floor_feasible",
+            "physical_share_of_routable_pct",
+            "reserve_share_of_routable_pct",
+            "physical_share_of_eligible_pct",
+            "reserve_share_of_eligible_pct",
+            "median_modelled_energy_kwh",
+            "p90_modelled_energy_kwh",
+            "reference_initial_soc"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17n_sf_energy_scenario_summary.csv",
+          "sha256": "550d1971ea57700604907db8fdbc42c47af8796c0812685ab5bc35bc2be28af8",
+          "size_bytes": 8599
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "incident_number",
+            "cohort",
+            "profile",
+            "route_status",
+            "roundtrip_km",
+            "initial_soc_fraction",
+            "reserve_soc_fraction",
+            "scene_dwell_minutes",
+            "initial_energy_kwh",
+            "reserve_energy_kwh",
+            "modelled_traction_energy_kwh",
+            "modelled_scene_aux_energy_kwh",
+            "modelled_total_energy_kwh",
+            "remaining_energy_kwh",
+            "physical_zero_floor_feasible",
+            "reserve_floor_feasible",
+            "actual_vehicle_origin_observed",
+            "observed_electric_mission_success"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17n_sf_reference_event_energy.csv",
+          "size_bytes": 51477023
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "incident_number",
+            "cohort",
+            "modelled_roundtrip_km",
+            "total_demand_kwh",
+            "remaining_energy_kwh",
+            "reserve_requirement_kwh",
+            "reserve_shortfall_kwh",
+            "analytical_distance_limit_km",
+            "incident_latitude",
+            "incident_longitude",
+            "incident_snap_distance_m",
+            "min_roundtrip_station_number",
+            "roundtrip_outbound_m",
+            "roundtrip_return_m",
+            "actual_departure_origin_observed"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17o_sf_h_holdout_reserve_deficit_events.csv",
+          "sha256": "92b178633fe27314a1b833582656b4cf6c37fd0af6073bf668049ea5bd29f08a",
+          "size_bytes": 13275
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "incident_number",
+            "origin_station_number",
+            "selected_dc_proxy_source_id",
+            "access_class",
+            "battery_energy_at_charger_kwh",
+            "reserve_energy_floor_kwh",
+            "reserve_deficit_at_charger_kwh",
+            "minimum_battery_side_charge_for_return_kwh",
+            "required_average_battery_side_kw_if_15min",
+            "required_average_charger_output_kw_if_eta_0_90",
+            "charge_transfer_empirically_verified",
+            "charger_compatibility_verified",
+            "operational_availability_verified",
+            "reserve_policy_preserved_before_charging"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17q_sf_15min_charge_requirement.csv",
+          "sha256": "a4b8a31fd333671cd77fce44a1c80f487bb2b55b1e20acd7ec722220dc9aea01",
+          "size_bytes": 14734
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "source",
+            "session_key",
+            "coverage_status",
+            "sample_resolution",
+            "observed_interval_min",
+            "observed_bins",
+            "observed_ac_kwh_cap_50kw",
+            "qc_decision",
+            "modelled_battery_kwh_eta90"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17r2_sf_epfl_coverage_qc.csv",
+          "sha256": "485860b1e3f2136d2438b2688e841218e402f95c45bad4a5b2583aac84ab5a2b",
+          "size_bytes": 181045
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "incident_number",
+            "origin_station_number",
+            "selected_dc_proxy_source_id",
+            "battery_energy_required_kwh",
+            "ac_input_required_kwh_eta90",
+            "valid_epfl_15min_windows",
+            "valid_epfl_session_count",
+            "window_energy_meets_requirement",
+            "window_fraction",
+            "session_median_energy_meets_requirement",
+            "session_median_fraction",
+            "interpretation",
+            "reserve_preserved_precharge",
+            "sf_site_energy_delivered_observed",
+            "real_time_availability_verified",
+            "vehicle_connector_compatibility_verified",
+            "mission_completion_observed"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17r2_sf_epfl_reference_energy_comparison.csv",
+          "sha256": "2a9f6b6907ec0490e4a3c611a178cd8a0e6f947a8e86e321fdb74911b42aea38",
+          "size_bytes": 1133
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "source",
+            "session_key",
+            "sample_resolution",
+            "coverage_status",
+            "observed_interval_min",
+            "observed_bins",
+            "observed_ac_kwh_cap_50kw",
+            "qc_decision",
+            "battery_kwh_eta_0_90"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17r_sf_epfl_measured_window_qc.csv",
+          "sha256": "388284a0e002c96040a55112a56fead03e7958e9ebf07600417b0ca2bd41c32b",
+          "size_bytes": 212613
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "incident_number",
+            "origin_station_number",
+            "selected_dc_proxy_source_id",
+            "battery_energy_needed_kwh",
+            "ac_input_kwh_needed_at_eta_0_90",
+            "theoretical_battery_kwh_cap_50kw_15min_eta_0_90",
+            "theoretical_limit_satisfied",
+            "epfl_qc_accepted_windows",
+            "epfl_qc_accepted_sessions",
+            "epfl_windows_energy_at_least_requirement",
+            "epfl_windows_matching_fraction",
+            "epfl_session_medians_at_least_requirement",
+            "epfl_session_median_matching_fraction",
+            "measurement_evidence_status",
+            "reserve_policy_preserved_before_charging",
+            "charger_availability_verified",
+            "vehicle_compatibility_verified",
+            "delivered_charging_at_sf_site_verified",
+            "actual_emergency_ev_mission_completed"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17r_sf_reserve_safe_empirical_charge_envelope.csv",
+          "sha256": "aa4688a8e23a679a341a50643f910f7b04f6fc6fa62e328deb7791044300fb46",
+          "size_bytes": 1211
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "scenario_id",
+            "site_loss_fraction",
+            "replicate",
+            "seed",
+            "site_count",
+            "site_removed_count",
+            "site_surviving_count",
+            "incident_number",
+            "baseline_class",
+            "outage_class",
+            "origin_station_number",
+            "selected_dc_proxy_source_id",
+            "battery_energy_at_charger_kwh",
+            "minimum_battery_side_charge_needed_kwh",
+            "reserve_safe_before_charging",
+            "theoretical_50kw_15min_energy_cap_met",
+            "epfl_reference_windows_meeting_requirement",
+            "epfl_reference_window_fraction",
+            "historical_departure_observed",
+            "charger_real_time_available_verified",
+            "sf_site_charge_delivered_observed"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17s_sf_site_loss_event_outcomes.csv",
+          "sha256": "1ef75c5364e45ecb279d68f99cbfc1512595da668da2c2e94b7da79f1606f2fb",
+          "size_bytes": 3276301
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".csv",
+          "header_preview": [
+            "scenario_id",
+            "site_loss_fraction",
+            "replicate",
+            "seed",
+            "source_site_count",
+            "removed_site_count",
+            "surviving_site_count",
+            "reserve_safe_precharge_events",
+            "physical_only_reserve_breached_events",
+            "no_physically_reachable_dc_proxy_events",
+            "original_reserve_safe_cases_still_reserve_safe",
+            "reserve_safe_with_epfl_reference_window_match",
+            "class_changes_from_no_loss",
+            "observed_charging_or_mission_completion"
+          ],
+          "linkage": "path",
+          "relative_path": "results/tables/stage17s_sf_site_loss_scenarios.csv",
+          "sha256": "401da2a4f3d6c406a516af6263e2b3258f770d7133eaf15f6a0d212f500be40a",
+          "size_bytes": 9155
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".py",
+          "linkage": "path",
+          "relative_path": "src/simulation/stage17m_sf_roundtrip_geometry.py",
+          "sha256": "350694b8a5df2762d6730ed49cf17f0c66e35548f6958b560c7b98dce7fa82e4",
+          "size_bytes": 19319
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".py",
+          "linkage": "path",
+          "relative_path": "src/simulation/stage17n_sf_precharge_energy.py",
+          "sha256": "dafbdd2f1ee45386b93ee068525f26a810ba37273fca09339d0882dbb58bce8e",
+          "size_bytes": 19956
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".py",
+          "linkage": "path",
+          "relative_path": "src/simulation/stage17p_sf_charge_detours.py",
+          "sha256": "b6d2aceb346e33dc369b04afccc9e26a7cd86a03f236d29b5463d894136af244",
+          "size_bytes": 18954
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".py",
+          "linkage": "path",
+          "relative_path": "src/simulation/stage17s_sf_site_loss.py",
+          "sha256": "a2fada10168c95812d672fc7a5238c1132c7689547a698d959e958746e943c40",
+          "size_bytes": 14905
+        },
+        {
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".py",
+          "linkage": "path",
+          "relative_path": "src/simulation/stage17t_sf_joint.py",
+          "sha256": "e8f0b15192371ae1b1f22f76c72d068a264a9ad0992cc8e872d11777d6f29a49",
+          "size_bytes": 34812
+        },
+        {
+          "audit_metadata_preview": {
+            "expected_count": 583,
+            "source_url": "https://gis.london.gov.uk/arcgis/rest/services/apps/Air_Quality_map_service_01/MapServer/14/query"
+          },
+          "categories": [
+            "charging"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "data/raw/charging/london/tfl_rapid_chargers.json",
+          "sha256": "40f902dcc3e541e2af13b8a1235d8335522f807a5953c1515d980e13217e9cc3",
+          "size_bytes": 328115
+        },
+        {
+          "categories": [
+            "road_or_route"
+          ],
+          "extension": ".sqlite3",
+          "linkage": "path",
+          "relative_path": "data/processed/roads/san_francisco/san_francisco_roads.sqlite3",
+          "size_bytes": 387612672
+        },
+        {
+          "audit_metadata_preview": {
+            "original_london_database_modified": false,
+            "stage": "0.7"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage07_acquisition_report.json",
+          "sha256": "b54f5759b5f2b26e63f1b6f7875ab112f26b6a703f9f3ec1da68cb673e526cf0",
+          "size_bytes": 34117
+        },
+        {
+          "audit_metadata_preview": {
+            "stage": "0.11A"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage11a_historical_hazard_sources.json",
+          "sha256": "19a6c53bf1aab8dc6c0462bdf39df4b48703e670d0b4e9f15fb03d98c42d6222",
+          "size_bytes": 6970
+        },
+        {
+          "audit_metadata_preview": {
+            "raw_data_modified": false,
+            "stage": "0.12B"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage12b_infrastructure_repair.json",
+          "sha256": "400406631118f1f30c1fc224f0b6cb398b23d769d3e55cbc4598f86517c3e3f6",
+          "size_bytes": 12950
+        },
+        {
+          "audit_metadata_preview": {
+            "stage": "0.17A",
+            "unclassified_count": 81
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage17a_multicity_inventory.json",
+          "sha256": "1c3cc0fb6a1d5383075fd6befbfb598784a0c233ecfca64a58c99b96e5226742",
+          "size_bytes": 45550
+        },
+        {
+          "audit_metadata_preview": {
+            "source14c_audit_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+            "source14c_result_path": "results/tables/stage14c_energy_capacity_coupling.csv",
+            "source14c_result_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+            "source14c_rows": 48384,
+            "source18aj_audit_sha256": "d9d66764a14fef9333e4bd8c224f80a060c112e85f75074ad0ebfdb3f4d2f0bc",
+            "source18ar_audit_sha256": "79705e0ca817d29d5a0cc1bf0f5794a99f93621666c6f9d1a41659448fc943a2",
+            "source_related_candidate_total": 23,
+            "stage": "0.19A",
+            "status": "EPFL_TWO_COHORT_SOURCE_AND_DECISION_PROTOCOL_PREFLIGHT_COMPLETE"
+          },
+          "categories": [
+            "experiment_or_result"
+          ],
+          "extension": ".json",
+          "linkage": "json_text_only",
+          "relative_path": "results/tables/stage19a_epfl_cohort_source_preflight.json",
+          "sha256": "12105254646df3f81bc93aad6e07d24ca23525f94b874f5f9ef4688d9d2003ba",
+          "size_bytes": 9537
+        },
+        {
+          "audit_metadata_preview": null,
+          "categories": [],
+          "extension": ".json",
+          "linkage": "path",
+          "relative_path": "data/raw/infrastructure/san_francisco/sf_facilities_fsr_20261108.json",
+          "sha256": "7ba1db8e8444af514a505df259763c8520f2391d7cb3b74bfe3fbcadcd7634a3",
+          "size_bytes": 2001
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "objectid",
+            "case_num",
+            "case_name",
+            "type",
+            "status",
+            "start_date",
+            "start_time",
+            "start_dt",
+            "end_date",
+            "end_time",
+            "end_dt",
+            "loc_desc",
+            "cnn",
+            "street",
+            "from_st",
+            "to_st",
+            "direction",
+            "veh_imp",
+            "info",
+            "start_utc",
+            "end_utc",
+            "shape",
+            "data_as_of",
+            "data_loaded_at",
+            "created_date",
+            "last_edited_date"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/infrastructure/san_francisco/sfmta_current_permitted_closures.csv",
+          "sha256": "4c1d481973d30c492e8bb7278b62cbcdd34d9f169c515e101c929e64941ff7c9",
+          "size_bytes": 2075153
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "call_number",
+            "unit_id",
+            "incident_number",
+            "call_type",
+            "call_date",
+            "watch_date",
+            "received_dttm",
+            "entry_dttm",
+            "dispatch_dttm",
+            "response_dttm",
+            "on_scene_dttm",
+            "transport_dttm",
+            "hospital_dttm",
+            "call_final_disposition",
+            "available_dttm",
+            "address",
+            "city",
+            "zipcode_of_incident",
+            "battalion",
+            "station_area",
+            "box",
+            "original_priority",
+            "priority",
+            "final_priority",
+            "als_unit",
+            "call_type_group",
+            "number_of_alarms",
+            "unit_type",
+            "unit_sequence_in_call_dispatch",
+            "fire_prevention_district",
+            "supervisor_district",
+            "neighborhoods_analysis_boundaries",
+            "rowid",
+            "case_location",
+            "data_as_of",
+            "data_loaded_at"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/san_francisco/calls_2025/san_francisco_2025-01.csv",
+          "sha256": "142e83cb67498ce3272146869014a95e9b4d030bab5274b2068e72e05760f396",
+          "size_bytes": 17768812
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "call_number",
+            "unit_id",
+            "incident_number",
+            "call_type",
+            "call_date",
+            "watch_date",
+            "received_dttm",
+            "entry_dttm",
+            "dispatch_dttm",
+            "response_dttm",
+            "on_scene_dttm",
+            "transport_dttm",
+            "hospital_dttm",
+            "call_final_disposition",
+            "available_dttm",
+            "address",
+            "city",
+            "zipcode_of_incident",
+            "battalion",
+            "station_area",
+            "box",
+            "original_priority",
+            "priority",
+            "final_priority",
+            "als_unit",
+            "call_type_group",
+            "number_of_alarms",
+            "unit_type",
+            "unit_sequence_in_call_dispatch",
+            "fire_prevention_district",
+            "supervisor_district",
+            "neighborhoods_analysis_boundaries",
+            "rowid",
+            "case_location",
+            "data_as_of",
+            "data_loaded_at"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/san_francisco/calls_2025/san_francisco_2025-02.csv",
+          "sha256": "25146ac4895cd505018a77d7df25293e7f43ba41fc8236f49cfd1fff1ec46dc0",
+          "size_bytes": 16270382
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "call_number",
+            "unit_id",
+            "incident_number",
+            "call_type",
+            "call_date",
+            "watch_date",
+            "received_dttm",
+            "entry_dttm",
+            "dispatch_dttm",
+            "response_dttm",
+            "on_scene_dttm",
+            "transport_dttm",
+            "hospital_dttm",
+            "call_final_disposition",
+            "available_dttm",
+            "address",
+            "city",
+            "zipcode_of_incident",
+            "battalion",
+            "station_area",
+            "box",
+            "original_priority",
+            "priority",
+            "final_priority",
+            "als_unit",
+            "call_type_group",
+            "number_of_alarms",
+            "unit_type",
+            "unit_sequence_in_call_dispatch",
+            "fire_prevention_district",
+            "supervisor_district",
+            "neighborhoods_analysis_boundaries",
+            "rowid",
+            "case_location",
+            "data_as_of",
+            "data_loaded_at"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/san_francisco/calls_2025/san_francisco_2025-03.csv",
+          "sha256": "150c1219efd5d5459deb266b3a0ee5660ce57606b3e295d9d06658c9b185732b",
+          "size_bytes": 16436299
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "call_number",
+            "unit_id",
+            "incident_number",
+            "call_type",
+            "call_date",
+            "watch_date",
+            "received_dttm",
+            "entry_dttm",
+            "dispatch_dttm",
+            "response_dttm",
+            "on_scene_dttm",
+            "transport_dttm",
+            "hospital_dttm",
+            "call_final_disposition",
+            "available_dttm",
+            "address",
+            "city",
+            "zipcode_of_incident",
+            "battalion",
+            "station_area",
+            "box",
+            "original_priority",
+            "priority",
+            "final_priority",
+            "als_unit",
+            "call_type_group",
+            "number_of_alarms",
+            "unit_type",
+            "unit_sequence_in_call_dispatch",
+            "fire_prevention_district",
+            "supervisor_district",
+            "neighborhoods_analysis_boundaries",
+            "rowid",
+            "case_location",
+            "data_as_of",
+            "data_loaded_at"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/san_francisco/calls_2025/san_francisco_2025-04.csv",
+          "sha256": "dc0493eb030411fe202c8c8317a78374cf8d7333cbb233d197e982345da3d4c6",
+          "size_bytes": 15677324
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "call_number",
+            "unit_id",
+            "incident_number",
+            "call_type",
+            "call_date",
+            "watch_date",
+            "received_dttm",
+            "entry_dttm",
+            "dispatch_dttm",
+            "response_dttm",
+            "on_scene_dttm",
+            "transport_dttm",
+            "hospital_dttm",
+            "call_final_disposition",
+            "available_dttm",
+            "address",
+            "city",
+            "zipcode_of_incident",
+            "battalion",
+            "station_area",
+            "box",
+            "original_priority",
+            "priority",
+            "final_priority",
+            "als_unit",
+            "call_type_group",
+            "number_of_alarms",
+            "unit_type",
+            "unit_sequence_in_call_dispatch",
+            "fire_prevention_district",
+            "supervisor_district",
+            "neighborhoods_analysis_boundaries",
+            "rowid",
+            "case_location",
+            "data_as_of",
+            "data_loaded_at"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/san_francisco/calls_2025/san_francisco_2025-05.csv",
+          "sha256": "9460b85df488de31a897f4ce59acece19481dfc2b314d0e3bde1187ddb19e610",
+          "size_bytes": 16365876
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "call_number",
+            "unit_id",
+            "incident_number",
+            "call_type",
+            "call_date",
+            "watch_date",
+            "received_dttm",
+            "entry_dttm",
+            "dispatch_dttm",
+            "response_dttm",
+            "on_scene_dttm",
+            "transport_dttm",
+            "hospital_dttm",
+            "call_final_disposition",
+            "available_dttm",
+            "address",
+            "city",
+            "zipcode_of_incident",
+            "battalion",
+            "station_area",
+            "box",
+            "original_priority",
+            "priority",
+            "final_priority",
+            "als_unit",
+            "call_type_group",
+            "number_of_alarms",
+            "unit_type",
+            "unit_sequence_in_call_dispatch",
+            "fire_prevention_district",
+            "supervisor_district",
+            "neighborhoods_analysis_boundaries",
+            "rowid",
+            "case_location",
+            "data_as_of",
+            "data_loaded_at"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/san_francisco/calls_2025/san_francisco_2025-06.csv",
+          "sha256": "b464241f42f8200befa455a78cd4634dbc490d3645c04093cd3136a60d7f2d37",
+          "size_bytes": 15560333
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "call_number",
+            "unit_id",
+            "incident_number",
+            "call_type",
+            "call_date",
+            "watch_date",
+            "received_dttm",
+            "entry_dttm",
+            "dispatch_dttm",
+            "response_dttm",
+            "on_scene_dttm",
+            "transport_dttm",
+            "hospital_dttm",
+            "call_final_disposition",
+            "available_dttm",
+            "address",
+            "city",
+            "zipcode_of_incident",
+            "battalion",
+            "station_area",
+            "box",
+            "original_priority",
+            "priority",
+            "final_priority",
+            "als_unit",
+            "call_type_group",
+            "number_of_alarms",
+            "unit_type",
+            "unit_sequence_in_call_dispatch",
+            "fire_prevention_district",
+            "supervisor_district",
+            "neighborhoods_analysis_boundaries",
+            "rowid",
+            "case_location",
+            "data_as_of",
+            "data_loaded_at"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/san_francisco/calls_2025/san_francisco_2025-07.csv",
+          "sha256": "8c869a01e0375fc06cd422db8fa44049822d80fb69ad4bcb3519f43d077fc058",
+          "size_bytes": 15842782
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "call_number",
+            "unit_id",
+            "incident_number",
+            "call_type",
+            "call_date",
+            "watch_date",
+            "received_dttm",
+            "entry_dttm",
+            "dispatch_dttm",
+            "response_dttm",
+            "on_scene_dttm",
+            "transport_dttm",
+            "hospital_dttm",
+            "call_final_disposition",
+            "available_dttm",
+            "address",
+            "city",
+            "zipcode_of_incident",
+            "battalion",
+            "station_area",
+            "box",
+            "original_priority",
+            "priority",
+            "final_priority",
+            "als_unit",
+            "call_type_group",
+            "number_of_alarms",
+            "unit_type",
+            "unit_sequence_in_call_dispatch",
+            "fire_prevention_district",
+            "supervisor_district",
+            "neighborhoods_analysis_boundaries",
+            "rowid",
+            "case_location",
+            "data_as_of",
+            "data_loaded_at"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/san_francisco/calls_2025/san_francisco_2025-08.csv",
+          "sha256": "d8149f72ccfed2babff12a71b2aa486ca15610144eb529c60bebbf8624f2ca47",
+          "size_bytes": 16436354
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "call_number",
+            "unit_id",
+            "incident_number",
+            "call_type",
+            "call_date",
+            "watch_date",
+            "received_dttm",
+            "entry_dttm",
+            "dispatch_dttm",
+            "response_dttm",
+            "on_scene_dttm",
+            "transport_dttm",
+            "hospital_dttm",
+            "call_final_disposition",
+            "available_dttm",
+            "address",
+            "city",
+            "zipcode_of_incident",
+            "battalion",
+            "station_area",
+            "box",
+            "original_priority",
+            "priority",
+            "final_priority",
+            "als_unit",
+            "call_type_group",
+            "number_of_alarms",
+            "unit_type",
+            "unit_sequence_in_call_dispatch",
+            "fire_prevention_district",
+            "supervisor_district",
+            "neighborhoods_analysis_boundaries",
+            "rowid",
+            "case_location",
+            "data_as_of",
+            "data_loaded_at"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/san_francisco/calls_2025/san_francisco_2025-09.csv",
+          "sha256": "ce6e7e774a98f0967e27c3ad9b19f6d981569a036d71bed51e2d95d58d3e9e12",
+          "size_bytes": 16269815
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "call_number",
+            "unit_id",
+            "incident_number",
+            "call_type",
+            "call_date",
+            "watch_date",
+            "received_dttm",
+            "entry_dttm",
+            "dispatch_dttm",
+            "response_dttm",
+            "on_scene_dttm",
+            "transport_dttm",
+            "hospital_dttm",
+            "call_final_disposition",
+            "available_dttm",
+            "address",
+            "city",
+            "zipcode_of_incident",
+            "battalion",
+            "station_area",
+            "box",
+            "original_priority",
+            "priority",
+            "final_priority",
+            "als_unit",
+            "call_type_group",
+            "number_of_alarms",
+            "unit_type",
+            "unit_sequence_in_call_dispatch",
+            "fire_prevention_district",
+            "supervisor_district",
+            "neighborhoods_analysis_boundaries",
+            "rowid",
+            "case_location",
+            "data_as_of",
+            "data_loaded_at"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/san_francisco/calls_2025/san_francisco_2025-10.csv",
+          "sha256": "39ff3fe5f457159ed0d42ab3211df92f0937396858a65c3a34c17fbd270e1802",
+          "size_bytes": 16964213
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "call_number",
+            "unit_id",
+            "incident_number",
+            "call_type",
+            "call_date",
+            "watch_date",
+            "received_dttm",
+            "entry_dttm",
+            "dispatch_dttm",
+            "response_dttm",
+            "on_scene_dttm",
+            "transport_dttm",
+            "hospital_dttm",
+            "call_final_disposition",
+            "available_dttm",
+            "address",
+            "city",
+            "zipcode_of_incident",
+            "battalion",
+            "station_area",
+            "box",
+            "original_priority",
+            "priority",
+            "final_priority",
+            "als_unit",
+            "call_type_group",
+            "number_of_alarms",
+            "unit_type",
+            "unit_sequence_in_call_dispatch",
+            "fire_prevention_district",
+            "supervisor_district",
+            "neighborhoods_analysis_boundaries",
+            "rowid",
+            "case_location",
+            "data_as_of",
+            "data_loaded_at"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/san_francisco/calls_2025/san_francisco_2025-11.csv",
+          "sha256": "73502ab9bffa5147997b184243ce7d5d59d940e92466265b14824b834e11b340",
+          "size_bytes": 15736396
+        },
+        {
+          "categories": [],
+          "extension": ".csv",
+          "header_preview": [
+            "call_number",
+            "unit_id",
+            "incident_number",
+            "call_type",
+            "call_date",
+            "watch_date",
+            "received_dttm",
+            "entry_dttm",
+            "dispatch_dttm",
+            "response_dttm",
+            "on_scene_dttm",
+            "transport_dttm",
+            "hospital_dttm",
+            "call_final_disposition",
+            "available_dttm",
+            "address",
+            "city",
+            "zipcode_of_incident",
+            "battalion",
+            "station_area",
+            "box",
+            "original_priority",
+            "priority",
+            "final_priority",
+            "als_unit",
+            "call_type_group",
+            "number_of_alarms",
+            "unit_type",
+            "unit_sequence_in_call_dispatch",
+            "fire_prevention_district",
+            "supervisor_district",
+            "neighborhoods_analysis_boundaries",
+            "rowid",
+            "case_location",
+            "data_as_of",
+            "data_loaded_at"
+          ],
+          "linkage": "path",
+          "relative_path": "data/raw/san_francisco/calls_2025/san_francisco_2025-12.csv",
+          "sha256": "aed9c3baa028412e66e1e1e4bcab580c32651146dcab50f626c3b2c835e013ad",
+          "size_bytes": 17635629
+        },
+        {
+          "categories": [],
+          "extension": ".geojson",
+          "linkage": "path",
+          "relative_path": "data/raw/hazards/san_francisco/usgs_2025_m1plus.geojson",
+          "size_bytes": 656193
+        }
+      ],
+      "category_occurrences": {
+        "charging": 10,
+        "experiment_or_result": 85,
+        "incident_or_mission": 10,
+        "road_or_route": 18
+      },
+      "path_linked": 79,
+      "text_linked_only": 26
+    }
+  },
+  "cross_city_feasibility_not_computed": true,
+  "discovery_not_verified_source_suitability": true,
+  "existing_berlin_incident_mission_data_not_assumed": true,
+  "manuscript_modified": false,
+  "max_records_per_city": 2400,
+  "observed_emergency_ev_field_effect_not_estimated": true,
+  "prior20i_sha256": "b42a30931f0ff3a9275e16a0fbf209641b0da6347b87604c56f198b4ba869f81",
+  "scan_capped": false,
+  "scanned_file_entries": 639,
+  "scanned_roots": [
+    "results/tables",
+    "src/cities",
+    "src/simulation",
+    "data/processed",
+    "data/raw"
+  ],
+  "source_files_modified": false,
+  "stage": "0.21A",
+  "status": "SF_BERLIN_EVIDENCE_DISCOVERY_ONLY_NOT_MISSION_REPLAY"
+}

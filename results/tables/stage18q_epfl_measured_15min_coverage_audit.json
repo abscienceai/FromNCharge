@@ -1,0 +1,52 @@
+{
+  "complete_15min_windows": 751,
+  "input_sha256": {
+    "data/processed/energy/epfl_observed_ccs_power.csv": "bcf7495ca581448b55d173172686f8345ea5412015c2e8a37dcadf3edf5aa74b",
+    "data/raw/energy/epfl_dc/Measurement_data.xlsx": "a0a489e2897ec79235ed914376ab7751ab21c68418543234a60042eaee73a89c",
+    "data/raw/energy/epfl_dc/Session_data.xlsx": "b886943bf86520f24f5a53870886c4c43709d265cbebdd65e1345321e22cc192",
+    "results/tables/epfl_ccs_session_linkage.csv": "daa06980afe6a5a2afb43765482dde4230567c591aa34c8232406936f444fec9",
+    "results/tables/epfl_verified_session_crosswalk.csv": "09662aa7dbb7a41d4c77687998a8d11cd1695f047e3c209b3b4f37311af4de25",
+    "results/tables/stage09f_verified_energy.json": "512d1af27a15c0e8b113a0801722538374d4b661d2f677e95e7e286f9b53ef9e",
+    "results/tables/stage17r2_sf_epfl_coverage_correction_audit.json": "e990815e4ff7041f1226dcd75b863ecf919aba34117f157caf2b1e8c1d50a7bc",
+    "results/tables/stage17r2_sf_epfl_coverage_qc.csv": "485860b1e3f2136d2438b2688e841218e402f95c45bad4a5b2583aac84ab5a2b"
+  },
+  "matched_measured_sessions": 1878,
+  "maximum_allowed_measurement_gap_minutes": 2.0,
+  "measurement_power_ceiling_w": 50000.0,
+  "positive_energy_windows": 751,
+  "power_measurement_rows": 61816,
+  "scientific_limits": {
+    "ac_meter_energy_not_battery_dc_energy": true,
+    "actual_charger_compatibility_verified": false,
+    "kit_hf_entire_file_read": false,
+    "manuscript_modified": false,
+    "missing_intervals_filled": false,
+    "nonoverlapping_window_design": true,
+    "observed_seattle_emergency_ev_charging": false,
+    "power_above_50kw_clipped": false,
+    "previous_results_modified": false,
+    "raw_data_modified": false
+  },
+  "session_coverage_status": {
+    "COMPLETE_15MIN_WINDOWS": 447,
+    "INSUFFICIENT_CONTIGUOUS_COVERAGE": 1431
+  },
+  "session_csv": "results/tables/stage18q_epfl_verified_session_sampling_coverage.csv",
+  "session_sha256": "e6201182ca7ecc3a31014e5bb9633544bc5d0a81fe8ff5fc50dc03963466d1c6",
+  "source_18n_sha256": "8ec6d9d0e5bdde22df38101937688a4ac66ab44f7c7947b7baba4ba4e2a003ed",
+  "source_18o_sha256": "2df72e6bb1757928ea07e97c587b97d9ebebfe5c328b31ac288e7f50842605af",
+  "source_18p_sha256": "8894dd81ce73efff5ff832f7ec119acfeb99f8f8e28f18fcc725d6006cc4f0c0",
+  "stage": "0.18Q",
+  "stage09f_status": null,
+  "stage17r2_status": "SF_EPFL_EXPLICIT_COVERAGE_CORRECTED_COMPARISON_AUDITED",
+  "status": "EPFL_VERIFIED_SESSION_15MIN_MEASURED_AC_WINDOW_COVERAGE_AUDITED",
+  "unmatched_measured_session_keys": 0,
+  "verified_crosswalk_sessions": 1878,
+  "verified_sessions_without_power": 0,
+  "window_csv": "results/tables/stage18q_epfl_nonoverlap_15min_ac_input_windows.csv",
+  "window_sha256": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+  "windows_by_connector": {
+    "CCS1": 414,
+    "CCS2": 337
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "scope": "32 primary masks; M SOC=0.15; site loss=0.9; port=1; site replicate=1; physical_nonnegative",
+  "all_valid_edges_including_zero_train": true,
+  "exact_training_gain": true,
+  "holdout_oracle_ex_post": true,
+  "not_prospective_policy": true,
+  "not_result_for_all_206": true,
+  "cases": 32,
+  "baseline_mixed": 24,
+  "zero_training_edges_total": 598,
+  "zero_train_positive_holdout_total": 96,
+  "counts": {
+    "ALREADY_NONMIXED": 8,
+    "UNAVOIDABLE_ALL_VALID_EDGES": 23,
+    "AVOIDABLE_ALL_VALID_EDGES": 1
+  },
+  "by_family": {
+    "corridor_q25": {
+      "ALREADY_NONMIXED": 1,
+      "UNAVOIDABLE_ALL_VALID_EDGES": 7
+    },
+    "corridor_q50": {
+      "UNAVOIDABLE_ALL_VALID_EDGES": 8
+    },
+    "corridor_q75": {
+      "UNAVOIDABLE_ALL_VALID_EDGES": 8
+    },
+    "original101": {
+      "ALREADY_NONMIXED": 7,
+      "AVOIDABLE_ALL_VALID_EDGES": 1
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "stage": "0.20C-0",
+  "splits": {
+    "holdout": 2856
+  },
+  "holdout_rows": 2856,
+  "aggregate_scenario_counts": {
+    "events": 1462272,
+    "dc_stops_requiring_charge": 60354,
+    "direct_nocharge_reserve_safe": 835567,
+    "charge_essential_nominal_feasible": 3212,
+    "nominal_direct_or_15min_completion": 838779,
+    "measured_direct_or_p50_completion": 838777,
+    "false_safe_direct_or_p10": 109,
+    "false_safe_direct_or_p50": 2,
+    "false_safe_direct_or_p90": 1
+  },
+  "p50_distinct_incident_ids": [
+    "F250162485"
+  ],
+  "p10_p90_unique_incidents": "NOT_YET_RECONSTRUCTED",
+  "holdout_network_unique_incidents": 512,
+  "producer_scripts": [
+    {
+      "file": "src/validation/stage19l_seattle_paired_mission_replay.py",
+      "lines": [
+        26,
+        44,
+        46,
+        262,
+        356,
+        361,
+        383,
+        424,
+        427,
+        429,
+        439,
+        446
+      ]
+    },
+    {
+      "file": "src/validation/stage19n_robustness_and_clustering.py",
+      "lines": [
+        165,
+        331,
+        374
+      ]
+    },
+    {
+      "file": "src/validation/stage19m_false_safe_diagnostics.py",
+      "lines": [
+        265,
+        360,
+        541,
+        553,
+        578,
+        579,
+        622,
+        628,
+        692,
+        736
+      ]
+    }
+  ],
+  "input_hashes": {
+    "summary19l": "07038cd112f74fc212a725d76ff501601b91187583e113e78edc5e58730977b3",
+    "strata19m": "9ca00e3aa0a6ff613f139cea9d620f61c8a385c4cfdbb6f266e25191a90d540f",
+    "p50cases": "432d20dc4e2066fc094ac917659db0e8344ece26719ab03b6d52b5f001ca7784",
+    "robustness19n": "48645a081cb4b4a901e28ba9b13748a867691f976aced181e32706dc7399f19b",
+    "event18m": "6fd2a79c59dc3cf9e2ededa7ffb0715b7308685b3f967d02e6f66d3ea97e8c1b"
+  },
+  "warning": "Summed scenario-cell counts are NOT independent mission probabilities."
+}

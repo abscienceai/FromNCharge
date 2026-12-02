@@ -1,0 +1,49 @@
+{
+  "contrast_rows": 17,
+  "contrasts_file": "results/tables/stage18af_matched_sensitivity_contrasts.csv",
+  "contrasts_sha256": "1448355d276eac5cd5a566fa85297cf857177fd900c0d34d6cbcb1689b09c958",
+  "input_csv_sha256": {
+    "berlin_interactions": "70a5990f65d8562add4120c2a1e89324d6da3a229d2e1baf3f1f86c0ba38013a",
+    "london_scenarios": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+    "seattle_energy_splits": "00e2b015ba74295e13a5231951ca579fec606499795fcf79c8575a1079614d42",
+    "seattle_focal": "ac3297975005ecdb26fb1bc732c908c6a8be113c1699d1f2dd8631449920e516",
+    "sf_joint_cases": "882975f2b0cfaf1dd4a06720441ee85605ae7d8058adfd8ec9183a4e7063c9d4"
+  },
+  "limitations": {
+    "confidence_intervals_computed": false,
+    "live_charger_operation_verified": false,
+    "mask_draws_independent_samples": false,
+    "new_mission_simulations": false,
+    "observed_emergency_EV_missions": false,
+    "pooled_city_outcomes": false,
+    "prior_results_modified": false,
+    "prism_manuscript_modified": false,
+    "raw_data_modified": false
+  },
+  "london_13a_rows": 432,
+  "registry_file": "results/tables/stage18af_factor_identifiability.csv",
+  "registry_sha256": "276c8786c8d55a5c1374cc7fec52323bb23e1e1c49604c9bc8345409779831ad",
+  "seattle_complete_temporal_split_cells": 2856,
+  "seattle_dwell_levels": [
+    30.0,
+    90.0
+  ],
+  "seattle_efficiency_levels": [
+    0.9
+  ],
+  "seattle_quantile_order_violations": 0,
+  "seattle_soc_levels": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.5
+  ],
+  "stage": "0.18AF",
+  "stage13a_audit_sha256": "b5b61155c8f668a2a0ab64caa304f55383d84a4dc7c948fa938f70f5bbc2dffc",
+  "stage13a_sensitivity_sha256": "01d40369ce3187a2ae9f13da81f2761f306683f847f4fdff1c209d37fa49aca9",
+  "stage18ab_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+  "stage18ac_sha256": "5d4c4ac5630dcc6968b6a4f240243f267b77af112129656a683beac9f9d162b5",
+  "status": "FOUR_CITY_EXISTING_ENERGY_SOC_AND_TOPOLOGY_SENSITIVITY_COVERAGE_AUDITED"
+}

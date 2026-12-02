@@ -1,0 +1,34 @@
+{
+  "identity": [
+    "original101__equal164__rep05",
+    0.5,
+    3,
+    1,
+    "scenario_M",
+    0.15
+  ],
+  "baseline_classification": "AVOIDABLE_ALL_VALID_EDGES",
+  "input_sha256": "9ac43a22d3e63b9a18b357156a9fe9f29d3f05ce98ac754911d6361290bf2803",
+  "scenarios": {
+    "GAIN_MINUS_1_BASE_COST": {
+      "classification": "AVOIDABLE",
+      "inferred_by_set_inclusion": true,
+      "reason": "Baseline feasible witness remains feasible"
+    },
+    "GAIN_MINUS_2_BASE_COST": {
+      "classification": "AVOIDABLE",
+      "inferred_by_set_inclusion": true,
+      "reason": "Baseline feasible witness remains feasible"
+    },
+    "EXACT_GAIN_DOUBLE_COST_MARGIN": {
+      "classification": "AVOIDABLE",
+      "inferred_by_set_inclusion": true,
+      "reason": "Baseline feasible witness remains feasible"
+    },
+    "GAIN_MINUS_2_DOUBLE_COST_MARGIN": {
+      "classification": "AVOIDABLE",
+      "inferred_by_set_inclusion": true,
+      "reason": "Baseline feasible witness remains feasible"
+    }
+  }
+}

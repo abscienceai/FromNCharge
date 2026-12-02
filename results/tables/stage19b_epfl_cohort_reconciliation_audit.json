@@ -1,0 +1,791 @@
+{
+  "london_13b_audit_path": "results/tables/stage13b_empirical_charging_envelopes.json",
+  "london_13b_audit_sha256": "438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e",
+  "london_13b_to_14c_linkage": "13B_SELF_AUDITED_14C_LINK_NOT_PROVEN",
+  "london_13b_windows_path": "results/tables/stage13b_measured_ac_15min_windows.csv",
+  "london_13b_windows_sha256": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+  "london_columns": [
+    "source",
+    "session_key",
+    "sample_resolution",
+    "observed_bins",
+    "observed_interval_min",
+    "observed_ac_kwh_uncapped",
+    "observed_ac_kwh_cap_11kw",
+    "observed_ac_kwh_cap_50kw",
+    "coverage_status",
+    "peak_measured_kw"
+  ],
+  "london_epfl_unique_source_keys": 1650,
+  "london_source_population_counts": {
+    "EPFL_DC_AC_INPUT": 1650,
+    "KIT_LF_AC_PHASE_POWER": 18
+  },
+  "london_window_rows": 1668,
+  "manuscript_modified": false,
+  "new_simulations": false,
+  "old_results_modified": false,
+  "raw_data_modified": false,
+  "seattle_18q_audit_sha256": "ec927e9627b9c4d9af2fd3867c673cd64717cbe579637ac58892e7691173c5b1",
+  "seattle_coverage_columns": [
+    "connector",
+    "observed_session_id",
+    "official_session_id",
+    "raw_power_points",
+    "accepted_power_points",
+    "invalid_power_points",
+    "negative_power_points",
+    "over_50kw_points_excluded",
+    "duplicated_timestamps",
+    "conflicting_timestamps",
+    "median_sample_gap_min",
+    "p90_sample_gap_min",
+    "observed_span_min",
+    "complete_15min_windows",
+    "positive_energy_windows",
+    "coverage_decision",
+    "in_existing_linkage_table"
+  ],
+  "seattle_coverage_path": "results/tables/stage18q_epfl_verified_session_sampling_coverage.csv",
+  "seattle_coverage_rows": 1878,
+  "seattle_coverage_sha256": "e6201182ca7ecc3a31014e5bb9633544bc5d0a81fe8ff5fc50dc03963466d1c6",
+  "seattle_median_path": "results/tables/stage18r_epfl_session_median_15min_energy.csv",
+  "seattle_median_sha256": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+  "seattle_session_median_columns": [
+    "connector",
+    "observed_session_id",
+    "official_session_id",
+    "accepted_15min_windows",
+    "session_median_ac_input_kwh",
+    "session_median_modelled_battery_kwh_eta90",
+    "source_is_measured_ccs_not_seattle_ev"
+  ],
+  "seattle_session_median_rows": 447,
+  "seattle_window_columns": [
+    "connector",
+    "observed_session_id",
+    "official_session_id",
+    "window_number",
+    "start_excel_serial",
+    "end_excel_serial",
+    "duration_min",
+    "max_observation_gap_min",
+    "measured_ac_input_kwh_trapezoidal",
+    "positive_energy",
+    "power_50kw_gate_applied",
+    "battery_delivered_energy_verified"
+  ],
+  "seattle_window_rows": 751,
+  "seattle_windows_path": "results/tables/stage18q_epfl_nonoverlap_15min_ac_input_windows.csv",
+  "seattle_windows_sha256": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+  "shared_session_identity_proven": false,
+  "source_engine_excerpts": {
+    "LONDON_SELECTION": [
+      {
+        "code": "",
+        "line": 260
+      },
+      {
+        "code": "    if set(stress_rows) != set(scenarios):",
+        "line": 261
+      },
+      {
+        "code": "        raise ValueError('Missing capacity stress scenarios')",
+        "line": 262
+      },
+      {
+        "code": "",
+        "line": 263
+      },
+      {
+        "code": "    return scenarios",
+        "line": 264
+      },
+      {
+        "code": "",
+        "line": 265
+      },
+      {
+        "code": "",
+        "line": 266
+      },
+      {
+        "code": "def load_measured_energy(path, metadata):",
+        "line": 267
+      },
+      {
+        "code": "    groups = defaultdict(list)",
+        "line": 268
+      },
+      {
+        "code": "    seen = set()",
+        "line": 269
+      },
+      {
+        "code": "",
+        "line": 270
+      },
+      {
+        "code": "    for row in read_csv(path):",
+        "line": 271
+      },
+      {
+        "code": "        source = row['source']",
+        "line": 272
+      },
+      {
+        "code": "        session = row['session_key']",
+        "line": 273
+      },
+      {
+        "code": "",
+        "line": 274
+      },
+      {
+        "code": "        key = (source, session)",
+        "line": 275
+      },
+      {
+        "code": "",
+        "line": 276
+      },
+      {
+        "code": "        if key in seen:",
+        "line": 277
+      },
+      {
+        "code": "            raise ValueError('Duplicate measured session')",
+        "line": 278
+      },
+      {
+        "code": "",
+        "line": 279
+      },
+      {
+        "code": "        seen.add(key)",
+        "line": 280
+      },
+      {
+        "code": "",
+        "line": 281
+      },
+      {
+        "code": "        e11 = finite(",
+        "line": 282
+      },
+      {
+        "code": "            row['observed_ac_kwh_cap_11kw'], '11kW AC energy'",
+        "line": 283
+      },
+      {
+        "code": "        )",
+        "line": 284
+      },
+      {
+        "code": "        e50 = finite(",
+        "line": 285
+      },
+      {
+        "code": "            row['observed_ac_kwh_cap_50kw'], '50kW AC energy'",
+        "line": 286
+      },
+      {
+        "code": "        )",
+        "line": 287
+      },
+      {
+        "code": "",
+        "line": 288
+      },
+      {
+        "code": "        if not (",
+        "line": 289
+      },
+      {
+        "code": "            0 <= e11 <= e50 + EPS",
+        "line": 290
+      },
+      {
+        "code": "            and e11 <= 2.75001",
+        "line": 291
+      },
+      {
+        "code": "            and e50 <= 12.50001",
+        "line": 292
+      },
+      {
+        "code": "        ):",
+        "line": 293
+      },
+      {
+        "code": "            raise ValueError('Measured energy bounds invalid')",
+        "line": 294
+      },
+      {
+        "code": "",
+        "line": 295
+      },
+      {
+        "code": "        if source == 'EPFL_DC_AC_INPUT':",
+        "line": 296
+      },
+      {
+        "code": "            groups['EPFL_ALL'].append((e11, e50))",
+        "line": 297
+      },
+      {
+        "code": "",
+        "line": 298
+      },
+      {
+        "code": "        elif source == 'KIT_LF_AC_PHASE_POWER':",
+        "line": 299
+      },
+      {
+        "code": "            groups['KIT_AC'].append((e11, e50))",
+        "line": 300
+      },
+      {
+        "code": "",
+        "line": 301
+      },
+      {
+        "code": "        else:",
+        "line": 302
+      },
+      {
+        "code": "            raise ValueError('Unknown measured charging source')",
+        "line": 303
+      },
+      {
+        "code": "",
+        "line": 304
+      },
+      {
+        "code": "    for group, source in (",
+        "line": 305
+      },
+      {
+        "code": "        ('EPFL_ALL', 'epfl'),",
+        "line": 306
+      },
+      {
+        "code": "        ('KIT_AC', 'kit')",
+        "line": 307
+      },
+      {
+        "code": "    ):",
+        "line": 308
+      },
+      {
+        "code": "        expected = metadata['tasks'][source]['counts'][",
+        "line": 309
+      },
+      {
+        "code": "            'sessions_with_15min_window'",
+        "line": 310
+      },
+      {
+        "code": "        ]",
+        "line": 311
+      },
+      {
+        "code": "",
+        "line": 312
+      },
+      {
+        "code": "        if len(groups[group]) != int(expected):",
+        "line": 313
+      },
+      {
+        "code": "            raise ValueError(f'Measured source count changed: {group}')",
+        "line": 314
+      },
+      {
+        "code": "",
+        "line": 315
+      },
+      {
+        "code": "    output = {}",
+        "line": 316
+      },
+      {
+        "code": "",
+        "line": 317
+      },
+      {
+        "code": "    for name in GROUPS:",
+        "line": 318
+      },
+      {
+        "code": "        values = np.asarray(groups[name], dtype=float)",
+        "line": 319
+      },
+      {
+        "code": "",
+        "line": 320
+      },
+      {
+        "code": "        output[name] = {",
+        "line": 321
+      },
+      {
+        "code": "            'count': len(values)",
+        "line": 322
+      },
+      {
+        "code": "        }",
+        "line": 323
+      },
+      {
+        "code": "",
+        "line": 324
+      },
+      {
+        "code": "        for cap, column in ((11, 0), (50, 1)):",
+        "line": 325
+      },
+      {
+        "code": "            quant = np.quantile(",
+        "line": 326
+      },
+      {
+        "code": "                values[:, column],",
+        "line": 327
+      },
+      {
+        "code": "                [q[1] for q in QUANTILES]",
+        "line": 328
+      },
+      {
+        "code": "            )",
+        "line": 329
+      },
+      {
+        "code": "",
+        "line": 330
+      },
+      {
+        "code": "            output[name][str(cap)] = {",
+        "line": 331
+      },
+      {
+        "code": "                QUANTILES[i][0]: float(quant[i])",
+        "line": 332
+      },
+      {
+        "code": "                for i in range(len(QUANTILES))",
+        "line": 333
+      },
+      {
+        "code": "            }",
+        "line": 334
+      },
+      {
+        "code": "",
+        "line": 335
+      },
+      {
+        "code": "    return output",
+        "line": 336
+      },
+      {
+        "code": "",
+        "line": 337
+      }
+    ],
+    "SEATTLE_SELECTION": [
+      {
+        "code": "        flush=True",
+        "line": 165
+      },
+      {
+        "code": "    )",
+        "line": 166
+      },
+      {
+        "code": "",
+        "line": 167
+      },
+      {
+        "code": "    # Each verified charging session is one reference unit.",
+        "line": 168
+      },
+      {
+        "code": "    session_path = checked(",
+        "line": 169
+      },
+      {
+        "code": "        ROOT / q['session_csv'], q['session_sha256']",
+        "line": 170
+      },
+      {
+        "code": "    )",
+        "line": 171
+      },
+      {
+        "code": "    window_path = checked(",
+        "line": 172
+      },
+      {
+        "code": "        ROOT / q['window_csv'], q['window_sha256']",
+        "line": 173
+      },
+      {
+        "code": "    )",
+        "line": 174
+      },
+      {
+        "code": "",
+        "line": 175
+      },
+      {
+        "code": "    coverage = {}",
+        "line": 176
+      },
+      {
+        "code": "    for row in csv_lines(session_path):",
+        "line": 177
+      },
+      {
+        "code": "        key = (",
+        "line": 178
+      },
+      {
+        "code": "            row['connector'],",
+        "line": 179
+      },
+      {
+        "code": "            row['observed_session_id']",
+        "line": 180
+      },
+      {
+        "code": "        )",
+        "line": 181
+      },
+      {
+        "code": "        if key in coverage:",
+        "line": 182
+      },
+      {
+        "code": "            raise RuntimeError('Duplicate measured session')",
+        "line": 183
+      },
+      {
+        "code": "        coverage[key] = row",
+        "line": 184
+      },
+      {
+        "code": "",
+        "line": 185
+      },
+      {
+        "code": "    windows = defaultdict(list)",
+        "line": 186
+      },
+      {
+        "code": "    n_windows = 0",
+        "line": 187
+      },
+      {
+        "code": "",
+        "line": 188
+      },
+      {
+        "code": "    for row in csv_lines(window_path):",
+        "line": 189
+      },
+      {
+        "code": "        key = (",
+        "line": 190
+      },
+      {
+        "code": "            row['connector'],",
+        "line": 191
+      },
+      {
+        "code": "            row['observed_session_id']",
+        "line": 192
+      },
+      {
+        "code": "        )",
+        "line": 193
+      },
+      {
+        "code": "",
+        "line": 194
+      },
+      {
+        "code": "        if (",
+        "line": 195
+      },
+      {
+        "code": "            key not in coverage",
+        "line": 196
+      },
+      {
+        "code": "            or row['official_session_id']",
+        "line": 197
+      },
+      {
+        "code": "            != coverage[key]['official_session_id']",
+        "line": 198
+      },
+      {
+        "code": "        ):",
+        "line": 199
+      },
+      {
+        "code": "            raise RuntimeError(",
+        "line": 200
+      },
+      {
+        "code": "                'Unknown verified EPFL session/window'",
+        "line": 201
+      },
+      {
+        "code": "            )",
+        "line": 202
+      },
+      {
+        "code": "",
+        "line": 203
+      },
+      {
+        "code": "        if (",
+        "line": 204
+      },
+      {
+        "code": "            row['power_50kw_gate_applied'],",
+        "line": 205
+      },
+      {
+        "code": "            row['battery_delivered_energy_verified']",
+        "line": 206
+      },
+      {
+        "code": "        ) != ('YES', 'NO'):",
+        "line": 207
+      },
+      {
+        "code": "            raise RuntimeError(",
+        "line": 208
+      },
+      {
+        "code": "                'EPFL window contract changed'",
+        "line": 209
+      },
+      {
+        "code": "            )",
+        "line": 210
+      },
+      {
+        "code": "",
+        "line": 211
+      },
+      {
+        "code": "        if (",
+        "line": 212
+      },
+      {
+        "code": "            float(row['duration_min']) != 15",
+        "line": 213
+      },
+      {
+        "code": "            or float(",
+        "line": 214
+      },
+      {
+        "code": "                row['max_observation_gap_min']",
+        "line": 215
+      },
+      {
+        "code": "            ) > 2.000001",
+        "line": 216
+      },
+      {
+        "code": "        ):",
+        "line": 217
+      },
+      {
+        "code": "            raise RuntimeError(",
+        "line": 218
+      },
+      {
+        "code": "                'Invalid 15min observed window'",
+        "line": 219
+      },
+      {
+        "code": "            )",
+        "line": 220
+      },
+      {
+        "code": "",
+        "line": 221
+      },
+      {
+        "code": "        kwh = float(",
+        "line": 222
+      },
+      {
+        "code": "            row['measured_ac_input_kwh_trapezoidal']",
+        "line": 223
+      },
+      {
+        "code": "        )",
+        "line": 224
+      },
+      {
+        "code": "",
+        "line": 225
+      },
+      {
+        "code": "        if (",
+        "line": 226
+      },
+      {
+        "code": "            not 0 < kwh <= 12.5000001",
+        "line": 227
+      },
+      {
+        "code": "            or row['positive_energy'] != 'YES'",
+        "line": 228
+      },
+      {
+        "code": "        ):",
+        "line": 229
+      },
+      {
+        "code": "            raise RuntimeError(",
+        "line": 230
+      },
+      {
+        "code": "                'Invalid accepted AC energy'",
+        "line": 231
+      },
+      {
+        "code": "            )",
+        "line": 232
+      },
+      {
+        "code": "",
+        "line": 233
+      },
+      {
+        "code": "        windows[key].append(kwh)",
+        "line": 234
+      },
+      {
+        "code": "        n_windows += 1",
+        "line": 235
+      },
+      {
+        "code": "",
+        "line": 236
+      },
+      {
+        "code": "    if (",
+        "line": 237
+      },
+      {
+        "code": "        len(coverage) != 1878",
+        "line": 238
+      },
+      {
+        "code": "        or len(windows) != 447",
+        "line": 239
+      },
+      {
+        "code": "        or n_windows != 751",
+        "line": 240
+      },
+      {
+        "code": "    ):",
+        "line": 241
+      },
+      {
+        "code": "        raise RuntimeError(",
+        "line": 242
+      },
+      {
+        "code": "            'EPFL session/window coverage differs from 0.18Q'",
+        "line": 243
+      },
+      {
+        "code": "        )",
+        "line": 244
+      },
+      {
+        "code": "",
+        "line": 245
+      },
+      {
+        "code": "    session_rows = []",
+        "line": 246
+      },
+      {
+        "code": "",
+        "line": 247
+      },
+      {
+        "code": "    for key, row in sorted(coverage.items()):",
+        "line": 248
+      },
+      {
+        "code": "        v = windows.get(key, [])",
+        "line": 249
+      },
+      {
+        "code": "",
+        "line": 250
+      },
+      {
+        "code": "        if len(v) != int(",
+        "line": 251
+      },
+      {
+        "code": "            row['complete_15min_windows']",
+        "line": 252
+      },
+      {
+        "code": "        ):",
+        "line": 253
+      },
+      {
+        "code": "            raise RuntimeError(",
+        "line": 254
+      },
+      {
+        "code": "                'Session window count inconsistent'",
+        "line": 255
+      },
+      {
+        "code": "            )",
+        "line": 256
+      },
+      {
+        "code": "",
+        "line": 257
+      },
+      {
+        "code": "        if (",
+        "line": 258
+      },
+      {
+        "code": "            row['coverage_decision']",
+        "line": 259
+      },
+      {
+        "code": "            == 'COMPLETE_15MIN_WINDOWS'",
+        "line": 260
+      }
+    ]
+  },
+  "stage": "0.19B",
+  "stage19a_sha256": "12105254646df3f81bc93aad6e07d24ca23525f94b874f5f9ef4688d9d2003ba",
+  "status": "LONDON_SEATTLE_EPFL_WINDOW_AND_ID_NAMESPACE_PREFLIGHT_AUDITED",
+  "unvalidated_string_overlap": {
+    "london_vs_seattle_observed": 0,
+    "london_vs_seattle_official": 0
+  }
+}

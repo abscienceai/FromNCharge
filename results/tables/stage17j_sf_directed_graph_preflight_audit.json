@@ -1,0 +1,126 @@
+{
+  "stage": "0.17J",
+  "status": "SF_STATION_DIRECTED_EDGE_INCIDENCE_AUDITED",
+  "created_utc": "2026-11-08T19:28:53.836131+00:00",
+  "project_root": "/home/msoylu/alper/FromNCharge",
+  "stage17i_audit_sha256": "233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3",
+  "stage17i_snap_sha256": "82b78357b12ee91ed15bcc86ce09ae02cafe8a04b6ed8dee8448aa7a082b3aae",
+  "road_graph_database_bytes": 387612672,
+  "road_graph_tables": [
+    {
+      "table": "node_rtree",
+      "columns": [
+        "osm_id",
+        "min_lon",
+        "max_lon",
+        "min_lat",
+        "max_lat"
+      ]
+    },
+    {
+      "table": "node_rtree_node",
+      "columns": [
+        "nodeno",
+        "data"
+      ]
+    },
+    {
+      "table": "node_rtree_parent",
+      "columns": [
+        "nodeno",
+        "parentnode"
+      ]
+    },
+    {
+      "table": "node_rtree_rowid",
+      "columns": [
+        "rowid",
+        "nodeno"
+      ]
+    },
+    {
+      "table": "road_edges",
+      "columns": [
+        "edge_id",
+        "osm_way_id",
+        "segment_index",
+        "from_node",
+        "to_node",
+        "length_m",
+        "highway",
+        "oneway_tag",
+        "maxspeed_tag",
+        "bridge_tag",
+        "tunnel_tag"
+      ]
+    },
+    {
+      "table": "road_nodes",
+      "columns": [
+        "osm_id",
+        "lon",
+        "lat"
+      ]
+    }
+  ],
+  "selected_edge_schema": {
+    "score": 145,
+    "table": "road_edges",
+    "source_column": "from_node",
+    "target_column": "to_node"
+  },
+  "edge_schema_candidates": [
+    {
+      "score": 145,
+      "table": "road_edges",
+      "source_column": "from_node",
+      "target_column": "to_node"
+    }
+  ],
+  "sample_edge_endpoints": [
+    [
+      5288682196,
+      5288682201
+    ],
+    [
+      5288682201,
+      5288682200
+    ],
+    [
+      5288682200,
+      5687297542
+    ],
+    [
+      5687297542,
+      2425657372
+    ],
+    [
+      2425657372,
+      2425657371
+    ]
+  ],
+  "edge_rows_scanned": 2754490,
+  "self_loop_edge_rows": 0,
+  "station_endpoint_incidence_total": 159,
+  "stations_inspected": 40,
+  "station_connection_categories": {
+    "HAS_INCOMING_AND_OUTGOING": 40
+  },
+  "stations_with_outgoing_edges": 40,
+  "stations_with_incoming_edges": 40,
+  "remaining_unresolved_station_numbers": [
+    "25",
+    "33",
+    "37",
+    "48",
+    "49"
+  ],
+  "result_csv": "results/tables/stage17j_sf_station_directed_degree.csv",
+  "result_csv_sha256": "20a34ac7d53c45f45c098089d3a59c9b8083b5e43dba8cf71b8e474e987b978a",
+  "directed_station_to_incident_routes_validated": false,
+  "historical_unit_origins_validated": false,
+  "raw_sources_modified": false,
+  "previous_results_modified": false,
+  "prism_modified": false,
+  "limitation": "Direct edge incidence is a necessary local connectivity check, not proof of reachability to incidents. Edge direction semantics must be checked against the graph construction code."
+}

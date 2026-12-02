@@ -1,0 +1,101 @@
+{
+  "stage": "0.14C",
+  "status": "OPTIONAL_PRE_EVENT_ENERGY_CAPACITY_COUPLING_COMPLETED",
+  "generated_utc": "2026-11-08T02:44:10.503877+00:00",
+  "verified_2025_station_incident_pairs": 16480,
+  "holdout_2025_station_incident_pairs": 3096,
+  "simultaneous_hypothetical_station_requests": 101,
+  "charger_registry_year": 2026,
+  "verified_live_chargers": 0,
+  "charger_site_proxies": 357,
+  "capacity_configurations_reused": 168,
+  "counterfactual_energy_sensitivity_rows": 48384,
+  "measured_energy_quantiles": {
+    "EPFL_ALL": {
+      "count": 1650,
+      "11": {
+        "p10": 2.566667,
+        "median": 2.75,
+        "p90": 2.75
+      },
+      "50": {
+        "p10": 10.30585,
+        "median": 12.5,
+        "p90": 12.5
+      }
+    },
+    "KIT_AC": {
+      "count": 18,
+      "11": {
+        "p10": 0.6150763,
+        "median": 1.449634,
+        "p90": 1.5576371
+      },
+      "50": {
+        "p10": 0.6150763,
+        "median": 1.449634,
+        "p90": 1.5593668
+      }
+    }
+  },
+  "vehicle_profiles": [
+    "scenario_L",
+    "scenario_M",
+    "scenario_H"
+  ],
+  "initial_socs": [
+    0.15,
+    0.25
+  ],
+  "charge_caps_kw": [
+    11,
+    50
+  ],
+  "energy_quantiles": [
+    "p10",
+    "median",
+    "p90"
+  ],
+  "reserve_policies": [
+    "physical_nonnegative",
+    "reserve_at_every_leg"
+  ],
+  "policy_definitions": {
+    "physical_nonnegative": "Energy must remain nonnegative during outbound charger access and station return. Mission completion must retain its reserve.",
+    "reserve_at_every_leg": "Battery must retain the minimum reserve at charger arrival, station return, and mission completion."
+  },
+  "pre_event_charging_optional": true,
+  "charging_before_emergency_dispatch_assumed": true,
+  "charge_time_added_to_mission_deadline": false,
+  "observed_emergency_vehicle_soc": false,
+  "observed_charger_queue": false,
+  "historical_charger_operational_status": false,
+  "actual_charger_vehicle_compatibility": false,
+  "observed_power_outage_timelines": false,
+  "observed_road_failure_timelines": false,
+  "stage13a_audit_sha256": "b5b61155c8f668a2a0ab64caa304f55383d84a4dc7c948fa938f70f5bbc2dffc",
+  "stage13b_audit_sha256": "438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e",
+  "stage13c_audit_sha256": "c1512265bfdfe2df8eab2461f9903fa6d4aafae13e5ad238fdbb89eac18ab5a0",
+  "stage14b_audit_sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+  "output_csv": "results/tables/stage14c_energy_capacity_coupling.csv",
+  "output_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "limitations": [
+    "Emergency charging is assumed to occur before the call.",
+    "Charging locations come from a 2026 inventory.",
+    "Operational charger availability is not verified.",
+    "Site proxies are not validated physical charging sites.",
+    "101 simultaneous requests are hypothetical.",
+    "Vehicle batteries, consumption and reserve are assumed.",
+    "Measured EPFL/KIT AC charging is not emergency fleet charging.",
+    "AC-to-battery efficiency is assumed to be 90%.",
+    "No compatibility or power sharing is validated.",
+    "P10, median and P90 refer to source charging energy.",
+    "No measured incident-specific return journey is available.",
+    "Historical missions are not simultaneous independent vehicles.",
+    "No actual 2025 road or electricity outages are recreated.",
+    "Random loss repetitions are not statistical confidence intervals."
+  ],
+  "raw_source_data_modified": false,
+  "road_graph_modified": false,
+  "counterfactual_scenarios_generated": true
+}

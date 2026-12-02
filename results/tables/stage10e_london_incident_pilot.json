@@ -1,0 +1,123 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.10E",
+  "generated_utc": "2026-11-07T23:34:38.555581+00:00",
+  "road_snapshot": "2026-01-01 approximation with 2025 incidents",
+  "raw_sources_modified": false,
+  "road_graphs_modified": false,
+  "synthetic_records_created": false,
+  "turn_restrictions_applied": false,
+  "historical_travel_time_calibrated": false,
+  "charger_distance_qc": {
+    "london": {
+      "status": "DISTANCES_RECLASSIFIED",
+      "rows": 583,
+      "within_150m": 582,
+      "within_500m": 583,
+      "within_3000m": 583,
+      "max_distance_m": 409.28
+    },
+    "berlin": {
+      "status": "DISTANCES_RECLASSIFIED",
+      "rows": 4953,
+      "within_150m": 4951,
+      "within_500m": 4951,
+      "within_3000m": 4952,
+      "max_distance_m": 3328.63
+    },
+    "seattle": {
+      "status": "DISTANCES_RECLASSIFIED",
+      "rows": 1814,
+      "within_150m": 1808,
+      "within_500m": 1811,
+      "within_3000m": 1814,
+      "max_distance_m": 962.59
+    },
+    "san_francisco": {
+      "status": "DISTANCES_RECLASSIFIED",
+      "rows": 3244,
+      "within_150m": 3203,
+      "within_500m": 3242,
+      "within_3000m": 3244,
+      "max_distance_m": 1985.56
+    }
+  },
+  "charger_flagged_over_500m": 7,
+  "london_graph": {
+    "road_nodes": 1035917,
+    "original_directed_edges": 1977740,
+    "unique_directed_node_pairs": 1977740,
+    "largest_strong_component_nodes": 1009373,
+    "largest_strong_component_fraction": 0.974376
+  },
+  "strict_view": {
+    "status": "STRICT_IDS_LOADED",
+    "incident_id_column": "incident_number",
+    "distinct_incident_ids": 89990
+  },
+  "incidents": {
+    "status": "SNAPPED_2025_INCIDENTS",
+    "counts": {
+      "total_2025_incidents": 137981,
+      "geocoded_in_scope": 51105,
+      "within_150m": 50486,
+      "within_500m": 51094,
+      "within_3000m": 51105,
+      "in_largest_scc": 49850,
+      "strict_eligible": 48521,
+      "missing_or_invalid_coordinates": 86683,
+      "outside_source_bbox": 193
+    },
+    "incident_groups": {
+      "Special Service": 14827,
+      "Fire": 14366,
+      "False Alarm": 21902,
+      "NULL": 10
+    },
+    "unique_coordinates_cached": 49196,
+    "csv": "results/tables/london_2025_incident_road_snap.csv"
+  },
+  "station_count": 101,
+  "observed_travel_pilot": {
+    "status": "DISTANCE_PILOT_COMPLETED",
+    "view_columns": [
+      "source_csv_row",
+      "incident_number",
+      "mobilisation_id",
+      "cal_year",
+      "station_name",
+      "resource_code",
+      "turnout_s",
+      "travel_s",
+      "attendance_s",
+      "incident_group",
+      "special_service_type",
+      "borough",
+      "lat",
+      "lon"
+    ],
+    "recognized_columns": {
+      "incident_id": "incident_number",
+      "station": "station_name",
+      "travel_seconds": "travel_s"
+    },
+    "pilot_stations": 12,
+    "pilot_rows": 240,
+    "selection_method": "Top 12 eligible stations; up to 20 unique station-incident pairs per station; deterministic hash",
+    "representative_population_sample": false,
+    "median_observed_travel_seconds": 283.0,
+    "median_directed_route_m": 2415.639,
+    "median_implied_speed_kmh": 32.349500000000006,
+    "screening_counts": {
+      "strict_rows_examined": 123606,
+      "2025_fire_strict_dispatch_rows": 18660,
+      "outside_strong_component": 444,
+      "unmatched_station": 144,
+      "incident_snap_over_150m": 407,
+      "invalid_travel_seconds": 13,
+      "duplicate_station_incident_pairs_skipped": 1162
+    },
+    "pilot_csv": "results/tables/london_2025_fire_route_pilot.csv",
+    "travel_time_model_calibrated": false
+  }
+}

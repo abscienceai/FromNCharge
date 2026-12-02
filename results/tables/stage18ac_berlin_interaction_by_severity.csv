@@ -1,0 +1,4 @@
+road_loss_basis_points,paired_road_site_masks,positive_contrasts,zero_contrasts,negative_contrasts,mean_extra_nodes,median_extra_nodes,minimum_extra_nodes,maximum_extra_nodes,independent_samples,operational_dc_service_claimed
+10,9,5,4,0,4.777778,4.000000,0.000000,16.000000,NO,NO
+50,9,9,0,0,805.333333,128.000000,32.000000,6416.000000,NO,NO
+ALL,18,14,4,0,405.055556,24.000000,0.000000,6416.000000,NO,NO

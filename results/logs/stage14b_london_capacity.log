@@ -1,0 +1,27 @@
+[LIVE] Loading London graph and SCC labels
+[LIVE] Real stations: 101 routable charger records: 578 road-node proxies: 357
+[LIVE] Bidirectional distance matrix: 1/101
+[LIVE] Bidirectional distance matrix: 10/101
+[LIVE] Bidirectional distance matrix: 20/101
+[LIVE] Bidirectional distance matrix: 30/101
+[LIVE] Bidirectional distance matrix: 40/101
+[LIVE] Bidirectional distance matrix: 50/101
+[LIVE] Bidirectional distance matrix: 60/101
+[LIVE] Bidirectional distance matrix: 70/101
+[LIVE] Bidirectional distance matrix: 80/101
+[LIVE] Bidirectional distance matrix: 90/101
+[LIVE] Bidirectional distance matrix: 100/101
+[LIVE] Bidirectional distance matrix: 101/101
+[LIVE] record loss: 0% replicates: 1
+[LIVE] record loss: 25% replicates: 10
+[LIVE] record loss: 50% replicates: 10
+[LIVE] record loss: 75% replicates: 10
+[LIVE] record loss: 90% replicates: 10
+[LIVE] record loss: 100% replicates: 1
+[LIVE] road_node_proxy loss: 0% replicates: 1
+[LIVE] road_node_proxy loss: 25% replicates: 10
+[LIVE] road_node_proxy loss: 50% replicates: 10
+[LIVE] road_node_proxy loss: 75% replicates: 10
+[LIVE] road_node_proxy loss: 90% replicates: 10
+[LIVE] road_node_proxy loss: 100% replicates: 1
+[LIVE] Completed: 168 capacity stress configurations; 16968 station assignment records

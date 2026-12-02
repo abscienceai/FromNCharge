@@ -1,0 +1,46 @@
+station_number,sffd_current_address,independent_layer_feature_count,address_corrob_matching_features,latitude,longitude,geographical_evidence_status,verified_2025_departure_origin,station_point_validated_as_of_2025,geographic_source
+1,935 Folsom Street,1,1,37.7795096,-122.4042487,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+2,1340 Powell Street,1,1,37.7970055,-122.4101252,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+3,1067 Post Street,1,1,37.7868483,-122.4193746,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+4,449 Mission Rock,1,1,37.7728091,-122.3893830,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+5,1301 Turk Street,1,1,37.7805970,-122.4307719,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+6,135 Sanchez Street,1,1,37.7670492,-122.4310827,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+7,2300 Folsom Street,1,1,37.7604169,-122.4151360,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+8,36 Bluxome Street,1,1,37.7772175,-122.3966419,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+9,2245 Jerrold Avenue,1,1,37.7450213,-122.4012765,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+10,655 Presidio Avenue,1,1,37.7856611,-122.4466130,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+11,3880 26th Street,1,1,37.7486356,-122.4264348,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+12,1145 Stanyan Street,1,1,37.7635093,-122.4525052,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+13,530 Sansome Street,1,1,37.7955021,-122.4014667,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+14,551 26th Avenue,1,1,37.7790581,-122.4858165,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+15,1000 Ocean Avenue,1,1,37.7233468,-122.4529355,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+16,2251 Greenwich Street,1,1,37.7987948,-122.4367109,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+17,1295 Shafter Avenue,1,1,37.7276863,-122.3849520,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+18,1935 32nd Avenue,1,1,37.7510088,-122.4903256,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+19,390 Buckingham Way,1,1,37.7280016,-122.4789633,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+20,285 Olympia Way,1,1,37.7513519,-122.4561431,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+21,1443 Grove Street,1,1,37.7755737,-122.4403729,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+22,1290 16th Avenue,1,1,37.7639105,-122.4738715,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+23,1348 45th Avenue,1,1,37.7614259,-122.5048671,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+24,100 Hoffman Avenue,1,1,37.7531923,-122.4408988,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+25,3305 3rd Street,1,0,,,UNVERIFIED_OR_MISSING_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+26,80 Digby Street,1,1,37.7401088,-122.4332993,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+28,1814 Stockton Street,1,1,37.8025380,-122.4095549,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+29,299 Vermont Street,1,1,37.7661516,-122.4045906,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+31,441 12th Avenue,1,1,37.7798795,-122.4707363,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+32,194 Park Street,1,1,37.7364957,-122.4211967,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+33,8 Capitol Avenue,1,0,,,ADDRESS_CONFLICT_REVIEW,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+34,499 41st Avenue,1,1,37.7794140,-122.5020688,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+35,"Pier 22.5, The Embarcadero",1,1,37.7901419,-122.3887284,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+36,109 Oak Street,1,1,37.7751341,-122.4212705,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+37,798 Wisconsin Street,1,0,,,ADDRESS_CONFLICT_REVIEW,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+38,2150 California Street,1,1,37.7894853,-122.4297706,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+39,1091 Portola Drive,1,1,37.7402095,-122.4587675,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+40,2155 18th Avenue,1,1,37.7476720,-122.4750272,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+41,1325 Leavenworth Street,1,1,37.7932387,-122.4162445,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+42,2430 San Bruno Avenue,1,1,37.7316392,-122.4053711,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+43,720 Moscow Street,1,1,37.7162817,-122.4314846,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+44,1298 Girard Street,1,1,37.7166852,-122.4002437,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+48,"800 Avenue I, Treasure Island",1,0,,,UNVERIFIED_OR_MISSING_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+49,2241 Jerrold Avenue,0,0,,,NO_STATION_NUMBER_MATCH,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0
+51,218 Lincoln Boulevard,1,1,37.8011538,-122.4553769,ADDRESS_CORROBORATED_GEOGRAPHIC_POINT,NO,NO,https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0

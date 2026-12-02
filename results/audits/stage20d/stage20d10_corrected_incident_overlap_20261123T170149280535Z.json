@@ -1,0 +1,106 @@
+{
+  "stage": "0.20D-10",
+  "status": "PASS",
+  "source_sha256": "4025412ae64a8f0ecab6fbaf9151768adb02cbcf5fb0034773ca2cedd9613040",
+  "prior_audit_sha256": "c55c5b5f3eda3c4f5790c30ac946a6e83ed16f04a63914f6662af5fbc7fe036c",
+  "validation_checks": {
+    "9288_event_rows": true,
+    "three_cases": true,
+    "58_lost_pairs": true,
+    "40_gained_pairs": true,
+    "95_distinct_affected_incidents": true,
+    "zero_cross_case_affected_overlap": true,
+    "three_both_lost_and_gained_incidents": true,
+    "all_changed_outcomes_have_site_switch": true,
+    "prior_case_counts_reproduced": true,
+    "inputs_unchanged": true
+  },
+  "issues": [],
+  "cases": [
+    {
+      "case": 1,
+      "mask_id": "corridor_q25__equal164__rep00",
+      "site_loss_fraction": 0.5,
+      "site_replicate": 2,
+      "lost_pairs": 1,
+      "gained_pairs": 0,
+      "affected_unique_incidents": 1,
+      "lost_unique_incidents": 1,
+      "gained_unique_incidents": 0,
+      "both_lost_and_gained_incidents": 0,
+      "lost_and_gained_incident_ids": [],
+      "loss_types": {
+        "DIFFERENT_SITE": 1
+      },
+      "gain_types": {},
+      "changed_outcomes_without_site_switch": 0,
+      "stations_with_any_changed_outcome": 1
+    },
+    {
+      "case": 2,
+      "mask_id": "corridor_q75__equal164__rep00",
+      "site_loss_fraction": 0.9,
+      "site_replicate": 2,
+      "lost_pairs": 22,
+      "gained_pairs": 20,
+      "affected_unique_incidents": 39,
+      "lost_unique_incidents": 22,
+      "gained_unique_incidents": 20,
+      "both_lost_and_gained_incidents": 3,
+      "lost_and_gained_incident_ids": [
+        "199215-22102025",
+        "235831-18122025",
+        "237066-20122025"
+      ],
+      "loss_types": {
+        "ASSIGNMENT_REMOVED": 22
+      },
+      "gain_types": {
+        "DIFFERENT_SITE": 20
+      },
+      "changed_outcomes_without_site_switch": 0,
+      "stations_with_any_changed_outcome": 4
+    },
+    {
+      "case": 3,
+      "mask_id": "corridor_q75__equal164__rep00",
+      "site_loss_fraction": 0.9,
+      "site_replicate": 3,
+      "lost_pairs": 35,
+      "gained_pairs": 20,
+      "affected_unique_incidents": 55,
+      "lost_unique_incidents": 35,
+      "gained_unique_incidents": 20,
+      "both_lost_and_gained_incidents": 0,
+      "lost_and_gained_incident_ids": [],
+      "loss_types": {
+        "DIFFERENT_SITE": 13,
+        "ASSIGNMENT_REMOVED": 22
+      },
+      "gain_types": {
+        "NEW_ASSIGNMENT": 11,
+        "DIFFERENT_SITE": 9
+      },
+      "changed_outcomes_without_site_switch": 0,
+      "stations_with_any_changed_outcome": 6
+    }
+  ],
+  "global_unique_affected_incidents": 95,
+  "affected_incidents_in_multiple_cases": {},
+  "global_loss_types": {
+    "DIFFERENT_SITE": 14,
+    "ASSIGNMENT_REMOVED": 44
+  },
+  "global_gain_types": {
+    "DIFFERENT_SITE": 29,
+    "NEW_ASSIGNMENT": 11
+  },
+  "corrects_stage20d9_console_overlap_count": true,
+  "note": "Cross-case overlap is computed using changed outcomes only, not all evaluated incident rows.",
+  "limitations": [
+    "Selected negative scenarios are not a random sample.",
+    "Station-incident pairs are not independent actual missions.",
+    "Site switching is a modeled policy change.",
+    "Real emergency EV charging outcomes were not observed."
+  ]
+}

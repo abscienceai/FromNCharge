@@ -1,0 +1,96 @@
+{
+  "stage": "0.13A",
+  "status": "COUNTERFACTUAL_ENERGY_ENVELOPE_COMPUTED",
+  "created_utc": "2026-11-08T00:24:51.994617+00:00",
+  "verified_pairs": 16480,
+  "unique_incident_ids": 13328,
+  "stations": 101,
+  "train_pairs": 13384,
+  "test_pairs": 3096,
+  "graph": {
+    "road_nodes": 1035917,
+    "original_directed_edges": 1977740,
+    "unique_directed_node_pairs": 1977740,
+    "largest_strong_component_nodes": 1009373,
+    "largest_strong_component_fraction": 0.974376
+  },
+  "road_quality_flags": {
+    "return_over_four_times_outbound": 10,
+    "pairs_with_zero_oneway_distance": 7
+  },
+  "observed_outbound_time_available": true,
+  "observed_return_time_available": false,
+  "return_time_proxy_intercept_s": 100.81394,
+  "return_time_proxy_slope_s_per_km": 67.02065,
+  "median_outbound_km": 2.4596,
+  "median_inbound_km": 2.468,
+  "median_roundtrip_km": 4.9311,
+  "p90_roundtrip_km": 10.0683,
+  "max_roundtrip_km": 34.0611,
+  "scenario_rows": 432,
+  "profiles": [
+    {
+      "label": "scenario_L",
+      "battery_kwh": 80.0,
+      "traction_kwh_per_km": 0.3,
+      "scene_aux_kw": 1.0,
+      "arrival_reserve_fraction": 0.1
+    },
+    {
+      "label": "scenario_M",
+      "battery_kwh": 140.0,
+      "traction_kwh_per_km": 0.65,
+      "scene_aux_kw": 2.5,
+      "arrival_reserve_fraction": 0.15
+    },
+    {
+      "label": "scenario_H",
+      "battery_kwh": 240.0,
+      "traction_kwh_per_km": 1.2,
+      "scene_aux_kw": 5.0,
+      "arrival_reserve_fraction": 0.2
+    }
+  ],
+  "starting_soc_fractions": [
+    0.1,
+    0.15,
+    0.25,
+    0.5
+  ],
+  "scene_duration_minutes": [
+    30,
+    90
+  ],
+  "deadline_minutes": [
+    60,
+    120
+  ],
+  "reserved_power_kw": [
+    0.0,
+    11.0,
+    50.0
+  ],
+  "pre_event_charge_minutes": 15.0,
+  "assumed_charge_efficiency": 0.9,
+  "roundtrip_csv": "results/tables/stage13a_london_fire_roundtrip_geometry.csv",
+  "roundtrip_csv_sha256": "8c22d58169bcfbe3ac37fe2e4f49f276588ae0ba1857ca8b28d826a615d0144a",
+  "sensitivity_csv": "results/tables/stage13a_london_energy_feasibility_sensitivity.csv",
+  "sensitivity_csv_sha256": "01d40369ce3187a2ae9f13da81f2761f306683f847f4fdff1c209d37fa49aca9",
+  "empirical_pair_input_sha256": "cfac0eb81eaaa51d1ff3a2a168d2682acdc76ee998892a70e76fc89984453d49",
+  "limitations": [
+    "No observed electric emergency fleet",
+    "Vehicle and charger parameters hypothetical",
+    "Actual return journeys unobserved",
+    "Return duration inferred from outbound model",
+    "Pre-event backup charger assumed available",
+    "Charging power is an optimistic upper bound",
+    "Charger access and grid connection unverified",
+    "Real traffic, road failures and outage timelines absent",
+    "No vehicle-level multi-mission scheduling",
+    "Not an observed mission completion rate"
+  ],
+  "raw_source_files_modified": false,
+  "existing_road_graph_modified": false,
+  "synthetic_empirical_records_generated": false,
+  "counterfactual_scenario_results_generated": true
+}

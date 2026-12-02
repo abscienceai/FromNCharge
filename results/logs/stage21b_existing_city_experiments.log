@@ -1,0 +1,18 @@
+========== FROMNCHARGE STAGE 0.21B ==========
+SF_17T_REPLAY: {"four_hypothetical_origins_not_dispatched_origins": 4, "joint_event_scenario_rows": 12019, "joint_scenarios": 119, "observed_outcome_flags": {"actual_dispatch_origin_observed": {"NO": 12019}, "observed_ev_mission_completion": {"NO": 12019}, "site_availability_observed": {"NO": 12019}}, "outage_class_counts_repeated_cells": {"NO_OUTBOUND_ROUTE_FROM_FIXED_STATION": 1581, "NO_PHYSICALLY_REACHABLE_DC_PROXY_ROUTE": 2134, "PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER": 8058, "RESERVE_SAFE_CHARGER_PATH_EXISTS": 246}, "road_masks": 7, "sf_event_data_sha256": "1dee2df827ff6b9d0d585800c1d3f67fa6f2d5ddb82dbd2f9f374849583dad2f", "sf_scenario_data_sha256": "882975f2b0cfaf1dd4a06720441ee85605ae7d8058adfd8ec9183a4e7063c9d4", "site_masks": 17, "unique_pilot_incidents": 101}
+BERLIN_18Y_18Z_REPLAY: {"distinct_road_masks": 7, "distinct_site_masks": 5, "independent_graph_replay_audit_sha256": "b9e5d9c0cc31705435c8c68fcd580fb711f1c4d6f5edb84cf1b3a50137151c67", "interaction_csv_column_names": ["road_loss_bp", "road_rep", "site_loss_percent", "site_rep", "road_only_loss", "site_only_loss", "joint_loss", "excess_vs_additive_nodes"], "joint_cells": 35, "observed_outcome_flags": {"actual_emergency_missions_observed": {"NO": 35}, "operational_charger_service_observed": {"NO": 35}}, "per_cell_newly_unreachable_max": 18231, "per_cell_newly_unreachable_min": 0, "per_cell_reachable_node_max": 518842, "per_cell_reachable_node_min": 0, "previous_interaction_contrasts": 18}
+FOUR_CITY_ESTIMANDS_NONPOOLABLE: YES
+SF_ACTUAL_EV_MISSION_COMPLETION_OBSERVED: NO_VERIFIED_FIELD_EVIDENCE
+BERLIN_EVENT_LEVEL_GEOCODED_MISSIONS: NOT_ESTABLISHED
+========== FINAL STAGE 0.21B ==========
+STATUS: SF_119_JOINT_SCENARIOS_AND_BERLIN_35_ACCESS_CELLS_18_CONTRASTS_SOURCE_REPLAY_AUDITED
+SF_JOINT_CASES: 119 SF_EVENT_CASE_ROWS: 12019
+BERLIN_JOINT_CELLS: 35 BERLIN_INTERACTIONS: 18
+SF_SUMMARY_CSV: CREATED SHA256: ab0f54f5914b6930110fc6dcb1429ee79ca292d7c957feb824e239fc839da516
+BERLIN_SUMMARY_CSV: CREATED SHA256: 3ff6d00afbf0a90fc61ce7e8c0ff4b28bb77846b4be30f362167232efb720b65
+AUDIT: CREATED SHA256: a591379940b333ef97357b02e92d164243af1a8d30f6a0d1eb92aad9368e4d03
+OBSERVED_EMERGENCY_EV_EFFECT: NOT_ESTIMATED
+SOURCE_DATA_MODIFIED: NO
+PREVIOUS_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END ==========

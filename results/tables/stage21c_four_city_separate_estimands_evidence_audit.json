@@ -1,0 +1,65 @@
+{
+  "berlin18z_csv_sha256": "70a5990f65d8562add4120c2a1e89324d6da3a229d2e1baf3f1f86c0ba38013a",
+  "berlin_interaction_csv": "results/tables/stage21c_berlin_interaction_signs.csv",
+  "berlin_interaction_csv_sha256": "258f7811c62acd86b284f4a82c2cdeba63adaa5ca8bb97131cb271d156fe7f50",
+  "berlin_interaction_summary": {
+    "field_disaster_interactions_observed": false,
+    "maximum_excess_nodes": 6416.0,
+    "minimum_excess_nodes": 0.0,
+    "negative_excess": 0,
+    "positive_excess": 14,
+    "stored_excess_matches_simple_difference": 18,
+    "total_interactions": 18,
+    "zero_excess": 4
+  },
+  "cross_city_field_mission_success_estimated": false,
+  "four_city_estimands_not_poolable": true,
+  "london_holdout_metrics": {
+    "configs": 12096,
+    "hybrid_adverse": 32,
+    "hybrid_score_sum": 24295289,
+    "reoptimized_adverse": 70,
+    "reoptimized_score_sum": 24295259
+  },
+  "manuscript_modified": false,
+  "matrix_csv": "results/tables/stage21c_four_city_evidence_matrix.csv",
+  "matrix_csv_sha256": "834d36030ebd7cf31b016e5d5f731cffd8d3fd5dced17a53b830b72285ef3a0f",
+  "new_simulations_performed": false,
+  "previous_results_modified": false,
+  "raw_files_modified": false,
+  "sf_class_csv": "results/tables/stage21c_sf_joint_scenario_class_counts.csv",
+  "sf_class_csv_sha256": "e9527890f6cc801977694492626a9b62affadef1631de77d76df354c8f2a4aa3",
+  "sf_joint_scenarios": 119,
+  "sf_repeated_cell_class_counts": {
+    "NO_OUTBOUND_ROUTE_FROM_FIXED_STATION": 1581,
+    "NO_PHYSICALLY_REACHABLE_DC_PROXY_ROUTE": 2134,
+    "PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER": 8058,
+    "RESERVE_SAFE_CHARGER_PATH_EXISTS": 246
+  },
+  "sf_unique_pilot_incidents": 101,
+  "source20i_london_sha256": "b42a30931f0ff3a9275e16a0fbf209641b0da6347b87604c56f198b4ba869f81",
+  "source21b_city_sha256": "a591379940b333ef97357b02e92d164243af1a8d30f6a0d1eb92aad9368e4d03",
+  "stage": "0.21C",
+  "stage18l_seattle_sha256": "9e26076385276d8abf3830ee071e8d0348d21a20c82bbe19e4b26da6ad673e84",
+  "stage19n_candidate_files": [
+    {
+      "path": "results/tables/stage19n_seattle_false_safe_robustness_audit.json",
+      "sha256": "48645a081cb4b4a901e28ba9b13748a867691f976aced181e32706dc7399f19b"
+    }
+  ],
+  "stage19n_seattle_audit": {
+    "path": "results/tables/stage19n_seattle_false_safe_robustness_audit.json",
+    "sha256": "48645a081cb4b4a901e28ba9b13748a867691f976aced181e32706dc7399f19b",
+    "stage": "0.19N",
+    "status": "SEATTLE_FALSE_SAFE_ETA_ENERGY_MARGIN_AND_INCIDENT_CLUSTER_ROBUSTNESS_AUDITED",
+    "verified_scalar_metadata": {
+      "distinct_holdout_incident_ids": 512,
+      "holdout_repeated_scenario_event_cells": 1462272,
+      "primary_p50_distinct_case_count": 2,
+      "reference_sessions_sha256": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+      "status": "SEATTLE_FALSE_SAFE_ETA_ENERGY_MARGIN_AND_INCIDENT_CLUSTER_ROBUSTNESS_AUDITED"
+    }
+  },
+  "stage19n_seattle_lock_verified": true,
+  "status": "FOUR_CITY_SEPARATE_ESTIMAND_MATRIX_AND_SF_BERLIN_MECHANISMS_AUDITED"
+}

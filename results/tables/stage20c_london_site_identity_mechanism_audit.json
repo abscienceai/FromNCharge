@@ -1,0 +1,1930 @@
+{
+  "adverse_change_presence": {
+    "finish_down": 184,
+    "finish_up": 180,
+    "gained": 100,
+    "lost": 0,
+    "switched": 184,
+    "wait_down": 184,
+    "wait_up": 176
+  },
+  "adverse_detail_csv": "results/tables/stage20c_london_adverse_site_switches.csv",
+  "adverse_detail_csv_sha256": "e1cacd2de1882109da0823f41bd6562a9475ee1b6fadd98326544f6d755565df",
+  "adverse_distinct_structural_masks": 16,
+  "adverse_service_feasible_delta_max": -1,
+  "adverse_service_feasible_delta_min": -58,
+  "all_pair_site_categories": {
+    "charger_site_switched_same_membership": 19872,
+    "same_sites_service_timing_unchanged": 576,
+    "station_membership_changed": 3744
+  },
+  "assignment_rows": 16968,
+  "engine_source_excerpt": [
+    {
+      "code": "def load_assignments(path, stress_path, names, outbound, returning, expected):",
+      "line": 174
+    },
+    {
+      "code": "    station_index = {",
+      "line": 175
+    },
+    {
+      "code": "        name: i for i, name in enumerate(names)",
+      "line": 176
+    },
+    {
+      "code": "    }",
+      "line": 177
+    },
+    {
+      "code": "",
+      "line": 178
+    },
+    {
+      "code": "    scenarios = {}",
+      "line": 179
+    },
+    {
+      "code": "",
+      "line": 180
+    },
+    {
+      "code": "    for row in read_csv(path):",
+      "line": 181
+    },
+    {
+      "code": "        key = (",
+      "line": 182
+    },
+    {
+      "code": "            row['loss_unit'],",
+      "line": 183
+    },
+    {
+      "code": "            round(float(row['loss_fraction']), 5),",
+      "line": 184
+    },
+    {
+      "code": "            int(row['replicate']),",
+      "line": 185
+    },
+    {
+      "code": "            int(row['assumed_ports_per_proxy'])",
+      "line": 186
+    },
+    {
+      "code": "        )",
+      "line": 187
+    },
+    {
+      "code": "",
+      "line": 188
+    },
+    {
+      "code": "        if key not in scenarios:",
+      "line": 189
+    },
+    {
+      "code": "            scenarios[key] = {",
+      "line": 190
+    },
+    {
+      "code": "                'site': np.full(len(names), -1, dtype=np.int32),",
+      "line": 191
+    },
+    {
+      "code": "                'seen': np.zeros(len(names), dtype=bool)",
+      "line": 192
+    },
+    {
+      "code": "            }",
+      "line": 193
+    },
+    {
+      "code": "",
+      "line": 194
+    },
+    {
+      "code": "        item = scenarios[key]",
+      "line": 195
+    },
+    {
+      "code": "        i = station_index[row['station_name']]",
+      "line": 196
+    },
+    {
+      "code": "",
+      "line": 197
+    },
+    {
+      "code": "        if item['seen'][i]:",
+      "line": 198
+    },
+    {
+      "code": "            raise ValueError('Duplicate station assignment')",
+      "line": 199
+    },
+    {
+      "code": "",
+      "line": 200
+    },
+    {
+      "code": "        item['seen'][i] = True",
+      "line": 201
+    },
+    {
+      "code": "",
+      "line": 202
+    },
+    {
+      "code": "        assigned = int(row['assigned'])",
+      "line": 203
+    },
+    {
+      "code": "",
+      "line": 204
+    },
+    {
+      "code": "        if assigned not in (0, 1):",
+      "line": 205
+    },
+    {
+      "code": "            raise ValueError('Invalid assigned flag')",
+      "line": 206
+    },
+    {
+      "code": "",
+      "line": 207
+    },
+    {
+      "code": "        if not assigned:",
+      "line": 208
+    },
+    {
+      "code": "            continue",
+      "line": 209
+    },
+    {
+      "code": "",
+      "line": 210
+    },
+    {
+      "code": "        j = int(row['site_position'])",
+      "line": 211
+    },
+    {
+      "code": "",
+      "line": 212
+    },
+    {
+      "code": "        if not 0 <= j < 357:",
+      "line": 213
+    },
+    {
+      "code": "            raise ValueError('Invalid site position')",
+      "line": 214
+    },
+    {
+      "code": "",
+      "line": 215
+    },
+    {
+      "code": "        expected_km = outbound[i, j] + returning[i, j]",
+      "line": 216
+    },
+    {
+      "code": "",
+      "line": 217
+    },
+    {
+      "code": "        if abs(float(row['roundtrip_km']) - expected_km) > 0.0001:",
+      "line": 218
+    },
+    {
+      "code": "            raise ValueError('Assigned site distance mismatch')",
+      "line": 219
+    },
+    {
+      "code": "",
+      "line": 220
+    },
+    {
+      "code": "        wait = float(row['queue_wait_min'])",
+      "line": 221
+    },
+    {
+      "code": "        finish = float(row['service_finish_min'])",
+      "line": 222
+    },
+    {
+      "code": "",
+      "line": 223
+    },
+    {
+      "code": "        if (",
+      "line": 224
+    },
+    {
+      "code": "            wait not in (0, 15, 30, 45)",
+      "line": 225
+    },
+    {
+      "code": "            or finish > 60.0002",
+      "line": 226
+    },
+    {
+      "code": "            or finish < 15",
+      "line": 227
+    },
+    {
+      "code": "        ):",
+      "line": 228
+    },
+    {
+      "code": "            raise ValueError('Invalid service-time assignment')",
+      "line": 229
+    },
+    {
+      "code": "",
+      "line": 230
+    },
+    {
+      "code": "        item['site'][i] = j",
+      "line": 231
+    },
+    {
+      "code": "",
+      "line": 232
+    },
+    {
+      "code": "    for key, item in scenarios.items():",
+      "line": 233
+    },
+    {
+      "code": "        if not item['seen'].all():",
+      "line": 234
+    },
+    {
+      "code": "            raise ValueError(f'Incomplete assignments: {key}')",
+      "line": 235
+    },
+    {
+      "code": "        del item['seen']",
+      "line": 236
+    },
+    {
+      "code": "",
+      "line": 237
+    },
+    {
+      "code": "    if len(scenarios) != expected:",
+      "line": 238
+    },
+    {
+      "code": "        raise ValueError('Stage 14B configuration count changed')",
+      "line": 239
+    },
+    {
+      "code": "",
+      "line": 240
+    },
+    {
+      "code": "    stress_rows = {}",
+      "line": 241
+    },
+    {
+      "code": "",
+      "line": 242
+    },
+    {
+      "code": "    for row in read_csv(stress_path):",
+      "line": 243
+    },
+    {
+      "code": "        key = (",
+      "line": 244
+    },
+    {
+      "code": "            row['loss_unit'],",
+      "line": 245
+    },
+    {
+      "code": "            round(float(row['loss_fraction']), 5),",
+      "line": 246
+    },
+    {
+      "code": "            int(row['replicate']),",
+      "line": 247
+    },
+    {
+      "code": "            int(row['assumed_ports_per_proxy'])",
+      "line": 248
+    },
+    {
+      "code": "        )",
+      "line": 249
+    },
+    {
+      "code": "",
+      "line": 250
+    },
+    {
+      "code": "        if key in stress_rows or key not in scenarios:",
+      "line": 251
+    },
+    {
+      "code": "            raise ValueError('Capacity stress join mismatch')",
+      "line": 252
+    },
+    {
+      "code": "",
+      "line": 253
+    },
+    {
+      "code": "        served = int(np.sum(scenarios[key]['site'] >= 0))",
+      "line": 254
+    },
+    {
+      "code": "",
+      "line": 255
+    },
+    {
+      "code": "        if served != int(row['served_stations']):",
+      "line": 256
+    },
+    {
+      "code": "            raise ValueError('Capacity assignment count mismatch')",
+      "line": 257
+    },
+    {
+      "code": "",
+      "line": 258
+    },
+    {
+      "code": "        stress_rows[key] = row",
+      "line": 259
+    },
+    {
+      "code": "",
+      "line": 260
+    },
+    {
+      "code": "    if set(stress_rows) != set(scenarios):",
+      "line": 261
+    },
+    {
+      "code": "        raise ValueError('Missing capacity stress scenarios')",
+      "line": 262
+    },
+    {
+      "code": "",
+      "line": 263
+    },
+    {
+      "code": "    return scenarios",
+      "line": 264
+    },
+    {
+      "code": "",
+      "line": 365
+    },
+    {
+      "code": "        if split not in ('train', 'holdout'):",
+      "line": 366
+    },
+    {
+      "code": "            raise ValueError('Unexpected temporal split')",
+      "line": 367
+    },
+    {
+      "code": "",
+      "line": 368
+    },
+    {
+      "code": "        km = finite(",
+      "line": 369
+    },
+    {
+      "code": "            row['roundtrip_distance_m'], 'roundtrip'",
+      "line": 370
+    },
+    {
+      "code": "        ) / 1000",
+      "line": 371
+    },
+    {
+      "code": "",
+      "line": 372
+    },
+    {
+      "code": "        return_km = finite(",
+      "line": 373
+    },
+    {
+      "code": "            row['return_distance_m'], 'return'",
+      "line": 374
+    },
+    {
+      "code": "        ) / 1000",
+      "line": 375
+    },
+    {
+      "code": "",
+      "line": 376
+    },
+    {
+      "code": "        observed_seconds = finite(",
+      "line": 377
+    },
+    {
+      "code": "            row['observed_outbound_travel_s'], 'outbound travel'",
+      "line": 378
+    },
+    {
+      "code": "        )",
+      "line": 379
+    },
+    {
+      "code": "",
+      "line": 380
+    },
+    {
+      "code": "        if km < 0 or return_km < 0 or observed_seconds <= 0:",
+      "line": 381
+    },
+    {
+      "code": "            raise ValueError('Invalid mission geometry')",
+      "line": 382
+    },
+    {
+      "code": "",
+      "line": 383
+    },
+    {
+      "code": "        rows.append((",
+      "line": 384
+    },
+    {
+      "code": "            lookup[station],",
+      "line": 385
+    },
+    {
+      "code": "            split,",
+      "line": 386
+    },
+    {
+      "code": "            km,",
+      "line": 387
+    },
+    {
+      "code": "            return_km,",
+      "line": 388
+    },
+    {
+      "code": "            observed_seconds",
+      "line": 389
+    },
+    {
+      "code": "        ))",
+      "line": 390
+    },
+    {
+      "code": "",
+      "line": 391
+    },
+    {
+      "code": "        counts[split] += 1",
+      "line": 392
+    },
+    {
+      "code": "",
+      "line": 393
+    },
+    {
+      "code": "    if (",
+      "line": 394
+    },
+    {
+      "code": "        len(rows) != int(metadata['verified_pairs'])",
+      "line": 395
+    },
+    {
+      "code": "        or counts['holdout'] != int(metadata['test_pairs'])",
+      "line": 396
+    },
+    {
+      "code": "        or counts['train'] != int(metadata['train_pairs'])",
+      "line": 397
+    },
+    {
+      "code": "    ):",
+      "line": 398
+    },
+    {
+      "code": "        raise ValueError('Mission cohort changed')",
+      "line": 399
+    },
+    {
+      "code": "",
+      "line": 400
+    },
+    {
+      "code": "    return rows, counts",
+      "line": 401
+    },
+    {
+      "code": "",
+      "line": 402
+    },
+    {
+      "code": "",
+      "line": 403
+    },
+    {
+      "code": "def load_original_baselines(path):",
+      "line": 404
+    },
+    {
+      "code": "    original = {}",
+      "line": 405
+    },
+    {
+      "code": "",
+      "line": 406
+    },
+    {
+      "code": "    for row in read_csv(path):",
+      "line": 407
+    },
+    {
+      "code": "        cohort = row['cohort']",
+      "line": 408
+    },
+    {
+      "code": "        soc = float(row['starting_soc_fraction_assumed'])",
+      "line": 409
+    },
+    {
+      "code": "",
+      "line": 410
+    },
+    {
+      "code": "        if (",
+      "line": 411
+    },
+    {
+      "code": "            cohort not in ('all_2025', 'holdout_oct_dec')",
+      "line": 412
+    },
+    {
+      "code": "            or int(float(row['scene_duration_min_assumed'])) != SCENE_MIN",
+      "line": 413
+    },
+    {
+      "code": "            or int(float(row['completion_deadline_min_assumed'])) != DEADLINE_MIN",
+      "line": 414
+    },
+    {
+      "code": "            or int(float(row['pre_event_charger_kw_assumed'])) != 0",
+      "line": 415
+    },
+    {
+      "code": "            or soc not in SOCS",
+      "line": 416
+    },
+    {
+      "code": "        ):",
+      "line": 417
+    },
+    {
+      "code": "            continue",
+      "line": 418
+    },
+    {
+      "code": "",
+      "line": 419
+    },
+    {
+      "code": "        key = (",
+      "line": 420
+    },
+    {
+      "code": "            cohort,",
+      "line": 421
+    },
+    {
+      "code": "            row['profile'],",
+      "line": 422
+    },
+    {
+      "code": "            round(soc, 4)",
+      "line": 423
+    },
+    {
+      "code": "        )",
+      "line": 424
+    },
+    {
+      "code": "",
+      "line": 425
+    },
+    {
+      "code": "        if key in original:",
+      "line": 426
+    },
+    {
+      "code": "            raise ValueError('Duplicate original baseline')",
+      "line": 427
+    },
+    {
+      "code": "",
+      "line": 428
+    },
+    {
+      "code": "        original[key] = int(",
+      "line": 429
+    },
+    {
+      "code": "            row['joint_feasible_pairs']",
+      "line": 430
+    },
+    {
+      "code": "        )",
+      "line": 431
+    },
+    {
+      "code": "",
+      "line": 432
+    },
+    {
+      "code": "    if len(original) != 12:",
+      "line": 433
+    },
+    {
+      "code": "        raise ValueError('Expected 12 original baseline cases')",
+      "line": 434
+    },
+    {
+      "code": "",
+      "line": 435
+    },
+    {
+      "code": "    return original",
+      "line": 436
+    },
+    {
+      "code": "",
+      "line": 437
+    },
+    {
+      "code": "",
+      "line": 438
+    },
+    {
+      "code": "def build_mission_thresholds(missions, names, metadata, original):",
+      "line": 439
+    },
+    {
+      "code": "    n = len(names)",
+      "line": 440
+    },
+    {
+      "code": "",
+      "line": 441
+    },
+    {
+      "code": "    station = np.asarray(",
+      "line": 442
+    },
+    {
+      "code": "        [r[0] for r in missions], dtype=np.int32",
+      "line": 443
+    },
+    {
+      "code": "    )",
+      "line": 444
+    },
+    {
+      "code": "    split = np.asarray([r[1] for r in missions])",
+      "line": 445
+    },
+    {
+      "code": "    km = np.asarray([r[2] for r in missions])",
+      "line": 446
+    },
+    {
+      "code": "    returning = np.asarray([r[3] for r in missions])",
+      "line": 447
+    },
+    {
+      "code": "    observed = np.asarray([r[4] for r in missions])",
+      "line": 448
+    },
+    {
+      "code": "",
+      "line": 449
+    },
+    {
+      "code": "    return_seconds = (",
+      "line": 450
+    },
+    {
+      "code": "        float(metadata['return_time_proxy_intercept_s'])",
+      "line": 451
+    },
+    {
+      "code": "        + float(metadata['return_time_proxy_slope_s_per_km'])",
+      "line": 452
+    },
+    {
+      "code": "        * returning",
+      "line": 453
+    },
+    {
+      "code": "    )",
+      "line": 454
+    },
+    {
+      "code": "",
+      "line": 455
+    },
+    {
+      "code": "    time_ok = (",
+      "line": 456
+    },
+    {
+      "code": "        (observed + return_seconds) / 60 + SCENE_MIN",
+      "line": 457
+    },
+    {
+      "code": "        <= DEADLINE_MIN",
+      "line": 458
+    },
+    {
+      "code": "    )",
+      "line": 459
+    },
+    {
+      "code": "",
+      "line": 460
+    },
+    {
+      "code": "    cohort_masks = {",
+      "line": 461
+    },
+    {
+      "code": "        'all_2025': np.ones(len(missions), dtype=bool),",
+      "line": 462
+    },
+    {
+      "code": "        'holdout_oct_dec': split == 'holdout'",
+      "line": 463
+    },
+    {
+      "code": "    }",
+      "line": 464
+    },
+    {
+      "code": "",
+      "line": 465
+    },
+    {
+      "code": "    data = {}",
+      "line": 466
+    },
+    {
+      "code": "",
+      "line": 467
+    },
+    {
+      "code": "    for profile in metadata['profiles']:",
+      "line": 468
+    },
+    {
+      "code": "        name = profile['label']",
+      "line": 469
+    },
+    {
+      "code": "        battery = float(profile['battery_kwh'])",
+      "line": 470
+    },
+    {
+      "code": "        traction = float(profile['traction_kwh_per_km'])",
+      "line": 471
+    },
+    {
+      "code": "        auxiliary = float(profile['scene_aux_kw'])",
+      "line": 472
+    },
+    {
+      "code": "",
+      "line": 473
+    },
+    {
+      "code": "        reserve = (",
+      "line": 474
+    },
+    {
+      "code": "            battery",
+      "line": 475
+    },
+    {
+      "code": "            * float(profile['arrival_reserve_fraction'])",
+      "line": 476
+    },
+    {
+      "code": "        )",
+      "line": 477
+    },
+    {
+      "code": "",
+      "line": 478
+    },
+    {
+      "code": "        required_with_reserve = (",
+      "line": 479
+    },
+    {
+      "code": "            km * traction",
+      "line": 480
+    },
+    {
+      "code": "            + auxiliary * SCENE_MIN / 60",
+      "line": 481
+    },
+    {
+      "code": "            + reserve",
+      "line": 482
+    },
+    {
+      "code": "        )",
+      "line": 483
+    },
+    {
+      "code": "",
+      "line": 484
+    },
+    {
+      "code": "        for soc in SOCS:",
+      "line": 485
+    },
+    {
+      "code": "            initial = battery * soc",
+      "line": 486
+    },
+    {
+      "code": "",
+      "line": 487
+    },
+    {
+      "code": "            for cohort, mask in cohort_masks.items():",
+      "line": 488
+    },
+    {
+      "code": "                thresholds = []",
+      "line": 489
+    },
+    {
+      "code": "                baseline = np.zeros(n, dtype=np.int32)",
+      "line": 490
+    },
+    {
+      "code": "",
+      "line": 491
+    },
+    {
+      "code": "                for i in range(n):",
+      "line": 492
+    },
+    {
+      "code": "                    values = np.sort(",
+      "line": 493
+    },
+    {
+      "code": "                        required_with_reserve[",
+      "line": 494
+    },
+    {
+      "code": "                            (station == i) & mask & time_ok",
+      "line": 495
+    },
+    {
+      "code": "                        ]",
+      "line": 496
+    },
+    {
+      "code": "                    )",
+      "line": 497
+    },
+    {
+      "code": "",
+      "line": 498
+    },
+    {
+      "code": "                    thresholds.append(values)",
+      "line": 499
+    },
+    {
+      "code": "",
+      "line": 500
+    },
+    {
+      "code": "                    baseline[i] = np.searchsorted(",
+      "line": 501
+    },
+    {
+      "code": "                        values,",
+      "line": 502
+    },
+    {
+      "code": "                        initial + EPS,",
+      "line": 503
+    },
+    {
+      "code": "                        side='right'",
+      "line": 504
+    },
+    {
+      "code": "                    )",
+      "line": 505
+    },
+    {
+      "code": "",
+      "line": 506
+    },
+    {
+      "code": "                previous = original[(cohort, name, soc)]",
+      "line": 507
+    },
+    {
+      "code": "",
+      "line": 508
+    },
+    {
+      "code": "                if int(baseline.sum()) != previous:",
+      "line": 509
+    },
+    {
+      "code": "                    raise ValueError(",
+      "line": 510
+    },
+    {
+      "code": "                        f'Stage 13A baseline mismatch: '",
+      "line": 511
+    },
+    {
+      "code": "                        f'{cohort}, {name}, {soc}: '",
+      "line": 512
+    },
+    {
+      "code": "                        f'{int(baseline.sum())} vs {previous}'",
+      "line": 513
+    },
+    {
+      "code": "                    )",
+      "line": 514
+    },
+    {
+      "code": "",
+      "line": 515
+    },
+    {
+      "code": "                data[(cohort, name, soc)] = {",
+      "line": 516
+    },
+    {
+      "code": "                    'battery': battery,",
+      "line": 517
+    },
+    {
+      "code": "                    'traction': traction,",
+      "line": 518
+    },
+    {
+      "code": "                    'reserve': reserve,",
+      "line": 519
+    },
+    {
+      "code": "                    'initial': initial,",
+      "line": 520
+    },
+    {
+      "code": "                    'thresholds': thresholds,",
+      "line": 521
+    },
+    {
+      "code": "                    'baseline': baseline,",
+      "line": 522
+    },
+    {
+      "code": "                    'denominator': int(mask.sum())",
+      "line": 523
+    },
+    {
+      "code": "                }",
+      "line": 524
+    },
+    {
+      "code": "",
+      "line": 525
+    },
+    {
+      "code": "    return data",
+      "line": 526
+    },
+    {
+      "code": "",
+      "line": 527
+    },
+    {
+      "code": "",
+      "line": 528
+    },
+    {
+      "code": "def precompute_feasibility(data, outbound, returning, energy):",
+      "line": 529
+    },
+    {
+      "code": "    n, m = outbound.shape",
+      "line": 530
+    },
+    {
+      "code": "    output = {}",
+      "line": 531
+    },
+    {
+      "code": "",
+      "line": 532
+    },
+    {
+      "code": "    for key, cfg in data.items():",
+      "line": 533
+    },
+    {
+      "code": "        cohort, profile, soc = key",
+      "line": 534
+    },
+    {
+      "code": "",
+      "line": 535
+    },
+    {
+      "code": "        initial = cfg['initial']",
+      "line": 536
+    },
+    {
+      "code": "        battery = cfg['battery']",
+      "line": 537
+    },
+    {
+      "code": "        traction = cfg['traction']",
+      "line": 538
+    },
+    {
+      "code": "        reserve = cfg['reserve']",
+      "line": 539
+    },
+    {
+      "code": "",
+      "line": 540
+    },
+    {
+      "code": "        # Energy after driving from station to charger.",
+      "line": 541
+    },
+    {
+      "code": "        at_charger = (",
+      "line": 542
+    },
+    {
+      "code": "            initial - traction * outbound",
+      "line": 543
+    },
+    {
+      "code": "        )",
+      "line": 544
+    },
+    {
+      "code": "",
+      "line": 545
+    },
+    {
+      "code": "        baseline = cfg['baseline']",
+      "line": 546
+    },
+    {
+      "code": "",
+      "line": 547
+    },
+    {
+      "code": "        for source in GROUPS:",
+      "line": 548
+    },
+    {
+      "code": "            for power in CAPS:",
+      "line": 549
+    },
+    {
+      "code": "                for quantile, _ in QUANTILES:",
+      "line": 550
+    },
+    {
+      "code": "                    ac = energy[source][str(power)][quantile]",
+      "line": 551
+    },
+    {
+      "code": "",
+      "line": 552
+    },
+    {
+      "code": "                    # Hypothetical AC to battery efficiency.",
+      "line": 553
+    },
+    {
+      "code": "                    battery_gain = ETA * ac",
+      "line": 554
+    },
+    {
+      "code": "",
+      "line": 555
+    },
+    {
+      "code": "                    at_charger_after_charge = np.minimum(",
+      "line": 556
+    },
+    {
+      "code": "                        battery,",
+      "line": 557
+    },
+    {
+      "code": "                        at_charger + battery_gain",
+      "line": 558
+    },
+    {
+      "code": "                    )",
+      "line": 559
+    },
+    {
+      "code": "",
+      "line": 560
+    },
+    {
+      "code": "                    after_return = (",
+      "line": 561
+    },
+    {
+      "code": "                        at_charger_after_charge",
+      "line": 562
+    },
+    {
+      "code": "                        - traction * returning",
+      "line": 563
+    },
+    {
+      "code": "                    )",
+      "line": 564
+    },
+    {
+      "code": "",
+      "line": 565
+    },
+    {
+      "code": "                    for policy in POLICIES:",
+      "line": 566
+    },
+    {
+      "code": "                        floor = (",
+      "line": 567
+    },
+    {
+      "code": "                            0.0",
+      "line": 568
+    },
+    {
+      "code": "                            if policy == 'physical_nonnegative'",
+      "line": 569
+    },
+    {
+      "code": "                            else reserve",
+      "line": 570
+    },
+    {
+      "code": "                        )",
+      "line": 571
+    },
+    {
+      "code": "",
+      "line": 572
+    },
+    {
+      "code": "                        eligible = (",
+      "line": 573
+    },
+    {
+      "code": "                            (at_charger >= floor - EPS)",
+      "line": 574
+    },
+    {
+      "code": "                            & (after_return >= floor - EPS)",
+      "line": 575
+    },
+    {
+      "code": "                        )",
+      "line": 576
+    },
+    {
+      "code": "",
+      "line": 577
+    },
+    {
+      "code": "                        counts = np.zeros(",
+      "line": 578
+    },
+    {
+      "code": "                            (n, m), dtype=np.int32",
+      "line": 579
+    },
+    {
+      "code": "                        )",
+      "line": 580
+    },
+    {
+      "code": "",
+      "line": 581
+    },
+    {
+      "code": "                        for i in range(n):",
+      "line": 582
+    },
+    {
+      "code": "                            counts[i, :] = np.searchsorted(",
+      "line": 583
+    },
+    {
+      "code": "                                cfg['thresholds'][i],",
+      "line": 584
+    },
+    {
+      "code": "                                after_return[i, :] + EPS,",
+      "line": 585
+    },
+    {
+      "code": "                                side='right'",
+      "line": 586
+    },
+    {
+      "code": "                            )",
+      "line": 587
+    },
+    {
+      "code": "",
+      "line": 588
+    },
+    {
+      "code": "                        # Charging is optional. Preserve baseline.",
+      "line": 589
+    },
+    {
+      "code": "                        counts = np.where(",
+      "line": 590
+    },
+    {
+      "code": "                            eligible,",
+      "line": 591
+    },
+    {
+      "code": "                            np.maximum(",
+      "line": 592
+    },
+    {
+      "code": "                                counts,",
+      "line": 593
+    },
+    {
+      "code": "                                baseline[:, None]",
+      "line": 594
+    },
+    {
+      "code": "                            ),",
+      "line": 595
+    },
+    {
+      "code": "                            baseline[:, None]",
+      "line": 596
+    },
+    {
+      "code": "                        )",
+      "line": 597
+    },
+    {
+      "code": "",
+      "line": 598
+    },
+    {
+      "code": "                        net_positive = (",
+      "line": 599
+    },
+    {
+      "code": "                            eligible",
+      "line": 600
+    },
+    {
+      "code": "                            & (after_return > initial + EPS)",
+      "line": 601
+    },
+    {
+      "code": "                        )",
+      "line": 602
+    },
+    {
+      "code": "",
+      "line": 603
+    },
+    {
+      "code": "                        result_key = (",
+      "line": 604
+    },
+    {
+      "code": "                            cohort, profile, soc,",
+      "line": 605
+    },
+    {
+      "code": "                            source, power, quantile, policy",
+      "line": 606
+    },
+    {
+      "code": "                        )",
+      "line": 607
+    },
+    {
+      "code": "",
+      "line": 608
+    },
+    {
+      "code": "                        output[result_key] = (",
+      "line": 609
+    },
+    {
+      "code": "                            counts,",
+      "line": 610
+    },
+    {
+      "code": "                            eligible,",
+      "line": 611
+    },
+    {
+      "code": "                            net_positive,",
+      "line": 612
+    },
+    {
+      "code": "                            ac",
+      "line": 613
+    },
+    {
+      "code": "                        )",
+      "line": 614
+    },
+    {
+      "code": "",
+      "line": 615
+    },
+    {
+      "code": "    return output",
+      "line": 616
+    },
+    {
+      "code": "",
+      "line": 617
+    },
+    {
+      "code": "",
+      "line": 618
+    },
+    {
+      "code": "def main():",
+      "line": 619
+    },
+    {
+      "code": "    (",
+      "line": 620
+    },
+    {
+      "code": "        a, b, c, d, routes, original,",
+      "line": 621
+    },
+    {
+      "code": "        measured, assignments_file,",
+      "line": 622
+    },
+    {
+      "code": "        stress_file, distance_file",
+      "line": 623
+    },
+    {
+      "code": "    ) = validated_inputs()",
+      "line": 624
+    },
+    {
+      "code": "",
+      "line": 625
+    },
+    {
+      "code": "    names, outbound, returning = load_site_matrix(",
+      "line": 626
+    },
+    {
+      "code": "        distance_file",
+      "line": 627
+    },
+    {
+      "code": "    )",
+      "line": 628
+    },
+    {
+      "code": "",
+      "line": 629
+    },
+    {
+      "code": "    scenarios = load_assignments(",
+      "line": 630
+    },
+    {
+      "code": "        assignments_file,",
+      "line": 631
+    },
+    {
+      "code": "        stress_file,",
+      "line": 632
+    },
+    {
+      "code": "        names,",
+      "line": 633
+    },
+    {
+      "code": "        outbound,",
+      "line": 634
+    },
+    {
+      "code": "        returning,",
+      "line": 635
+    },
+    {
+      "code": "        int(d['stress_configurations'])",
+      "line": 636
+    },
+    {
+      "code": "    )",
+      "line": 637
+    },
+    {
+      "code": "",
+      "line": 638
+    },
+    {
+      "code": "    energy = load_measured_energy(measured, b)",
+      "line": 639
+    },
+    {
+      "code": "",
+      "line": 640
+    },
+    {
+      "code": "    missions, split_counts = load_missions(",
+      "line": 641
+    },
+    {
+      "code": "        routes, names, a",
+      "line": 642
+    },
+    {
+      "code": "    )",
+      "line": 643
+    },
+    {
+      "code": "",
+      "line": 644
+    },
+    {
+      "code": "    thresholds = build_mission_thresholds(",
+      "line": 645
+    },
+    {
+      "code": "        missions,",
+      "line": 646
+    },
+    {
+      "code": "        names,",
+      "line": 647
+    },
+    {
+      "code": "        a,",
+      "line": 648
+    },
+    {
+      "code": "        load_original_baselines(original)",
+      "line": 649
+    },
+    {
+      "code": "    )",
+      "line": 650
+    },
+    {
+      "code": "",
+      "line": 651
+    },
+    {
+      "code": "    print(",
+      "line": 652
+    },
+    {
+      "code": "        '[LIVE] Input SHA256 values and '",
+      "line": 653
+    },
+    {
+      "code": "        'Stage 13A baselines verified',",
+      "line": 654
+    },
+    {
+      "code": "        flush=True",
+      "line": 655
+    },
+    {
+      "code": "    )",
+      "line": 656
+    },
+    {
+      "code": "",
+      "line": 657
+    },
+    {
+      "code": "    print(",
+      "line": 658
+    },
+    {
+      "code": "        '[LIVE] 14B capacity scenarios:',",
+      "line": 659
+    },
+    {
+      "code": "        len(scenarios),",
+      "line": 660
+    },
+    {
+      "code": "        'real mission pairs:',",
+      "line": 661
+    },
+    {
+      "code": "        len(missions),",
+      "line": 662
+    },
+    {
+      "code": "        flush=True",
+      "line": 663
+    },
+    {
+      "code": "    )",
+      "line": 664
+    },
+    {
+      "code": "",
+      "line": 665
+    },
+    {
+      "code": "    precomputed = precompute_feasibility(",
+      "line": 666
+    },
+    {
+      "code": "        thresholds,",
+      "line": 667
+    },
+    {
+      "code": "        outbound,",
+      "line": 668
+    },
+    {
+      "code": "        returning,",
+      "line": 669
+    },
+    {
+      "code": "        energy",
+      "line": 670
+    },
+    {
+      "code": "    )",
+      "line": 671
+    },
+    {
+      "code": "",
+      "line": 672
+    },
+    {
+      "code": "    print(",
+      "line": 673
+    },
+    {
+      "code": "        '[LIVE] Energy feasibility maps:',",
+      "line": 674
+    },
+    {
+      "code": "        len(precomputed),",
+      "line": 675
+    },
+    {
+      "code": "        flush=True",
+      "line": 676
+    },
+    {
+      "code": "    )",
+      "line": 677
+    },
+    {
+      "code": "",
+      "line": 678
+    },
+    {
+      "code": "    indices = np.arange(len(names))",
+      "line": 679
+    },
+    {
+      "code": "    output_rows = []",
+      "line": 680
+    },
+    {
+      "code": "",
+      "line": 681
+    },
+    {
+      "code": "    for position, (scenario, assignment) in enumerate(",
+      "line": 682
+    },
+    {
+      "code": "        sorted(scenarios.items()), 1",
+      "line": 683
+    },
+    {
+      "code": "    ):",
+      "line": 684
+    },
+    {
+      "code": "        sites = assignment['site']",
+      "line": 685
+    },
+    {
+      "code": "        assigned = sites >= 0",
+      "line": 686
+    },
+    {
+      "code": "",
+      "line": 687
+    },
+    {
+      "code": "        safe_indices = np.maximum(",
+      "line": 688
+    },
+    {
+      "code": "            sites, 0",
+      "line": 689
+    },
+    {
+      "code": "        )",
+      "line": 690
+    },
+    {
+      "code": "",
+      "line": 691
+    },
+    {
+      "code": "        for key, (",
+      "line": 692
+    },
+    {
+      "code": "            matrix, eligible, positive, ac",
+      "line": 693
+    },
+    {
+      "code": "        ) in precomputed.items():",
+      "line": 694
+    },
+    {
+      "code": "",
+      "line": 695
+    },
+    {
+      "code": "            (",
+      "line": 696
+    },
+    {
+      "code": "                cohort, profile, soc,",
+      "line": 697
+    },
+    {
+      "code": "                source, power, quantile, policy",
+      "line": 698
+    },
+    {
+      "code": "            ) = key",
+      "line": 699
+    },
+    {
+      "code": "",
+      "line": 700
+    },
+    {
+      "code": "            cfg = thresholds[",
+      "line": 701
+    },
+    {
+      "code": "                (cohort, profile, soc)",
+      "line": 702
+    },
+    {
+      "code": "            ]",
+      "line": 703
+    },
+    {
+      "code": "",
+      "line": 704
+    },
+    {
+      "code": "            baseline = int(",
+      "line": 705
+    },
+    {
+      "code": "                cfg['baseline'].sum()",
+      "line": 706
+    },
+    {
+      "code": "            )",
+      "line": 707
+    },
+    {
+      "code": "",
+      "line": 708
+    },
+    {
+      "code": "            # Choose assigned charger or keep no-charge baseline.",
+      "line": 709
+    },
+    {
+      "code": "            feasible = np.where(",
+      "line": 710
+    },
+    {
+      "code": "                assigned,",
+      "line": 711
+    },
+    {
+      "code": "                matrix[indices, safe_indices],",
+      "line": 712
+    },
+    {
+      "code": "                cfg['baseline']",
+      "line": 713
+    },
+    {
+      "code": "            )",
+      "line": 714
+    },
+    {
+      "code": "",
+      "line": 715
+    },
+    {
+      "code": "            energy_reachable = np.where(",
+      "line": 716
+    },
+    {
+      "code": "                assigned,",
+      "line": 717
+    },
+    {
+      "code": "                eligible[indices, safe_indices],",
+      "line": 718
+    },
+    {
+      "code": "                False",
+      "line": 719
+    },
+    {
+      "code": "            )",
+      "line": 720
+    },
+    {
+      "code": "",
+      "line": 721
+    },
+    {
+      "code": "            net_positive = np.where(",
+      "line": 722
+    },
+    {
+      "code": "                assigned,",
+      "line": 723
+    },
+    {
+      "code": "                positive[indices, safe_indices],",
+      "line": 724
+    },
+    {
+      "code": "                False",
+      "line": 725
+    },
+    {
+      "code": "            )",
+      "line": 726
+    },
+    {
+      "code": "",
+      "line": 727
+    },
+    {
+      "code": "            total = int(feasible.sum())",
+      "line": 728
+    },
+    {
+      "code": "            denominator = cfg['denominator']",
+      "line": 729
+    },
+    {
+      "code": "",
+      "line": 730
+    },
+    {
+      "code": "            if not baseline <= total <= denominator:",
+      "line": 731
+    },
+    {
+      "code": "                raise ValueError(",
+      "line": 732
+    },
+    {
+      "code": "                    'Optional charging feasibility ordering failed'",
+      "line": 733
+    },
+    {
+      "code": "                )",
+      "line": 734
+    },
+    {
+      "code": "",
+      "line": 735
+    },
+    {
+      "code": "            if scenario[1] == 1.0 and total != baseline:",
+      "line": 736
+    },
+    {
+      "code": "                raise ValueError(",
+      "line": 737
+    },
+    {
+      "code": "                    '100% charger loss must reproduce baseline'",
+      "line": 738
+    },
+    {
+      "code": "                )",
+      "line": 739
+    },
+    {
+      "code": "",
+      "line": 740
+    }
+  ],
+  "frozen_assignment_outcome_computed": false,
+  "inference_from_correlational_change_only": true,
+  "manuscript_modified": false,
+  "old_results_modified": false,
+  "outcome_by_site_category": {
+    "charger_site_switched_same_membership": {
+      "equal": 15551,
+      "improve": 4237,
+      "worsen": 84
+    },
+    "same_sites_service_timing_unchanged": {
+      "equal": 576
+    },
+    "station_membership_changed": {
+      "equal": 2834,
+      "improve": 810,
+      "worsen": 100
+    }
+  },
+  "paired_14c_scenarios": 24192,
+  "raw_data_modified": false,
+  "sign_counts": {
+    "equal": 18961,
+    "improve": 5047,
+    "worsen": 184
+  },
+  "site_identity_column": "site_position",
+  "site_position_semantics": "modelled site index, not observed live charger ID",
+  "source14b_assignment_sha256": "095d13d0b2a6c8a1a0eb72133ecaf746e9346c68ceba2c47cc3374bc09e77445",
+  "source14c_engine_sha256": "0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359",
+  "source14c_output_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "source20a_sha256": "938bed912353724f7b07f70b022839c735fa669615f646c6b9e4e03e5592fe46",
+  "source20b_sha256": "7bfebfac10fe4c6ddba0728415e4f14d97c7f8a1fc37cd25aea4a4e6272d94df",
+  "stage": "0.20C",
+  "status": "LONDON_84_MASK_357_SITE_POSITION_AND_184_ADVERSE_PAIRS_IDENTITY_AUDITED",
+  "structural_mask_count": 84,
+  "structural_mask_csv": "results/tables/stage20c_london_structural_mask_changes.csv",
+  "structural_mask_csv_sha256": "d63b8483c2b1b3d505172f8f3c4026451e249cd76c8f0a23b5fefe012f4d07c8"
+}

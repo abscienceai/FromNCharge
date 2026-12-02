@@ -1,0 +1,21 @@
+station_name,site_position,path_directed_edges,from_graph_node_index,to_graph_node_index,duplicate_anchor,observed_road_closure
+Barking,241,145,858290,905592,0,0
+Beckenham,187,80,136960,448330,0,0
+Biggin Hill,99,25,119125,92191,0,0
+Brixton,239,111,967884,407668,0,0
+Dowgate,186,65,420449,419385,0,0
+East Greenwich,314,94,61050,115115,0,0
+Erith,243,118,244132,72367,0,0
+Feltham,114,98,227810,964998,0,0
+Finchley,179,101,489269,673213,0,0
+Hillingdon,230,12,463540,104355,0,0
+Lewisham,8,50,301916,878836,0,0
+Leyton,137,201,526126,608672,0,0
+Millwall,118,71,345727,476610,0,0
+Norbury,189,63,1004955,1006975,0,0
+North Kensington,86,74,147233,334996,0,0
+Park Royal,109,67,337244,59670,0,0
+Ruislip,222,190,808266,808269,0,0
+Shoreditch,51,33,738963,361413,0,0
+Wennington,65,391,672150,181290,0,0
+Wimbledon,16,31,706520,590358,0,0

@@ -1,0 +1,58 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.10B",
+  "generated_utc": "2026-11-07T23:02:35.474034+00:00",
+  "city": "London",
+  "osm_source_sha256": "c5b032b45475ca68a0b993c3927c688142c671f3f271d074b233eafeac2e20fe",
+  "graph": {
+    "status": "BUILT",
+    "ways_scanned": 2067626,
+    "accepted_road_ways": 250625,
+    "access_excluded_ways": 29285,
+    "road_nodes": 1035917,
+    "directed_edges": 1977740,
+    "physical_segments": 1087354,
+    "physical_segment_length_km": 21273.56,
+    "invalid_location_references": 0,
+    "zero_length_segments": 0,
+    "highway_way_counts": {
+      "primary": 22636,
+      "residential": 79709,
+      "trunk": 9801,
+      "service": 104582,
+      "unclassified": 11301,
+      "tertiary": 13389,
+      "primary_link": 640,
+      "secondary": 5655,
+      "motorway_link": 221,
+      "motorway": 306,
+      "tertiary_link": 214,
+      "trunk_link": 1534,
+      "living_street": 508,
+      "secondary_link": 123,
+      "road": 6
+    },
+    "way_direction_counts": {
+      "both": 202439,
+      "forward": 48177,
+      "reverse": 9
+    },
+    "sqlite_file": "data/processed/roads/london/london_roads.sqlite3",
+    "sqlite_size_bytes": 278581248
+  },
+  "station_matching": {
+    "official_stations_with_valid_grid": 101,
+    "stations_with_candidate_road_node": 101,
+    "stations_within_200m": 101,
+    "median_nearest_node_m": 18.75,
+    "max_nearest_node_m": 56.05,
+    "station_csv": "results/tables/london_station_road_snap.csv",
+    "coordinate_transform": "EPSG:27700 -> EPSG:4326",
+    "snap_type": "nearest_graph_node_not_road_segment"
+  },
+  "routing_turn_restrictions_applied": false,
+  "emergency_access_exemptions_applied": false,
+  "vehicle_dimensions_checked": false,
+  "travel_time_calibration_performed": false,
+  "synthetic_records_generated": false
+}

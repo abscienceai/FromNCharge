@@ -1,0 +1,187 @@
+{
+  "stage": "0.10C",
+  "generated_utc": "2026-11-07T23:13:26.646601+00:00",
+  "graphs": {
+    "london": {
+      "status": "NOT_RUN"
+    },
+    "berlin": {
+      "status": "BUILT",
+      "road_nodes": 529618,
+      "directed_edges": 1011184,
+      "physical_segments": 554393,
+      "physical_length_km": 9917.782,
+      "ways_scanned": 1296265,
+      "eligible_ways": 174363,
+      "selected_ways": 174363,
+      "access_excluded_ways": 25705,
+      "invalid_location_refs": 0,
+      "zero_length_segments": 0,
+      "direction_counts": {
+        "both": 145662,
+        "forward": 28692,
+        "reverse": 9
+      },
+      "class_counts": {
+        "residential": 49225,
+        "primary": 5098,
+        "secondary": 15214,
+        "motorway": 680,
+        "living_street": 2948,
+        "tertiary": 9923,
+        "service": 88288,
+        "unclassified": 1746,
+        "motorway_link": 670,
+        "trunk": 68,
+        "secondary_link": 266,
+        "trunk_link": 13,
+        "primary_link": 157,
+        "tertiary_link": 67
+      },
+      "source_sha256": "9a5dff3801473f7d59dc41cad2224c6f590d7d0cb9d8dc0789970902f13c6e94",
+      "scope_bbox_wgs84": null,
+      "sqlite_file": "data/processed/roads/berlin/berlin_roads.sqlite3",
+      "sqlite_size_bytes": 141996032
+    },
+    "seattle": {
+      "status": "BUILT",
+      "road_nodes": 1801984,
+      "directed_edges": 3605778,
+      "physical_segments": 1908884,
+      "physical_length_km": 45086.86,
+      "ways_scanned": 5044563,
+      "eligible_ways": 771111,
+      "selected_ways": 326883,
+      "access_excluded_ways": 156839,
+      "invalid_location_refs": 0,
+      "zero_length_segments": 0,
+      "direction_counts": {
+        "forward": 39918,
+        "both": 286948,
+        "reverse": 17
+      },
+      "class_counts": {
+        "motorway": 2539,
+        "motorway_link": 3325,
+        "primary": 7444,
+        "service": 198592,
+        "tertiary": 12493,
+        "secondary": 14660,
+        "residential": 80946,
+        "trunk": 1363,
+        "trunk_link": 226,
+        "secondary_link": 531,
+        "primary_link": 535,
+        "unclassified": 3414,
+        "living_street": 504,
+        "tertiary_link": 305,
+        "road": 6
+      },
+      "source_sha256": "dd05e4c79dce7dd9a974e8e560eff2661db8950bf478e553fa23e791349fa4b3",
+      "scope_bbox_wgs84": [
+        -122.97609375395682,
+        47.17200493727236,
+        -121.68810624604318,
+        48.04039506272764
+      ],
+      "sqlite_file": "data/processed/roads/seattle/seattle_roads.sqlite3",
+      "sqlite_size_bytes": 501780480
+    },
+    "san_francisco": {
+      "status": "BUILT",
+      "road_nodes": 1443008,
+      "directed_edges": 2754490,
+      "physical_segments": 1558957,
+      "physical_length_km": 37952.24,
+      "ways_scanned": 7412436,
+      "eligible_ways": 1132113,
+      "selected_ways": 306301,
+      "access_excluded_ways": 189066,
+      "invalid_location_refs": 0,
+      "zero_length_segments": 0,
+      "direction_counts": {
+        "forward": 80978,
+        "both": 225205,
+        "reverse": 118
+      },
+      "class_counts": {
+        "secondary_link": 1097,
+        "service": 162485,
+        "motorway": 4212,
+        "primary": 13148,
+        "trunk": 1997,
+        "secondary": 23961,
+        "tertiary": 17376,
+        "trunk_link": 528,
+        "motorway_link": 6058,
+        "residential": 70363,
+        "unclassified": 3417,
+        "primary_link": 1030,
+        "living_street": 119,
+        "tertiary_link": 510
+      },
+      "source_sha256": "2823f1f5f3fe68969805f68b024f8125a93cf2283ee6d122caf9ff74f0473693",
+      "scope_bbox_wgs84": [
+        -122.96871956995443,
+        37.34070493727236,
+        -121.87008043004556,
+        38.20909506272764
+      ],
+      "sqlite_file": "data/processed/roads/san_francisco/san_francisco_roads.sqlite3",
+      "sqlite_size_bytes": 387612672
+    }
+  },
+  "components": {
+    "london": {
+      "status": "COMPONENTS_AUDITED",
+      "total_nodes": 1035917,
+      "total_directed_edges": 1977740,
+      "weak_component_count": 2315,
+      "largest_weak_nodes": 1016710,
+      "largest_weak_fraction": 0.981459,
+      "strong_component_count": 9312,
+      "largest_strong_nodes": 1009373,
+      "largest_strong_fraction": 0.974376,
+      "stations_found_in_graph": 101,
+      "stations_in_largest_weak": 101,
+      "stations_in_largest_strong": 101
+    },
+    "berlin": {
+      "status": "COMPONENTS_AUDITED",
+      "total_nodes": 529618,
+      "total_directed_edges": 1011184,
+      "weak_component_count": 1108,
+      "largest_weak_nodes": 520505,
+      "largest_weak_fraction": 0.982793,
+      "strong_component_count": 4778,
+      "largest_strong_nodes": 516760,
+      "largest_strong_fraction": 0.975722
+    },
+    "seattle": {
+      "status": "COMPONENTS_AUDITED",
+      "total_nodes": 1801984,
+      "total_directed_edges": 3605778,
+      "weak_component_count": 3785,
+      "largest_weak_nodes": 1730670,
+      "largest_weak_fraction": 0.960425,
+      "strong_component_count": 6762,
+      "largest_strong_nodes": 1727347,
+      "largest_strong_fraction": 0.958581
+    },
+    "san_francisco": {
+      "status": "COMPONENTS_AUDITED",
+      "total_nodes": 1443008,
+      "total_directed_edges": 2754490,
+      "weak_component_count": 3200,
+      "largest_weak_nodes": 1398483,
+      "largest_weak_fraction": 0.969144,
+      "strong_component_count": 8511,
+      "largest_strong_nodes": 1392644,
+      "largest_strong_fraction": 0.965098
+    }
+  },
+  "synthetic_data_generated": false,
+  "official_city_boundaries_applied": false,
+  "turn_restrictions_modelled": false,
+  "historical_travel_time_calibrated": false
+}

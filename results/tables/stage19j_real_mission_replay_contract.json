@@ -1,0 +1,995 @@
+{
+  "candidate_files": [
+    {
+      "path": "results/tables/stage18ai_eta080_epfl_session_median_15min_energy.csv",
+      "size_bytes": 17034
+    },
+    {
+      "path": "results/tables/stage18ai_eta080_seattle_dc_to_station_directed_returns.csv",
+      "size_bytes": 1716648
+    },
+    {
+      "path": "results/tables/stage18ai_eta090_epfl_session_median_15min_energy.csv",
+      "size_bytes": 17067
+    },
+    {
+      "path": "results/tables/stage18ai_eta090_seattle_dc_to_station_directed_returns.csv",
+      "size_bytes": 1716648
+    },
+    {
+      "path": "results/tables/stage18ai_eta095_epfl_session_median_15min_energy.csv",
+      "size_bytes": 17098
+    },
+    {
+      "path": "results/tables/stage18ai_eta095_seattle_dc_to_station_directed_returns.csv",
+      "size_bytes": 1716648
+    },
+    {
+      "path": "results/tables/stage18aq_london_port_weighted_routes.csv",
+      "size_bytes": 9747
+    },
+    {
+      "path": "results/tables/stage18h_seattle_energy_event_scenarios.csv",
+      "size_bytes": 5526301
+    },
+    {
+      "path": "results/tables/stage18h_seattle_energy_scenario_summary.csv",
+      "size_bytes": 3704
+    },
+    {
+      "path": "results/tables/stage18l_seattle_mask_incident_route_summary.csv",
+      "size_bytes": 917296
+    },
+    {
+      "path": "results/tables/stage18l_seattle_mask_station_incident_routes.csv",
+      "size_bytes": 19663953
+    },
+    {
+      "path": "results/tables/stage18l_seattle_road_energy_scenarios.csv",
+      "size_bytes": 38514
+    },
+    {
+      "path": "results/tables/stage18m_seattle_joint_dc_event_opportunity.csv",
+      "size_bytes": 13618739
+    },
+    {
+      "path": "results/tables/stage18r_epfl_session_median_15min_energy.csv",
+      "size_bytes": 17067
+    },
+    {
+      "path": "results/tables/stage18r_seattle_dc_to_station_directed_returns.csv",
+      "size_bytes": 1716648
+    },
+    {
+      "path": "results/tables/stage18s_seattle_charge_essential_focus_summary.csv",
+      "size_bytes": 7810
+    }
+  ],
+  "exact_per_event_energy_thresholds_validated": false,
+  "manuscript_modified": false,
+  "mission_level_false_safe_rate_calculated": false,
+  "original_engine_excerpts": {
+    "excerpts": [
+      {
+        "code": "",
+        "line": 3
+      },
+      {
+        "code": "Counterfactual completion under measured EPFL session-median AC inputs,",
+        "line": 4
+      },
+      {
+        "code": "assumed eta=0.90, 50-kW gate, 15-min charger dwell, and fixed Seattle",
+        "line": 5
+      },
+      {
+        "code": "station/nearest-available-DC choices. Not observed Seattle charging.",
+        "line": 6
+      },
+      {
+        "code": "\"\"\"",
+        "line": 7
+      },
+      {
+        "code": "import csv",
+        "line": 8
+      },
+      {
+        "code": "import gc",
+        "line": 9
+      },
+      {
+        "code": "import hashlib",
+        "line": 10
+      },
+      {
+        "code": "Q = T / 'stage18q_epfl_measured_15min_coverage_audit.json'",
+        "line": 35
+      },
+      {
+        "code": "HELPER = ROOT / 'src/simulation/stage18l_seattle_road_disruption.py'",
+        "line": 36
+      },
+      {
+        "code": "SESS = T / 'stage18r_epfl_session_median_15min_energy.csv'",
+        "line": 37
+      },
+      {
+        "code": "GEO = T / 'stage18r_seattle_dc_to_station_directed_returns.csv'",
+        "line": 38
+      },
+      {
+        "code": "SUMMARY = T / 'stage18r_seattle_measured_window_completion_summary.csv'",
+        "line": 39
+      },
+      {
+        "code": "AUDIT = T / 'stage18r_seattle_measured_window_completion_audit.json'",
+        "line": 40
+      },
+      {
+        "code": "",
+        "line": 41
+      },
+      {
+        "code": "STATUS = {",
+        "line": 42
+      },
+      {
+        "code": "                    row['official_session_id'],",
+        "line": 271
+      },
+      {
+        "code": "                'accepted_15min_windows': len(v),",
+        "line": 272
+      },
+      {
+        "code": "                'session_median_ac_input_kwh':",
+        "line": 273
+      },
+      {
+        "code": "                    val(np.median(v)),",
+        "line": 274
+      },
+      {
+        "code": "                'session_median_modelled_battery_kwh_eta90':",
+        "line": 275
+      },
+      {
+        "code": "                    val(ETA * np.median(v)),",
+        "line": 276
+      },
+      {
+        "code": "                'source_is_measured_ccs_not_seattle_ev':",
+        "line": 277
+      },
+      {
+        "code": "                    'YES',",
+        "line": 278
+      },
+      {
+        "code": "            })",
+        "line": 279
+      },
+      {
+        "code": "        np.array([",
+        "line": 282
+      },
+      {
+        "code": "            float(",
+        "line": 283
+      },
+      {
+        "code": "                r['session_median_modelled_battery_kwh_eta90']",
+        "line": 284
+      },
+      {
+        "code": "            )",
+        "line": 285
+      },
+      {
+        "code": "            for r in session_rows",
+        "line": 286
+      },
+      {
+        "code": "        ])",
+        "line": 287
+      },
+      {
+        "code": "    )",
+        "line": 288
+      },
+      {
+        "code": "",
+        "line": 295
+      },
+      {
+        "code": "    print(",
+        "line": 296
+      },
+      {
+        "code": "        'EPFL_SESSION_MEDIAN_15MIN_ENVELOPES:',",
+        "line": 297
+      },
+      {
+        "code": "        len(session_rows),",
+        "line": 298
+      },
+      {
+        "code": "        'WINDOWS:', n_windows,",
+        "line": 299
+      },
+      {
+        "code": "        'ETA90_KWH_P10_P50_P90:',",
+        "line": 300
+      },
+      {
+        "code": "        val(p10), val(p50), val(p90),",
+        "line": 301
+      },
+      {
+        "code": "    site_info = {",
+        "line": 330
+      },
+      {
+        "code": "        r['source_id']:",
+        "line": 331
+      },
+      {
+        "code": "            int(r['nearest_osm_node_id'])",
+        "line": 332
+      },
+      {
+        "code": "        for r in csv_lines(",
+        "line": 333
+      },
+      {
+        "code": "            checked(",
+        "line": 334
+      },
+      {
+        "code": "                ROOT / j['eligible_dc_site_csv'],",
+        "line": 335
+      },
+      {
+        "code": "                j['eligible_dc_site_csv_sha256']",
+        "line": 336
+      },
+      {
+        "code": "    )",
+        "line": 438
+      },
+      {
+        "code": "",
+        "line": 439
+      },
+      {
+        "code": "    # Load previously audited incident-to-nearest-DC decisions.",
+        "line": 440
+      },
+      {
+        "code": "    events_by_road = defaultdict(",
+        "line": 441
+      },
+      {
+        "code": "        lambda: defaultdict(list)",
+        "line": 442
+      },
+      {
+        "code": "    )",
+        "line": 443
+      },
+      {
+        "code": "",
+        "line": 444
+      },
+      {
+        "code": "                float(r['initial_soc_fraction']), 6",
+        "line": 480
+      },
+      {
+        "code": "            ),",
+        "line": 481
+      },
+      {
+        "code": "            int(r['scene_dwell_minutes']),",
+        "line": 482
+      },
+      {
+        "code": "            r['temporal_split']",
+        "line": 483
+      },
+      {
+        "code": "        )",
+        "line": 484
+      },
+      {
+        "code": "",
+        "line": 485
+      },
+      {
+        "code": "        if key in ref_summary:",
+        "line": 486
+      },
+      {
+        "code": "        (p, float(soc), int(dw))",
+        "line": 507
+      },
+      {
+        "code": "        for p in ('scenario_M', 'scenario_H')",
+        "line": 508
+      },
+      {
+        "code": "        for dw in sorted(h['dwell_minutes_grid'])",
+        "line": 509
+      },
+      {
+        "code": "        for soc in sorted(h['soc_grid'])",
+        "line": 510
+      },
+      {
+        "code": "    ]",
+        "line": 511
+      },
+      {
+        "code": "",
+        "line": 512
+      },
+      {
+        "code": "    if len(grid) != 24:",
+        "line": 513
+      },
+      {
+        "code": "                or len({",
+        "line": 603
+      },
+      {
+        "code": "                    x['incident_number']",
+        "line": 604
+      },
+      {
+        "code": "                    for x in event_list",
+        "line": 605
+      },
+      {
+        "code": "                }) != 1024",
+        "line": 606
+      },
+      {
+        "code": "            ):",
+        "line": 607
+      },
+      {
+        "code": "                raise RuntimeError(",
+        "line": 608
+      },
+      {
+        "code": "                    'Incomplete joint cohort: '",
+        "line": 609
+      },
+      {
+        "code": "            splits_array = np.array([",
+        "line": 613
+      },
+      {
+        "code": "                r['temporal_split']",
+        "line": 614
+      },
+      {
+        "code": "                for r in event_list",
+        "line": 615
+      },
+      {
+        "code": "            ])",
+        "line": 616
+      },
+      {
+        "code": "",
+        "line": 617
+      },
+      {
+        "code": "            if Counter(splits_array) != Counter({",
+        "line": 618
+      },
+      {
+        "code": "                'train': 512,",
+        "line": 619
+      },
+      {
+        "code": "            eligible_dc = np.array([",
+        "line": 626
+      },
+      {
+        "code": "                r['postincident_dc_opportunity'] == 'YES'",
+        "line": 627
+      },
+      {
+        "code": "                for r in event_list",
+        "line": 628
+      },
+      {
+        "code": "            ], dtype=bool)",
+        "line": 629
+      },
+      {
+        "code": "",
+        "line": 630
+      },
+      {
+        "code": "            forward_m = np.full(",
+        "line": 631
+      },
+      {
+        "code": "                1024, np.inf, dtype=np.float64",
+        "line": 632
+      },
+      {
+        "code": "            )",
+        "line": 641
+      },
+      {
+        "code": "",
+        "line": 642
+      },
+      {
+        "code": "            for ix, evt in enumerate(event_list):",
+        "line": 643
+      },
+      {
+        "code": "                if evt['direct_nocharge_roundtrip_m']:",
+        "line": 644
+      },
+      {
+        "code": "                    direct_m[ix] = float(",
+        "line": 645
+      },
+      {
+        "code": "                        evt['direct_nocharge_roundtrip_m']",
+        "line": 646
+      },
+      {
+        "code": "                    )",
+        "line": 647
+      },
+      {
+        "code": "",
+        "line": 648
+      },
+      {
+        "code": "                if not eligible_dc[ix]:",
+        "line": 649
+      },
+      {
+        "code": "                    if evt['nearest_eligible_dc_source_id']:",
+        "line": 650
+      },
+      {
+        "code": "                        raise RuntimeError(",
+        "line": 651
+      },
+      {
+        "code": "                            'Unreachable event assigned DC source'",
+        "line": 652
+      },
+      {
+        "code": "                        )",
+        "line": 653
+      },
+      {
+        "code": "                    continue",
+        "line": 654
+      },
+      {
+        "code": "",
+        "line": 659
+      },
+      {
+        "code": "                dc = evt[",
+        "line": 660
+      },
+      {
+        "code": "                    'nearest_eligible_dc_source_id'",
+        "line": 661
+      },
+      {
+        "code": "                ]",
+        "line": 662
+      },
+      {
+        "code": "",
+        "line": 663
+      },
+      {
+        "code": "                if (",
+        "line": 664
+      },
+      {
+        "code": "                    s not in station_number_idx",
+        "line": 665
+      },
+      {
+        "code": "                    )",
+        "line": 687
+      },
+      {
+        "code": "",
+        "line": 688
+      },
+      {
+        "code": "            for profile, soc, dwell in grid:",
+        "line": 689
+      },
+      {
+        "code": "                cfg = h['profiles'][profile]",
+        "line": 690
+      },
+      {
+        "code": "",
+        "line": 691
+      },
+      {
+        "code": "                cap = float(",
+        "line": 692
+      },
+      {
+        "code": "                    cfg['battery_kwh']",
+        "line": 693
+      },
+      {
+        "code": "                aux = (",
+        "line": 704
+      },
+      {
+        "code": "                    float(cfg['scene_aux_kw'])",
+        "line": 705
+      },
+      {
+        "code": "                    * dwell / 60.0",
+        "line": 706
+      },
+      {
+        "code": "                )",
+        "line": 707
+      },
+      {
+        "code": "",
+        "line": 708
+      },
+      {
+        "code": "                initial = cap * soc",
+        "line": 709
+      },
+      {
+        "code": "",
+        "line": 710
+      },
+      {
+        "code": "                )",
+        "line": 755
+      },
+      {
+        "code": "",
+        "line": 756
+      },
+      {
+        "code": "                nocharge_via_dc = (",
+        "line": 757
+      },
+      {
+        "code": "                    capacity_ok",
+        "line": 758
+      },
+      {
+        "code": "                    & ~need_charge",
+        "line": 759
+      },
+      {
+        "code": "                )",
+        "line": 760
+      },
+      {
+        "code": "",
+        "line": 761
+      },
+      {
+        "code": "                        profile,",
+        "line": 809
+      },
+      {
+        "code": "                        round(soc, 6),",
+        "line": 810
+      },
+      {
+        "code": "                        dwell,",
+        "line": 811
+      },
+      {
+        "code": "                        split",
+        "line": 812
+      },
+      {
+        "code": "                    )",
+        "line": 813
+      },
+      {
+        "code": "",
+        "line": 814
+      },
+      {
+        "code": "                    ref = ref_summary.get(key)",
+        "line": 815
+      },
+      {
+        "code": "                    if accepted != int(",
+        "line": 826
+      },
+      {
+        "code": "                        ref[",
+        "line": 827
+      },
+      {
+        "code": "                            'dc_arrival_reserve_safe_events'",
+        "line": 828
+      },
+      {
+        "code": "                        ]",
+        "line": 829
+      },
+      {
+        "code": "                    ):",
+        "line": 830
+      },
+      {
+        "code": "                        raise RuntimeError(",
+        "line": 831
+      },
+      {
+        "code": "                            '0.18M DC arrival replay mismatch: '",
+        "line": 832
+      },
+      {
+        "code": "                    ) != int(",
+        "line": 838
+      },
+      {
+        "code": "                        ref[",
+        "line": 839
+      },
+      {
+        "code": "                            'direct_nocharge_reserve_safe_events'",
+        "line": 840
+      },
+      {
+        "code": "                        ]",
+        "line": 841
+      },
+      {
+        "code": "                    ):",
+        "line": 842
+      },
+      {
+        "code": "                        raise RuntimeError(",
+        "line": 843
+      },
+      {
+        "code": "                            '0.18L no-charge replay mismatch: '",
+        "line": 844
+      },
+      {
+        "code": "                        'initial_soc_fraction':",
+        "line": 858
+      },
+      {
+        "code": "                            f'{soc:.6f}',",
+        "line": 859
+      },
+      {
+        "code": "                        'scene_dwell_min': dwell,",
+        "line": 860
+      },
+      {
+        "code": "                        'temporal_split': split,",
+        "line": 861
+      },
+      {
+        "code": "                        'events': len(ids),",
+        "line": 862
+      },
+      {
+        "code": "                        'dc_topology_opportunities':",
+        "line": 863
+      },
+      {
+        "code": "                            int(eligible_dc[ids].sum()),",
+        "line": 864
+      },
+      {
+        "code": "                        'reserve_safe_dc_arrivals':",
+        "line": 865
+      },
+      {
+        "code": "                            accepted,",
+        "line": 866
+      },
+      {
+        "code": "                        'return_leg_reachable_with_capacity':",
+        "line": 867
+      },
+      {
+        "code": "                            int(capacity_ok[ids].sum()),",
+        "line": 868
+      },
+      {
+        "code": "                        'dc_stops_requiring_charge':",
+        "line": 869
+      },
+      {
+        "code": "                            int(need_charge[ids].sum()),",
+        "line": 870
+      },
+      {
+        "code": "                        'dc_stops_not_requiring_charge':",
+        "line": 871
+      },
+      {
+        "code": "                            int(nocharge_via_dc[ids].sum()),",
+        "line": 872
+      },
+      {
+        "code": "                        'direct_nocharge_reserve_safe':",
+        "line": 873
+      },
+      {
+        "code": "                            int(direct_safe[ids].sum()),",
+        "line": 874
+      },
+      {
+        "code": "                        'one_15min_session_p10_completion':",
+        "line": 875
+      },
+      {
+        "code": "                            int(completion['p10'][ids].sum()),",
+        "line": 876
+      },
+      {
+        "code": "                        'one_15min_session_p50_completion':",
+        "line": 877
+      },
+      {
+        "code": "                                )[ids].sum()",
+        "line": 886
+      },
+      {
+        "code": "                            ),",
+        "line": 887
+      },
+      {
+        "code": "                        'mean_completion_count_across_447_session_medians':",
+        "line": 888
+      },
+      {
+        "code": "                            val(",
+        "line": 889
+      },
+      {
+        "code": "                                float(",
+        "line": 890
+      },
+      {
+        "code": "                                    eligible_session_counts[ids].sum()",
+        "line": 891
+      },
+      {
+        "code": "                                ) / len(session_battery)",
+        "line": 892
+      },
+      {
+        "code": "                            ),",
+        "line": 893
+      },
+      {
+        "code": "                        'needed_battery_kwh_median_given_charge_required':",
+        "line": 894
+      },
+      {
+        "code": "                            val(np.median(vals))",
+        "line": 895
+      },
+      {
+        "code": "                            if len(vals)",
+        "line": 896
+      },
+      {
+        "code": "                            else '',",
+        "line": 897
+      },
+      {
+        "code": "                        'accepted_measured_epfl_sessions':",
+        "line": 898
+      },
+      {
+        "code": "                r['profile'],",
+        "line": 967
+      },
+      {
+        "code": "                float(r['initial_soc_fraction']),",
+        "line": 968
+      },
+      {
+        "code": "                r['scene_dwell_min']",
+        "line": 969
+      },
+      {
+        "code": "            ) in (",
+        "line": 970
+      },
+      {
+        "code": "                ('scenario_M', .20, 90),",
+        "line": 971
+      },
+      {
+        "code": "                ('scenario_H', .25, 90)",
+        "line": 972
+      }
+    ],
+    "matching_lines": 47,
+    "source_line_count": 1143
+  },
+  "previous_data_modified": false,
+  "source18r_audit_sha256": "056c65e21b49ef1919660aeef375db2418f95ed4d9b406ecba6ce26c182b088c",
+  "source18r_engine_sha256": "fdd4ef1b8a661f5b0cf900f11a81d836e80fa5d7707198c1e9f41d6dae9b0021",
+  "source19i_sha256": "e8c1885aaeade5d5ac6dafddd9854d9c6208857342f33a35485f17f3ed60b7eb",
+  "source_datasets": {
+    "EVENT_RETURN": {
+      "columns": [
+        "road_mask_id",
+        "station_proxy_number",
+        "dc_source_id",
+        "dc_to_station_directed_m",
+        "dc_to_station_reachable",
+        "actual_dispatch_or_charger_status_observed"
+      ],
+      "first_two_rows": [
+        {
+          "actual_dispatch_or_charger_status_observed": "NO",
+          "dc_source_id": "AFDC:102489",
+          "dc_to_station_directed_m": "34071.700509",
+          "dc_to_station_reachable": "YES",
+          "road_mask_id": "ROAD_0000BP_R00",
+          "station_proxy_number": "2"
+        },
+        {
+          "actual_dispatch_or_charger_status_observed": "NO",
+          "dc_source_id": "AFDC:104285",
+          "dc_to_station_directed_m": "17522.925163",
+          "dc_to_station_reachable": "YES",
+          "road_mask_id": "ROAD_0000BP_R00",
+          "station_proxy_number": "2"
+        }
+      ],
+      "row_count_complete": true,
+      "row_count_scanned": 33957,
+      "sha256": "a81737ee52bd8497dbd889cd7a2a2daf6ed34802b33e51a0b3e429d14adc36cf",
+      "size_bytes": 1716648
+    },
+    "MEASURED_SESSIONS": {
+      "columns": [
+        "connector",
+        "observed_session_id",
+        "official_session_id",
+        "accepted_15min_windows",
+        "session_median_ac_input_kwh",
+        "session_median_modelled_battery_kwh_eta90",
+        "source_is_measured_ccs_not_seattle_ev"
+      ],
+      "first_two_rows": [
+        {
+          "accepted_15min_windows": "1",
+          "connector": "CCS1",
+          "observed_session_id": "10",
+          "official_session_id": "10",
+          "session_median_ac_input_kwh": "8.595000",
+          "session_median_modelled_battery_kwh_eta90": "7.735500",
+          "source_is_measured_ccs_not_seattle_ev": "YES"
+        },
+        {
+          "accepted_15min_windows": "1",
+          "connector": "CCS1",
+          "observed_session_id": "1001",
+          "official_session_id": "1001",
+          "session_median_ac_input_kwh": "10.496000",
+          "session_median_modelled_battery_kwh_eta90": "9.446400",
+          "source_is_measured_ccs_not_seattle_ev": "YES"
+        }
+      ],
+      "row_count_complete": true,
+      "row_count_scanned": 447,
+      "sha256": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+      "size_bytes": 17067
+    },
+    "SCENARIO_SUMMARY": {
+      "columns": [
+        "road_mask_id",
+        "site_mask_id",
+        "profile",
+        "initial_soc_fraction",
+        "scene_dwell_min",
+        "temporal_split",
+        "events",
+        "dc_topology_opportunities",
+        "reserve_safe_dc_arrivals",
+        "return_leg_reachable_with_capacity",
+        "dc_stops_requiring_charge",
+        "dc_stops_not_requiring_charge",
+        "direct_nocharge_reserve_safe",
+        "one_15min_session_p10_completion",
+        "one_15min_session_p50_completion",
+        "one_15min_session_p90_completion",
+        "direct_or_one_15min_p50_completion",
+        "mean_completion_count_across_447_session_medians",
+        "needed_battery_kwh_median_given_charge_required",
+        "accepted_measured_epfl_sessions",
+        "eta_battery_from_meter_ac_assumed",
+        "charger_live_compatibility_observed",
+        "real_emergency_ev_mission_observed"
+      ],
+      "first_two_rows": [
+        {
+          "accepted_measured_epfl_sessions": "447",
+          "charger_live_compatibility_observed": "NO",
+          "dc_stops_not_requiring_charge": "0",
+          "dc_stops_requiring_charge": "0",
+          "dc_topology_opportunities": "1024",
+          "direct_nocharge_reserve_safe": "0",
+          "direct_or_one_15min_p50_completion": "0",
+          "eta_battery_from_meter_ac_assumed": "0.9",
+          "events": "1024",
+          "initial_soc_fraction": "0.100000",
+          "mean_completion_count_across_447_session_medians": "0.000000",
+          "needed_battery_kwh_median_given_charge_required": "",
+          "one_15min_session_p10_completion": "0",
+          "one_15min_session_p50_completion": "0",
+          "one_15min_session_p90_completion": "0",
+          "profile": "scenario_M",
+          "real_emergency_ev_mission_observed": "NO",
+          "reserve_safe_dc_arrivals": "0",
+          "return_leg_reachable_with_capacity": "0",
+          "road_mask_id": "ROAD_0000BP_R00",
+          "scene_dwell_min": "30",
+          "site_mask_id": "L000_R00",
+          "temporal_split": "all"
+        },
+        {
+          "accepted_measured_epfl_sessions": "447",
+          "charger_live_compatibility_observed": "NO",
+          "dc_stops_not_requiring_charge": "0",
+          "dc_stops_requiring_charge": "0",
+          "dc_topology_opportunities": "512",
+          "direct_nocharge_reserve_safe": "0",
+          "direct_or_one_15min_p50_completion": "0",
+          "eta_battery_from_meter_ac_assumed": "0.9",
+          "events": "512",
+          "initial_soc_fraction": "0.100000",
+          "mean_completion_count_across_447_session_medians": "0.000000",
+          "needed_battery_kwh_median_given_charge_required": "",
+          "one_15min_session_p10_completion": "0",
+          "one_15min_session_p50_completion": "0",
+          "one_15min_session_p90_completion": "0",
+          "profile": "scenario_M",
+          "real_emergency_ev_mission_observed": "NO",
+          "reserve_safe_dc_arrivals": "0",
+          "return_leg_reachable_with_capacity": "0",
+          "road_mask_id": "ROAD_0000BP_R00",
+          "scene_dwell_min": "30",
+          "site_mask_id": "L000_R00",
+          "temporal_split": "train"
+        }
+      ],
+      "row_count_complete": true,
+      "row_count_scanned": 8568,
+      "sha256": "00e2b015ba74295e13a5231951ca579fec606499795fcf79c8575a1079614d42",
+      "size_bytes": 1015480
+    }
+  },
+  "stage": "0.19J",
+  "status": "REAL_MISSION_REPLAY_SOURCE_CONTRACT_INVENTORIED"
+}

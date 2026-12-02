@@ -1,0 +1,171 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.11A",
+  "created_utc": "2026-11-07T23:53:08.914866+00:00",
+  "observed_road_closures_established": false,
+  "historical_power_outages_established": false,
+  "synthetic_empirical_records_created": false,
+  "sources": {
+    "usgs_san_francisco": {
+      "source": "USGS FDSN Earthquake Catalog",
+      "bbox_latlon": [
+        37.3407,
+        38.2091,
+        -122.9687,
+        -121.8701
+      ],
+      "min_magnitude": 1.0,
+      "interpretation": "Recorded seismic events, not physical damage",
+      "catalog_count_at_query": 888,
+      "status": "COUNT_VERIFIED",
+      "event_count": 888,
+      "unique_ids": 888,
+      "point_geometries": 888,
+      "file": "data/raw/hazards/san_francisco/usgs_2025_m1plus.geojson",
+      "sha256": "a6980e93863a99b487dd788c143afcd4715384a30fbf624493ed6481dce5699d",
+      "download_action": "downloaded",
+      "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2025-01-01&endtime=2025-12-31T23%3A59%3A59&minlatitude=37.3407&maxlatitude=38.2091&minlongitude=-122.9687&maxlongitude=-121.8701&minmagnitude=1.0&eventtype=earthquake&format=geojson&limit=15000&orderby=time-asc"
+    },
+    "usgs_seattle": {
+      "source": "USGS FDSN Earthquake Catalog",
+      "bbox_latlon": [
+        47.172,
+        48.0404,
+        -122.9761,
+        -121.6881
+      ],
+      "min_magnitude": 1.0,
+      "interpretation": "Recorded seismic events, not physical damage",
+      "catalog_count_at_query": 306,
+      "status": "COUNT_VERIFIED",
+      "event_count": 306,
+      "unique_ids": 306,
+      "point_geometries": 306,
+      "file": "data/raw/hazards/seattle/usgs_2025_m1plus.geojson",
+      "sha256": "eed78d871165e49b09b1a92b7665e6b8fc4d323ece8dbff79f04991d16ce8890",
+      "download_action": "downloaded",
+      "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2025-01-01&endtime=2025-12-31T23%3A59%3A59&minlatitude=47.172&maxlatitude=48.0404&minlongitude=-122.9761&maxlongitude=-121.6881&minmagnitude=1.0&eventtype=earthquake&format=geojson&limit=15000&orderby=time-asc"
+    },
+    "usgs_berlin": {
+      "source": "USGS FDSN Earthquake Catalog",
+      "bbox_latlon": [
+        52.3,
+        52.7,
+        13.05,
+        13.8
+      ],
+      "min_magnitude": 1.0,
+      "interpretation": "Recorded seismic events, not physical damage",
+      "catalog_count_at_query": 0,
+      "status": "VERIFIED_ZERO_EVENTS",
+      "event_count": 0,
+      "file": null,
+      "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/count?starttime=2025-01-01&endtime=2025-12-31T23%3A59%3A59&minlatitude=52.3&maxlatitude=52.7&minlongitude=13.05&maxlongitude=13.8&minmagnitude=1.0&eventtype=earthquake"
+    },
+    "usgs_london": {
+      "source": "USGS FDSN Earthquake Catalog",
+      "bbox_latlon": [
+        51.2,
+        51.75,
+        -0.65,
+        0.45
+      ],
+      "min_magnitude": 1.0,
+      "interpretation": "Recorded seismic events, not physical damage",
+      "catalog_count_at_query": 0,
+      "status": "VERIFIED_ZERO_EVENTS",
+      "event_count": 0,
+      "file": null,
+      "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/count?starttime=2025-01-01&endtime=2025-12-31T23%3A59%3A59&minlatitude=51.2&maxlatitude=51.75&minlongitude=-0.65&maxlongitude=0.45&minmagnitude=1.0&eventtype=earthquake"
+    },
+    "noaa_usa": {
+      "status": "COUNTY_EVENTS_EXTRACTED",
+      "source": "NOAA NCEI Storm Events 2025",
+      "note": "County-coded events only (CZ_TYPE=C); forecast-zone events excluded. King County is broader than Seattle.",
+      "source_file": "data/raw/hazards/usa/noaa_storm_events_details_2025.csv.gz",
+      "source_sha256": "d9b46b4c6aae554723cadbb9691f3d5258371c02e530ba815d6fe41e4550149f",
+      "source_action": "downloaded",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20260819.csv.gz",
+      "counts": {
+        "all_us_2025_source_rows": 72360,
+        "san_francisco_county_events": 5
+      },
+      "selected_by_city": {
+        "san_francisco": 5
+      },
+      "event_types": {
+        "san_francisco:Flood": 4,
+        "san_francisco:Heavy Rain": 1
+      },
+      "examples": [
+        {
+          "city": "san_francisco",
+          "id": "1252653",
+          "kind": "Flood"
+        },
+        {
+          "city": "san_francisco",
+          "id": "1252646",
+          "kind": "Flood"
+        },
+        {
+          "city": "san_francisco",
+          "id": "1299466",
+          "kind": "Flood"
+        },
+        {
+          "city": "san_francisco",
+          "id": "1299846",
+          "kind": "Flood"
+        },
+        {
+          "city": "san_francisco",
+          "id": "1299454",
+          "kind": "Heavy Rain"
+        }
+      ],
+      "extract_file": "results/tables/stage11a_us_2025_county_storm_events.csv",
+      "extract_sha256": "5f4a396926ca3130e3ab581866da925e7365cd8f37e6521664fddac03e82fa17"
+    },
+    "dwd_berlin": {
+      "status": "HISTORICAL_DAILY_STATION_AUDITED",
+      "source": "Deutscher Wetterdienst (DWD) CDC historical daily climate",
+      "station_id": "00433",
+      "station_name": "Berlin-Tempelhof                         Berlin                                   Frei",
+      "station_lat": 52.4676,
+      "station_lon": 13.402,
+      "distance_to_berlin_center_km": 5.83,
+      "year_2025_daily_dates": 365,
+      "precipitation_RSK_days": 365,
+      "mean_temperature_TMK_days": 365,
+      "archive_member": "produkt_klima_tag_19480101_20251231_00433.txt",
+      "station_metadata_action": "downloaded",
+      "source_action": "downloaded",
+      "file": "data/raw/hazards/berlin/tageswerte_KL_00433_19480101_20251231_hist.zip",
+      "sha256": "33b26c7013fd3f592291f7544197c25b3cea88d1cfd33d07d015e2fbb0271785",
+      "source_url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/tageswerte_KL_00433_19480101_20251231_hist.zip",
+      "note": "Station measurements, not city-wide storm damage or power outage records"
+    },
+    "ea_london": {
+      "status": "HISTORIC_ARCHIVE_ACQUIRED",
+      "source": "Environment Agency Historic Flood Warnings",
+      "download_action": "downloaded",
+      "file": "data/raw/hazards/london/ea_historic_flood_warnings.zip",
+      "sha256": "4ffd560a948b3fb2d1026d928208f2a79ba991c0f82852112f83b1bca93a0dda",
+      "members": [
+        {
+          "name": "202607 Historic Flood Warnings Documentation.odt",
+          "size_bytes": 275716
+        },
+        {
+          "name": "202607 Historic Flood Warnings – EA Only.ods",
+          "size_bytes": 3463034
+        }
+      ],
+      "member_count": 2,
+      "source_url": "https://environment.data.gov.uk/api/file/download?fileDataSetId=766cb094-b392-4bd6-a02e-f60e143f3213&fileName=Historic_Flood_Warnings.zip",
+      "year_2025_london_events_parsed": false,
+      "note": "Flood warnings are not observed road closures or power outages"
+    }
+  }
+}

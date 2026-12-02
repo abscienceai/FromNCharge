@@ -1,0 +1,32 @@
+[LIVE] Charging registry rows: 3244 | strict DC proxy rows: 274
+[LIVE] Access flags: {'0': 200, '1': 3044} | source status: {'E': 3198, 'T': 35, 'P': 11}
+[LIVE] Charger snap quality: {'LE_150M': 3203, 'LE_500M': 39, 'GT_500M': 2}
+[LIVE] Road nodes verified: 1443008
+[LIVE] Road edges loaded: 600000
+[LIVE] Road edges loaded: 1200000
+[LIVE] Road edges loaded: 1800000
+[LIVE] Road edges loaded: 2400000
+[LIVE] Directed graph and reverse ready: 2754488
+[LIVE] Charger-to-station 1/4 | station: 9
+[LIVE] Charger-to-station 2/4 | station: 19
+[LIVE] Charger-to-station 3/4 | station: 35
+[LIVE] Charger-to-station 4/4 | station: 51
+[LIVE] Target incident routing 20/101 | reserve-safe: 2 | physical-only: 18
+[LIVE] Target incident routing 40/101 | reserve-safe: 2 | physical-only: 38
+[LIVE] Target incident routing 60/101 | reserve-safe: 2 | physical-only: 58
+[LIVE] Target incident routing 80/101 | reserve-safe: 4 | physical-only: 76
+[LIVE] Target incident routing 100/101 | reserve-safe: 5 | physical-only: 95
+[LIVE] Target incident routing 101/101 | reserve-safe: 5 | physical-only: 96
+
+========== FROMNCHARGE 0.17P ==========
+STATUS: SF_H_HOLDOUT_DC_PROXY_DETOUR_GEOMETRY_AUDITED
+INCIDENT_TARGETS: 101
+STATION_ORIGINS_USED: 4
+CHARGER_QC: {'all_rows': 3244, 'excluded_access_flag': 200, 'excluded_no_dc_ports': 2770, 'strict_proxy_rows': 274, 'strict_unique_nodes': 243}
+CASE_STATUS_COUNTS: {'PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER': 96, 'RESERVE_SAFE_CHARGER_PATH_EXISTS': 5}
+CHARGER_SNAPSHOT_SHA256: 26ffc2c19331cab48802bcccb85737eef6d6a1c8a3f4b1dd28c5b4abbb0c9fe0
+OUTPUT_SHA256: eea012b710932f05c8521a453eef3824d113401f88ef412b0ef58770308ffec0
+QC_SHA256: a59a21c650104431de90ff52c5de47e313e9df4e53dc03e411b8959654423cdc
+AUDIT_SHA256: 12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088
+ACTUAL_CHARGING_VERIFIED: NO
+PRISM_MODIFIED: NO

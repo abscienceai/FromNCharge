@@ -1,0 +1,58 @@
+utility_id,utility_name,state,data_year,ownership,saidi_all_with_major_days_min_per_year,saifi_all_with_major_days_per_year,caidi_all_with_major_days_min_per_interruption,saidi_without_major_days_min_per_year,saifi_without_major_days_per_year,reported_customers,source_sheet_row
+207,Alameda Municipal Power,CA,2025,Municipal,9.048,0.053,170.71698,9.048,0.053,37322.0,10
+590,City of Anaheim - (CA),CA,2025,Municipal,31.91,0.59,54.084746,31.91,0.59,117000.0,25
+1050,City of Azusa,CA,2025,Municipal,,,,1.96,0.01,17635.0,41
+1579,PUD No 1 of Benton County,WA,2025,Political Subdivision,36.1,0.28,128.92857,36.1,0.28,57780.0,54
+1625,Benton Rural Electric Assn,WA,2025,Cooperative,,,,,,,57
+1723,"Big Bend Electric Coop, Inc",WA,2025,Cooperative,448.949,1.296,346.41127,105.566,0.826,10891.0,59
+2507,City of Burbank Water and Power - (CA),CA,2025,Municipal,174.4,0.811,215.04316,12.82,0.192,54898.0,85
+3295,City of Centralia - (WA),WA,2025,Municipal,143.429,0.687,208.77584,95.319,0.372,10938.0,118
+3413,PUD No 1 of Chelan County - (WA),WA,2025,Political Subdivision,327.07,0.82,398.86585,76.9,0.632,51646.0,121
+3644,PUD No 1 of Clallam County,WA,2025,Political Subdivision,,,,,,,134
+3660,PUD No 1 of Clark County - (WA),WA,2025,Political Subdivision,298.38,1.63,183.05521,51.45,0.98,238063.0,136
+4003,City of Colton - (CA),CA,2025,Municipal,,,,,,,155
+4041,"Columbia Rural Elec Assn, Inc",WA,2025,Cooperative,200.2,1.55,129.16129,157.5,1.52,6751.0,156
+4390,City of Corona - (CA),CA,2025,Municipal,177.54,1.87,94.941176,174.54,1.87,1851.0,176
+4442,PUD No 1 of Cowlitz County,WA,2025,Political Subdivision,218.724,1.284,170.34579,116.117,0.929,54672.0,180
+6716,PUD No 1 of Franklin County,WA,2025,Political Subdivision,,,,,,,282
+7294,City of Glendale - (CA),CA,2025,Municipal,,,,,,,301
+7548,PUD No 1 of Grays Harbor County,WA,2025,Political Subdivision,1036.0,2.8,370.0,338.0,1.5,45923.0,306
+8699,Inland Power & Light Company,WA,2025,Cooperative,536.0,2.549,210.27854,283.0,1.914,48907.0,342
+9216,Imperial Irrigation District,CA,2025,Political Subdivision,113.87,0.72,158.15278,56.09,0.66,166111.0,360
+10393,PUD No 1 of Klickitat County,WA,2025,Political Subdivision,,,,,,,414
+10944,PUD No 1 of Lewis County - (WA),WA,2025,Political Subdivision,662.766,3.688,179.70879,400.429,3.02,36079.0,438
+11124,City of Lodi - (CA),CA,2025,Municipal,72.3,0.53,136.41509,22.4,0.26,26346.0,444
+11208,Los Angeles Department of Water & Power,CA,2025,Municipal,407.98,0.78,523.05128,88.68,0.63,1571400.0,450
+12745,Modesto Irrigation District,CA,2025,Political Subdivision,36.28,0.428,84.766355,31.32,0.371,121547.0,523
+13758,"Northern Lights, Inc",WA,2025,Cooperative,,,,,,,581
+14055,PUD No 1 of Okanogan County,WA,2025,Political Subdivision,,,,,,,600
+14170,Orcas Power & Light Coop,WA,2025,Cooperative,323.4,2.266,142.71845,323.4,2.266,15337.0,609
+14324,PUD No 2 of Pacific County,WA,2025,Political Subdivision,,,,,,,623
+14328,Pacific Gas & Electric Co.,CA,2025,Investor Owned,272.6,1.63,167.23926,207.8,1.502,5633083.0,624
+14354,PacifiCorp,CA,2025,Investor Owned,484.73,5.31,91.286252,297.03,4.28,47309.0,625
+14354,PacifiCorp,WA,2025,Investor Owned,102.73,0.56,183.44643,58.01,0.43,140273.0,629
+14401,City of Palo Alto - (CA),CA,2025,Municipal,68.1,0.617,110.37277,27.2,0.111,30190.0,634
+14534,City of Pasadena - (CA),CA,2025,Municipal,213.045,0.776,274.54253,60.02,0.645,66846.0,639
+14624,PUD No 2 of Grant County - (WA),WA,2025,Political Subdivision,,,,,,,643
+14668,Peninsula Light Company,WA,2025,Cooperative,744.52,4.24,175.59434,97.71,1.08,35588.0,645
+15419,PUD No 3 of Mason County,WA,2025,Political Subdivision,,,,,,,678
+15500,Puget Sound Energy Inc,WA,2025,Investor Owned,580.0,1.6,362.5,178.0,1.1,1258468.0,686
+15783,City of Redding - (CA),CA,2025,Municipal,74.13,0.682,108.69501,49.47,0.556,45638.0,691
+15979,City of Richland - (WA),WA,2025,Municipal,38.841,0.376,103.30053,38.841,0.376,28306.0,693
+16088,City of Riverside - (CA),CA,2025,Municipal,88.257,0.494,178.65789,75.751,0.492,110480.0,700
+16295,City of Roseville - (CA),CA,2025,Municipal,,,,,,,714
+16534,Sacramento Municipal Util Dist,CA,2025,Political Subdivision,,,,,,,720
+16609,San Diego Gas & Electric Co,CA,2025,Investor Owned,129.99,0.538,241.6171,67.78,0.509,1541412.0,729
+16655,City of Santa Clara - (CA),CA,2025,Municipal,69.31,0.63,110.01587,69.31,0.63,62242.0,735
+16868,City of Seattle - (WA),WA,2025,Municipal,157.8,1.038,152.02312,129.3,0.925,527764.0,741
+17470,PUD No 1 of Snohomish County - (WA),WA,2025,Political Subdivision,343.3,1.74,197.29885,148.6,1.28,390607.0,760
+17609,Southern California Edison Co,CA,2025,Investor Owned,545.012,1.39,392.09496,116.368,0.963,5343161.0,772
+17612,Bear Valley Electric Service,CA,2025,Investor Owned,338.4,5.6,60.428571,58.1,1.1,24913.0,773
+17896,City of Shasta Lake - (CA),CA,2025,Municipal,79.5,0.73,108.90411,79.5,,4606.0,794
+18429,City of Tacoma - (WA),WA,2025,Municipal,171.584,0.893,192.14334,69.944,0.678,161290.0,815
+19281,Turlock Irrigation District,CA,2025,Political Subdivision,61.5,0.66,93.181818,61.5,0.66,91168.0,844
+19798,City of Vernon - (CA),CA,2025,Municipal,,,,,,,871
+20169,Avista Corp,WA,2025,Investor Owned,200.0,0.97,206.18557,119.0,0.8,277040.0,885
+55787,City of Moreno Valley - (CA),CA,2025,Municipal,85.27,0.749,113.84513,85.27,0.749,9651.0,966
+57483,Liberty Utilities,CA,2025,Investor Owned,614.289,3.092,198.67044,434.996,2.609,48925.0,971
+59013,PUD No 1 of Jefferson County,WA,2025,Political Subdivision,773.9,3.84,201.53646,441.5,3.21,21336.0,973

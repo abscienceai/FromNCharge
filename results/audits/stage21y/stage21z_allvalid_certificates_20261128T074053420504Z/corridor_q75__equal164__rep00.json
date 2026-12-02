@@ -1,0 +1,27 @@
+{
+  "baseline_mixed": true,
+  "baseline_worst_loss": 11,
+  "baseline_training_gain": 6657,
+  "baseline_holdout_total": 1594,
+  "baseline_cost": 2838.476585384625,
+  "cost_cap": 2980.4004146538564,
+  "valid_edges": 800,
+  "zero_training_edges_included": 18,
+  "zero_train_positive_holdout_edges": 2,
+  "holdout_used_for_ex_post_existence_test": true,
+  "tests": {
+    "NO_LOSS": {
+      "solver_status": 2,
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "status": "PROVEN_INFEASIBLE"
+    },
+    "NO_GAIN": {
+      "solver_status": 2,
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "status": "PROVEN_INFEASIBLE"
+    }
+  },
+  "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+  "mask": "corridor_q75__equal164__rep00",
+  "input_sha256": "5e6068c84521344b38823c1334c010d88bee0e7b1d9fea7581d5b611efb9ef84"
+}

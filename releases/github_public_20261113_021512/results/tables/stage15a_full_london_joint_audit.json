@@ -1,0 +1,77 @@
+{
+  "stage": "0.15A",
+  "status": "FULL_101_STATION_JOINT_COUNTERFACTUAL_STRESS_COMPLETED",
+  "created_utc": "2026-11-08T03:21:22.316093+00:00",
+  "station_count": 101,
+  "verified_2025_pairs": 16480,
+  "train_pairs": 13384,
+  "holdout_pairs": 3096,
+  "unverified_2026_charger_site_proxies": 357,
+  "target_anchor_arcs_unique": 101,
+  "prior_pilot_anchor_arcs_reused": 20,
+  "road_graph_variants": 5,
+  "site_loss_masks": 8,
+  "geography_scenarios": 40,
+  "scenario_rows": 640,
+  "ports_per_proxy_assumed": [
+    1,
+    2
+  ],
+  "vehicle_soc_scenarios": [
+    [
+      "scenario_M",
+      0.15
+    ],
+    [
+      "scenario_H",
+      0.25
+    ]
+  ],
+  "measured_charge_sources": {
+    "EPFL": 12.5,
+    "KIT": 1.449634
+  },
+  "reserve_policies": [
+    "physical_nonnegative",
+    "reserve_at_every_leg"
+  ],
+  "baseline_matrix_error_metres": 0.0004999984485039022,
+  "arrive_before_charging_slot_enforced": true,
+  "charge_duration_min": 15,
+  "maximum_pre_event_service_min": 60,
+  "train_only_assignment": true,
+  "heldout_outcomes_not_used_to_choose_sites": true,
+  "road_closures_observed": false,
+  "charger_outages_observed": false,
+  "chargers_verified_operational": false,
+  "electric_fire_fleet_observed": false,
+  "real_mission_completion_observed": false,
+  "source_stage13a_audit_sha256": "b5b61155c8f668a2a0ab64caa304f55383d84a4dc7c948fa938f70f5bbc2dffc",
+  "source_stage13b_audit_sha256": "438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e",
+  "source_stage14b_audit_sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+  "source_stage14d_audit_sha256": "d1043d07b6f2bbd618fee07e336a5ba9ce0107ac41a443e88dbaa58e3d1acb0f",
+  "source_stage14e_audit_sha256": "ab474c5b7e31463953947b1a46e1438e0a55415b4a52a6423668c6aa5a2f7fcc",
+  "source_stage14e_program_sha256": "b10dc33281a784665615f6d1a9c4aa177bcf561aab490844b67134ae2cfa97eb",
+  "anchors_csv": "results/tables/stage15a_full_london_targeted_arcs.csv",
+  "anchors_sha256": "2f09296e51fe71b97f11430656589756757018bd0d9c176293110b0416af1d2b",
+  "detours_csv": "results/tables/stage15a_full_london_detours.csv",
+  "detours_sha256": "361c1127c2602d4464f12e92264d07fad21716cc051ee92f523ea94f7705cbe7",
+  "results_csv": "results/tables/stage15a_full_london_joint_stress.csv",
+  "results_sha256": "2c5272cb32808e628571138b0bc48fb960e3542c5ae44f2094a003749f02f9db",
+  "limitations": [
+    "101-station full London model with unverified 2026 charger proxies.",
+    "101 simultaneous requests, 1/2 ports and 30 km/h travel speed are hypothetical.",
+    "Road links removed deliberately, not a physical cascading-failure process.",
+    "Random charger site failures are not observed outages.",
+    "Charger power, compatibility, physical ports and grid supply unverified.",
+    "EPFL/KIT energy measured on non-emergency vehicles.",
+    "Battery-side efficiency is assumed to be 90%.",
+    "Train-set assignments frozen for Oct-Dec holdout evaluation.",
+    "Station-incident pairs are not independent vehicles.",
+    "Neither measured emergency EV charging nor real mission success is established.",
+    "Random repetitions are not statistical confidence intervals.",
+    "Road-node proxies are not validated physical charging sites."
+  ],
+  "raw_source_files_modified": false,
+  "road_graph_modified": false
+}

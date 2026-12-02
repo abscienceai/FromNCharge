@@ -1,0 +1,348 @@
+========== FROMNCHARGE STAGE 0.19K ==========
+EVENT_SOURCE: results/tables/stage18m_seattle_joint_dc_event_opportunity.csv SHA256: 6fd2a79c59dc3cf9e2ededa7ffb0715b7308685b3f967d02e6f66d3ea97e8c1b
+EVENT_ROW_COUNT: 121856
+EVENT_COLUMNS: ["road_mask_id", "site_mask_id", "incident_number", "temporal_split", "adapted_station_proxy", "candidate_dc_sites_surviving", "dc_sites_in_selected_station_strong_component", "postincident_dc_opportunity", "nearest_eligible_dc_source_id", "station_to_incident_m", "incident_to_eligible_dc_m", "station_incident_dc_precharge_path_m", "dc_to_origin_station_topologically_reachable", "direct_nocharge_roundtrip_m", "real_charger_available_observed", "real_ev_mission_observed"]
+EVENT_ROW_SAMPLE: {"road_mask_id": "ROAD_0000BP_R00", "site_mask_id": "L000_R00", "incident_number": "F250045594", "temporal_split": "train", "adapted_station_proxy": "10", "candidate_dc_sites_surviving": "147", "dc_sites_in_selected_station_strong_component": "146", "postincident_dc_opportunity": "YES", "nearest_eligible_dc_source_id": "AFDC:462535", "station_to_incident_m": "299.518", "incident_to_eligible_dc_m": "1100.155", "station_incident_dc_precharge_path_m": "1399.673", "dc_to_origin_station_topologically_reachable": "YES", "direct_nocharge_roundtrip_m": "598.352", "real_charger_available_observed": "NO", "real_ev_mission_observed": "NO"}
+EVENT_ROW_SAMPLE: {"road_mask_id": "ROAD_0000BP_R00", "site_mask_id": "L000_R00", "incident_number": "F250123275", "temporal_split": "train", "adapted_station_proxy": "5", "candidate_dc_sites_surviving": "147", "dc_sites_in_selected_station_strong_component": "146", "postincident_dc_opportunity": "YES", "nearest_eligible_dc_source_id": "AFDC:333102", "station_to_incident_m": "1295.646", "incident_to_eligible_dc_m": "405.834", "station_incident_dc_precharge_path_m": "1701.480", "dc_to_origin_station_topologically_reachable": "YES", "direct_nocharge_roundtrip_m": "2336.619", "real_charger_available_observed": "NO", "real_ev_mission_observed": "NO"}
+EVENT_MASK_COMBINATIONS: 119
+EVENT_ROWS_PER_MASK_PATTERN: {"1024": 119}
+EVENT_TEMPORAL_SPLITS: {"train": 60928, "holdout": 60928}
+EVENT_DUPLICATE_MASK_INCIDENT_KEYS: 0
+SUMMARY_SPLIT_ROWS: {"all": 2856, "train": 2856, "holdout": 2856}
+PROFILE_AUDIT_CANDIDATES: [{"path": "results/tables/stage18h_seattle_energy_envelope_audit.json", "sha256": "48680caacb825fce0484434b0945788126fe563eac318c8d9ff16101e8717fb5", "status": "SEATTLE_24_SCENARIO_TRANSFERRED_ENERGY_ENVELOPE_PILOT_AUDITED", "profiles": {"scenario_H": {"battery_kwh": 240.0, "reference_initial_soc_fraction": 0.25, "reserve_soc_fraction": 0.2, "scene_aux_kw": 5.0, "traction_kwh_per_km": 1.2}, "scenario_M": {"battery_kwh": 140.0, "reference_initial_soc_fraction": 0.15, "reserve_soc_fraction": 0.15, "scene_aux_kw": 2.5, "traction_kwh_per_km": 0.65}}, "soc_grid": [0.1, 0.15, 0.2, 0.25, 0.3, 0.5], "dwell_minutes_grid": [30, 90]}]
+18M_AUDIT_LINEAGE_CANDIDATES: [{"path": "results/tables/stage18m_seattle_joint_topology_audit.json", "sha256": "6523f1ca427192b6573102f55a3a3064611806d040fa14ed695aa30a09942c96", "references_event_csv_sha256": true, "status": "SEATTLE_119_JOINT_ROAD_DC_TOPOLOGY_OPPORTUNITY_AUDITED", "output_csv_like_fields": {"cell_csv": "results/tables/stage18m_seattle_joint_mask_summary.csv", "event_csv": "results/tables/stage18m_seattle_joint_dc_event_opportunity.csv", "scenario_csv": "results/tables/stage18m_seattle_joint_dc_reserve_summary.csv"}}]
+ENERGY_AND_ROUTE_FIELD_CANDIDATES: ["site_mask_id", "incident_number", "adapted_station_proxy", "candidate_dc_sites_surviving", "dc_sites_in_selected_station_strong_component", "postincident_dc_opportunity", "station_to_incident_m", "incident_to_eligible_dc_m", "station_incident_dc_precharge_path_m", "dc_to_origin_station_topologically_reachable", "direct_nocharge_roundtrip_m", "real_charger_available_observed"]
+========== ORIGINAL_18R_SECTION: event_record_join_and_filters ==========
+ENGINE_L0437:         flush=True
+ENGINE_L0438:     )
+ENGINE_L0439: 
+ENGINE_L0440:     # Load previously audited incident-to-nearest-DC decisions.
+ENGINE_L0441:     events_by_road = defaultdict(
+ENGINE_L0442:         lambda: defaultdict(list)
+ENGINE_L0443:     )
+ENGINE_L0444: 
+ENGINE_L0445:     joint_event_count = 0
+ENGINE_L0446: 
+ENGINE_L0447:     for r in csv_lines(
+ENGINE_L0448:         checked(
+ENGINE_L0449:             ROOT / m['event_csv'],
+ENGINE_L0450:             m['event_sha256']
+ENGINE_L0451:         )
+ENGINE_L0452:     ):
+ENGINE_L0453:         events_by_road[
+ENGINE_L0454:             r['road_mask_id']
+ENGINE_L0455:         ][r['site_mask_id']].append(r)
+ENGINE_L0456: 
+ENGINE_L0457:         joint_event_count += 1
+ENGINE_L0458: 
+ENGINE_L0459:     if (
+ENGINE_L0460:         joint_event_count != 121856
+ENGINE_L0461:         or len(events_by_road) != 7
+ENGINE_L0462:     ):
+ENGINE_L0463:         raise RuntimeError(
+ENGINE_L0464:             '0.18M joint event matrix changed'
+ENGINE_L0465:         )
+ENGINE_L0466: 
+ENGINE_L0467:     ref_summary = {}
+ENGINE_L0468: 
+ENGINE_L0469:     for r in csv_lines(
+ENGINE_L0470:         checked(
+ENGINE_L0471:             ROOT / m['scenario_csv'],
+ENGINE_L0472:             m['scenario_sha256']
+ENGINE_L0473:         )
+ENGINE_L0474:     ):
+ENGINE_L0475:         key = (
+ENGINE_L0476:             r['road_mask_id'],
+ENGINE_L0477:             r['site_mask_id'],
+ENGINE_L0478:             r['profile'],
+ENGINE_L0479:             round(
+ENGINE_L0480:                 float(r['initial_soc_fraction']), 6
+========== ORIGINAL_18R_SECTION: per_event_energy_and_feasibility ==========
+ENGINE_L0625: 
+ENGINE_L0626:             eligible_dc = np.array([
+ENGINE_L0627:                 r['postincident_dc_opportunity'] == 'YES'
+ENGINE_L0628:                 for r in event_list
+ENGINE_L0629:             ], dtype=bool)
+ENGINE_L0630: 
+ENGINE_L0631:             forward_m = np.full(
+ENGINE_L0632:                 1024, np.inf, dtype=np.float64
+ENGINE_L0633:             )
+ENGINE_L0634: 
+ENGINE_L0635:             back_m = np.full(
+ENGINE_L0636:                 1024, np.inf, dtype=np.float64
+ENGINE_L0637:             )
+ENGINE_L0638: 
+ENGINE_L0639:             direct_m = np.full(
+ENGINE_L0640:                 1024, np.inf, dtype=np.float64
+ENGINE_L0641:             )
+ENGINE_L0642: 
+ENGINE_L0643:             for ix, evt in enumerate(event_list):
+ENGINE_L0644:                 if evt['direct_nocharge_roundtrip_m']:
+ENGINE_L0645:                     direct_m[ix] = float(
+ENGINE_L0646:                         evt['direct_nocharge_roundtrip_m']
+ENGINE_L0647:                     )
+ENGINE_L0648: 
+ENGINE_L0649:                 if not eligible_dc[ix]:
+ENGINE_L0650:                     if evt['nearest_eligible_dc_source_id']:
+ENGINE_L0651:                         raise RuntimeError(
+ENGINE_L0652:                             'Unreachable event assigned DC source'
+ENGINE_L0653:                         )
+ENGINE_L0654:                     continue
+ENGINE_L0655: 
+ENGINE_L0656:                 s = int(
+ENGINE_L0657:                     evt['adapted_station_proxy']
+ENGINE_L0658:                 )
+ENGINE_L0659: 
+ENGINE_L0660:                 dc = evt[
+ENGINE_L0661:                     'nearest_eligible_dc_source_id'
+ENGINE_L0662:                 ]
+ENGINE_L0663: 
+ENGINE_L0664:                 if (
+ENGINE_L0665:                     s not in station_number_idx
+ENGINE_L0666:                     or dc not in source_idx
+ENGINE_L0667:                 ):
+ENGINE_L0668:                     raise RuntimeError(
+ENGINE_L0669:                         'Unknown station/charger identity'
+ENGINE_L0670:                     )
+ENGINE_L0671: 
+ENGINE_L0672:                 forward_m[ix] = float(
+ENGINE_L0673:                     evt[
+ENGINE_L0674:                         'station_incident_dc_precharge_path_m'
+ENGINE_L0675:                     ]
+ENGINE_L0676:                 )
+ENGINE_L0677: 
+ENGINE_L0678:                 back_m[ix] = dc_to_station[
+ENGINE_L0679:                     station_number_idx[s],
+ENGINE_L0680:                     source_idx[dc]
+ENGINE_L0681:                 ]
+ENGINE_L0682: 
+ENGINE_L0683:                 if not math.isfinite(back_m[ix]):
+ENGINE_L0684:                     raise RuntimeError(
+ENGINE_L0685:                         '0.18M topological return claim '
+ENGINE_L0686:                         'incompatible with directed route'
+ENGINE_L0687:                     )
+ENGINE_L0688: 
+ENGINE_L0689:             for profile, soc, dwell in grid:
+ENGINE_L0690:                 cfg = h['profiles'][profile]
+ENGINE_L0691: 
+ENGINE_L0692:                 cap = float(
+ENGINE_L0693:                     cfg['battery_kwh']
+ENGINE_L0694:                 )
+ENGINE_L0695: 
+ENGINE_L0696:                 floor = cap * float(
+ENGINE_L0697:                     cfg['reserve_soc_fraction']
+ENGINE_L0698:                 )
+ENGINE_L0699: 
+ENGINE_L0700:                 traction = float(
+ENGINE_L0701:                     cfg['traction_kwh_per_km']
+ENGINE_L0702:                 )
+ENGINE_L0703: 
+ENGINE_L0704:                 aux = (
+ENGINE_L0705:                     float(cfg['scene_aux_kw'])
+ENGINE_L0706:                     * dwell / 60.0
+ENGINE_L0707:                 )
+ENGINE_L0708: 
+ENGINE_L0709:                 initial = cap * soc
+ENGINE_L0710: 
+ENGINE_L0711:                 # Energy remaining upon arrival at DC source.
+ENGINE_L0712:                 arr = initial - (
+ENGINE_L0713:                     traction * forward_m / 1000.0
+ENGINE_L0714:                     + aux
+ENGINE_L0715:                 )
+ENGINE_L0716: 
+ENGINE_L0717:                 arr_safe = (
+ENGINE_L0718:                     eligible_dc
+ENGINE_L0719:                     & (arr >= floor - 1e-10)
+ENGINE_L0720:                 )
+ENGINE_L0721: 
+ENGINE_L0722:                 # Alternative: incident directly back to station.
+ENGINE_L0723:                 direct_safe = (
+ENGINE_L0724:                     np.isfinite(direct_m)
+ENGINE_L0725:                     & (
+ENGINE_L0726:                         traction * direct_m / 1000.0
+ENGINE_L0727:                         + aux
+ENGINE_L0728:                         <= initial - floor + 1e-10
+ENGINE_L0729:                     )
+ENGINE_L0730:                 )
+ENGINE_L0731: 
+ENGINE_L0732:                 return_cost = (
+ENGINE_L0733:                     traction * back_m / 1000.0
+ENGINE_L0734:                 )
+ENGINE_L0735: 
+ENGINE_L0736:                 required_charge = np.maximum(
+ENGINE_L0737:                     0.0,
+ENGINE_L0738:                     floor + return_cost - arr
+ENGINE_L0739:                 )
+ENGINE_L0740: 
+ENGINE_L0741:                 headroom = cap - arr
+ENGINE_L0742: 
+ENGINE_L0743:                 capacity_ok = (
+ENGINE_L0744:                     arr_safe
+ENGINE_L0745:                     & np.isfinite(back_m)
+ENGINE_L0746:                     & (
+ENGINE_L0747:                         required_charge
+ENGINE_L0748:                         <= headroom + 1e-10
+ENGINE_L0749:                     )
+ENGINE_L0750:                 )
+ENGINE_L0751: 
+ENGINE_L0752:                 need_charge = (
+ENGINE_L0753:                     capacity_ok
+ENGINE_L0754:                     & (required_charge > 1e-8)
+ENGINE_L0755:                 )
+ENGINE_L0756: 
+ENGINE_L0757:                 nocharge_via_dc = (
+ENGINE_L0758:                     capacity_ok
+ENGINE_L0759:                     & ~need_charge
+ENGINE_L0760:                 )
+ENGINE_L0761: 
+ENGINE_L0762:                 completion = {}
+ENGINE_L0763: 
+ENGINE_L0764:                 for tag, available_energy in (
+ENGINE_L0765:                     ('p10', p10),
+ENGINE_L0766:                     ('p50', p50),
+ENGINE_L0767:                     ('p90', p90)
+ENGINE_L0768:                 ):
+ENGINE_L0769:                     completion[tag] = (
+ENGINE_L0770:                         capacity_ok
+ENGINE_L0771:                         & (
+ENGINE_L0772:                             required_charge
+ENGINE_L0773:                             <= available_energy + 1e-9
+ENGINE_L0774:                         )
+ENGINE_L0775:                     )
+ENGINE_L0776: 
+ENGINE_L0777:                 # Match each task to 447 session-median
+ENGINE_L0778:                 # measured charging envelopes, without
+ENGINE_L0779:                 # treating 751 windows as 751 sessions.
+ENGINE_L0780: 
+ENGINE_L0781:                 eligible_session_counts = np.zeros(
+ENGINE_L0782:                     1024, dtype=np.int32
+ENGINE_L0783:                 )
+ENGINE_L0784: 
+ENGINE_L0785:                 for ix in np.flatnonzero(capacity_ok):
+ENGINE_L0786:                     eligible_session_counts[ix] = (
+ENGINE_L0787:                         len(session_battery)
+ENGINE_L0788:                         - int(
+ENGINE_L0789:                             np.searchsorted(
+ENGINE_L0790:                                 session_battery,
+ENGINE_L0791:                                 required_charge[ix] - 1e-9,
+ENGINE_L0792:                                 side='left'
+ENGINE_L0793:                             )
+ENGINE_L0794:                         )
+ENGINE_L0795:                     )
+ENGINE_L0796: 
+ENGINE_L0797:                 for split in splits:
+ENGINE_L0798:                     ids = (
+ENGINE_L0799:                         np.arange(1024)
+ENGINE_L0800:                         if split == 'all'
+ENGINE_L0801:                         else np.flatnonzero(
+ENGINE_L0802:                             splits_array == split
+ENGINE_L0803:                         )
+ENGINE_L0804:                     )
+ENGINE_L0805: 
+ENGINE_L0806:                     key = (
+ENGINE_L0807:                         rid,
+ENGINE_L0808:                         cid,
+ENGINE_L0809:                         profile,
+========== ORIGINAL_18R_SECTION: result_aggregation_and_old_replay_checks ==========
+ENGINE_L0809:                         profile,
+ENGINE_L0810:                         round(soc, 6),
+ENGINE_L0811:                         dwell,
+ENGINE_L0812:                         split
+ENGINE_L0813:                     )
+ENGINE_L0814: 
+ENGINE_L0815:                     ref = ref_summary.get(key)
+ENGINE_L0816: 
+ENGINE_L0817:                     if ref is None:
+ENGINE_L0818:                         raise RuntimeError(
+ENGINE_L0819:                             'Missing 0.18M split reference'
+ENGINE_L0820:                         )
+ENGINE_L0821: 
+ENGINE_L0822:                     accepted = int(
+ENGINE_L0823:                         arr_safe[ids].sum()
+ENGINE_L0824:                     )
+ENGINE_L0825: 
+ENGINE_L0826:                     if accepted != int(
+ENGINE_L0827:                         ref[
+ENGINE_L0828:                             'dc_arrival_reserve_safe_events'
+ENGINE_L0829:                         ]
+ENGINE_L0830:                     ):
+ENGINE_L0831:                         raise RuntimeError(
+ENGINE_L0832:                             '0.18M DC arrival replay mismatch: '
+ENGINE_L0833:                             + repr(key)
+ENGINE_L0834:                         )
+ENGINE_L0835: 
+ENGINE_L0836:                     if int(
+ENGINE_L0837:                         direct_safe[ids].sum()
+ENGINE_L0838:                     ) != int(
+ENGINE_L0839:                         ref[
+ENGINE_L0840:                             'direct_nocharge_reserve_safe_events'
+ENGINE_L0841:                         ]
+ENGINE_L0842:                     ):
+ENGINE_L0843:                         raise RuntimeError(
+ENGINE_L0844:                             '0.18L no-charge replay mismatch: '
+ENGINE_L0845:                             + repr(key)
+ENGINE_L0846:                         )
+ENGINE_L0847: 
+ENGINE_L0848:                     checked_arrivals += 1
+ENGINE_L0849: 
+ENGINE_L0850:                     vals = required_charge[ids][
+ENGINE_L0851:                         need_charge[ids]
+ENGINE_L0852:                     ]
+ENGINE_L0853: 
+ENGINE_L0854:                     results.append({
+ENGINE_L0855:                         'road_mask_id': rid,
+ENGINE_L0856:                         'site_mask_id': cid,
+ENGINE_L0857:                         'profile': profile,
+ENGINE_L0858:                         'initial_soc_fraction':
+ENGINE_L0859:                             f'{soc:.6f}',
+ENGINE_L0860:                         'scene_dwell_min': dwell,
+ENGINE_L0861:                         'temporal_split': split,
+ENGINE_L0862:                         'events': len(ids),
+ENGINE_L0863:                         'dc_topology_opportunities':
+ENGINE_L0864:                             int(eligible_dc[ids].sum()),
+ENGINE_L0865:                         'reserve_safe_dc_arrivals':
+ENGINE_L0866:                             accepted,
+ENGINE_L0867:                         'return_leg_reachable_with_capacity':
+ENGINE_L0868:                             int(capacity_ok[ids].sum()),
+ENGINE_L0869:                         'dc_stops_requiring_charge':
+ENGINE_L0870:                             int(need_charge[ids].sum()),
+ENGINE_L0871:                         'dc_stops_not_requiring_charge':
+ENGINE_L0872:                             int(nocharge_via_dc[ids].sum()),
+ENGINE_L0873:                         'direct_nocharge_reserve_safe':
+ENGINE_L0874:                             int(direct_safe[ids].sum()),
+ENGINE_L0875:                         'one_15min_session_p10_completion':
+ENGINE_L0876:                             int(completion['p10'][ids].sum()),
+ENGINE_L0877:                         'one_15min_session_p50_completion':
+ENGINE_L0878:                             int(completion['p50'][ids].sum()),
+ENGINE_L0879:                         'one_15min_session_p90_completion':
+ENGINE_L0880:                             int(completion['p90'][ids].sum()),
+ENGINE_L0881:                         'direct_or_one_15min_p50_completion':
+ENGINE_L0882:                             int(
+ENGINE_L0883:                                 (
+ENGINE_L0884:                                     direct_safe
+ENGINE_L0885:                                     | completion['p50']
+ENGINE_L0886:                                 )[ids].sum()
+ENGINE_L0887:                             ),
+ENGINE_L0888:                         'mean_completion_count_across_447_session_medians':
+ENGINE_L0889:                             val(
+ENGINE_L0890:                                 float(
+ENGINE_L0891:                                     eligible_session_counts[ids].sum()
+ENGINE_L0892:                                 ) / len(session_battery)
+ENGINE_L0893:                             ),
+ENGINE_L0894:                         'needed_battery_kwh_median_given_charge_required':
+ENGINE_L0895:                             val(np.median(vals))
+ENGINE_L0896:                             if len(vals)
+ENGINE_L0897:                             else '',
+ENGINE_L0898:                         'accepted_measured_epfl_sessions':
+ENGINE_L0899:                             len(session_battery),
+ENGINE_L0900:                         'eta_battery_from_meter_ac_assumed':
+ENGINE_L0901:                             ETA,
+ENGINE_L0902:                         'charger_live_compatibility_observed':
+========== FINAL STAGE 0.19K ==========
+STATUS: EVENT_LEVEL_FIXED_POLICY_ENERGY_REPLAY_CONTRACT_EXTRACTED
+AUDIT: CREATED SHA256: 6f9d9ca0dc4e0dc932b1b6fefc444f4e214cd2ca4a11a50365acf0d6ae2f06ac
+MISSION_LEVEL_FALSE_SAFE_COMPUTED: NO
+SOURCE_DATA_MODIFIED: NO
+PREVIOUS_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

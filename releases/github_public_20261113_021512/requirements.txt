@@ -1,0 +1,9 @@
+# Versions observed in the research environment, when capture was available.
+# This is not a complete dependency lock or proof of fresh-clone execution.
+duckdb==1.4.1
+matplotlib==3.11.2
+numpy==2.4.6
+openpyxl==3.1.5
+pyproj==3.7.2
+requests==2.34.2
+scipy==1.15.3

@@ -1,0 +1,344 @@
+{
+  "status": "PASS",
+  "design": "32 primary masks, replicate 1, 90% site loss, one port, M/15%, physical_nonnegative, EPFL",
+  "masks_checked": 32,
+  "full_mask_set": true,
+  "trials_per_mask_requested": 6,
+  "masks_with_primary_mixed_result": 24,
+  "generated_alternative_maps": 192,
+  "generated_alternatives_with_mixed_station_outcomes": 170,
+  "generated_alternatives_equal_to_baseline_vector": 114,
+  "generated_alternatives_higher_worst_loss": 55,
+  "generated_alternatives_lower_worst_loss": 1,
+  "data_not_independent": true,
+  "not_uniform_sampling": true,
+  "does_not_prove_unavoidability": true,
+  "posthoc_expansion": true,
+  "source_sha256": {
+    "results/audits/stage21e/stage21e_scenario_risk_20261125T172032443962Z.csv": "c9b6235c830b14b75ebc177a3bfe7313f6e442ceb1eb991fa24a30324e9a119d",
+    "src/audits/stage21z_primary_export_32mask.py": "a4536d33b9de6c30772dd01c2f890a2b6c007e2e3c0f8e3c5d2d761cdcf44991",
+    "src/audits/stage21z_matched_gain_reference_v2.py": "2a602a14fa356c6cd31e59bb1aded519e54bd9ca16f38d6739dae9bc86dd0c9d"
+  },
+  "cases": [
+    {
+      "mask_id": "corridor_q25__equal164__rep00",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "mixed_alternatives": 4,
+      "effect_patterns": 3,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q25__equal164__rep01",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "mixed_alternatives": 6,
+      "effect_patterns": 1,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q25__equal164__rep02",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q25__equal164__rep03",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q25__equal164__rep04",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q25__equal164__rep05",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "mixed_alternatives": 6,
+      "effect_patterns": 1,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q25__equal164__rep06",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q25__equal164__rep07",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q50__equal164__rep00",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q50__equal164__rep01",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q50__equal164__rep02",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q50__equal164__rep03",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q50__equal164__rep04",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q50__equal164__rep05",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q50__equal164__rep06",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q50__equal164__rep07",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "mixed_alternatives": 6,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "mixed_alternatives": 6,
+      "effect_patterns": 1,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep01",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "mixed_alternatives": 6,
+      "effect_patterns": 1,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep02",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "mixed_alternatives": 6,
+      "effect_patterns": 1,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep03",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "mixed_alternatives": 6,
+      "effect_patterns": 1,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep04",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "mixed_alternatives": 6,
+      "effect_patterns": 1,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep05",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "mixed_alternatives": 6,
+      "effect_patterns": 1,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep06",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "mixed_alternatives": 6,
+      "effect_patterns": 1,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep07",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "mixed_alternatives": 6,
+      "effect_patterns": 3,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "original101__equal164__rep00",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "mixed_alternatives": 3,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "original101__equal164__rep01",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "mixed_alternatives": 4,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "original101__equal164__rep02",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "mixed_alternatives": 3,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "original101__equal164__rep03",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "mixed_alternatives": 3,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "original101__equal164__rep04",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "mixed_alternatives": 3,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "original101__equal164__rep05",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "mixed_alternatives": 5,
+      "effect_patterns": 4,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "original101__equal164__rep06",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "mixed_alternatives": 4,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    },
+    {
+      "mask_id": "original101__equal164__rep07",
+      "status": "PASS",
+      "alternative_maps": 6,
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "mixed_alternatives": 3,
+      "effect_patterns": 2,
+      "stop_reason": "TRIAL_LIMIT"
+    }
+  ]
+}

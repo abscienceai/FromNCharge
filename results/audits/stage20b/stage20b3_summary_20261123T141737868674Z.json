@@ -1,0 +1,319 @@
+{
+  "stage": "0.20B-3",
+  "input_sha256": {
+    "session": "4e7987b57629749092f7717bc1e28c391150bb1d5b717e04c81a111f4ac4a6cd",
+    "window": "7961f8b93f598a1d7a08d566b6562fa354be2c86630a28b0889750b18eda1f93",
+    "audit": "b72b1035757335b8cbec07b44ae49a08a8bdd57693c4368c7ab496db4b454616",
+    "raw": "bcf7495ca581448b55d173172686f8345ea5412015c2e8a37dcadf3edf5aa74b",
+    "rules": "16fcdfd133c66b9bd99b930f678e2e748247669b7bd4b4de95c37579ce929763"
+  },
+  "matched_windows": 302,
+  "max_matched_difference_kwh": 3.958270156090293e-09,
+  "paired_median_delta": {
+    "n": 447,
+    "P10": 0.0,
+    "P50": 1.076175000021454,
+    "P90": 3.711144748686885
+  },
+  "fixed_soc_strata": [
+    {
+      "group": "EXCLUDE_447",
+      "raw_start_soc_group": "SOC_00_20",
+      "n": 82,
+      "P10": 4.786485749631247,
+      "P50": 7.649043748835167,
+      "P90": 9.7925962500783,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "CLIP_SAME_447",
+      "raw_start_soc_group": "SOC_00_20",
+      "n": 82,
+      "P10": 5.689770750040217,
+      "P50": 10.749296250052373,
+      "P90": 11.25,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "CLIP_ALL_1620",
+      "raw_start_soc_group": "SOC_00_20",
+      "n": 418,
+      "P10": 10.400230126855732,
+      "P50": 11.249999999999998,
+      "P90": 11.250000000000002,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "EXCLUDE_447",
+      "raw_start_soc_group": "SOC_20_40",
+      "n": 137,
+      "P10": 4.431815999347588,
+      "P50": 7.766932500028331,
+      "P90": 10.02130649992877,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "CLIP_SAME_447",
+      "raw_start_soc_group": "SOC_20_40",
+      "n": 137,
+      "P10": 6.177676499799975,
+      "P50": 10.465957497604228,
+      "P90": 11.25,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "CLIP_ALL_1620",
+      "raw_start_soc_group": "SOC_20_40",
+      "n": 646,
+      "P10": 9.735569999865724,
+      "P50": 11.243257499978403,
+      "P90": 11.250000000000002,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "EXCLUDE_447",
+      "raw_start_soc_group": "SOC_40_60",
+      "n": 141,
+      "P10": 4.119536250186666,
+      "P50": 7.629952503452841,
+      "P90": 9.875992500059008,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "CLIP_SAME_447",
+      "raw_start_soc_group": "SOC_40_60",
+      "n": 141,
+      "P10": 5.123565000068565,
+      "P50": 9.405225000744315,
+      "P90": 11.050732498688792,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "CLIP_ALL_1620",
+      "raw_start_soc_group": "SOC_40_60",
+      "n": 413,
+      "P10": 7.552151250388027,
+      "P50": 11.021084998584854,
+      "P90": 11.250000000000002,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "EXCLUDE_447",
+      "raw_start_soc_group": "SOC_60_80",
+      "n": 64,
+      "P10": 4.571479125619666,
+      "P50": 7.129220624708227,
+      "P90": 9.359813249519416,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "CLIP_SAME_447",
+      "raw_start_soc_group": "SOC_60_80",
+      "n": 64,
+      "P10": 4.571479125619666,
+      "P50": 8.028326250365534,
+      "P90": 10.0648218750881,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "CLIP_ALL_1620",
+      "raw_start_soc_group": "SOC_60_80",
+      "n": 115,
+      "P10": 5.287495499157519,
+      "P50": 10.013070000167582,
+      "P90": 11.25,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "EXCLUDE_447",
+      "raw_start_soc_group": "SOC_80_100",
+      "n": 23,
+      "P10": 3.5138384997291636,
+      "P50": 5.198557500470057,
+      "P90": 8.27399700023037,
+      "status": "DESCRIPTIVE_N_LT30"
+    },
+    {
+      "group": "CLIP_SAME_447",
+      "raw_start_soc_group": "SOC_80_100",
+      "n": 23,
+      "P10": 3.5138384997291636,
+      "P50": 5.235885000744313,
+      "P90": 8.744863499941294,
+      "status": "DESCRIPTIVE_N_LT30"
+    },
+    {
+      "group": "CLIP_ALL_1620",
+      "raw_start_soc_group": "SOC_80_100",
+      "n": 28,
+      "P10": 3.5277659998856534,
+      "P50": 7.246642499804115,
+      "P90": 10.07717324959901,
+      "status": "DESCRIPTIVE_N_LT30"
+    }
+  ],
+  "phase_results": [
+    {
+      "group": "EXCLUDE_447",
+      "minimum_windows": 2,
+      "session_count": 184,
+      "first": {
+        "n": 184,
+        "P10": 5.408664750131663,
+        "P50": 8.130543750473914,
+        "P90": 10.296713249868606
+      },
+      "last": {
+        "n": 184,
+        "P10": 1.6271572500883118,
+        "P50": 5.305173749158792,
+        "P90": 8.248373999673793
+      },
+      "paired_first_minus_last": {
+        "n": 184,
+        "P10": -0.3114674990070615,
+        "P50": 2.8671412505256306,
+        "P90": 6.256831500080805
+      },
+      "first_greater_than_last": 160,
+      "first_less_than_last": 24,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "EXCLUDE_447",
+      "minimum_windows": 3,
+      "session_count": 74,
+      "first": {
+        "n": 74,
+        "P10": 5.744434500745605,
+        "P50": 8.028405000110642,
+        "P90": 10.167189750061759
+      },
+      "last": {
+        "n": 74,
+        "P10": 1.0847655000079293,
+        "P50": 3.188362499771677,
+        "P90": 6.982573500173457
+      },
+      "paired_first_minus_last": {
+        "n": 74,
+        "P10": 0.8693212481229393,
+        "P50": 3.5623462507123786,
+        "P90": 7.30817324990376
+      },
+      "first_greater_than_last": 70,
+      "first_less_than_last": 4,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "CLIP_SAME_447",
+      "minimum_windows": 2,
+      "session_count": 365,
+      "first": {
+        "n": 365,
+        "P10": 6.794442000887142,
+        "P50": 10.881345002746695,
+        "P90": 11.250000000000002
+      },
+      "last": {
+        "n": 365,
+        "P10": 2.5750439995909966,
+        "P50": 7.383690000777337,
+        "P90": 10.269807000358668
+      },
+      "paired_first_minus_last": {
+        "n": 365,
+        "P10": -0.01987500106191932,
+        "P50": 2.6113425029291975,
+        "P90": 7.9237380000210225
+      },
+      "first_greater_than_last": 327,
+      "first_less_than_last": 38,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "CLIP_SAME_447",
+      "minimum_windows": 3,
+      "session_count": 258,
+      "first": {
+        "n": 258,
+        "P10": 7.590039001169382,
+        "P50": 11.05254,
+        "P90": 11.250000000000002
+      },
+      "last": {
+        "n": 258,
+        "P10": 2.1439462506650373,
+        "P50": 6.888082500330498,
+        "P90": 10.091759249915228
+      },
+      "paired_first_minus_last": {
+        "n": 258,
+        "P10": 0.7702477524226263,
+        "P50": 3.385181249785424,
+        "P90": 8.334315000756046
+      },
+      "first_greater_than_last": 247,
+      "first_less_than_last": 11,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "CLIP_ALL_1620",
+      "minimum_windows": 2,
+      "session_count": 921,
+      "first": {
+        "n": 921,
+        "P10": 9.4096949972922,
+        "P50": 11.248387500000002,
+        "P90": 11.250000000000002
+      },
+      "last": {
+        "n": 921,
+        "P10": 4.489874999997318,
+        "P50": 10.994002500132042,
+        "P90": 11.250000000000002
+      },
+      "paired_first_minus_last": {
+        "n": 921,
+        "P10": -0.3706125000000018,
+        "P50": 0.024967499981556784,
+        "P90": 4.988332498208563
+      },
+      "first_greater_than_last": 486,
+      "first_less_than_last": 203,
+      "status": "ADEQUATE_N"
+    },
+    {
+      "group": "CLIP_ALL_1620",
+      "minimum_windows": 3,
+      "session_count": 374,
+      "first": {
+        "n": 374,
+        "P10": 8.52364124943429,
+        "P50": 11.14562999963533,
+        "P90": 11.250000000000002
+      },
+      "last": {
+        "n": 374,
+        "P10": 2.81848050137252,
+        "P50": 8.547468749927916,
+        "P90": 11.249999999999998
+      },
+      "paired_first_minus_last": {
+        "n": 374,
+        "P10": -1.7763568394002505e-15,
+        "P50": 2.1056249998119396,
+        "P90": 7.901357249184693
+      },
+      "first_greater_than_last": 310,
+      "first_less_than_last": 35,
+      "status": "ADEQUATE_N"
+    }
+  ],
+  "limitations": [
+    "First observed raw SOC is not verified arrival SOC.",
+    "Different window anchors are not time-aligned comparisons.",
+    "P10/P50/P90 are descriptive quantiles.",
+    "Clipping is counterfactual, not observed charger response."
+  ]
+}

@@ -1,0 +1,9 @@
+city,parameter,values,matched_one_factor,comment
+San Francisco,road closure fraction,0.0;0.001;0.005,YES,Road mask compared within identical DC site mask
+San Francisco,battery SOC and efficiency,NOT_IN_STAGE17T_CSV,NO,Joint-mask table alone cannot identify SOC effects
+Seattle,starting SOC,0.1;0.15;0.2;0.25;0.3;0.5,YES,Holdout with other recorded inputs fixed
+Seattle,scene dwell,30.0;90.0,YES,Holdout with other recorded inputs fixed
+Seattle,AC-to-battery efficiency,0.9,NO,Stage18S recorded efficiency levels
+London,starting SOC (13A),0.1;0.15;0.25;0.5,CHECK_CONTRAST_CSV,Modeled energy feasibility; not field outcomes
+London,charging efficiency (13A),0.9,CHECK_CONTRAST_CSV,Verified 13A modeled parameter levels
+Berlin,vehicle energy and SOC,NO_INCIDENT_LEVEL_SIMULATION,NO,Network-node reachability only

@@ -1,0 +1,41 @@
+[LIVE] DC rows: 274 | unique source IDs: 274 | road nodes: 243
+[LIVE] Road nodes verified: 1443008
+[LIVE] Road edges loaded: 600000
+[LIVE] Road edges loaded: 1200000
+[LIVE] Road edges loaded: 1800000
+[LIVE] Road edges loaded: 2400000
+[LIVE] Directed graph and reverse ready: 2754488
+[LIVE] Charger -> station: 1 / 4
+[LIVE] Charger -> station: 2 / 4
+[LIVE] Charger -> station: 3 / 4
+[LIVE] Charger -> station: 4 / 4
+[LIVE] Incident routes: 20 / 101
+[LIVE] Incident routes: 40 / 101
+[LIVE] Incident routes: 60 / 101
+[LIVE] Incident routes: 80 / 101
+[LIVE] Incident routes: 100 / 101
+[LIVE] Incident routes: 101 / 101
+[LIVE] Baseline 0.17P exact replay: 101/101 PASSED
+[LIVE] SITE LOSS: 0% | masks: 1 | reserve-safe range: 5 5
+[LIVE] SITE LOSS: 10% | masks: 32 | reserve-safe range: 3 5
+[LIVE] SITE LOSS: 25% | masks: 32 | reserve-safe range: 0 5
+[LIVE] SITE LOSS: 50% | masks: 32 | reserve-safe range: 0 5
+[LIVE] SITE LOSS: 75% | masks: 32 | reserve-safe range: 0 5
+[LIVE] SITE LOSS: 90% | masks: 32 | reserve-safe range: 0 5
+[LIVE] SITE LOSS: 100% | masks: 1 | reserve-safe range: 0 0
+
+========== FROMNCHARGE 0.17S ==========
+STATUS: SF_RANDOM_DC_SITE_LOSS_ALTERNATIVE_REROUTING_AUDITED
+STRICT_DC_PROXY_ROWS: 274
+STRICT_DC_PROXY_UNIQUE_NODES: 243
+OUTAGE_SITE_COUNT: 274
+SCENARIO_COUNT: 162
+EVENT_SCENARIO_ROWS: 16362
+BASELINE_REPLAY_101_EXACT: True
+BY_LOSS: {'0.00': {'masks': 1, 'reserve_safe_mean': 5.0, 'reserve_safe_min': 5, 'reserve_safe_max': 5, 'physical_only_mean': 96.0, 'no_physical_route_mean': 0.0}, '0.10': {'masks': 32, 'reserve_safe_mean': 4.875, 'reserve_safe_min': 3, 'reserve_safe_max': 5, 'physical_only_mean': 96.125, 'no_physical_route_mean': 0.0}, '0.25': {'masks': 32, 'reserve_safe_mean': 4.2188, 'reserve_safe_min': 0, 'reserve_safe_max': 5, 'physical_only_mean': 96.7812, 'no_physical_route_mean': 0.0}, '0.50': {'masks': 32, 'reserve_safe_mean': 3.5938, 'reserve_safe_min': 0, 'reserve_safe_max': 5, 'physical_only_mean': 97.4062, 'no_physical_route_mean': 0.0}, '0.75': {'masks': 32, 'reserve_safe_mean': 1.75, 'reserve_safe_min': 0, 'reserve_safe_max': 5, 'physical_only_mean': 99.25, 'no_physical_route_mean': 0.0}, '0.90': {'masks': 32, 'reserve_safe_mean': 0.6562, 'reserve_safe_min': 0, 'reserve_safe_max': 5, 'physical_only_mean': 100.3438, 'no_physical_route_mean': 0.0}, '1.00': {'masks': 1, 'reserve_safe_mean': 0.0, 'reserve_safe_min': 0, 'reserve_safe_max': 0, 'physical_only_mean': 0.0, 'no_physical_route_mean': 101.0}}
+INCIDENT_SCENARIO_SHA256: 1ef75c5364e45ecb279d68f99cbfc1512595da668da2c2e94b7da79f1606f2fb
+SUMMARY_SHA256: 401da2a4f3d6c406a516af6263e2b3258f770d7133eaf15f6a0d212f500be40a
+AUDIT_SHA256: 668e3834e30793b15c75aefbe857f35aead89431052764015033b7b6f13c1b5a
+ROAD_FAILURE_SIMULATED: NO
+OBSERVED_CHARGER_SUCCESS: NO
+PRISM_MODIFIED: NO

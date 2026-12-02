@@ -1,0 +1,66 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.20A",
+  "date": "2026-11-23",
+  "criteria_type": "Predeclared internal research decision rules",
+  "not_statistical_significance_thresholds": true,
+  "original_EPFL": {
+    "verified_sessions": 1878,
+    "eligible_sessions": 447,
+    "excluded_sessions": 1431,
+    "accepted_windows": 751,
+    "P50_battery_kwh": 7.601917,
+    "reproduction_tolerance_kwh": 0.001,
+    "require_reason_for_each_exclusion": true
+  },
+  "stage20B": {
+    "power_processing": [
+      "50kW_clipping",
+      "exclude_samples_above_50kW"
+    ],
+    "window_selection": [
+      "first",
+      "middle",
+      "last"
+    ],
+    "SOC_stratification": true,
+    "minimum_sessions_per_stratum": 30,
+    "material_P50_shift_kwh": 1.125,
+    "paired_comparison_where_possible": true,
+    "quantiles": [
+      "P10",
+      "P50",
+      "P90"
+    ],
+    "report_all_quantiles_equally": true
+  },
+  "stage20C": {
+    "report_unique_incidents_per_gate": true,
+    "report_configuration_cells_per_gate": true,
+    "distinguish_charge_dependent_cases": true,
+    "minimum_decision_margin_kwh": 0.5,
+    "minimum_unique_incidents_for_primary_H1": 5,
+    "minimum_conditional_incident_fraction": 0.01,
+    "quantiles": [
+      "P10",
+      "P50",
+      "P90"
+    ],
+    "do_not_treat_scenario_cells_as_independent": true
+  },
+  "H1_decision_rules": {
+    "retain_primary": "Original pipeline reproduced; robust energy contrast at least 1.125 kWh in adequately sampled phases; at least 5 distinct eligible holdout incidents with decision margins of at least 0.5 kWh; and at least 1 percent of eligible charge-dependent unique incidents.",
+    "downgrade": "Energy contrast reproduced but decision impacts remain sparse or are sensitive to measurement selection.",
+    "remove_strong_operational_claim": "No robust decision mismatch remains or the original contrast is mainly explained by selection artifacts.",
+    "reproduction_failure": "Stop and investigate before changing the manuscript."
+  },
+  "scope_constraints": {
+    "Berlin": "Directed graph accessibility, not mission completion",
+    "EPFL": "Independent charging-station measurements",
+    "single_station_context": "Explicitly assess external validity",
+    "manuscript_length": "Review main-text versus supplementary scope",
+    "manuscript_edit": false,
+    "supplementary_edit": false,
+    "github_push": false
+  }
+}

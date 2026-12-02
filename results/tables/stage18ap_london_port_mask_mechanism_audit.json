@@ -1,0 +1,34 @@
+{
+  "case_count": 24192,
+  "limits": {
+    "association_proves_reassignment_caused_loss": false,
+    "manuscript_modified": false,
+    "new_simulation_performed": false,
+    "original_sources_modified": false,
+    "previous_results_modified": false,
+    "rerun_with_frozen_assignment_performed": false,
+    "site_position_proves_live_service": false
+  },
+  "mask_count": 84,
+  "mask_counts": {
+    "masks_with_any_negative_case": 16,
+    "masks_with_changed_station_assignment": 82,
+    "masks_with_unchanged_station_assignment": 2,
+    "negative_in_changed_assignment_masks": 184,
+    "negative_in_unchanged_assignment_masks": 0,
+    "positive_in_changed_assignment_masks": 5047,
+    "positive_in_unchanged_assignment_masks": 0,
+    "zero_in_changed_assignment_masks": 18385,
+    "zero_in_unchanged_assignment_masks": 576
+  },
+  "mask_csv": "results/tables/stage18ap_london_port_mask_mechanism.csv",
+  "mask_csv_sha256": "3f91c4ee39c42b4aae974475ea88b0107b08366d3d2115b0e84a353176028b00",
+  "source14b_assignment_sha256": "095d13d0b2a6c8a1a0eb72133ecaf746e9346c68ceba2c47cc3374bc09e77445",
+  "source14b_audit_sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+  "source14c_audit_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+  "source14c_result_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "source18ao_audit_sha256": "c5aee2ef4e89f3fcda2619a157a3830a84adf10a3d24aa6e69431137fb6a9523",
+  "source18ao_negative_csv_sha256": "e01c4297ef5be9f6d7e8605e749a81a1affb22b1247535e5cd7837417b678d9b",
+  "stage": "0.18AP",
+  "status": "LONDON_84_PORT_MASKS_24192_PAIRED_RESULTS_AND_ASSIGNMENT_COVARIATION_AUDITED"
+}

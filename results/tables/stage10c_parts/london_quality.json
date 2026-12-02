@@ -1,0 +1,14 @@
+{
+  "status": "COMPONENTS_AUDITED",
+  "total_nodes": 1035917,
+  "total_directed_edges": 1977740,
+  "weak_component_count": 2315,
+  "largest_weak_nodes": 1016710,
+  "largest_weak_fraction": 0.981459,
+  "strong_component_count": 9312,
+  "largest_strong_nodes": 1009373,
+  "largest_strong_fraction": 0.974376,
+  "stations_found_in_graph": 101,
+  "stations_in_largest_weak": 101,
+  "stations_in_largest_strong": 101
+}

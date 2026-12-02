@@ -1,0 +1,211 @@
+{
+  "stage": "0.21Q",
+  "status": "PASS",
+  "phase_counts": {
+    "train_jan_jun": 8487,
+    "validation_jul_sep": 4897,
+    "assessment_oct_dec": 3096
+  },
+  "model_state": "Unchanged original road and energy model",
+  "pilot_case": {
+    "mask": "corridor_q50__equal164__rep00",
+    "site_loss": 0.9,
+    "site_replicate": 2,
+    "ports": 1,
+    "profile": "scenario_M",
+    "soc": 0.15
+  },
+  "input_hashes": {
+    "src/simulation/stage16d_equal164_singlemask.py": "129c196de6bc0dd8c3101f6bb745746ca6dff62230fedb6326bbf97534360fc8",
+    "results/tables/stage16d_london_equal164_charge_mission_scenarios.csv": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+    "results/tables/stage16d_london_equal164_station_outcomes.csv": "ea37b0965174fc867a3e01e2e1f74c41feea63feacb0c1f58de09a3b1605466c",
+    "results/audits/stage21g/stage21g_optimizer_readiness_20261125T172359328520Z.json": "7cd3fbfa39dc1ad53533ded93aad261b63bb509163b809deb37d8467d82b3263"
+  },
+  "phase_manifest_hash": "69e63a26375ca8416d64dccb4ef5bdb5a5ea364a44da5e539470a6805a6b9fde",
+  "selection_not_based_on_assessment": true,
+  "original_sources_modified": false,
+  "results": {
+    "selection_rule": "Retain >=99.5% of best training and validation incremental gain; minimize validation worst station loss, severe station count and gross local loss.",
+    "selected_lambda": 0.0,
+    "candidates": [
+      {
+        "lambda": 0.0,
+        "train_gain": 4688,
+        "train_worst_station_loss": 54,
+        "validation_gain": 2493,
+        "validation_worst_station_loss": 18,
+        "validation_gross_station_loss": 22,
+        "validation_stations_loss_ge5": 1
+      },
+      {
+        "lambda": 0.25,
+        "train_gain": 4688,
+        "train_worst_station_loss": 54,
+        "validation_gain": 2493,
+        "validation_worst_station_loss": 18,
+        "validation_gross_station_loss": 22,
+        "validation_stations_loss_ge5": 1
+      },
+      {
+        "lambda": 0.5,
+        "train_gain": 4665,
+        "train_worst_station_loss": 0,
+        "validation_gain": 2459,
+        "validation_worst_station_loss": 0,
+        "validation_gross_station_loss": 0,
+        "validation_stations_loss_ge5": 0
+      },
+      {
+        "lambda": 1.0,
+        "train_gain": 4665,
+        "train_worst_station_loss": 0,
+        "validation_gain": 2459,
+        "validation_worst_station_loss": 0,
+        "validation_gross_station_loss": 0,
+        "validation_stations_loss_ge5": 0
+      },
+      {
+        "lambda": 2.0,
+        "train_gain": 4665,
+        "train_worst_station_loss": 0,
+        "validation_gain": 2459,
+        "validation_worst_station_loss": 0,
+        "validation_gross_station_loss": 0,
+        "validation_stations_loss_ge5": 0
+      },
+      {
+        "lambda": 4.0,
+        "train_gain": 4665,
+        "train_worst_station_loss": 0,
+        "validation_gain": 2459,
+        "validation_worst_station_loss": 0,
+        "validation_gross_station_loss": 0,
+        "validation_stations_loss_ge5": 0
+      },
+      {
+        "lambda": 8.0,
+        "train_gain": 4665,
+        "train_worst_station_loss": 0,
+        "validation_gain": 2459,
+        "validation_worst_station_loss": 0,
+        "validation_gross_station_loss": 0,
+        "validation_stations_loss_ge5": 0
+      }
+    ],
+    "training_tolerance_pairs": 23,
+    "validation_tolerance_pairs": 12,
+    "holdout_status": "Exploratory; previously inspected",
+    "assessment": {
+      "frozen": {
+        "total_feasible": 1675,
+        "net_vs_frozen": 0,
+        "worst_station_net_loss": 0,
+        "gross_station_net_loss": 0,
+        "stations_loss_ge5": 0,
+        "new_cross_feasible": 0
+      },
+      "refit_jan_jun": {
+        "total_feasible": 1678,
+        "net_vs_frozen": 3,
+        "worst_station_net_loss": 15,
+        "gross_station_net_loss": 19,
+        "stations_loss_ge5": 1,
+        "new_cross_feasible": 12
+      },
+      "raca_validation_selected": {
+        "total_feasible": 1678,
+        "net_vs_frozen": 3,
+        "worst_station_net_loss": 15,
+        "gross_station_net_loss": 19,
+        "stations_loss_ge5": 1,
+        "new_cross_feasible": 12
+      }
+    },
+    "all_lambda_assessment_exploratory": [
+      {
+        "lambda": 0.0,
+        "validation_gain": 2493,
+        "validation_worst_station_loss": 18,
+        "holdout_total_feasible": 1678,
+        "holdout_net_vs_frozen": 3,
+        "holdout_worst_station_loss": 15,
+        "holdout_gross_station_loss": 19,
+        "holdout_stations_loss_ge5": 1,
+        "new_cross_feasible": 12,
+        "selected_by_original_rule": true
+      },
+      {
+        "lambda": 0.25,
+        "validation_gain": 2493,
+        "validation_worst_station_loss": 18,
+        "holdout_total_feasible": 1678,
+        "holdout_net_vs_frozen": 3,
+        "holdout_worst_station_loss": 15,
+        "holdout_gross_station_loss": 19,
+        "holdout_stations_loss_ge5": 1,
+        "new_cross_feasible": 12,
+        "selected_by_original_rule": false
+      },
+      {
+        "lambda": 0.5,
+        "validation_gain": 2459,
+        "validation_worst_station_loss": 0,
+        "holdout_total_feasible": 1675,
+        "holdout_net_vs_frozen": 0,
+        "holdout_worst_station_loss": 0,
+        "holdout_gross_station_loss": 0,
+        "holdout_stations_loss_ge5": 0,
+        "new_cross_feasible": 0,
+        "selected_by_original_rule": false
+      },
+      {
+        "lambda": 1.0,
+        "validation_gain": 2459,
+        "validation_worst_station_loss": 0,
+        "holdout_total_feasible": 1675,
+        "holdout_net_vs_frozen": 0,
+        "holdout_worst_station_loss": 0,
+        "holdout_gross_station_loss": 0,
+        "holdout_stations_loss_ge5": 0,
+        "new_cross_feasible": 0,
+        "selected_by_original_rule": false
+      },
+      {
+        "lambda": 2.0,
+        "validation_gain": 2459,
+        "validation_worst_station_loss": 0,
+        "holdout_total_feasible": 1675,
+        "holdout_net_vs_frozen": 0,
+        "holdout_worst_station_loss": 0,
+        "holdout_gross_station_loss": 0,
+        "holdout_stations_loss_ge5": 0,
+        "new_cross_feasible": 0,
+        "selected_by_original_rule": false
+      },
+      {
+        "lambda": 4.0,
+        "validation_gain": 2459,
+        "validation_worst_station_loss": 0,
+        "holdout_total_feasible": 1675,
+        "holdout_net_vs_frozen": 0,
+        "holdout_worst_station_loss": 0,
+        "holdout_gross_station_loss": 0,
+        "holdout_stations_loss_ge5": 0,
+        "new_cross_feasible": 0,
+        "selected_by_original_rule": false
+      },
+      {
+        "lambda": 8.0,
+        "validation_gain": 2459,
+        "validation_worst_station_loss": 0,
+        "holdout_total_feasible": 1675,
+        "holdout_net_vs_frozen": 0,
+        "holdout_worst_station_loss": 0,
+        "holdout_gross_station_loss": 0,
+        "holdout_stations_loss_ge5": 0,
+        "new_cross_feasible": 0,
+        "selected_by_original_rule": false
+      }
+    ]
+  }
+}

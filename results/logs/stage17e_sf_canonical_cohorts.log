@@ -1,0 +1,30 @@
+[LIVE] Verified: san_francisco_2025-01.csv | rows: 33196
+[LIVE] Verified: san_francisco_2025-02.csv | rows: 30434
+[LIVE] Verified: san_francisco_2025-03.csv | rows: 30744
+[LIVE] Verified: san_francisco_2025-04.csv | rows: 29347
+[LIVE] Verified: san_francisco_2025-05.csv | rows: 30638
+[LIVE] Verified: san_francisco_2025-06.csv | rows: 29130
+[LIVE] Verified: san_francisco_2025-07.csv | rows: 29681
+[LIVE] Verified: san_francisco_2025-08.csv | rows: 30842
+[LIVE] Verified: san_francisco_2025-09.csv | rows: 30518
+[LIVE] Verified: san_francisco_2025-10.csv | rows: 31845
+[LIVE] Verified: san_francisco_2025-11.csv | rows: 29540
+[LIVE] Verified: san_francisco_2025-12.csv | rows: 33174
+
+========== STAGE 0.17E REPORT ==========
+STATUS: SF_INCIDENT_AND_RESPONSE_COHORTS_VERIFIED
+RESPONSE_COUNTS: {'all_response_rows': 369089, 'geocoded_rows': 369075, 'both_times_present_rows': 287886, 'valid_time_rows': 287854, 'geo_valid_time_rows': 287843}
+INCIDENT_COUNTS: {'incidents': 183325, 'multiunit_incidents': 107143, 'cross_split_incidents': 0, 'eligible_incidents': 172835, 'geocode_conflicts': 0, 'area_conflicts': 0, 'multiple_call_numbers': 0, 'train_incidents': 136782, 'holdout_incidents': 46543}
+SOURCE_MONTH_MISMATCHES: {}
+TOP_UNIT_CODE_PREFIXES: [('E', 92087), ('M', 82709), ('T', 26657), ('AM', 22133), ('B', 17167), ('SCRT', 14836), ('KM', 13108), ('RC', 5477), ('QRV', 5279), ('CP', 2417), ('RS', 1629), ('EMS', 1143), ('D', 989), ('SORT', 520), ('RA', 414)]
+UNPARSED_UNIT_CODE_EXAMPLES: [('CPLOG', 177), ('AP', 15), ('MP2605', 4), ('MP2602', 4), ('MP2601', 4), ('MP2603', 3), ('MP2604', 3), ('BARSEC', 1), ('DOT', 1)]
+INCIDENT_TABLE: results/tables/stage17e_sf_incident_cohorts.csv
+INCIDENT_SHA256: 1fefa578fdc7372b8a0a5e21f1118c23433500a3362791f7721ee0f4cc52175b
+RESPONSE_TABLE: results/tables/stage17e_sf_measured_unit_responses.csv
+RESPONSE_SHA256: bac3a7902ad806af4ae270ad1bbda85aa27e3e2e3071920f368143915cdf3f8e
+AUDIT: results/tables/stage17e_sf_canonical_cohorts_audit.json
+AUDIT_SHA256: 4226bf0e3a7432622a17bdc232962f294b0853dc71d1919bec8f03d9ae7b217e
+DEPARTURE_STATIONS_VERIFIED: NO
+SOURCE_DATA_MODIFIED: NO
+PRISM_MODIFIED: NO
+========== END ==========

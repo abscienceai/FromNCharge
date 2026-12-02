@@ -1,0 +1,44 @@
+{
+  "stage": "0.15B",
+  "status": "PAIRED_FACTORIAL_EFFECT_AUDIT_COMPLETED",
+  "generated_utc": "2026-11-08T04:00:28.605497+00:00",
+  "verified_source_stage15a_sha256": "ea2651a0433cc63daec4d693984cb3731ce6242301583d3dbc07d72100a178aa",
+  "verified_source_stage15a_results_sha256": "2c5272cb32808e628571138b0bc48fb960e3542c5ae44f2094a003749f02f9db",
+  "input_scenario_rows": 640,
+  "full_london_fire_stations": 101,
+  "full_holdout_pairs": 3096,
+  "paired_factorial_rows": 128,
+  "contrast_summary_rows": 64,
+  "paired_port_comparison_rows": 128,
+  "baseline_holdout_feasible_pairs": {
+    "('scenario_M', 0.15)": 0,
+    "('scenario_H', 0.25)": 2467
+  },
+  "road_detour_max_km": 3.497569,
+  "road_new_disconnect_max": 1,
+  "two_port_comparison_directions": {
+    "positive_holdout_delta_cases": 38,
+    "zero_holdout_delta_cases": 90
+  },
+  "paired_csv": "results/tables/stage15b_paired_failure_contrasts.csv",
+  "paired_sha256": "804b458fcffae11daa9c4af376a4985bb4e06c5a78b1ae608a5c8d4420865400",
+  "summary_csv": "results/tables/stage15b_contrast_summary.csv",
+  "summary_sha256": "4379052d6c395f0438bf3990088e84aaf5746ac31d3c3c0867ed6c7af0600374",
+  "ports_csv": "results/tables/stage15b_paired_port_comparison.csv",
+  "ports_sha256": "7d92a503c3cb8ebc8ca47bd48426d819709c688c2776ea876905c0a7338278f0",
+  "interpretation": "Descriptive differences in percentage points, not causal estimates. Paired site-loss masks are compared across intact and targeted-road-loss configurations. Factorial interaction = F(road+site)-F(road)-F(site)+F(neither).",
+  "limitations": [
+    "Only three masks at 50% and 90% site loss.",
+    "No statistical confidence intervals.",
+    "Vehicle, ports and travel speed are assumptions.",
+    "2025 missions combined with 2026 charger locations.",
+    "Road loss affects station-to-charger access, not incident travel.",
+    "Station-incident pairs are not independent observations.",
+    "No observed EV fleet mission outcome or real outages.",
+    "Holdout benefit can decline even when train benefit improves.",
+    "Factorial interaction is not physical causal synergy."
+  ],
+  "source_data_modified": false,
+  "road_graph_modified": false,
+  "previous_results_modified": false
+}

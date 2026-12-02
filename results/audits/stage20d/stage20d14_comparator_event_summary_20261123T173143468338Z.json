@@ -1,0 +1,66 @@
+{
+  "stage": "0.20D-14",
+  "status": "EVENT_LEVEL_REPLAY_PASS",
+  "input_sha256": {
+    "src/simulation/stage16d_equal164_singlemask.py": "129c196de6bc0dd8c3101f6bb745746ca6dff62230fedb6326bbf97534360fc8",
+    "src/simulation/stage15e_joint_dispatch_charge.py": "1a2a87e69453d2365b4dcfc5320f78a9c96ae6a576aa46a2c29a82b6998d8c63",
+    "results/tables/stage16d_london_equal164_charge_mission_scenarios.csv": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+    "results/tables/stage16cc_london_holdout_identity_manifest.csv": "b002d21997832490660a0a3a9b8b6bab96d47d0c3660b67f1cc900b1d4354f42"
+  },
+  "historical_sha256": {
+    "results/tables/stage16d_london_equal164_station_outcomes.csv": "ea37b0965174fc867a3e01e2e1f74c41feea63feacb0c1f58de09a3b1605466c",
+    "results/tables/stage16d_equal164_charging_checkpoints/corridor_q75__equal164__rep00_audit.json": "58202178c8c446c7acf36a61f264c18f37fd373a861b223174c44bec33029c97",
+    "results/tables/stage16d_equal164_charging_checkpoints/corridor_q75__equal164__rep00_scenarios.csv": "531ac170912c4d3f75f1a144364e6e33573b7b909fc2ba4acdce40bf68570b12",
+    "results/tables/stage16d_equal164_charging_checkpoints/corridor_q75__equal164__rep00_stations.csv": "8329b33bfae35f68b7b7080b8f65ac4706106c77f4340475658f81740ffccde8"
+  },
+  "comparator_selection_sha256": "1e469699db56fa89885cd02fd46cce2b3fc1a86a09917e6acb500a0660258622",
+  "shadow_engine_sha256": "5b2596b5f0b5d0fa94d812bb0fe0826fed8cf389b5834dfcf940dc73def927e3",
+  "shadow_engine_used": true,
+  "historical_results_modified": false,
+  "checkpoint_directory": "results/audits/stage20d/stage20d14_comparator_checkpoints_20261123T173102950753Z",
+  "holdout_pairs_per_case": 3096,
+  "targets": [
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "site_loss_fraction": 0.9,
+      "site_replicate": 1,
+      "ports_per_site": 1,
+      "profile": "scenario_H",
+      "starting_soc": 0.25,
+      "frozen_feasible": 2620,
+      "refitted_feasible": 2620,
+      "net_pairs": 0,
+      "lost_pairs": 2,
+      "gained_pairs": 2,
+      "lost_distinct_incidents": 2,
+      "gained_distinct_incidents": 2,
+      "assignment_changed_stations": 2,
+      "losses_with_site_change": 2,
+      "gains_with_site_change": 2
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "site_loss_fraction": 0.9,
+      "site_replicate": 3,
+      "ports_per_site": 2,
+      "profile": "scenario_M",
+      "starting_soc": 0.15,
+      "frozen_feasible": 2015,
+      "refitted_feasible": 2016,
+      "net_pairs": 1,
+      "lost_pairs": 2,
+      "gained_pairs": 3,
+      "lost_distinct_incidents": 2,
+      "gained_distinct_incidents": 3,
+      "assignment_changed_stations": 10,
+      "losses_with_site_change": 2,
+      "gains_with_site_change": 3
+    }
+  ],
+  "limitations": [
+    "Results concern modelled station-incident pairs.",
+    "They are not observed emergency EV failures.",
+    "One incident can occur in multiple station pairs.",
+    "Site reassignment is not alone proof of causality."
+  ]
+}

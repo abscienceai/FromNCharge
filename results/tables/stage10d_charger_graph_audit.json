@@ -1,0 +1,150 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.10D",
+  "generated_utc": "2026-11-07T23:24:04.399712+00:00",
+  "charger_snap": {
+    "london": {
+      "status": "SNAP_AUDITED",
+      "source_sha256": "40f902dcc3e541e2af13b8a1235d8335522f807a5953c1515d980e13217e9cc3",
+      "source_rows": 583,
+      "duplicate_source_ids": 0,
+      "valid_coordinates": 583,
+      "invalid_coordinates": 0,
+      "snapped_within_3km": 583,
+      "not_snapped": 0,
+      "within_150m": 582,
+      "within_500m": 583,
+      "over_500m": 0,
+      "median_m": 9.39,
+      "max_m": 409.28,
+      "public_available_us_station_candidates": null,
+      "over_500m_examples": [],
+      "csv_file": "results/tables/london_charging_road_snap.csv",
+      "csv_sha256": "61de2b86c7406e6735715ba453a0c820f702b7a3ed6d36cc733a1457e0c11a18",
+      "routing_access_validated": false,
+      "live_availability_validated": false
+    },
+    "berlin": {
+      "status": "SNAP_AUDITED",
+      "source_sha256": "cdd8e38f1fa7e8512bd97caa8cf77e9f875436be1f8fe3fe1f2bd9789a504c5b",
+      "source_rows": 4953,
+      "duplicate_source_ids": 0,
+      "valid_coordinates": 4953,
+      "invalid_coordinates": 0,
+      "snapped_within_3km": 4953,
+      "not_snapped": 0,
+      "within_150m": 4951,
+      "within_500m": 4951,
+      "over_500m": 2,
+      "median_m": 12.44,
+      "max_m": 3328.63,
+      "public_available_us_station_candidates": null,
+      "over_500m_examples": [
+        {
+          "id": "BNA:csv_row_43382",
+          "distance_m": 511.0
+        },
+        {
+          "id": "BNA:csv_row_45123",
+          "distance_m": 3328.6
+        }
+      ],
+      "csv_file": "results/tables/berlin_charging_road_snap.csv",
+      "csv_sha256": "7f512ae7fec51b214362ffeee1ca8a0c87c7644bf5aa826e52d7341eb1d90eb9",
+      "routing_access_validated": false,
+      "live_availability_validated": false
+    },
+    "seattle": {
+      "status": "SNAP_AUDITED",
+      "source_sha256": "7b0e4a47282927f2f21b362c50d876ae86bad2adb64e2f96fa1ec5f0724eea20",
+      "source_rows": 1814,
+      "duplicate_source_ids": 0,
+      "valid_coordinates": 1814,
+      "invalid_coordinates": 0,
+      "snapped_within_3km": 1814,
+      "not_snapped": 0,
+      "within_150m": 1808,
+      "within_500m": 1811,
+      "over_500m": 3,
+      "median_m": 20.66,
+      "max_m": 962.59,
+      "public_available_us_station_candidates": 1705,
+      "over_500m_examples": [
+        {
+          "id": "AFDC:77671",
+          "distance_m": 719.0
+        },
+        {
+          "id": "AFDC:77674",
+          "distance_m": 719.0
+        },
+        {
+          "id": "AFDC:443085",
+          "distance_m": 962.6
+        }
+      ],
+      "csv_file": "results/tables/seattle_charging_road_snap.csv",
+      "csv_sha256": "3b998d15e2ed065b7ebc380c2c94dfc1a657623feddda4924c32ba411aea7c70",
+      "routing_access_validated": false,
+      "live_availability_validated": false
+    },
+    "san_francisco": {
+      "status": "SNAP_AUDITED",
+      "source_sha256": "26ffc2c19331cab48802bcccb85737eef6d6a1c8a3f4b1dd28c5b4abbb0c9fe0",
+      "source_rows": 3244,
+      "duplicate_source_ids": 0,
+      "valid_coordinates": 3244,
+      "invalid_coordinates": 0,
+      "snapped_within_3km": 3244,
+      "not_snapped": 0,
+      "within_150m": 3203,
+      "within_500m": 3242,
+      "over_500m": 2,
+      "median_m": 21.17,
+      "max_m": 1985.56,
+      "public_available_us_station_candidates": 3044,
+      "over_500m_examples": [
+        {
+          "id": "AFDC:184471",
+          "distance_m": 646.4
+        },
+        {
+          "id": "AFDC:374790",
+          "distance_m": 1985.6
+        }
+      ],
+      "csv_file": "results/tables/san_francisco_charging_road_snap.csv",
+      "csv_sha256": "34b7216a14ec8e1f623be8e401d1906336a5df7edb1d13cbb3eaed61cb7b385e",
+      "routing_access_validated": false,
+      "live_availability_validated": false
+    }
+  },
+  "london_incident_schema": {
+    "status": "SCHEMA_INSPECTED",
+    "table": "incidents",
+    "total_rows": 385142,
+    "latitude_column": "lat",
+    "longitude_column": "lon",
+    "incident_id_column": "incident_number",
+    "date_or_year_column": "cal_year",
+    "all_columns": [
+      "incident_number",
+      "date_of_call_raw",
+      "cal_year",
+      "incident_group",
+      "stop_code",
+      "special_service_type",
+      "borough",
+      "lat",
+      "lon",
+      "has_valid_coordinates",
+      "outside_london_bbox"
+    ],
+    "incident_snapping_started": false
+  },
+  "synthetic_records_created": false,
+  "raw_files_modified": false,
+  "existing_road_graphs_modified": false,
+  "official_city_boundaries_applied": false,
+  "real_time_charger_occupancy_known": false
+}

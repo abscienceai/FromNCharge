@@ -1,0 +1,783 @@
+{
+  "stage": "0.16C-A",
+  "status": "LONDON_EDGE_BUDGET_SOURCE_PREFLIGHT_VERIFIED",
+  "generated_utc": "2026-11-08T21:37:47.141393+00:00",
+  "project_root": ".",
+  "required_sources": {
+    "stage15a_audit": {
+      "exists": true,
+      "path": "results/tables/stage15a_full_london_joint_audit.json",
+      "bytes": 3301,
+      "sha256": "ea2651a0433cc63daec4d693984cb3731ce6242301583d3dbc07d72100a178aa",
+      "schema": {
+        "keys": [
+          "stage",
+          "status",
+          "created_utc",
+          "station_count",
+          "verified_2025_pairs",
+          "train_pairs",
+          "holdout_pairs",
+          "unverified_2026_charger_site_proxies",
+          "target_anchor_arcs_unique",
+          "prior_pilot_anchor_arcs_reused",
+          "road_graph_variants",
+          "site_loss_masks",
+          "geography_scenarios",
+          "scenario_rows",
+          "ports_per_proxy_assumed",
+          "vehicle_soc_scenarios",
+          "measured_charge_sources",
+          "reserve_policies",
+          "baseline_matrix_error_metres",
+          "arrive_before_charging_slot_enforced",
+          "charge_duration_min",
+          "maximum_pre_event_service_min",
+          "train_only_assignment",
+          "heldout_outcomes_not_used_to_choose_sites",
+          "road_closures_observed",
+          "charger_outages_observed",
+          "chargers_verified_operational",
+          "electric_fire_fleet_observed",
+          "real_mission_completion_observed",
+          "source_stage13a_audit_sha256",
+          "source_stage13b_audit_sha256",
+          "source_stage14b_audit_sha256",
+          "source_stage14d_audit_sha256",
+          "source_stage14e_audit_sha256",
+          "source_stage14e_program_sha256",
+          "anchors_csv",
+          "anchors_sha256",
+          "detours_csv",
+          "detours_sha256",
+          "results_csv",
+          "results_sha256",
+          "limitations",
+          "raw_source_files_modified",
+          "road_graph_modified"
+        ],
+        "value_preview": {
+          "stage": "0.15A",
+          "status": "FULL_101_STATION_JOINT_COUNTERFACTUAL_STRESS_COMPLETED",
+          "created_utc": "2026-11-08T03:21:22.316093+00:00",
+          "station_count": 101,
+          "verified_2025_pairs": 16480,
+          "train_pairs": 13384,
+          "holdout_pairs": 3096,
+          "unverified_2026_charger_site_proxies": 357,
+          "target_anchor_arcs_unique": 101,
+          "prior_pilot_anchor_arcs_reused": 20,
+          "road_graph_variants": 5,
+          "site_loss_masks": 8,
+          "geography_scenarios": 40,
+          "scenario_rows": 640,
+          "ports_per_proxy_assumed": {
+            "kind": "list",
+            "length": 2,
+            "first": "1"
+          },
+          "vehicle_soc_scenarios": {
+            "kind": "list",
+            "length": 2,
+            "first": "['scenario_M', 0.15]"
+          },
+          "measured_charge_sources": {
+            "kind": "dict",
+            "keys": [
+              "EPFL",
+              "KIT"
+            ]
+          },
+          "reserve_policies": {
+            "kind": "list",
+            "length": 2,
+            "first": "physical_nonnegative"
+          },
+          "baseline_matrix_error_metres": 0.0004999984485039022,
+          "arrive_before_charging_slot_enforced": true,
+          "charge_duration_min": 15,
+          "maximum_pre_event_service_min": 60,
+          "train_only_assignment": true,
+          "heldout_outcomes_not_used_to_choose_sites": true,
+          "road_closures_observed": false,
+          "charger_outages_observed": false,
+          "chargers_verified_operational": false,
+          "electric_fire_fleet_observed": false,
+          "real_mission_completion_observed": false,
+          "source_stage13a_audit_sha256": "b5b61155c8f668a2a0ab64caa304f55383d84a4dc7c948fa938f70f5bbc2dffc",
+          "source_stage13b_audit_sha256": "438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e",
+          "source_stage14b_audit_sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+          "source_stage14d_audit_sha256": "d1043d07b6f2bbd618fee07e336a5ba9ce0107ac41a443e88dbaa58e3d1acb0f",
+          "source_stage14e_audit_sha256": "ab474c5b7e31463953947b1a46e1438e0a55415b4a52a6423668c6aa5a2f7fcc",
+          "source_stage14e_program_sha256": "b10dc33281a784665615f6d1a9c4aa177bcf561aab490844b67134ae2cfa97eb",
+          "anchors_csv": "results/tables/stage15a_full_london_targeted_arcs.csv",
+          "anchors_sha256": "2f09296e51fe71b97f11430656589756757018bd0d9c176293110b0416af1d2b",
+          "detours_csv": "results/tables/stage15a_full_london_detours.csv",
+          "detours_sha256": "361c1127c2602d4464f12e92264d07fad21716cc051ee92f523ea94f7705cbe7",
+          "results_csv": "results/tables/stage15a_full_london_joint_stress.csv",
+          "results_sha256": "2c5272cb32808e628571138b0bc48fb960e3542c5ae44f2094a003749f02f9db",
+          "limitations": {
+            "kind": "list",
+            "length": 12,
+            "first": "101-station full London model with unverified 2026 charger proxies."
+          },
+          "raw_source_files_modified": false,
+          "road_graph_modified": false
+        }
+      }
+    },
+    "stage15a_target_arcs": {
+      "exists": true,
+      "path": "results/tables/stage15a_full_london_targeted_arcs.csv",
+      "bytes": 5996,
+      "sha256": "2f09296e51fe71b97f11430656589756757018bd0d9c176293110b0416af1d2b",
+      "schema": {
+        "rows": 101,
+        "columns": [
+          "station_name",
+          "source_graph_node_index",
+          "target_graph_node_index",
+          "anchor_selection_method",
+          "duplicate_across_stations",
+          "real_observed_closure"
+        ],
+        "examples": [
+          {
+            "station_name": "Acton",
+            "source_graph_node_index": "1025800",
+            "target_graph_node_index": "745157",
+            "anchor_selection_method": "BASELINE_NEAREST_ROUNDTRIP_PATH",
+            "duplicate_across_stations": "0",
+            "real_observed_closure": "0"
+          },
+          {
+            "station_name": "Addington",
+            "source_graph_node_index": "234335",
+            "target_graph_node_index": "895127",
+            "anchor_selection_method": "BASELINE_NEAREST_ROUNDTRIP_PATH",
+            "duplicate_across_stations": "0",
+            "real_observed_closure": "0"
+          },
+          {
+            "station_name": "Barking",
+            "source_graph_node_index": "858290",
+            "target_graph_node_index": "905592",
+            "anchor_selection_method": "STAGE14D_PILOT_ANCHOR",
+            "duplicate_across_stations": "0",
+            "real_observed_closure": "0"
+          }
+        ]
+      }
+    },
+    "stage16b_audit": {
+      "exists": true,
+      "path": "results/tables/stage16b_topology_mechanism_audit.json",
+      "bytes": 1471,
+      "sha256": "2c43469d06ba50a08af57b44361b8ea9783ff8ab2342b7732c578ac5cb9dfed0",
+      "schema": {
+        "keys": [
+          "stage",
+          "status",
+          "utc",
+          "stations",
+          "holdout_pairs",
+          "road_variants",
+          "scenario_cells_reused",
+          "paired_decomposition_groups",
+          "exact_stage16a_summary_checks",
+          "stage15d_incident_geometry_checks",
+          "original_mission_distance_max_error_m",
+          "original_station_site_matrix_max_error_m",
+          "source_stage16a_audit_sha256",
+          "network_csv",
+          "network_sha256",
+          "mechanisms_csv",
+          "mechanisms_sha256",
+          "limitations",
+          "raw_sources_modified",
+          "earlier_results_modified",
+          "manuscript_modified"
+        ],
+        "value_preview": {
+          "stage": "0.16B",
+          "status": "ROAD_TOPOLOGY_AND_PAIRED_MECHANISMS_VERIFIED",
+          "utc": "2026-11-08T06:02:28.721363+00:00",
+          "stations": 101,
+          "holdout_pairs": 3096,
+          "road_variants": 6,
+          "scenario_cells_reused": 624,
+          "paired_decomposition_groups": 80,
+          "exact_stage16a_summary_checks": 80,
+          "stage15d_incident_geometry_checks": 3096,
+          "original_mission_distance_max_error_m": 0.0,
+          "original_station_site_matrix_max_error_m": 0.0004999984485039022,
+          "source_stage16a_audit_sha256": "bbedd98b2011d3ea7898ebaef0e03c1adbe36649117e9d6ed08f1acc26034b07",
+          "network_csv": "results/tables/stage16b_road_network_diagnostics.csv",
+          "network_sha256": "1b29ba600876aa4624a0637ed30c1c97ca255db4772cbe68216ef865655985ae",
+          "mechanisms_csv": "results/tables/stage16b_paired_road_mechanisms.csv",
+          "mechanisms_sha256": "8a086918733bc918aefe728a8d6e3f78061ba25392bc731c9c5957ce8f1d4228",
+          "limitations": {
+            "kind": "list",
+            "length": 6,
+            "first": "Road sets are constructed corridor scenarios, not observed failures."
+          },
+          "raw_sources_modified": false,
+          "earlier_results_modified": false,
+          "manuscript_modified": false
+        }
+      }
+    },
+    "stage16b_road_diagnostics": {
+      "exists": true,
+      "path": "results/tables/stage16b_road_network_diagnostics.csv",
+      "bytes": 1091,
+      "sha256": "1b29ba600876aa4624a0637ed30c1c97ca255db4772cbe68216ef865655985ae",
+      "schema": {
+        "rows": 6,
+        "columns": [
+          "road_variant",
+          "targeted_directed_edges",
+          "directed_graph_edges_removed",
+          "median_selected_corridor_position",
+          "median_edge_source_outdegree",
+          "median_edge_target_indegree",
+          "station_site_pairs",
+          "station_site_newly_inaccessible_pairs",
+          "station_site_pairs_roundtrip_detoured_over_10m",
+          "station_site_median_extra_km_reachable",
+          "station_site_p95_extra_km_reachable",
+          "stations_without_any_reachable_site",
+          "holdout_mission_pairs",
+          "holdout_newly_unreachable_pairs",
+          "holdout_detoured_over_10m_pairs",
+          "holdout_median_extra_km_reachable",
+          "holdout_p95_extra_km_reachable",
+          "observed_road_outages"
+        ],
+        "examples": [
+          {
+            "road_variant": "intact",
+            "targeted_directed_edges": "0",
+            "directed_graph_edges_removed": "0",
+            "median_selected_corridor_position": "",
+            "median_edge_source_outdegree": "",
+            "median_edge_target_indegree": "",
+            "station_site_pairs": "36057",
+            "station_site_newly_inaccessible_pairs": "0",
+            "station_site_pairs_roundtrip_detoured_over_10m": "0",
+            "station_site_median_extra_km_reachable": "0.0",
+            "station_site_p95_extra_km_reachable": "0.0",
+            "stations_without_any_reachable_site": "0",
+            "holdout_mission_pairs": "3096",
+            "holdout_newly_unreachable_pairs": "0",
+            "holdout_detoured_over_10m_pairs": "0",
+            "holdout_median_extra_km_reachable": "0.0",
+            "holdout_p95_extra_km_reachable": "0.0",
+            "observed_road_outages": "0"
+          },
+          {
+            "road_variant": "original101",
+            "targeted_directed_edges": "101",
+            "directed_graph_edges_removed": "168",
+            "median_selected_corridor_position": "",
+            "median_edge_source_outdegree": "2.0",
+            "median_edge_target_indegree": "2.0",
+            "station_site_pairs": "36057",
+            "station_site_newly_inaccessible_pairs": "357",
+            "station_site_pairs_roundtrip_detoured_over_10m": "23060",
+            "station_site_median_extra_km_reachable": "0.139344",
+            "station_site_p95_extra_km_reachable": "1.908369",
+            "stations_without_any_reachable_site": "1",
+            "holdout_mission_pairs": "3096",
+            "holdout_newly_unreachable_pairs": "21",
+            "holdout_detoured_over_10m_pairs": "726",
+            "holdout_median_extra_km_reachable": "0.0",
+            "holdout_p95_extra_km_reachable": "0.979813",
+            "observed_road_outages": "0"
+          },
+          {
+            "road_variant": "corridor_q25",
+            "targeted_directed_edges": "101",
+            "directed_graph_edges_removed": "175",
+            "median_selected_corridor_position": "0.25",
+            "median_edge_source_outdegree": "2.0",
+            "median_edge_target_indegree": "2.0",
+            "station_site_pairs": "36057",
+            "station_site_newly_inaccessible_pairs": "1071",
+            "station_site_pairs_roundtrip_detoured_over_10m": "24996",
+            "station_site_median_extra_km_reachable": "0.237334",
+            "station_site_p95_extra_km_reachable": "1.796696",
+            "stations_without_any_reachable_site": "3",
+            "holdout_mission_pairs": "3096",
+            "holdout_newly_unreachable_pairs": "75",
+            "holdout_detoured_over_10m_pairs": "1028",
+            "holdout_median_extra_km_reachable": "0.0",
+            "holdout_p95_extra_km_reachable": "1.18481",
+            "observed_road_outages": "0"
+          },
+          {
+            "road_variant": "corridor_q50",
+            "targeted_directed_edges": "101",
+            "directed_graph_edges_removed": "167",
+            "median_selected_corridor_position": "0.496094",
+            "median_edge_source_outdegree": "2.0",
+            "median_edge_target_indegree": "2.0",
+            "station_site_pairs": "36057",
+            "station_site_newly_inaccessible_pairs": "0",
+            "station_site_pairs_roundtrip_detoured_over_10m": "24065",
+            "station_site_median_extra_km_reachable": "0.159185",
+            "station_site_p95_extra_km_reachable": "1.597605",
+            "stations_without_any_reachable_site": "0",
+            "holdout_mission_pairs": "3096",
+            "holdout_newly_unreachable_pairs": "2",
+            "holdout_detoured_over_10m_pairs": "706",
+            "holdout_median_extra_km_reachable": "0.0",
+            "holdout_p95_extra_km_reachable": "0.721417",
+            "observed_road_outages": "0"
+          },
+          {
+            "road_variant": "corridor_q75",
+            "targeted_directed_edges": "101",
+            "directed_graph_edges_removed": "173",
+            "median_selected_corridor_position": "0.75",
+            "median_edge_source_outdegree": "2.0",
+            "median_edge_target_indegree": "2.0",
+            "station_site_pairs": "36057",
+            "station_site_newly_inaccessible_pairs": "505",
+            "station_site_pairs_roundtrip_detoured_over_10m": "20035",
+            "station_site_median_extra_km_reachable": "0.077721",
+            "station_site_p95_extra_km_reachable": "1.409043",
+            "stations_without_any_reachable_site": "0",
+            "holdout_mission_pairs": "3096",
+            "holdout_newly_unreachable_pairs": "0",
+            "holdout_detoured_over_10m_pairs": "406",
+            "holdout_median_extra_km_reachable": "0.0",
+            "holdout_p95_extra_km_reachable": "0.585633",
+            "observed_road_outages": "0"
+          },
+          {
+            "road_variant": "corridor_q50_repeat",
+            "targeted_directed_edges": "101",
+            "directed_graph_edges_removed": "164",
+            "median_selected_corridor_position": "0.495",
+            "median_edge_source_outdegree": "2.0",
+            "median_edge_target_indegree": "2.0",
+            "station_site_pairs": "36057",
+            "station_site_newly_inaccessible_pairs": "0",
+            "station_site_pairs_roundtrip_detoured_over_10m": "23886",
+            "station_site_median_extra_km_reachable": "0.156727",
+            "station_site_p95_extra_km_reachable": "1.563703",
+            "stations_without_any_reachable_site": "0",
+            "holdout_mission_pairs": "3096",
+            "holdout_newly_unreachable_pairs": "0",
+            "holdout_detoured_over_10m_pairs": "710",
+            "holdout_median_extra_km_reachable": "0.0",
+            "holdout_p95_extra_km_reachable": "0.725951",
+            "observed_road_outages": "0"
+          }
+        ]
+      }
+    },
+    "stage16b_mechanisms": {
+      "exists": true,
+      "path": "results/tables/stage16b_paired_road_mechanisms.csv",
+      "bytes": 13578,
+      "sha256": "8a086918733bc918aefe728a8d6e3f78061ba25392bc731c9c5957ce8f1d4228",
+      "schema": {
+        "rows": 80,
+        "columns": [
+          "road_variant",
+          "site_loss_fraction",
+          "ports_per_site",
+          "vehicle_profile",
+          "mask_replicates",
+          "charger_access_mean_pp",
+          "charger_access_median_pp",
+          "charger_access_min_pp",
+          "charger_access_max_pp",
+          "dispatch_route_mean_pp",
+          "dispatch_route_median_pp",
+          "dispatch_route_min_pp",
+          "dispatch_route_max_pp",
+          "train_refit_mean_pp",
+          "train_refit_median_pp",
+          "train_refit_min_pp",
+          "train_refit_max_pp",
+          "total_mean_pp",
+          "total_median_pp",
+          "total_min_pp",
+          "total_max_pp"
+        ],
+        "examples": [
+          {
+            "road_variant": "corridor_q25",
+            "site_loss_fraction": "0.0",
+            "ports_per_site": "1",
+            "vehicle_profile": "scenario_H",
+            "mask_replicates": "1",
+            "charger_access_mean_pp": "-1.421189",
+            "charger_access_median_pp": "-1.421189",
+            "charger_access_min_pp": "-1.421189",
+            "charger_access_max_pp": "-1.421189",
+            "dispatch_route_mean_pp": "-2.293282",
+            "dispatch_route_median_pp": "-2.293282",
+            "dispatch_route_min_pp": "-2.293282",
+            "dispatch_route_max_pp": "-2.293282",
+            "train_refit_mean_pp": "0.0",
+            "train_refit_median_pp": "0.0",
+            "train_refit_min_pp": "0.0",
+            "train_refit_max_pp": "0.0",
+            "total_mean_pp": "-3.71447",
+            "total_median_pp": "-3.71447",
+            "total_min_pp": "-3.71447",
+            "total_max_pp": "-3.71447"
+          },
+          {
+            "road_variant": "corridor_q25",
+            "site_loss_fraction": "0.0",
+            "ports_per_site": "1",
+            "vehicle_profile": "scenario_M",
+            "mask_replicates": "1",
+            "charger_access_mean_pp": "-3.71447",
+            "charger_access_median_pp": "-3.71447",
+            "charger_access_min_pp": "-3.71447",
+            "charger_access_max_pp": "-3.71447",
+            "dispatch_route_mean_pp": "-0.645995",
+            "dispatch_route_median_pp": "-0.645995",
+            "dispatch_route_min_pp": "-0.645995",
+            "dispatch_route_max_pp": "-0.645995",
+            "train_refit_mean_pp": "0.0",
+            "train_refit_median_pp": "0.0",
+            "train_refit_min_pp": "0.0",
+            "train_refit_max_pp": "0.0",
+            "total_mean_pp": "-4.360465",
+            "total_median_pp": "-4.360465",
+            "total_min_pp": "-4.360465",
+            "total_max_pp": "-4.360465"
+          },
+          {
+            "road_variant": "corridor_q25",
+            "site_loss_fraction": "0.0",
+            "ports_per_site": "2",
+            "vehicle_profile": "scenario_H",
+            "mask_replicates": "1",
+            "charger_access_mean_pp": "-1.453488",
+            "charger_access_median_pp": "-1.453488",
+            "charger_access_min_pp": "-1.453488",
+            "charger_access_max_pp": "-1.453488",
+            "dispatch_route_mean_pp": "-2.293282",
+            "dispatch_route_median_pp": "-2.293282",
+            "dispatch_route_min_pp": "-2.293282",
+            "dispatch_route_max_pp": "-2.293282",
+            "train_refit_mean_pp": "0.0",
+            "train_refit_median_pp": "0.0",
+            "train_refit_min_pp": "0.0",
+            "train_refit_max_pp": "0.0",
+            "total_mean_pp": "-3.74677",
+            "total_median_pp": "-3.74677",
+            "total_min_pp": "-3.74677",
+            "total_max_pp": "-3.74677"
+          }
+        ]
+      }
+    },
+    "stage16a_audit": {
+      "exists": true,
+      "path": "results/tables/stage16a_anchor_mask_audit.json",
+      "bytes": 2419,
+      "sha256": "bbedd98b2011d3ea7898ebaef0e03c1adbe36649117e9d6ed08f1acc26034b07",
+      "schema": {
+        "keys": [
+          "stage",
+          "status",
+          "created_utc",
+          "fire_stations",
+          "full_station_incident_pairs",
+          "holdout_pairs",
+          "road_variants",
+          "alternative_target_road_variants",
+          "target_arcs_per_failed_road_variant",
+          "charger_site_masks",
+          "scenario_results",
+          "paired_road_summaries",
+          "exact_stage15g_scenario_controls",
+          "exact_stage15d_baseline_controls",
+          "graph_matrix_error_m",
+          "input_stage15a_audit_sha256",
+          "input_stage15d_audit_sha256",
+          "input_stage15g_audit_sha256",
+          "input_stage15i_audit_sha256",
+          "script_sha256",
+          "alternatives_csv",
+          "alternatives_sha256",
+          "site_masks_csv",
+          "site_masks_sha256",
+          "scenarios_csv",
+          "scenarios_sha256",
+          "summary_csv",
+          "summary_sha256",
+          "scientific_caveats",
+          "source_data_modified",
+          "previous_results_modified",
+          "manuscript_modified"
+        ],
+        "value_preview": {
+          "stage": "0.16A",
+          "status": "ALTERNATE_ROAD_ANCHOR_AND_SITE_MASK_SENSITIVITY_VERIFIED",
+          "created_utc": "2026-11-08T05:40:25.638479+00:00",
+          "fire_stations": 101,
+          "full_station_incident_pairs": 16480,
+          "holdout_pairs": 3096,
+          "road_variants": 6,
+          "alternative_target_road_variants": 4,
+          "target_arcs_per_failed_road_variant": 101,
+          "charger_site_masks": 26,
+          "scenario_results": 624,
+          "paired_road_summaries": 80,
+          "exact_stage15g_scenario_controls": 64,
+          "exact_stage15d_baseline_controls": 16,
+          "graph_matrix_error_m": 0.0004999984485039022,
+          "input_stage15a_audit_sha256": "ea2651a0433cc63daec4d693984cb3731ce6242301583d3dbc07d72100a178aa",
+          "input_stage15d_audit_sha256": "89617788b19730017ca6f2d5719e6a791050fb3fc21ca5c74b2c19a0a60aa3db",
+          "input_stage15g_audit_sha256": "68f27f21acc5b54cd0e59a9d3c258f60c4003442cd440d2fe1d3398a131ef125",
+          "input_stage15i_audit_sha256": "7b12945154be4e897892b3568bebf539ec287f8c7619129929ae5c6f56b89582",
+          "script_sha256": "e8d9e423a899530d033ad7b94044a19ff33efaf48274d28e5c47f16cc7efa892",
+          "alternatives_csv": "results/tables/stage16a_alternative_corridor_arcs.csv",
+          "alternatives_sha256": "fa4d43b223096781ddbc8bcaf9323ae3277d4c9514f18beb6c4889103c1d370a",
+          "site_masks_csv": "results/tables/stage16a_site_mask_manifest.csv",
+          "site_masks_sha256": "a4765e66e8dea73dad31f5b9bf780e1e596211c90d12d095bafd0f59bd02165c",
+          "scenarios_csv": "results/tables/stage16a_anchor_mask_sensitivity.csv",
+          "scenarios_sha256": "2bc77eb00834c4f0e1a8d78948794c97793b817cb5747d5a64c58bb10652c0de",
+          "summary_csv": "results/tables/stage16a_paired_road_effects.csv",
+          "summary_sha256": "3d7e753e57e978441061b253c4bd9e955531cd832388842e5fd40b40c85ff49f",
+          "scientific_caveats": {
+            "kind": "list",
+            "length": 8,
+            "first": "Alternative links are selected along charging corridors, not matched on network criticality."
+          },
+          "source_data_modified": false,
+          "previous_results_modified": false,
+          "manuscript_modified": false
+        }
+      }
+    },
+    "stage15d_audit": {
+      "exists": true,
+      "path": "results/tables/stage15d_dispatch_routes_audit.json",
+      "bytes": 1762,
+      "sha256": "89617788b19730017ca6f2d5719e6a791050fb3fc21ca5c74b2c19a0a60aa3db",
+      "schema": {
+        "keys": [
+          "stage",
+          "status",
+          "utc",
+          "stations",
+          "unique_incidents",
+          "real_station_incident_pairs",
+          "holdout_pairs",
+          "train_pairs",
+          "road_graph_variants",
+          "targeted_arcs",
+          "pair_diagnostic_rows",
+          "mission_feasibility_summary_rows",
+          "baseline_max_outbound_distance_error_m",
+          "baseline_max_return_distance_error_m",
+          "original_no_charge_baseline_checks",
+          "detour_outbound_speed_kmh_assumed",
+          "return_time_proxy_slope_s_per_km",
+          "source_stage13a_sha256",
+          "source_stage15a_sha256",
+          "source_stage15c_sha256",
+          "details_csv",
+          "details_sha256",
+          "summary_csv",
+          "summary_sha256",
+          "caveats",
+          "original_road_graph_modified",
+          "raw_sources_modified",
+          "manuscript_modified"
+        ],
+        "value_preview": {
+          "stage": "0.15D",
+          "status": "DISPATCH_ROUTE_RECOMPUTATION_VALIDATED",
+          "utc": "2026-11-08T04:24:38.392509+00:00",
+          "stations": 101,
+          "unique_incidents": 13328,
+          "real_station_incident_pairs": 16480,
+          "holdout_pairs": 3096,
+          "train_pairs": 13384,
+          "road_graph_variants": 5,
+          "targeted_arcs": 101,
+          "pair_diagnostic_rows": 82400,
+          "mission_feasibility_summary_rows": 40,
+          "baseline_max_outbound_distance_error_m": 0.0,
+          "baseline_max_return_distance_error_m": 0.0,
+          "original_no_charge_baseline_checks": 8,
+          "detour_outbound_speed_kmh_assumed": 30.0,
+          "return_time_proxy_slope_s_per_km": 67.02065,
+          "source_stage13a_sha256": "b5b61155c8f668a2a0ab64caa304f55383d84a4dc7c948fa938f70f5bbc2dffc",
+          "source_stage15a_sha256": "ea2651a0433cc63daec4d693984cb3731ce6242301583d3dbc07d72100a178aa",
+          "source_stage15c_sha256": "75717bdf0442829590739bb785168936de5916beee35fc6766c0aaec062e4b8d",
+          "details_csv": "results/tables/stage15d_dispatch_route_diagnostics.csv",
+          "details_sha256": "683f2f9a334423228f758ac0a9df8d8a4b144057e223e233b9e50757bab83c21",
+          "summary_csv": "results/tables/stage15d_dispatch_mission_sensitivity.csv",
+          "summary_sha256": "a89f5928d43710646e1721e5da00c1b1e3e7d3454e4ff83e7344eda37496d7ba",
+          "caveats": {
+            "kind": "list",
+            "length": 7,
+            "first": "Observed 2025 outbound times retained as baseline; added travel time modeled."
+          },
+          "original_road_graph_modified": false,
+          "raw_sources_modified": false,
+          "manuscript_modified": false
+        }
+      }
+    }
+  },
+  "candidate_source_modules": [
+    {
+      "path": "src/cities/stage10c_graphs.py",
+      "sha256": "a06fdca5b0fe8757c0fc9ff6f8dd2670ec2448ecfb7b4d6acb2bed4e564843c1",
+      "functions": [
+        "source_sha",
+        "distance",
+        "limits",
+        "make_db",
+        "build",
+        "quality",
+        "save_part",
+        "aggregate",
+        "main",
+        "inside",
+        "__init__",
+        "flush",
+        "way",
+        "finish"
+      ]
+    },
+    {
+      "path": "src/simulation/stage15a_full_london_joint.py",
+      "sha256": "6e65ba0ba259f1c7c345af42427c95fe851f81d15976adaf3633261b0fc47fc6",
+      "functions": [
+        "sha",
+        "trusted",
+        "read_csv",
+        "verify_load",
+        "select_target_arcs",
+        "reroute_with_progress",
+        "main"
+      ]
+    },
+    {
+      "path": "src/simulation/stage15d_dispatch_routes.py",
+      "sha256": "b1b9e554cc0f74d60be2e4471818ef2e7c4d92734ed7966236526ec405793caf",
+      "functions": [
+        "sha",
+        "rows",
+        "checked",
+        "write",
+        "multi_routes",
+        "main"
+      ]
+    },
+    {
+      "path": "src/simulation/stage16a_anchor_mask_robustness.py",
+      "sha256": "e8d9e423a899530d033ad7b94044a19ff33efaf48274d28e5c47f16cc7efa892",
+      "functions": [
+        "verified",
+        "save",
+        "arc_norm",
+        "make_alternatives",
+        "extended_masks",
+        "incident_details",
+        "gain_sum",
+        "original_index",
+        "main"
+      ]
+    },
+    {
+      "path": "src/simulation/stage16b_topology_mechanisms.py",
+      "sha256": "b8487f21838fc3457185184ae65e4200ce741585103477546d3684d5be8e1b62",
+      "functions": [
+        "digest",
+        "read",
+        "verify",
+        "save",
+        "key",
+        "pp",
+        "main"
+      ]
+    }
+  ],
+  "london_road_databases": [
+    {
+      "path": "data/processed/roads/london/london_roads.sqlite3",
+      "bytes": 278581248,
+      "tables": [
+        {
+          "name": "node_rtree",
+          "columns": [
+            "osm_id",
+            "min_lon",
+            "max_lon",
+            "min_lat",
+            "max_lat"
+          ]
+        },
+        {
+          "name": "node_rtree_node",
+          "columns": [
+            "nodeno",
+            "data"
+          ]
+        },
+        {
+          "name": "node_rtree_parent",
+          "columns": [
+            "nodeno",
+            "parentnode"
+          ]
+        },
+        {
+          "name": "node_rtree_rowid",
+          "columns": [
+            "rowid",
+            "nodeno"
+          ]
+        },
+        {
+          "name": "road_edges",
+          "columns": [
+            "edge_id",
+            "osm_way_id",
+            "segment_index",
+            "from_node",
+            "to_node",
+            "length_m",
+            "highway",
+            "oneway_tag",
+            "maxspeed_tag",
+            "bridge_tag",
+            "tunnel_tag"
+          ]
+        },
+        {
+          "name": "road_nodes",
+          "columns": [
+            "osm_id",
+            "lon",
+            "lat"
+          ]
+        }
+      ]
+    }
+  ],
+  "target_arcs": 101,
+  "road_diagnostic_rows": 6,
+  "paired_mechanism_rows": 80,
+  "source_data_modified": false,
+  "previous_results_modified": false,
+  "prism_modified": false,
+  "equal_arc_budget_rerouting_performed": false,
+  "real_road_failures_observed": false
+}

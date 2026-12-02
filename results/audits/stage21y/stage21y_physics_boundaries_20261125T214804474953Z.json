@@ -1,0 +1,170 @@
+{
+  "stage": "21Y-1",
+  "status": "PASS",
+  "synthetic_energy_tests": [
+    {
+      "case": "CLEAR_FEASIBLE",
+      "soc": 0.2,
+      "at_charger_kwh": 20.0,
+      "after_return_kwh": 38.0,
+      "physical_gain": 1,
+      "reserve_gain": 1,
+      "expected_physical": 1,
+      "expected_reserve": 1,
+      "passed": true
+    },
+    {
+      "case": "CHARGER_BELOW_RESERVE",
+      "soc": 0.2,
+      "at_charger_kwh": 14.0,
+      "after_return_kwh": 32.0,
+      "physical_gain": 1,
+      "reserve_gain": 0,
+      "expected_physical": 1,
+      "expected_reserve": 0,
+      "passed": true
+    },
+    {
+      "case": "RETURN_BELOW_RESERVE",
+      "soc": 0.2,
+      "at_charger_kwh": 20.0,
+      "after_return_kwh": 14.0,
+      "physical_gain": 1,
+      "reserve_gain": 0,
+      "expected_physical": 1,
+      "expected_reserve": 0,
+      "passed": true
+    },
+    {
+      "case": "NEGATIVE_AT_CHARGER",
+      "soc": 0.2,
+      "at_charger_kwh": -1.0,
+      "after_return_kwh": 17.0,
+      "physical_gain": 0,
+      "reserve_gain": 0,
+      "expected_physical": 0,
+      "expected_reserve": 0,
+      "passed": true
+    },
+    {
+      "case": "BOTH_LEGS_SAFE",
+      "soc": 0.2,
+      "at_charger_kwh": 19.0,
+      "after_return_kwh": 36.0,
+      "physical_gain": 1,
+      "reserve_gain": 1,
+      "expected_physical": 1,
+      "expected_reserve": 1,
+      "passed": true
+    },
+    {
+      "case": "SOC15_OUTBOUND_DEPLETION",
+      "soc": 0.15,
+      "at_charger_kwh": 14.0,
+      "after_return_kwh": 32.0,
+      "physical_gain": 1,
+      "reserve_gain": 0,
+      "expected_physical": 1,
+      "expected_reserve": 0,
+      "passed": true
+    },
+    {
+      "case": "SOC15_NO_TRAVEL",
+      "soc": 0.15,
+      "at_charger_kwh": 15.0,
+      "after_return_kwh": 33.0,
+      "physical_gain": 1,
+      "reserve_gain": 1,
+      "expected_physical": 1,
+      "expected_reserve": 1,
+      "passed": true
+    },
+    {
+      "case": "RETURN_EXACTLY_RESERVE",
+      "soc": 0.2,
+      "at_charger_kwh": 20.0,
+      "after_return_kwh": 15.0,
+      "physical_gain": 1,
+      "reserve_gain": 1,
+      "expected_physical": 1,
+      "expected_reserve": 1,
+      "passed": true
+    },
+    {
+      "case": "RETURN_NEGATIVE",
+      "soc": 0.2,
+      "at_charger_kwh": 20.0,
+      "after_return_kwh": -1.0,
+      "physical_gain": 0,
+      "reserve_gain": 0,
+      "expected_physical": 0,
+      "expected_reserve": 0,
+      "passed": true
+    },
+    {
+      "case": "CHARGER_EXACTLY_RESERVE",
+      "soc": 0.2,
+      "at_charger_kwh": 15.0,
+      "after_return_kwh": 33.0,
+      "physical_gain": 1,
+      "reserve_gain": 1,
+      "expected_physical": 1,
+      "expected_reserve": 1,
+      "passed": true
+    }
+  ],
+  "soc_monotonicity": [
+    {
+      "site_loss": 0.5,
+      "policy": "physical_nonnegative",
+      "holdout_values": [
+        2715,
+        3079,
+        3092
+      ],
+      "passed": true
+    },
+    {
+      "site_loss": 0.5,
+      "policy": "reserve_at_every_leg",
+      "holdout_values": [
+        0,
+        3079,
+        3092
+      ],
+      "passed": true
+    },
+    {
+      "site_loss": 0.9,
+      "policy": "physical_nonnegative",
+      "holdout_values": [
+        1594,
+        2900,
+        3087
+      ],
+      "passed": true
+    },
+    {
+      "site_loss": 0.9,
+      "policy": "reserve_at_every_leg",
+      "holdout_values": [
+        0,
+        2900,
+        3087
+      ],
+      "passed": true
+    }
+  ],
+  "source_hashes": {
+    "src/simulation/stage14e_joint_mission_capacity.py": "b10dc33281a784665615f6d1a9c4aa177bcf561aab490844b67134ae2cfa97eb",
+    "src/simulation/stage15e_joint_dispatch_charge.py": "1a2a87e69453d2365b4dcfc5320f78a9c96ae6a576aa46a2c29a82b6998d8c63",
+    "results/audits/stage21x/stage21x_soc_reserve.py": "b7ac2792146740a4d47cb78c0e1a795af1c27ca07cb4b7719288943eaf3d1cfe"
+  },
+  "source_report": "results/audits/stage21x/stage21x_soc_reserve_sensitivity_20261125T213905483215Z.json",
+  "failures": [],
+  "limitations": [
+    "Synthetic thresholds do not validate mission semantics",
+    "Aggregate equality does not imply assignment equality",
+    "No independent vehicle-telemetry validation"
+  ]
+}

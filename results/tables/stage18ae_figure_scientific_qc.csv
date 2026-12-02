@@ -1,0 +1,20 @@
+city,group,unit,n,mean,median,min,max
+San Francisco,DC site loss 0%,reserve-safe count among 101 selected incidents,1,5,5,5,5
+San Francisco,DC site loss 10%,reserve-safe count among 101 selected incidents,3,5,5,5,5
+San Francisco,DC site loss 25%,reserve-safe count among 101 selected incidents,3,5,5,5,5
+San Francisco,DC site loss 50%,reserve-safe count among 101 selected incidents,3,4.333333,5,3,5
+San Francisco,DC site loss 75%,reserve-safe count among 101 selected incidents,3,1.666667,0,0,5
+San Francisco,DC site loss 90%,reserve-safe count among 101 selected incidents,3,0,0,0,0
+San Francisco,DC site loss 100%,reserve-safe count among 101 selected incidents,1,0,0,0,0
+Seattle,scenario_H,positive charge-essential incremental count,35,25.828571,26,0,54
+Seattle,scenario_M,positive charge-essential incremental count,35,2.228571,2,0,10
+London,scenario_H | site loss 0%,"refit minus frozen, percentage points",66,0.365085,0.242248,0.096899,0.839793
+London,scenario_H | site loss 50%,"refit minus frozen, percentage points",198,0.204728,0.161499,-0.032300,0.710594
+London,scenario_H | site loss 90%,"refit minus frozen, percentage points",198,0.042903,0.000000,0.000000,0.258398
+London,scenario_H | site loss 100%,"refit minus frozen, percentage points",66,0.000000,0.000000,0.000000,0.000000
+London,scenario_M | site loss 0%,"refit minus frozen, percentage points",66,1.116299,0.322997,0.193798,3.326873
+London,scenario_M | site loss 50%,"refit minus frozen, percentage points",198,0.776009,0.452196,0.032300,3.359173
+London,scenario_M | site loss 90%,"refit minus frozen, percentage points",198,0.239638,0.161499,-0.516796,1.582687
+London,scenario_M | site loss 100%,"refit minus frozen, percentage points",66,0.000000,0.000000,0.000000,0.000000
+Berlin,road loss 0.1%,excess inaccessible network nodes,9,4.777778,4,0,16
+Berlin,road loss 0.5%,excess inaccessible network nodes,9,805.333333,128,32,6416

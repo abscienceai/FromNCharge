@@ -1,0 +1,44 @@
+{
+  "status": "BUILT",
+  "road_nodes": 1801984,
+  "directed_edges": 3605778,
+  "physical_segments": 1908884,
+  "physical_length_km": 45086.86,
+  "ways_scanned": 5044563,
+  "eligible_ways": 771111,
+  "selected_ways": 326883,
+  "access_excluded_ways": 156839,
+  "invalid_location_refs": 0,
+  "zero_length_segments": 0,
+  "direction_counts": {
+    "forward": 39918,
+    "both": 286948,
+    "reverse": 17
+  },
+  "class_counts": {
+    "motorway": 2539,
+    "motorway_link": 3325,
+    "primary": 7444,
+    "service": 198592,
+    "tertiary": 12493,
+    "secondary": 14660,
+    "residential": 80946,
+    "trunk": 1363,
+    "trunk_link": 226,
+    "secondary_link": 531,
+    "primary_link": 535,
+    "unclassified": 3414,
+    "living_street": 504,
+    "tertiary_link": 305,
+    "road": 6
+  },
+  "source_sha256": "dd05e4c79dce7dd9a974e8e560eff2661db8950bf478e553fa23e791349fa4b3",
+  "scope_bbox_wgs84": [
+    -122.97609375395682,
+    47.17200493727236,
+    -121.68810624604318,
+    48.04039506272764
+  ],
+  "sqlite_file": "data/processed/roads/seattle/seattle_roads.sqlite3",
+  "sqlite_size_bytes": 501780480
+}

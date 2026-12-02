@@ -1,0 +1,30 @@
+========== FROMNCHARGE STAGE 0.19M ==========
+EVENT_CELLS_VALIDATED: 250000
+EVENT_CELLS_VALIDATED: 500000
+EVENT_CELLS_VALIDATED: 750000
+EVENT_CELLS_VALIDATED: 1000000
+EVENT_CELLS_VALIDATED: 1250000
+EXISTING_19L_SCENARIO_REPLAY: 2856 MISMATCHES: 0
+SELECTED_DISTINCT_HOLDOUT_INCIDENTS: 512
+FALSE_SAFE_P10_P50_P90: {"p10": 109, "p50": 2, "p90": 1}
+CHARGE_ESSENTIAL_NOMINAL_FEASIBLE: 3212
+FALSE_SAFE_P50_DISTINCT_INCIDENT_IDS: 1
+FALSE_SAFE_P50_DISTINCT_MASKS: 2
+FALSE_SAFE_CASE: {"failing_reference_fraction": "0.932885906", "failing_reference_sessions_of_447": 417, "incident_number": "F250162485", "initial_soc_fraction": "0.300000", "measured_p50_battery_kwh": "7.601917000", "nominal_battery_kwh": "11.250000", "nominal_minus_required_kwh": "1.155280713", "profile": "scenario_H", "real_emergency_ev_mission_observed": "NO", "required_charge_kwh": "10.094719287", "required_minus_p50_kwh": "2.492802287", "road_mask_id": "ROAD_0050BP_R02", "scene_dwell_min": "30", "site_mask_id": "L075_R00"}
+FALSE_SAFE_CASE: {"failing_reference_fraction": "0.501118568", "failing_reference_sessions_of_447": 224, "incident_number": "F250162485", "initial_soc_fraction": "0.250000", "measured_p50_battery_kwh": "7.601917000", "nominal_battery_kwh": "11.250000", "nominal_minus_required_kwh": "3.634894310", "profile": "scenario_M", "real_emergency_ev_mission_observed": "NO", "required_charge_kwh": "7.615105690", "required_minus_p50_kwh": "0.013188690", "road_mask_id": "ROAD_0050BP_R02", "scene_dwell_min": "90", "site_mask_id": "L090_R02"}
+REQUIRED_ENERGY_CHARGE_ESSENTIAL: {"maximum": 10.094719287, "median": 1.203201776, "minimum": 0.085588248, "n": 3212, "p10": 0.386893418, "p90": 3.677616383}
+REFERENCE_SESSION_FALSE_SAFE_CELL_DISTRIBUTION: {"maximum": 1646, "mean": 47.604026845637584, "median": 2.0, "minimum": 0, "n": 447, "p10": 1.0, "p90": 109.0}
+ACTIVE_PROFILE_SOC_DWELL: {"charge_essential_nominal_feasible": 122, "false_safe_p10": 10, "false_safe_p50": 0, "false_safe_p90": 0, "holdout_repeated_cells": 60928, "independent_mission_probability": "NOT_ESTIMATED", "initial_soc_fraction": "0.250000", "p50_fraction_of_charge_essential": "0.000000000", "profile": "scenario_H", "scene_dwell_min": "30"}
+ACTIVE_PROFILE_SOC_DWELL: {"charge_essential_nominal_feasible": 13, "false_safe_p10": 1, "false_safe_p50": 1, "false_safe_p90": 1, "holdout_repeated_cells": 60928, "independent_mission_probability": "NOT_ESTIMATED", "initial_soc_fraction": "0.300000", "p50_fraction_of_charge_essential": "0.076923077", "profile": "scenario_H", "scene_dwell_min": "30"}
+ACTIVE_PROFILE_SOC_DWELL: {"charge_essential_nominal_feasible": 84, "false_safe_p10": 84, "false_safe_p50": 0, "false_safe_p90": 0, "holdout_repeated_cells": 60928, "independent_mission_probability": "NOT_ESTIMATED", "initial_soc_fraction": "0.300000", "p50_fraction_of_charge_essential": "0.000000000", "profile": "scenario_H", "scene_dwell_min": "90"}
+ACTIVE_PROFILE_SOC_DWELL: {"charge_essential_nominal_feasible": 98, "false_safe_p10": 14, "false_safe_p50": 1, "false_safe_p90": 0, "holdout_repeated_cells": 60928, "independent_mission_probability": "NOT_ESTIMATED", "initial_soc_fraction": "0.250000", "p50_fraction_of_charge_essential": "0.010204082", "profile": "scenario_M", "scene_dwell_min": "90"}
+========== FINAL STAGE 0.19M ==========
+STATUS: SEATTLE_HOLDOUT_FALSE_SAFE_TWO_CASES_AND_REFERENCE_SENSITIVITY_AUDITED
+CASES_CSV: CREATED SHA256: 432d20dc4e2066fc094ac917659db0e8344ece26719ab03b6d52b5f001ca7784
+STRATA_CSV: CREATED SHA256: 9ca00e3aa0a6ff613f139cea9d620f61c8a385c4cfdbb6f266e25191a90d540f
+AUDIT: CREATED SHA256: 4500c4dd097b1780ef8f4d9fd50fd0379cf1bcedf25f3c709978f9cb931a15cb
+OBSERVED_FIELD_FAILURE_RATE_ESTIMATED: NO
+RAW_DATA_MODIFIED: NO
+PREVIOUS_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

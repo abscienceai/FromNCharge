@@ -1,0 +1,37 @@
+[LIVE] Pilot: 20 stations; 3080 historical station-incident pairs represented
+[LIVE] Loading London graph and SCC labels
+[LIVE] Rerouted 1/20 stations
+[LIVE] Rerouted 5/20 stations
+[LIVE] Rerouted 10/20 stations
+[LIVE] Rerouted 15/20 stations
+[LIVE] Rerouted 20/20 stations
+[LIVE] Original graph revalidated; targeted arcs: 20
+[LIVE] Road graph variants: 1 / 5; scenario results: 32
+[LIVE] Road scenario: half_anchor_arcs rep: 1 closed directed arcs: 18
+[LIVE] Rerouted 1/20 stations
+[LIVE] Rerouted 5/20 stations
+[LIVE] Rerouted 10/20 stations
+[LIVE] Rerouted 15/20 stations
+[LIVE] Rerouted 20/20 stations
+[LIVE] Road graph variants: 2 / 5; scenario results: 64
+[LIVE] Road scenario: half_anchor_arcs rep: 2 closed directed arcs: 17
+[LIVE] Rerouted 1/20 stations
+[LIVE] Rerouted 5/20 stations
+[LIVE] Rerouted 10/20 stations
+[LIVE] Rerouted 15/20 stations
+[LIVE] Rerouted 20/20 stations
+[LIVE] Road graph variants: 3 / 5; scenario results: 96
+[LIVE] Road scenario: half_anchor_arcs rep: 3 closed directed arcs: 15
+[LIVE] Rerouted 1/20 stations
+[LIVE] Rerouted 5/20 stations
+[LIVE] Rerouted 10/20 stations
+[LIVE] Rerouted 15/20 stations
+[LIVE] Rerouted 20/20 stations
+[LIVE] Road graph variants: 4 / 5; scenario results: 128
+[LIVE] Road scenario: all_anchor_arcs rep: 1 closed directed arcs: 32
+[LIVE] Rerouted 1/20 stations
+[LIVE] Rerouted 5/20 stations
+[LIVE] Rerouted 10/20 stations
+[LIVE] Rerouted 15/20 stations
+[LIVE] Rerouted 20/20 stations
+[LIVE] Road graph variants: 5 / 5; scenario results: 160

@@ -1,0 +1,540 @@
+{
+  "baseline_mixed": true,
+  "baseline_worst_loss": 9,
+  "baseline_training_gain": 6503,
+  "baseline_holdout_total": 1564,
+  "baseline_cost": 2805.083700177784,
+  "cost_cap": 2945.3378851866732,
+  "valid_edges": 787,
+  "zero_training_edges_included": 16,
+  "zero_train_positive_holdout_edges": 2,
+  "holdout_used_for_ex_post_existence_test": true,
+  "tests": {
+    "NO_LOSS": {
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "status": "FEASIBLE_WITNESS",
+      "training_gain": 6503,
+      "training_cost": 2820.0860583796757,
+      "holdout_total": 1568,
+      "worst_loss": 0,
+      "zero_training_edges_used": 0,
+      "zero_train_positive_holdout_used": 0,
+      "site_map_sha256": "ad31458218e2561105b0efbaac28fb73b943f9f07276c28d8b8db7e62e522717",
+      "assignment": [
+        {
+          "station": "Barking",
+          "station_index": 2,
+          "slot": 110,
+          "site": 286,
+          "training_gain": 7,
+          "holdout_gain": 0
+        },
+        {
+          "station": "Battersea",
+          "station_index": 4,
+          "slot": 34,
+          "site": 71,
+          "training_gain": 3,
+          "holdout_gain": 1
+        },
+        {
+          "station": "Bethnal Green",
+          "station_index": 6,
+          "slot": 42,
+          "site": 78,
+          "training_gain": 137,
+          "holdout_gain": 41
+        },
+        {
+          "station": "Biggin Hill",
+          "station_index": 8,
+          "slot": 49,
+          "site": 99,
+          "training_gain": 25,
+          "holdout_gain": 1
+        },
+        {
+          "station": "Brixton",
+          "station_index": 9,
+          "slot": 94,
+          "site": 253,
+          "training_gain": 143,
+          "holdout_gain": 40
+        },
+        {
+          "station": "Chelsea",
+          "station_index": 11,
+          "slot": 29,
+          "site": 70,
+          "training_gain": 99,
+          "holdout_gain": 26
+        },
+        {
+          "station": "Chingford",
+          "station_index": 12,
+          "slot": 118,
+          "site": 292,
+          "training_gain": 63,
+          "holdout_gain": 20
+        },
+        {
+          "station": "Chiswick",
+          "station_index": 13,
+          "slot": 9,
+          "site": 34,
+          "training_gain": 91,
+          "holdout_gain": 11
+        },
+        {
+          "station": "Clapham",
+          "station_index": 14,
+          "slot": 30,
+          "site": 70,
+          "training_gain": 30,
+          "holdout_gain": 9
+        },
+        {
+          "station": "Croydon",
+          "station_index": 15,
+          "slot": 125,
+          "site": 340,
+          "training_gain": 147,
+          "holdout_gain": 45
+        },
+        {
+          "station": "Dagenham",
+          "station_index": 16,
+          "slot": 109,
+          "site": 286,
+          "training_gain": 282,
+          "holdout_gain": 55
+        },
+        {
+          "station": "Dockhead",
+          "station_index": 18,
+          "slot": 61,
+          "site": 124,
+          "training_gain": 42,
+          "holdout_gain": 8
+        },
+        {
+          "station": "Dowgate",
+          "station_index": 19,
+          "slot": 5,
+          "site": 10,
+          "training_gain": 137,
+          "holdout_gain": 32
+        },
+        {
+          "station": "Ealing",
+          "station_index": 20,
+          "slot": 13,
+          "site": 37,
+          "training_gain": 115,
+          "holdout_gain": 27
+        },
+        {
+          "station": "Euston",
+          "station_index": 27,
+          "slot": 53,
+          "site": 107,
+          "training_gain": 176,
+          "holdout_gain": 66
+        },
+        {
+          "station": "Finchley",
+          "station_index": 29,
+          "slot": 134,
+          "site": 346,
+          "training_gain": 51,
+          "holdout_gain": 13
+        },
+        {
+          "station": "Fulham",
+          "station_index": 31,
+          "slot": 73,
+          "site": 170,
+          "training_gain": 54,
+          "holdout_gain": 12
+        },
+        {
+          "station": "Hainault",
+          "station_index": 33,
+          "slot": 141,
+          "site": 354,
+          "training_gain": 17,
+          "holdout_gain": 2
+        },
+        {
+          "station": "Hammersmith",
+          "station_index": 34,
+          "slot": 74,
+          "site": 170,
+          "training_gain": 122,
+          "holdout_gain": 21
+        },
+        {
+          "station": "Hendon",
+          "station_index": 38,
+          "slot": 97,
+          "site": 257,
+          "training_gain": 45,
+          "holdout_gain": 9
+        },
+        {
+          "station": "Heston",
+          "station_index": 39,
+          "slot": 10,
+          "site": 34,
+          "training_gain": 7,
+          "holdout_gain": 1
+        },
+        {
+          "station": "Holloway",
+          "station_index": 41,
+          "slot": 21,
+          "site": 58,
+          "training_gain": 168,
+          "holdout_gain": 48
+        },
+        {
+          "station": "Homerton",
+          "station_index": 42,
+          "slot": 70,
+          "site": 151,
+          "training_gain": 69,
+          "holdout_gain": 16
+        },
+        {
+          "station": "Hornchurch",
+          "station_index": 43,
+          "slot": 81,
+          "site": 217,
+          "training_gain": 39,
+          "holdout_gain": 9
+        },
+        {
+          "station": "Hornsey",
+          "station_index": 44,
+          "slot": 122,
+          "site": 336,
+          "training_gain": 117,
+          "holdout_gain": 23
+        },
+        {
+          "station": "Ilford",
+          "station_index": 45,
+          "slot": 142,
+          "site": 354,
+          "training_gain": 212,
+          "holdout_gain": 51
+        },
+        {
+          "station": "Islington",
+          "station_index": 46,
+          "slot": 37,
+          "site": 73,
+          "training_gain": 134,
+          "holdout_gain": 51
+        },
+        {
+          "station": "Kensington",
+          "station_index": 47,
+          "slot": 66,
+          "site": 148,
+          "training_gain": 80,
+          "holdout_gain": 11
+        },
+        {
+          "station": "Kentish Town",
+          "station_index": 48,
+          "slot": 38,
+          "site": 73,
+          "training_gain": 157,
+          "holdout_gain": 47
+        },
+        {
+          "station": "Lambeth",
+          "station_index": 50,
+          "slot": 6,
+          "site": 10,
+          "training_gain": 187,
+          "holdout_gain": 50
+        },
+        {
+          "station": "Lewisham",
+          "station_index": 52,
+          "slot": 17,
+          "site": 48,
+          "training_gain": 84,
+          "holdout_gain": 14
+        },
+        {
+          "station": "Leytonstone",
+          "station_index": 54,
+          "slot": 113,
+          "site": 287,
+          "training_gain": 145,
+          "holdout_gain": 31
+        },
+        {
+          "station": "New Cross",
+          "station_index": 58,
+          "slot": 18,
+          "site": 48,
+          "training_gain": 77,
+          "holdout_gain": 12
+        },
+        {
+          "station": "New Malden",
+          "station_index": 59,
+          "slot": 86,
+          "site": 248,
+          "training_gain": 58,
+          "holdout_gain": 13
+        },
+        {
+          "station": "Norbury",
+          "station_index": 60,
+          "slot": 137,
+          "site": 353,
+          "training_gain": 120,
+          "holdout_gain": 27
+        },
+        {
+          "station": "North Kensington",
+          "station_index": 61,
+          "slot": 65,
+          "site": 148,
+          "training_gain": 93,
+          "holdout_gain": 22
+        },
+        {
+          "station": "Northolt",
+          "station_index": 62,
+          "slot": 90,
+          "site": 251,
+          "training_gain": 12,
+          "holdout_gain": 3
+        },
+        {
+          "station": "Old Kent Road",
+          "station_index": 63,
+          "slot": 130,
+          "site": 344,
+          "training_gain": 131,
+          "holdout_gain": 33
+        },
+        {
+          "station": "Paddington",
+          "station_index": 65,
+          "slot": 106,
+          "site": 281,
+          "training_gain": 195,
+          "holdout_gain": 41
+        },
+        {
+          "station": "Park Royal",
+          "station_index": 66,
+          "slot": 46,
+          "site": 83,
+          "training_gain": 96,
+          "holdout_gain": 27
+        },
+        {
+          "station": "Peckham",
+          "station_index": 67,
+          "slot": 129,
+          "site": 344,
+          "training_gain": 108,
+          "holdout_gain": 32
+        },
+        {
+          "station": "Poplar",
+          "station_index": 70,
+          "slot": 58,
+          "site": 116,
+          "training_gain": 150,
+          "holdout_gain": 37
+        },
+        {
+          "station": "Richmond",
+          "station_index": 72,
+          "slot": 26,
+          "site": 63,
+          "training_gain": 69,
+          "holdout_gain": 18
+        },
+        {
+          "station": "Romford",
+          "station_index": 73,
+          "slot": 77,
+          "site": 216,
+          "training_gain": 71,
+          "holdout_gain": 24
+        },
+        {
+          "station": "Shadwell",
+          "station_index": 75,
+          "slot": 41,
+          "site": 78,
+          "training_gain": 78,
+          "holdout_gain": 33
+        },
+        {
+          "station": "Shoreditch",
+          "station_index": 76,
+          "slot": 105,
+          "site": 281,
+          "training_gain": 140,
+          "holdout_gain": 35
+        },
+        {
+          "station": "Soho",
+          "station_index": 78,
+          "slot": 54,
+          "site": 107,
+          "training_gain": 329,
+          "holdout_gain": 75
+        },
+        {
+          "station": "Southall",
+          "station_index": 79,
+          "slot": 14,
+          "site": 37,
+          "training_gain": 38,
+          "holdout_gain": 8
+        },
+        {
+          "station": "Southgate",
+          "station_index": 80,
+          "slot": 133,
+          "site": 346,
+          "training_gain": 102,
+          "holdout_gain": 19
+        },
+        {
+          "station": "Stoke Newington",
+          "station_index": 82,
+          "slot": 69,
+          "site": 151,
+          "training_gain": 94,
+          "holdout_gain": 17
+        },
+        {
+          "station": "Stratford",
+          "station_index": 83,
+          "slot": 57,
+          "site": 116,
+          "training_gain": 130,
+          "holdout_gain": 37
+        },
+        {
+          "station": "Sutton",
+          "station_index": 85,
+          "slot": 85,
+          "site": 248,
+          "training_gain": 87,
+          "holdout_gain": 17
+        },
+        {
+          "station": "Tooting",
+          "station_index": 86,
+          "slot": 93,
+          "site": 253,
+          "training_gain": 156,
+          "holdout_gain": 29
+        },
+        {
+          "station": "Tottenham",
+          "station_index": 87,
+          "slot": 22,
+          "site": 58,
+          "training_gain": 49,
+          "holdout_gain": 8
+        },
+        {
+          "station": "Walthamstow",
+          "station_index": 90,
+          "slot": 114,
+          "site": 287,
+          "training_gain": 135,
+          "holdout_gain": 21
+        },
+        {
+          "station": "Wandsworth",
+          "station_index": 91,
+          "slot": 25,
+          "site": 63,
+          "training_gain": 32,
+          "holdout_gain": 6
+        },
+        {
+          "station": "Wembley",
+          "station_index": 92,
+          "slot": 45,
+          "site": 83,
+          "training_gain": 132,
+          "holdout_gain": 25
+        },
+        {
+          "station": "West Hampstead",
+          "station_index": 94,
+          "slot": 121,
+          "site": 336,
+          "training_gain": 152,
+          "holdout_gain": 44
+        },
+        {
+          "station": "West Norwood",
+          "station_index": 95,
+          "slot": 138,
+          "site": 353,
+          "training_gain": 119,
+          "holdout_gain": 21
+        },
+        {
+          "station": "Whitechapel",
+          "station_index": 96,
+          "slot": 62,
+          "site": 124,
+          "training_gain": 101,
+          "holdout_gain": 38
+        },
+        {
+          "station": "Willesden",
+          "station_index": 97,
+          "slot": 98,
+          "site": 257,
+          "training_gain": 137,
+          "holdout_gain": 31
+        },
+        {
+          "station": "Woodford",
+          "station_index": 99,
+          "slot": 117,
+          "site": 292,
+          "training_gain": 60,
+          "holdout_gain": 10
+        },
+        {
+          "station": "Woodside",
+          "station_index": 100,
+          "slot": 126,
+          "site": 340,
+          "training_gain": 67,
+          "holdout_gain": 14
+        }
+      ]
+    },
+    "NO_GAIN": {
+      "solver_status": 2,
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "status": "PROVEN_INFEASIBLE"
+    }
+  },
+  "classification": "AVOIDABLE_ALL_VALID_EDGES",
+  "mask": "original101__equal164__rep05",
+  "input_sha256": "4a0c5d8c950855cc94a998addb0263a157bd05b3ce24b7ed819b8991c0a29115"
+}

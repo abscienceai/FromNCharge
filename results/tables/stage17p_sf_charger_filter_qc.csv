@@ -1,0 +1,14 @@
+filter_metric,value
+all_rows,3244
+excluded_access_flag,200
+excluded_no_dc_ports,2770
+strict_proxy_rows,274
+strict_unique_nodes,243
+access_flag_0,200
+access_flag_1,3044
+source_status_E,3198
+source_status_P,11
+source_status_T,35
+snap_quality_GT_500M,2
+snap_quality_LE_150M,3203
+snap_quality_LE_500M,39

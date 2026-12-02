@@ -1,0 +1,129 @@
+========== FROMNCHARGE 0.17J VERIFIED ==========
+STATUS: SF_STATION_DIRECTED_EDGE_INCIDENCE_AUDITED
+ROAD_EDGE_ROWS: 2754490
+STATION_COUNT: 40
+STATIONS_WITH_OUTGOING_EDGES: 40
+STATIONS_WITH_INCOMING_EDGES: 40
+UNRESOLVED_STATIONS: [25, 33, 37, 48, 49]
+CSV_SHA256: PASSED
+UPSTREAM_SHA256: PASSED
+SEMANTIC_VALIDATION: PASSED
+
+========== ROAD DIRECTION AUDIT ==========
+ROAD_EDGE_COLUMNS: ['edge_id', 'osm_way_id', 'segment_index', 'from_node', 'to_node', 'length_m', 'highway', 'oneway_tag', 'maxspeed_tag', 'bridge_tag', 'tunnel_tag']
+ONEWAY_TAG_COUNTS:
+  '<EMPTY>' 2298892
+  'yes' 359220
+  'no' 95624
+  '-1' 528
+  'alternating' 146
+  'reversible' 80
+ONEWAY_TAG_TOTAL_CHECK: PASSED
+
+========== GRAPH CONSTRUCTION CODE ==========
+SOURCE_FILE: src/cities/stage10c_graphs.py
+  L93:     );
+  L94: 
+  L95:     CREATE TABLE road_edges(
+  L96:         edge_id INTEGER PRIMARY KEY,
+  L97:         osm_way_id INTEGER NOT NULL,
+  L98:         segment_index INTEGER NOT NULL,
+  L99:         from_node INTEGER NOT NULL,
+  L100:         to_node INTEGER NOT NULL,
+  L101:         length_m REAL NOT NULL,
+  L102:         highway TEXT NOT NULL,
+  L103:         oneway_tag TEXT,
+  L104:         maxspeed_tag TEXT,
+  L105:         bridge_tag TEXT,
+  L106:         tunnel_tag TEXT
+  L159:             ).fetchone()[0]
+  L160:             edges = db.execute(
+  L161:                 "SELECT COUNT(*) FROM road_edges"
+  L162:             ).fetchone()[0]
+  L163:         finally:
+  L164:             db.close()
+  L224:                 db.executemany(
+  L225:                     """
+  L226:                     INSERT INTO road_edges(
+  L227:                         osm_way_id,segment_index,
+  L228:                         from_node,to_node,length_m,
+  L229:                         highway,oneway_tag,maxspeed_tag,
+  L230:                         bridge_tag,tunnel_tag
+  L231:                     ) VALUES (?,?,?,?,?,?,?,?,?,?)
+  L232:                     """,
+SOURCE_FILE: src/cities/stage10b_london_graph.py
+  L91:     );
+  L92: 
+  L93:     CREATE TABLE road_edges(
+  L94:         edge_id INTEGER PRIMARY KEY,
+  L95:         osm_way_id INTEGER NOT NULL,
+  L96:         segment_index INTEGER NOT NULL,
+  L97:         from_node INTEGER NOT NULL,
+  L98:         to_node INTEGER NOT NULL,
+  L99:         length_m REAL NOT NULL,
+  L100:         highway TEXT NOT NULL,
+  L101:         oneway_tag TEXT,
+  L102:         maxspeed_tag TEXT,
+  L103:         bridge_tag TEXT,
+  L104:         tunnel_tag TEXT
+  L137:             self.db.executemany(
+  L138:                 """
+  L139:                 INSERT INTO road_edges
+  L140:                 (osm_way_id,segment_index,from_node,to_node,
+  L141:                  length_m,highway,oneway_tag,maxspeed_tag,
+  L142:                  bridge_tag,tunnel_tag)
+  L143:                 VALUES (?,?,?,?,?,?,?,?,?,?)
+  L144:                 """,
+  L281:         db.executescript("""
+  L282:         CREATE INDEX idx_road_from
+  L283:         ON road_edges(from_node);
+  L284: 
+  L285:         CREATE INDEX idx_road_to
+  L286:         ON road_edges(to_node);
+SOURCE_FILE: src/cities/stage10d_charger_snap.py
+  L377: 
+  L378:         if not {
+  L379:             "road_nodes", "road_edges", "node_rtree"
+  L380:         }.issubset(tables):
+  L381:             raise RuntimeError(
+  L382:                 "Unexpected road graph schema"
+SOURCE_FILE: src/cities/stage10e_london_incident_pilot.py
+  L163: 
+  L164:     m = db.execute(
+  L165:         "SELECT COUNT(*) FROM road_edges"
+  L166:     ).fetchone()[0]
+  L167: 
+  L168:     if (n, m) != (1035917, 1977740):
+  L192:     pos = 0
+  L193:     cur = db.execute(
+  L194:         "SELECT from_node,to_node,length_m "
+  L195:         "FROM road_edges"
+  L196:     )
+  L197: 
+  L198:     while True:
+SOURCE_FILE: src/simulation/stage14a_london_charger_access.py
+  L920:                 "observed_outage_event": "NO",
+  L921:                 "2025_charger_snapshot": "NO",
+  L922:                 "road_edges_failed": 0,
+  L923:             })
+  L924: 
+  L925:             print(
+SOURCE_FILE: src/simulation/stage14b_london_capacity.py
+  L36: MISSIONS = T / "stage13a_london_fire_roundtrip_geometry.csv"
+  L37: 
+  L38: DIST = T / "stage14b_station_site_bidirectional_matrix.csv"
+  L39: STRESS = T / "stage14b_site_capacity_stress.csv"
+  L40: ASSIGNMENTS = T / "stage14b_station_assignments.csv"
+  L41: AUDIT = T / "stage14b_london_capacity_audit.json"
+  L328:         ):
+  L329:             print(
+  L330:                 "[LIVE] Bidirectional distance matrix:",
+  L331:                 f"{i+1}/{n}",
+  L332:                 flush=True
+  L333:             )
+
+SOURCE_FILES_WITH_EXCERPTS: 6
+RAW_SOURCES_MODIFIED: NO
+EXISTING_EXPERIMENT_RESULTS_MODIFIED: NO
+PRISM_MODIFIED: NO
+========== DIAGNOSTIC END ==========

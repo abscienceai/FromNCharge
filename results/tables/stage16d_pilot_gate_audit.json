@@ -1,0 +1,18 @@
+{
+  "stage": "0.16C-D-PILOT-GATE",
+  "status": "INPUTS_AND_MODEL_CONTRACT_VALIDATED",
+  "pilot_mask": "original101__equal164__rep00",
+  "masks": 33,
+  "directed_arcs_per_mask": 164,
+  "holdout_pairs": 3096,
+  "mission_rows": 16480,
+  "station_site_rows": 36057,
+  "pilot_unreachable": 21,
+  "pilot_detoured_gt10m": 706,
+  "model_source_sha256": "b10dc33281a784665615f6d1a9c4aa177bcf561aab490844b67134ae2cfa97eb",
+  "route_checkpoint_sha256": "d82c3b956703f64bce171826335c76c9eccea2f6537925eb6ab34ae77cef4194",
+  "source_data_modified": false,
+  "previous_results_modified": false,
+  "manuscript_modified": false,
+  "new_mission_simulation_performed": false
+}

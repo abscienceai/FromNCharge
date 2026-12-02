@@ -1,0 +1,323 @@
+{
+  "stage": "0.21F",
+  "status": "PASS",
+  "input_sha256": {
+    "/home/msoylu/alper/FromNCharge/results/audits/stage21e/stage21e_scenario_risk_20261125T172032443962Z.csv": "c9b6235c830b14b75ebc177a3bfe7313f6e442ceb1eb991fa24a30324e9a119d",
+    "/home/msoylu/alper/FromNCharge/results/audits/stage21e/stage21e_local_risk_audit_20261125T172032443962Z.json": "1b675e3fa11e167eddf211171b720164cd5afc3e206ad5c66721a938a888f60e"
+  },
+  "risk_by_site_loss_and_global_sign": {
+    "0.0": {
+      "POSITIVE": {
+        "configurations": 128,
+        "distinct_masks": 32,
+        "mixed": 9,
+        "any_loss": 9,
+        "loss_ge_5": 0,
+        "loss_ge_10": 0,
+        "local_20pct": 0,
+        "local_50pct": 0
+      },
+      "ZERO": {
+        "configurations": 0,
+        "distinct_masks": 0,
+        "mixed": 0,
+        "any_loss": 0,
+        "loss_ge_5": 0,
+        "loss_ge_10": 0,
+        "local_20pct": 0,
+        "local_50pct": 0
+      },
+      "NEGATIVE": {
+        "configurations": 0,
+        "distinct_masks": 0,
+        "mixed": 0,
+        "any_loss": 0,
+        "loss_ge_5": 0,
+        "loss_ge_10": 0,
+        "local_20pct": 0,
+        "local_50pct": 0
+      }
+    },
+    "0.5": {
+      "POSITIVE": {
+        "configurations": 358,
+        "distinct_masks": 32,
+        "mixed": 31,
+        "any_loss": 31,
+        "loss_ge_5": 0,
+        "loss_ge_10": 0,
+        "local_20pct": 0,
+        "local_50pct": 0
+      },
+      "ZERO": {
+        "configurations": 19,
+        "distinct_masks": 8,
+        "mixed": 0,
+        "any_loss": 0,
+        "loss_ge_5": 0,
+        "loss_ge_10": 0,
+        "local_20pct": 0,
+        "local_50pct": 0
+      },
+      "NEGATIVE": {
+        "configurations": 7,
+        "distinct_masks": 7,
+        "mixed": 0,
+        "any_loss": 7,
+        "loss_ge_5": 0,
+        "loss_ge_10": 0,
+        "local_20pct": 0,
+        "local_50pct": 0
+      }
+    },
+    "0.9": {
+      "POSITIVE": {
+        "configurations": 224,
+        "distinct_masks": 32,
+        "mixed": 135,
+        "any_loss": 135,
+        "loss_ge_5": 53,
+        "loss_ge_10": 8,
+        "local_20pct": 23,
+        "local_50pct": 0
+      },
+      "ZERO": {
+        "configurations": 145,
+        "distinct_masks": 32,
+        "mixed": 16,
+        "any_loss": 16,
+        "loss_ge_5": 2,
+        "loss_ge_10": 1,
+        "local_20pct": 1,
+        "local_50pct": 1
+      },
+      "NEGATIVE": {
+        "configurations": 15,
+        "distinct_masks": 8,
+        "mixed": 15,
+        "any_loss": 15,
+        "loss_ge_5": 15,
+        "loss_ge_10": 15,
+        "local_20pct": 15,
+        "local_50pct": 15
+      }
+    },
+    "1.0": {
+      "POSITIVE": {
+        "configurations": 0,
+        "distinct_masks": 0,
+        "mixed": 0,
+        "any_loss": 0,
+        "loss_ge_5": 0,
+        "loss_ge_10": 0,
+        "local_20pct": 0,
+        "local_50pct": 0
+      },
+      "ZERO": {
+        "configurations": 128,
+        "distinct_masks": 32,
+        "mixed": 0,
+        "any_loss": 0,
+        "loss_ge_5": 0,
+        "loss_ge_10": 0,
+        "local_20pct": 0,
+        "local_50pct": 0
+      },
+      "NEGATIVE": {
+        "configurations": 0,
+        "distinct_masks": 0,
+        "mixed": 0,
+        "any_loss": 0,
+        "loss_ge_5": 0,
+        "loss_ge_10": 0,
+        "local_20pct": 0,
+        "local_50pct": 0
+      }
+    }
+  },
+  "mask_support": {
+    "0.0": {
+      "positive_with_loss_ge_5_masks": [],
+      "positive_with_loss_ge_10_masks": [],
+      "positive_with_local_20pct_masks": []
+    },
+    "0.5": {
+      "positive_with_loss_ge_5_masks": [],
+      "positive_with_loss_ge_10_masks": [],
+      "positive_with_local_20pct_masks": []
+    },
+    "0.9": {
+      "positive_with_loss_ge_5_masks": [
+        "corridor_q25__equal164__rep00",
+        "corridor_q25__equal164__rep01",
+        "corridor_q25__equal164__rep02",
+        "corridor_q25__equal164__rep03",
+        "corridor_q25__equal164__rep04",
+        "corridor_q25__equal164__rep05",
+        "corridor_q25__equal164__rep06",
+        "corridor_q25__equal164__rep07",
+        "corridor_q50__equal164__rep00",
+        "corridor_q50__equal164__rep01",
+        "corridor_q50__equal164__rep02",
+        "corridor_q50__equal164__rep03",
+        "corridor_q50__equal164__rep04",
+        "corridor_q50__equal164__rep05",
+        "corridor_q50__equal164__rep06",
+        "corridor_q50__equal164__rep07",
+        "corridor_q75__equal164__rep00",
+        "corridor_q75__equal164__rep01",
+        "corridor_q75__equal164__rep02",
+        "corridor_q75__equal164__rep03",
+        "corridor_q75__equal164__rep04",
+        "corridor_q75__equal164__rep05",
+        "corridor_q75__equal164__rep06",
+        "corridor_q75__equal164__rep07",
+        "original101__equal164__rep00",
+        "original101__equal164__rep01",
+        "original101__equal164__rep02",
+        "original101__equal164__rep03",
+        "original101__equal164__rep04",
+        "original101__equal164__rep05",
+        "original101__equal164__rep06",
+        "original101__equal164__rep07"
+      ],
+      "positive_with_loss_ge_10_masks": [
+        "corridor_q75__equal164__rep00",
+        "corridor_q75__equal164__rep01",
+        "corridor_q75__equal164__rep02",
+        "corridor_q75__equal164__rep03",
+        "corridor_q75__equal164__rep04",
+        "corridor_q75__equal164__rep05",
+        "corridor_q75__equal164__rep06",
+        "corridor_q75__equal164__rep07"
+      ],
+      "positive_with_local_20pct_masks": [
+        "corridor_q25__equal164__rep00",
+        "corridor_q25__equal164__rep01",
+        "corridor_q25__equal164__rep02",
+        "corridor_q25__equal164__rep03",
+        "corridor_q25__equal164__rep04",
+        "corridor_q25__equal164__rep05",
+        "corridor_q25__equal164__rep06",
+        "corridor_q25__equal164__rep07",
+        "corridor_q50__equal164__rep00",
+        "corridor_q50__equal164__rep01",
+        "corridor_q50__equal164__rep02",
+        "corridor_q50__equal164__rep04",
+        "corridor_q50__equal164__rep05",
+        "corridor_q50__equal164__rep06",
+        "corridor_q50__equal164__rep07",
+        "original101__equal164__rep05"
+      ]
+    },
+    "1.0": {
+      "positive_with_loss_ge_5_masks": [],
+      "positive_with_loss_ge_10_masks": [],
+      "positive_with_local_20pct_masks": []
+    }
+  },
+  "top_positive_scenarios_with_local_loss": [
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "replicate": 1,
+      "ports": 1,
+      "profile": "scenario_M",
+      "global_net_gain_pairs": 3,
+      "worst_station": "New Cross",
+      "worst_station_net_loss_pairs": 11,
+      "worst_station_holdout_pairs": 15
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep01",
+      "replicate": 1,
+      "ports": 1,
+      "profile": "scenario_M",
+      "global_net_gain_pairs": 3,
+      "worst_station": "New Cross",
+      "worst_station_net_loss_pairs": 11,
+      "worst_station_holdout_pairs": 15
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep02",
+      "replicate": 1,
+      "ports": 1,
+      "profile": "scenario_M",
+      "global_net_gain_pairs": 3,
+      "worst_station": "New Cross",
+      "worst_station_net_loss_pairs": 11,
+      "worst_station_holdout_pairs": 15
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep03",
+      "replicate": 1,
+      "ports": 1,
+      "profile": "scenario_M",
+      "global_net_gain_pairs": 3,
+      "worst_station": "New Cross",
+      "worst_station_net_loss_pairs": 11,
+      "worst_station_holdout_pairs": 15
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep04",
+      "replicate": 1,
+      "ports": 1,
+      "profile": "scenario_M",
+      "global_net_gain_pairs": 3,
+      "worst_station": "New Cross",
+      "worst_station_net_loss_pairs": 11,
+      "worst_station_holdout_pairs": 15
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep05",
+      "replicate": 1,
+      "ports": 1,
+      "profile": "scenario_M",
+      "global_net_gain_pairs": 3,
+      "worst_station": "New Cross",
+      "worst_station_net_loss_pairs": 11,
+      "worst_station_holdout_pairs": 15
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep06",
+      "replicate": 1,
+      "ports": 1,
+      "profile": "scenario_M",
+      "global_net_gain_pairs": 3,
+      "worst_station": "New Cross",
+      "worst_station_net_loss_pairs": 11,
+      "worst_station_holdout_pairs": 15
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep07",
+      "replicate": 1,
+      "ports": 1,
+      "profile": "scenario_M",
+      "global_net_gain_pairs": 1,
+      "worst_station": "New Cross",
+      "worst_station_net_loss_pairs": 11,
+      "worst_station_holdout_pairs": 15
+    },
+    {
+      "mask_id": "corridor_q25__equal164__rep01",
+      "replicate": 1,
+      "ports": 1,
+      "profile": "scenario_M",
+      "global_net_gain_pairs": 13,
+      "worst_station": "Woodside",
+      "worst_station_net_loss_pairs": 9,
+      "worst_station_holdout_pairs": 22
+    },
+    {
+      "mask_id": "corridor_q25__equal164__rep02",
+      "replicate": 1,
+      "ports": 1,
+      "profile": "scenario_M",
+      "global_net_gain_pairs": 9,
+      "worst_station": "Woodside",
+      "worst_station_net_loss_pairs": 9,
+      "worst_station_holdout_pairs": 22
+    }
+  ],
+  "source_files_unchanged": true,
+  "scope": "Fixed-design modeled station-level net changes; repeated scenarios share historical holdout events."
+}

@@ -1,0 +1,126 @@
+========== FROMNCHARGE STAGE 0.18A ==========
+
+========== PROJECT DATA STRUCTURE ==========
+DIRECTORY: data/raw EXISTS: True
+IMMEDIATE_CHILDREN: ["berlin", "charging", "energy", "hazards", "infrastructure", "london", "roads", "san_francisco", "seattle"]
+DIRECTORY: data/processed EXISTS: True
+IMMEDIATE_CHILDREN: ["energy", "london", "roads"]
+DIRECTORY: data/interim EXISTS: True
+IMMEDIATE_CHILDREN: []
+DIRECTORY: data/external EXISTS: False
+DIRECTORY: src/cities EXISTS: True
+IMMEDIATE_CHILDREN: ["__pycache__", "stage10b_london_graph.py", "stage10c_graphs.py", "stage10c_graphs.py.pre_10c_fix", "stage10d_charger_snap.py", "stage10e_london_incident_pilot.py", "stage10f_london_temporal_validation.py", "stage10g_date_repair.py"]
+DIRECTORY: results/tables EXISTS: True
+SCANNED_DIRECTORIES: 54
+SCANNED_FILES: 513
+CITY_MATCHED_FILES: 36
+
+========== SEATTLE READINESS ==========
+MATCHED_FILES: 23
+CATEGORIES: {'roads': 1, 'charging': 2, 'other': 7, 'incidents': 12, 'scripts': 1}
+
+CATEGORY: AUDITS COUNT: 0
+
+CATEGORY: INCIDENTS COUNT: 12
+FILE: data/raw/seattle/calls_2025/seattle_2025-01.csv BYTES: 1444127
+COLUMNS: ["address", "type", "datetime", "latitude", "longitude", "report_location", "incident_number"]
+FILE: data/raw/seattle/calls_2025/seattle_2025-02.csv BYTES: 1359612
+COLUMNS: ["address", "type", "datetime", "latitude", "longitude", "report_location", "incident_number"]
+FILE: data/raw/seattle/calls_2025/seattle_2025-03.csv BYTES: 1459704
+COLUMNS: ["address", "type", "datetime", "latitude", "longitude", "report_location", "incident_number"]
+FILE: data/raw/seattle/calls_2025/seattle_2025-04.csv BYTES: 1391022
+COLUMNS: ["address", "type", "datetime", "latitude", "longitude", "report_location", "incident_number"]
+FILE: data/raw/seattle/calls_2025/seattle_2025-05.csv BYTES: 1424524
+COLUMNS: ["address", "type", "datetime", "latitude", "longitude", "report_location", "incident_number"]
+FILE: data/raw/seattle/calls_2025/seattle_2025-06.csv BYTES: 1290207
+COLUMNS: ["address", "type", "datetime", "latitude", "longitude", "report_location", "incident_number"]
+FILE: data/raw/seattle/calls_2025/seattle_2025-07.csv BYTES: 1383439
+COLUMNS: ["address", "type", "datetime", "latitude", "longitude", "report_location", "incident_number"]
+FILE: data/raw/seattle/calls_2025/seattle_2025-08.csv BYTES: 1329085
+COLUMNS: ["address", "type", "datetime", "latitude", "longitude", "report_location", "incident_number"]
+FILE: data/raw/seattle/calls_2025/seattle_2025-09.csv BYTES: 1242446
+COLUMNS: ["address", "type", "datetime", "latitude", "longitude", "report_location", "incident_number"]
+FILE: data/raw/seattle/calls_2025/seattle_2025-10.csv BYTES: 1287309
+COLUMNS: ["address", "type", "datetime", "latitude", "longitude", "report_location", "incident_number"]
+FILE: data/raw/seattle/calls_2025/seattle_2025-11.csv BYTES: 1191265
+COLUMNS: ["address", "type", "datetime", "latitude", "longitude", "report_location", "incident_number"]
+FILE: data/raw/seattle/calls_2025/seattle_2025-12.csv BYTES: 1222311
+COLUMNS: ["address", "type", "datetime", "latitude", "longitude", "report_location", "incident_number"]
+
+CATEGORY: CHARGING COUNT: 2
+FILE: data/raw/charging/seattle/afdc_station_snapshot.json BYTES: 5933434
+FILE: results/tables/seattle_charging_road_snap.csv BYTES: 183863
+COLUMNS: ["source_id", "source_type", "latitude", "longitude", "access_code", "source_status", "analysis_access_candidate", "ac_ports", "dc_ports", "power_kw", "commission_date", "nearest_osm_node_id", "straight_line_snap_m", "snap_quality"]
+
+CATEGORY: ROADS COUNT: 1
+FILE: data/processed/roads/seattle/seattle_roads.sqlite3 BYTES: 501780480
+SQLITE_TABLES: ['node_rtree', 'node_rtree_node', 'node_rtree_parent', 'node_rtree_rowid', 'road_edges', 'road_nodes']
+
+CATEGORY: SCRIPTS COUNT: 1
+FILE: src/validation/stage18a_seattle_berlin_readiness.py BYTES: 14701
+
+CATEGORY: OTHER COUNT: 7
+FILE: data/raw/hazards/seattle/usgs_2025_m1plus.geojson BYTES: 222790
+FILE: data/raw/infrastructure/seattle/sdot_current_permitted_closures.csv BYTES: 36235
+FILE: results/tables/noaa_2025_seattle_named_zones.csv BYTES: 584
+FILE: results/tables/stage10c_parts/seattle_build.json BYTES: 1100
+FILE: results/tables/stage10c_parts/seattle_quality.json BYTES: 308
+FILE: results/tables/stage12a_seattle_2025_permit_date_candidates.csv BYTES: 188
+FILE: results/tables/stage12b_seattle_2025_permit_candidates.csv BYTES: 249
+
+AUDIT_STATUS_COUNTS: {}
+DATA_DIRECTORY_CANDIDATES: 16
+CITY_READY_FOR_MISSION_ENERGY_SIMULATION: NOT_YET_DETERMINED
+OBSERVED_EV_MISSIONS_VERIFIED: NOT_ESTABLISHED_BY_FILE_INVENTORY
+
+========== BERLIN READINESS ==========
+MATCHED_FILES: 14
+CATEGORIES: {'roads': 1, 'other': 8, 'charging': 2, 'audits': 1, 'scripts': 2}
+
+CATEGORY: AUDITS COUNT: 1
+FILE: results/tables/berlin_source_audit.json BYTES: 726
+
+CATEGORY: INCIDENTS COUNT: 0
+
+CATEGORY: CHARGING COUNT: 2
+FILE: data/raw/charging/berlin/bna_charging_snapshot.csv BYTES: 55559083
+COLUMNS: ["Ladesäulenregister Bundesnetzagentur;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"]
+FILE: results/tables/berlin_charging_road_snap.csv BYTES: 670596
+COLUMNS: ["source_id", "source_type", "latitude", "longitude", "access_code", "source_status", "analysis_access_candidate", "ac_ports", "dc_ports", "power_kw", "commission_date", "nearest_osm_node_id", "straight_line_snap_m", "snap_quality"]
+
+CATEGORY: ROADS COUNT: 1
+FILE: data/processed/roads/berlin/berlin_roads.sqlite3 BYTES: 141996032
+SQLITE_TABLES: ['node_rtree', 'node_rtree_node', 'node_rtree_parent', 'node_rtree_rowid', 'road_edges', 'road_nodes']
+
+CATEGORY: SCRIPTS COUNT: 2
+FILE: src/01_berlin_monthly_audit.py BYTES: 5369
+FILE: src/validation/stage18a_seattle_berlin_readiness.py BYTES: 14701
+
+CATEGORY: OTHER COUNT: 8
+FILE: data/raw/berlin/BFw_mission_data_daily.csv BYTES: 957059
+FILE: data/raw/berlin/BFw_mission_data_monthly.csv BYTES: 35452
+FILE: data/raw/hazards/berlin/dwd_kl_station_descriptions.txt BYTES: 1388997
+FILE: data/raw/hazards/berlin/tageswerte_KL_00433_19480101_20251231_hist.zip BYTES: 703922
+FILE: results/tables/berlin_monthly_audit.csv BYTES: 3598
+FILE: results/tables/stage10c_parts/berlin_build.json BYTES: 976
+FILE: results/tables/stage10c_parts/berlin_quality.json BYTES: 305
+FILE: results/tables/stage11b_berlin_tempelhof_daily_2025.csv BYTES: 11709
+
+AUDIT_STATUS_COUNTS: {"UNSPECIFIED": 1}
+DATA_DIRECTORY_CANDIDATES: 6
+CITY_READY_FOR_MISSION_ENERGY_SIMULATION: NOT_YET_DETERMINED
+OBSERVED_EV_MISSIONS_VERIFIED: NOT_ESTABLISHED_BY_FILE_INVENTORY
+
+FINAL_CITY: SEATTLE FILES: 23 AUDITS: 0
+
+FINAL_CITY: BERLIN FILES: 14 AUDITS: 1
+
+========== FINAL 0.18A ==========
+STATUS: SEATTLE_BERLIN_SOURCE_READINESS_INVENTORIED
+MANIFEST: results/tables/stage18a_seattle_berlin_readiness_inventory.json
+MANIFEST_SHA256: e7e5555f6be2b5cb8924a10661968f70170d77641ee733c27f82ced71092dab1
+RAW_DATA_MODIFIED: NO
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+NEW_SIMULATION_PERFORMED: NO
+========== REPORT END ==========

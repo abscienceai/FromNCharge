@@ -1,0 +1,80 @@
+{
+  "comparison_direction_stats": {
+    "DWELL": {
+      "negative": 290,
+      "passes": 1428,
+      "zero": 1138
+    },
+    "SOC": {
+      "passes": 2380,
+      "positive": 1014,
+      "zero": 1366
+    }
+  },
+  "dwell_high_minus_low_replay": {
+    "scenario_H": {
+      "max": 0,
+      "median": 0.0,
+      "min": -84,
+      "n": 714
+    },
+    "scenario_M": {
+      "max": 0,
+      "median": 0.0,
+      "min": -21,
+      "n": 714
+    }
+  },
+  "dwell_levels": [
+    30.0,
+    90.0
+  ],
+  "efficiency_robustness_test_performed": false,
+  "energy_efficiency_tested": [
+    0.9
+  ],
+  "envelope_csv": "results/tables/stage18ag_seattle_holdout_envelope.csv",
+  "envelope_sha256": "46463d31b4fc9f940b42e642cb0b978b0b4d94a11f4f539532672d110d87a80f",
+  "holdout_mask_pairs": 119,
+  "holdout_rows": 2856,
+  "limitations": {
+    "all_masks_statistically_independent": false,
+    "manuscript_modified": false,
+    "new_charging_experiment_run": false,
+    "operational_charger_verified": false,
+    "p10_p90_interval_is_confidence_interval": false,
+    "previous_results_modified": false,
+    "real_emergency_EV_completion_observed": false
+  },
+  "matched_comparisons": 3808,
+  "paired_csv": "results/tables/stage18ag_seattle_paired_soc_dwell.csv",
+  "paired_sha256": "b66ff01696812f7ed47ddb8f4c11e6e662cb9b6fb820a14a464d71f9e9fa5e20",
+  "simulation_engine_candidates": [
+    {
+      "path": "src/simulation/stage18r_seattle_measured_window_completion.py",
+      "sha256": "fdd4ef1b8a661f5b0cf900f11a81d836e80fa5d7707198c1e9f41d6dae9b0021"
+    }
+  ],
+  "soc_high_minus_low_replay": {
+    "scenario_H": {
+      "max": 512,
+      "median": 510.0,
+      "min": 506,
+      "n": 238
+    },
+    "scenario_M": {
+      "max": 512,
+      "median": 510.0,
+      "min": 506,
+      "n": 238
+    }
+  },
+  "soc_level_count": 6,
+  "source18r_csv_sha256": "00e2b015ba74295e13a5231951ca579fec606499795fcf79c8575a1079614d42",
+  "source18r_rows": 8568,
+  "stage": "0.18AG",
+  "stage18ab_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+  "stage18af_sha256": "273013460915d558798426a497a1355ebe557f9a299f4ed11c4510867685bdbb",
+  "status": "SEATTLE_2856_SPLIT_QUANTILE_CELLS_AND_3808_MATCHED_SOC_DWELL_CONTRASTS_AUDITED",
+  "unique_scenario_energy_cells": 2856
+}

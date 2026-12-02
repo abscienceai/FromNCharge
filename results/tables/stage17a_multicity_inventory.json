@@ -1,0 +1,1550 @@
+{
+  "stage": "0.17A",
+  "generated_utc": "2026-11-08T06:28:54.475849+00:00",
+  "scope": "File evidence inventory, not complete city validation",
+  "search_roots": {
+    "current": {
+      "path": "/home/msoylu/alper/FromNCharge",
+      "present_sections": [
+        "data",
+        "results/tables",
+        "src",
+        "docs",
+        "configs",
+        "experiments"
+      ],
+      "files_seen": 239
+    }
+  },
+  "cities": {
+    "san_francisco": {
+      "files": [
+        {
+          "origin": "current",
+          "path": "data/raw/roads/san_francisco/norcal-260101.osm.pbf",
+          "bytes": 630703883,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/hazards/san_francisco/usgs_2025_m1plus.geojson",
+          "bytes": 656193,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/infrastructure/san_francisco/sfmta_current_permitted_closures.csv",
+          "bytes": 2075153,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/san_francisco/calls_2025/san_francisco_2025-04.csv",
+          "bytes": 15677324,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/san_francisco/calls_2025/san_francisco_2025-10.csv",
+          "bytes": 16964213,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/san_francisco/calls_2025/san_francisco_2025-11.csv",
+          "bytes": 15736396,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/san_francisco/calls_2025/san_francisco_2025-08.csv",
+          "bytes": 16436354,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/san_francisco/calls_2025/san_francisco_2025-05.csv",
+          "bytes": 16365876,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/san_francisco/calls_2025/san_francisco_2025-03.csv",
+          "bytes": 16436299,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/san_francisco/calls_2025/san_francisco_2025-06.csv",
+          "bytes": 15560333,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/san_francisco/calls_2025/san_francisco_2025-09.csv",
+          "bytes": 16269815,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/san_francisco/calls_2025/san_francisco_2025-02.csv",
+          "bytes": 16270382,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/san_francisco/calls_2025/san_francisco_2025-12.csv",
+          "bytes": 17635629,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/san_francisco/calls_2025/san_francisco_2025-01.csv",
+          "bytes": 17768812,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/san_francisco/calls_2025/san_francisco_2025-07.csv",
+          "bytes": 15842782,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/charging/san_francisco/afdc_station_snapshot.json",
+          "bytes": 10643466,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "data/processed/roads/san_francisco/san_francisco_roads.sqlite3",
+          "bytes": 387612672,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10d_charger_graph_audit.json",
+          "bytes": 4633,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage12b_infrastructure_repair.json",
+          "bytes": 12950,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage12a_san_francisco_2025_permit_date_candidates.csv",
+          "bytes": 234,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage08_charging_audit.json",
+          "bytes": 3963,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10a_osm_audit.json",
+          "bytes": 3188,
+          "kind": "audit",
+          "audit_excerpt": {
+            "source": "Geofabrik OpenStreetMap extracts"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage12c_psps_geography_audit.json",
+          "bytes": 5854,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage12b_san_francisco_2025_permit_candidates.csv",
+          "bytes": 295,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage12a_outage_road_evidence.json",
+          "bytes": 20549,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage11b_hazard_content_audit.json",
+          "bytes": 9428,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10c_four_city_graph_audit.json",
+          "bytes": 5628,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/san_francisco_charging_road_snap.csv",
+          "bytes": 327131,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage11a_historical_hazard_sources.json",
+          "bytes": 6970,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage07_acquisition_report.json",
+          "bytes": 34117,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10c_parts/san_francisco_quality.json",
+          "bytes": 308,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10c_parts/san_francisco_build.json",
+          "bytes": 1102,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage12b_repair_and_reliability.py",
+          "bytes": 17790,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage12c_psps_geography.py",
+          "bytes": 18364,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage10a_osm_acquisition.py",
+          "bytes": 10555,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage08_charging.py",
+          "bytes": 14683,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage11a_hazard_acquire.py",
+          "bytes": 19117,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage07_acquire.py",
+          "bytes": 16531,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage12a_infrastructure.py",
+          "bytes": 16613,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage11b_hazard_audit.py",
+          "bytes": 19135,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/cities/stage10c_graphs.py",
+          "bytes": 21244,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/cities/stage10d_charger_snap.py",
+          "bytes": 18844,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "docs/data_sources.md",
+          "bytes": 1714,
+          "kind": "document"
+        },
+        {
+          "origin": "current",
+          "path": "configs/study_cities.json",
+          "bytes": 641,
+          "kind": "other"
+        }
+      ],
+      "counts": {
+        "other": 9,
+        "data_or_results": 18,
+        "audit": 6,
+        "script": 10,
+        "document": 1
+      },
+      "audit_details": [
+        {
+          "origin": "current",
+          "path": "results/tables/stage10a_osm_audit.json",
+          "fields": {
+            "source": "Geofabrik OpenStreetMap extracts"
+          }
+        }
+      ],
+      "raw_sha_checks": []
+    },
+    "seattle": {
+      "files": [
+        {
+          "origin": "current",
+          "path": "data/raw/roads/seattle/washington-260101.osm.pbf",
+          "bytes": 346020161,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/hazards/seattle/usgs_2025_m1plus.geojson",
+          "bytes": 222790,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/seattle/calls_2025/seattle_2025-07.csv",
+          "bytes": 1383439,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/seattle/calls_2025/seattle_2025-10.csv",
+          "bytes": 1287309,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/seattle/calls_2025/seattle_2025-03.csv",
+          "bytes": 1459704,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/seattle/calls_2025/seattle_2025-11.csv",
+          "bytes": 1191265,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/seattle/calls_2025/seattle_2025-09.csv",
+          "bytes": 1242446,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/seattle/calls_2025/seattle_2025-04.csv",
+          "bytes": 1391022,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/seattle/calls_2025/seattle_2025-06.csv",
+          "bytes": 1290207,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/seattle/calls_2025/seattle_2025-12.csv",
+          "bytes": 1222311,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/seattle/calls_2025/seattle_2025-05.csv",
+          "bytes": 1424524,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/seattle/calls_2025/seattle_2025-08.csv",
+          "bytes": 1329085,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/seattle/calls_2025/seattle_2025-01.csv",
+          "bytes": 1444127,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/seattle/calls_2025/seattle_2025-02.csv",
+          "bytes": 1359612,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/infrastructure/seattle/sdot_current_permitted_closures.csv",
+          "bytes": 36235,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/charging/seattle/afdc_station_snapshot.json",
+          "bytes": 5933434,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "data/processed/roads/seattle/seattle_roads.sqlite3",
+          "bytes": 501780480,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10d_charger_graph_audit.json",
+          "bytes": 4633,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage12b_infrastructure_repair.json",
+          "bytes": 12950,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/seattle_charging_road_snap.csv",
+          "bytes": 183863,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage11c_regional_hazards.json",
+          "bytes": 5877,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage08_charging_audit.json",
+          "bytes": 3963,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10a_osm_audit.json",
+          "bytes": 3188,
+          "kind": "audit",
+          "audit_excerpt": {
+            "source": "Geofabrik OpenStreetMap extracts"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage12c_psps_geography_audit.json",
+          "bytes": 5854,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/noaa_2025_seattle_named_zones.csv",
+          "bytes": 584,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage12b_seattle_2025_permit_candidates.csv",
+          "bytes": 249,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage12a_seattle_2025_permit_date_candidates.csv",
+          "bytes": 188,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage12a_outage_road_evidence.json",
+          "bytes": 20549,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage11b_hazard_content_audit.json",
+          "bytes": 9428,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10c_four_city_graph_audit.json",
+          "bytes": 5628,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage11a_historical_hazard_sources.json",
+          "bytes": 6970,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage07_acquisition_report.json",
+          "bytes": 34117,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10c_parts/seattle_quality.json",
+          "bytes": 308,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10c_parts/seattle_build.json",
+          "bytes": 1100,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage12b_repair_and_reliability.py",
+          "bytes": 17790,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage12c_psps_geography.py",
+          "bytes": 18364,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage10a_osm_acquisition.py",
+          "bytes": 10555,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage11c_regional_hazards.py",
+          "bytes": 13864,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage08_charging.py",
+          "bytes": 14683,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage11a_hazard_acquire.py",
+          "bytes": 19117,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage07_acquire.py",
+          "bytes": 16531,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage12a_infrastructure.py",
+          "bytes": 16613,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage11b_hazard_audit.py",
+          "bytes": 19135,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/cities/stage10c_graphs.py",
+          "bytes": 21244,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/cities/stage10d_charger_snap.py",
+          "bytes": 18844,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "docs/data_sources.md",
+          "bytes": 1714,
+          "kind": "document"
+        },
+        {
+          "origin": "current",
+          "path": "configs/study_cities.json",
+          "bytes": 641,
+          "kind": "other"
+        }
+      ],
+      "counts": {
+        "other": 10,
+        "data_or_results": 19,
+        "audit": 6,
+        "script": 11,
+        "document": 1
+      },
+      "audit_details": [
+        {
+          "origin": "current",
+          "path": "results/tables/stage10a_osm_audit.json",
+          "fields": {
+            "source": "Geofabrik OpenStreetMap extracts"
+          }
+        }
+      ],
+      "raw_sha_checks": []
+    },
+    "berlin": {
+      "files": [
+        {
+          "origin": "current",
+          "path": "data/raw/roads/berlin/berlin-260101.osm.pbf",
+          "bytes": 95916520,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/hazards/berlin/dwd_kl_station_descriptions.txt",
+          "bytes": 1388997,
+          "kind": "document"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/hazards/berlin/tageswerte_KL_00433_19480101_20251231_hist.zip",
+          "bytes": 703922,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/berlin/BFw_mission_data_monthly.csv",
+          "bytes": 35452,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/berlin/BFw_mission_data_daily.csv",
+          "bytes": 957059,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/charging/berlin/bna_charging_snapshot.csv",
+          "bytes": 55559083,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/processed/roads/berlin/berlin_roads.sqlite3",
+          "bytes": 141996032,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10d_charger_graph_audit.json",
+          "bytes": 4633,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/berlin_charging_road_snap.csv",
+          "bytes": 670596,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage08_charging_audit.json",
+          "bytes": 3963,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10a_osm_audit.json",
+          "bytes": 3188,
+          "kind": "audit",
+          "audit_excerpt": {
+            "source": "Geofabrik OpenStreetMap extracts"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/berlin_monthly_audit.csv",
+          "bytes": 3598,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage11b_berlin_tempelhof_daily_2025.csv",
+          "bytes": 11709,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage11b_hazard_content_audit.json",
+          "bytes": 9428,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage08b_09a_audit.json",
+          "bytes": 3962,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10c_four_city_graph_audit.json",
+          "bytes": 5628,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage11a_historical_hazard_sources.json",
+          "bytes": 6970,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/berlin_source_audit.json",
+          "bytes": 726,
+          "kind": "audit",
+          "audit_excerpt": {
+            "dataset": "Berlin Fire Brigade Monthly Mission Data",
+            "data_type": "observed_monthly_aggregates",
+            "record_count": 107,
+            "source_url": "https://raw.githubusercontent.com/Berliner-Feuerwehr/BF-Open-Data/main/Datasets/Daily_Data/BFw_mission_data_monthly.csv",
+            "first_month": "2018-01",
+            "last_month": "2026-11",
+            "raw_file": "data/raw/berlin/BFw_mission_data_monthly.csv",
+            "sha256": "590a1bc69c5c8929843ae768cbd42c1902f672bfab6e34b8bcce0380e8196691"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage07_acquisition_report.json",
+          "bytes": 34117,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10c_parts/berlin_quality.json",
+          "bytes": 305,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10c_parts/berlin_build.json",
+          "bytes": 976,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "src/01_berlin_monthly_audit.py",
+          "bytes": 5369,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage12c_psps_geography.py",
+          "bytes": 18364,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage10a_osm_acquisition.py",
+          "bytes": 10555,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage08b_09a.py",
+          "bytes": 11892,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage08_charging.py",
+          "bytes": 14683,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage11a_hazard_acquire.py",
+          "bytes": 19117,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage07_acquire.py",
+          "bytes": 16531,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage11b_hazard_audit.py",
+          "bytes": 19135,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/cities/stage10c_graphs.py",
+          "bytes": 21244,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/cities/stage10d_charger_snap.py",
+          "bytes": 18844,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "docs/data_sources.md",
+          "bytes": 1714,
+          "kind": "document"
+        },
+        {
+          "origin": "current",
+          "path": "configs/study_cities.json",
+          "bytes": 641,
+          "kind": "other"
+        }
+      ],
+      "counts": {
+        "other": 6,
+        "document": 2,
+        "data_or_results": 8,
+        "audit": 7,
+        "script": 10
+      },
+      "audit_details": [
+        {
+          "origin": "current",
+          "path": "results/tables/stage10a_osm_audit.json",
+          "fields": {
+            "source": "Geofabrik OpenStreetMap extracts"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/berlin_source_audit.json",
+          "fields": {
+            "dataset": "Berlin Fire Brigade Monthly Mission Data",
+            "data_type": "observed_monthly_aggregates",
+            "record_count": 107,
+            "source_url": "https://raw.githubusercontent.com/Berliner-Feuerwehr/BF-Open-Data/main/Datasets/Daily_Data/BFw_mission_data_monthly.csv",
+            "first_month": "2018-01",
+            "last_month": "2026-11",
+            "raw_file": "data/raw/berlin/BFw_mission_data_monthly.csv",
+            "sha256": "590a1bc69c5c8929843ae768cbd42c1902f672bfab6e34b8bcce0380e8196691"
+          }
+        }
+      ],
+      "raw_sha_checks": [
+        {
+          "audit": "results/tables/berlin_source_audit.json",
+          "raw_file": "data/raw/berlin/BFw_mission_data_monthly.csv",
+          "status": "MATCH"
+        }
+      ]
+    },
+    "london": {
+      "files": [
+        {
+          "origin": "current",
+          "path": "data/raw/roads/london/greater-london-260101.osm.pbf",
+          "bytes": 120588408,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/hazards/london/ea_historic_flood_warnings.zip",
+          "bytes": 3628573,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/london/LFB_mobilisations_2025_plus.csv",
+          "bytes": 82486834,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/london/LFB_incidents_2024_plus.xlsx",
+          "bytes": 87080876,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/london/england_fire_stations_2025_official.ods",
+          "bytes": 216495,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "data/raw/charging/london/tfl_rapid_chargers.json",
+          "bytes": 328115,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "data/processed/roads/london/london_roads.sqlite3",
+          "bytes": 278581248,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "data/processed/london/london_linked.sqlite3",
+          "bytes": 108519424,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10d_charger_graph_audit.json",
+          "bytes": 4633,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_2025_fire_station_incident_pairs.csv",
+          "bytes": 1130644,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_detailed_audit.json",
+          "bytes": 3985,
+          "kind": "audit",
+          "audit_excerpt": {
+            "city": "London"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage14e_joint_mission_capacity_audit.json",
+          "bytes": 3176,
+          "kind": "audit",
+          "audit_excerpt": {
+            "status": "TIME_CONSISTENT_JOINT_ROAD_SITE_CAPACITY_ENERGY_COMPLETED"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage14a_london_charger_loss_stress.csv",
+          "bytes": 2732,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage11c_regional_hazards.json",
+          "bytes": 5877,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage15f_decomposition_audit.json",
+          "bytes": 1790,
+          "kind": "audit",
+          "audit_excerpt": {
+            "status": "PAIRED_DISPATCH_AND_CHARGING_DECOMPOSITION_VALIDATED",
+            "holdout_pairs": 3096
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage15a_full_london_detours.csv",
+          "bytes": 2187,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage14a_london_station_charger_access.csv",
+          "bytes": 4149,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage08_charging_audit.json",
+          "bytes": 3963,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage13a_london_energy_feasibility_sensitivity.csv",
+          "bytes": 53858,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10a_osm_audit.json",
+          "bytes": 3188,
+          "kind": "audit",
+          "audit_excerpt": {
+            "source": "Geofabrik OpenStreetMap extracts"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage15b_factorial_audit.json",
+          "bytes": 2215,
+          "kind": "audit",
+          "audit_excerpt": {
+            "status": "PAIRED_FACTORIAL_EFFECT_AUDIT_COMPLETED"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_relational_audit.json",
+          "bytes": 1378,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage14b_london_capacity_audit.json",
+          "bytes": 2557,
+          "kind": "audit",
+          "audit_excerpt": {
+            "status": "SIMULTANEOUS_SITE_CAPACITY_STRESS_COMPLETED"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_2025_fire_route_pilot.csv",
+          "bytes": 24156,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage15a_full_london_joint_audit.json",
+          "bytes": 3301,
+          "kind": "audit",
+          "audit_excerpt": {
+            "status": "FULL_101_STATION_JOINT_COUNTERFACTUAL_STRESS_COMPLETED",
+            "station_count": 101,
+            "holdout_pairs": 3096,
+            "scenario_rows": 640
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_2025_fire_routed_dispatches.csv",
+          "bytes": 1610691,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_2025_incident_road_snap.csv",
+          "bytes": 4458523,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10f_london_temporal_validation.json",
+          "bytes": 2364,
+          "kind": "audit",
+          "audit_excerpt": {
+            "station_count": 101
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_station_road_snap.csv",
+          "bytes": 10379,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage15h_station_cluster_audit.json",
+          "bytes": 2118,
+          "kind": "audit",
+          "audit_excerpt": {
+            "status": "STATION_CLUSTER_PAIRED_BOOTSTRAP_COMPLETED",
+            "stations": 101,
+            "holdout_pairs": 3096
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage11b_hazard_content_audit.json",
+          "bytes": 9428,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10e_london_incident_pilot.json",
+          "bytes": 3563,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage15a_full_london_targeted_arcs.csv",
+          "bytes": 5996,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage15a_full_london_joint_stress.csv",
+          "bytes": 110191,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage13b_empirical_charging_envelopes.json",
+          "bytes": 5623,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_2025_fire_station_incident_pairs_dated.csv",
+          "bytes": 1663592,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10c_four_city_graph_audit.json",
+          "bytes": 5628,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage13a_london_mission_energy_envelope.json",
+          "bytes": 2950,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_linkage_quality_audit.json",
+          "bytes": 3780,
+          "kind": "audit"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10b_london_graph.json",
+          "bytes": 1804,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage13a_london_fire_roundtrip_geometry.csv",
+          "bytes": 1759395,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/ea_2025_london_text_candidates.csv",
+          "bytes": 30597,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage11a_historical_hazard_sources.json",
+          "bytes": 6970,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage14a_london_charger_network_audit.json",
+          "bytes": 4131,
+          "kind": "audit",
+          "audit_excerpt": {
+            "status": "CROSS_YEAR_CHARGER_ACCESS_STRESS_COMPUTED"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_spatial_readiness.json",
+          "bytes": 7080,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage14a_london_incident_charger_access.csv",
+          "bytes": 763542,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_station_crosswalk.csv",
+          "bytes": 6774,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10g_london_temporal_holdout.json",
+          "bytes": 3300,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_charging_road_snap.csv",
+          "bytes": 76449,
+          "kind": "data_or_results"
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_source_audit.json",
+          "bytes": 2136,
+          "kind": "audit",
+          "audit_excerpt": {
+            "city": "London"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10c_parts/london_quality.json",
+          "bytes": 414,
+          "kind": "other"
+        },
+        {
+          "origin": "current",
+          "path": "src/02_london_source_audit.py",
+          "bytes": 7382,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/03_london_detailed_audit.py",
+          "bytes": 9565,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/06_london_spatial_readiness.py",
+          "bytes": 13782,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/04_london_linkage_quality_audit.py",
+          "bytes": 13152,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/05_london_relational_build.py",
+          "bytes": 18124,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage15c_soc_sensitivity.py",
+          "bytes": 32984,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage13b_measured_charge_windows.py",
+          "bytes": 22781,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage15h_cluster_bootstrap.py",
+          "bytes": 24080,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage14d_joint_road_site.py",
+          "bytes": 27413,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage15b_paired_effects.py",
+          "bytes": 20538,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage14a_london_charger_access.py",
+          "bytes": 24466,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage15a_full_london_joint.py",
+          "bytes": 33425,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage15i_incident_cluster_robustness.py",
+          "bytes": 25594,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage16b_topology_mechanisms.py",
+          "bytes": 23195,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage15d_dispatch_routes.py",
+          "bytes": 24696,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage14e_joint_mission_capacity.py",
+          "bytes": 37379,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage16a_anchor_mask_robustness.py",
+          "bytes": 38988,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage15f_paired_decomposition.py",
+          "bytes": 14964,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage15e_joint_dispatch_charge.py",
+          "bytes": 33866,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage15g_strict_assignment_audit.py",
+          "bytes": 29340,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage14b_london_capacity.py",
+          "bytes": 21829,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage14c_energy_capacity.py",
+          "bytes": 27085,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage13c_empirical_transfer.py",
+          "bytes": 27897,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/simulation/stage13a_london_energy.py",
+          "bytes": 21453,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage12c_psps_geography.py",
+          "bytes": 18364,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage10a_osm_acquisition.py",
+          "bytes": 10555,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage11c_regional_hazards.py",
+          "bytes": 13864,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage08_charging.py",
+          "bytes": 14683,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage11a_hazard_acquire.py",
+          "bytes": 19117,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage07_acquire.py",
+          "bytes": 16531,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/ingestion/stage11b_hazard_audit.py",
+          "bytes": 19135,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/cities/stage10c_graphs.py",
+          "bytes": 21244,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/cities/stage10e_london_incident_pilot.py",
+          "bytes": 25285,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/cities/stage10d_charger_snap.py",
+          "bytes": 18844,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/cities/stage10f_london_temporal_validation.py",
+          "bytes": 18943,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/cities/stage10b_london_graph.py",
+          "bytes": 15352,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "src/cities/stage10g_date_repair.py",
+          "bytes": 18351,
+          "kind": "script"
+        },
+        {
+          "origin": "current",
+          "path": "docs/data_sources.md",
+          "bytes": 1714,
+          "kind": "document"
+        },
+        {
+          "origin": "current",
+          "path": "configs/study_cities.json",
+          "bytes": 641,
+          "kind": "other"
+        }
+      ],
+      "counts": {
+        "other": 13,
+        "data_or_results": 22,
+        "audit": 17,
+        "script": 37,
+        "document": 1
+      },
+      "audit_details": [
+        {
+          "origin": "current",
+          "path": "results/tables/london_detailed_audit.json",
+          "fields": {
+            "city": "London"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage14e_joint_mission_capacity_audit.json",
+          "fields": {
+            "status": "TIME_CONSISTENT_JOINT_ROAD_SITE_CAPACITY_ENERGY_COMPLETED"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage15f_decomposition_audit.json",
+          "fields": {
+            "status": "PAIRED_DISPATCH_AND_CHARGING_DECOMPOSITION_VALIDATED",
+            "holdout_pairs": 3096
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10a_osm_audit.json",
+          "fields": {
+            "source": "Geofabrik OpenStreetMap extracts"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage15b_factorial_audit.json",
+          "fields": {
+            "status": "PAIRED_FACTORIAL_EFFECT_AUDIT_COMPLETED"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage14b_london_capacity_audit.json",
+          "fields": {
+            "status": "SIMULTANEOUS_SITE_CAPACITY_STRESS_COMPLETED"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage15a_full_london_joint_audit.json",
+          "fields": {
+            "status": "FULL_101_STATION_JOINT_COUNTERFACTUAL_STRESS_COMPLETED",
+            "station_count": 101,
+            "holdout_pairs": 3096,
+            "scenario_rows": 640
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage10f_london_temporal_validation.json",
+          "fields": {
+            "station_count": 101
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage15h_station_cluster_audit.json",
+          "fields": {
+            "status": "STATION_CLUSTER_PAIRED_BOOTSTRAP_COMPLETED",
+            "stations": 101,
+            "holdout_pairs": 3096
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/stage14a_london_charger_network_audit.json",
+          "fields": {
+            "status": "CROSS_YEAR_CHARGER_ACCESS_STRESS_COMPUTED"
+          }
+        },
+        {
+          "origin": "current",
+          "path": "results/tables/london_source_audit.json",
+          "fields": {
+            "city": "London"
+          }
+        }
+      ],
+      "raw_sha_checks": []
+    }
+  },
+  "unclassified_count": 81,
+  "scan_truncated": false,
+  "limitations": [
+    "File names and audit statuses do not prove complete city validation.",
+    "Files above 48 MB are not hashed in this inventory.",
+    "No real electric emergency mission success is inferred."
+  ]
+}

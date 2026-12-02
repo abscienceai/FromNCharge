@@ -1,0 +1,39 @@
+========== FROMNCHARGE STAGE 0.18F ==========
+UPSTREAM_LINEAGE: VERIFIED
+PRELIMINARY_STATION_PROXIES: 33
+SNAPPED_INCIDENT_PILOT: 1024
+ROAD_EDGE_INDICES: ['idx_road_way', 'idx_road_to', 'idx_road_from']
+EDGE_ROWS_INSPECTED: 500000
+EDGE_ROWS_INSPECTED: 1000000
+EDGE_ROWS_INSPECTED: 1500000
+EDGE_ROWS_INSPECTED: 2000000
+EDGE_ROWS_INSPECTED: 2500000
+EDGE_ROWS_INSPECTED: 3000000
+EDGE_ROWS_INSPECTED: 3500000
+REVERSE_SCAN_ROWS: 1000000
+REVERSE_SCAN_ROWS: 2000000
+REVERSE_SCAN_ROWS: 3000000
+STORED_EDGE_ROWS: 3605778
+EXPLICIT_ONEWAY_CLASS_COUNTS: {'EXPLICIT_ONEWAY_FORWARD': 209167, 'UNSPECIFIED': 3323871, 'UNRECOGNIZED_TAG': 381, 'EXPLICIT_TWOWAY': 72268, 'EXPLICIT_ONEWAY_REVERSE': 91}
+TOP_HIGHWAY_TYPES: [('service', 1690165), ('residential', 1306870), ('tertiary', 253868), ('secondary', 158843), ('unclassified', 88112), ('primary', 48121), ('motorway_link', 21501), ('motorway', 12550), ('trunk', 9691), ('living_street', 6562), ('secondary_link', 3008), ('primary_link', 2942), ('tertiary_link', 1757), ('trunk_link', 1648), ('road', 140)]
+MOTOR_CANDIDATE_EDGE_ROWS: 3605778
+MOTOR_CANDIDATE_ONEWAY_CLASSES: {'EXPLICIT_ONEWAY_FORWARD': 209167, 'UNSPECIFIED': 3323871, 'UNRECOGNIZED_TAG': 381, 'EXPLICIT_TWOWAY': 72268, 'EXPLICIT_ONEWAY_REVERSE': 91}
+MOTOR_CANDIDATE_STATION_IN_OUT: {'YES': 33}
+DETERMINISTIC_REVERSE_SAMPLES: 3616
+REVERSE_STORED_ARC_BY_ONEWAY: [{'class': 'EXPLICIT_ONEWAY_FORWARD', 'mirror': 'NO', 'n': 233}, {'class': 'EXPLICIT_TWOWAY', 'mirror': 'YES', 'n': 58}, {'class': 'UNSPECIFIED', 'mirror': 'NO', 'n': 2}, {'class': 'UNSPECIFIED', 'mirror': 'YES', 'n': 3323}]
+STAGE10C_ORIENTATION_CODE_LINES: [{'line': 95, 'text': 'CREATE TABLE road_edges('}, {'line': 103, 'text': 'oneway_tag TEXT,'}, {'line': 161, 'text': '"SELECT COUNT(*) FROM road_edges"'}, {'line': 212, 'text': 'self.directions = Counter()'}, {'line': 226, 'text': 'INSERT INTO road_edges('}, {'line': 229, 'text': 'highway,oneway_tag,maxspeed_tag,'}, {'line': 270, 'text': 'oneway = way.tags.get("oneway", "")'}, {'line': 272, 'text': 'if oneway == "-1":'}, {'line': 273, 'text': 'direction = "reverse"'}, {'line': 274, 'text': 'elif oneway.lower() in ("yes", "1", "true"):'}, {'line': 275, 'text': 'direction = "forward"'}, {'line': 276, 'text': 'elif oneway.lower() in ("no", "0", "false"):'}, {'line': 277, 'text': 'direction = "both"'}, {'line': 283, 'text': 'direction = "forward"'}, {'line': 285, 'text': 'direction = "both"'}, {'line': 326, 'text': 'length, highway, oneway,'}, {'line': 330, 'text': 'if direction in ('}, {'line': 339, 'text': 'if direction in ('}, {'line': 340, 'text': '"reverse", "both"'}, {'line': 359, 'text': 'self.directions[direction] += 1'}, {'line': 390, 'text': 'ON road_edges(from_node);'}, {'line': 393, 'text': 'ON road_edges(to_node);'}, {'line': 396, 'text': 'ON road_edges(osm_way_id);'}, {'line': 415, 'text': '"SELECT COUNT(*) FROM road_edges"'}, {'line': 447, 'text': '"direction_counts": dict('}]
+
+========== FINAL 0.18F ==========
+STATUS: SEATTLE_DIRECTED_ROAD_SEMANTICS_PREFLIGHT_AUDITED
+SOURCE_EDGE_ROWS: 3605778
+REVERSE_SAMPLES: 3616
+STATION_MOTOR_INCIDENCE: {'YES': 33}
+SAMPLE_CSV_STATUS: CREATED
+STATION_CSV_STATUS: CREATED
+AUDIT_STATUS: CREATED
+AUDIT_SHA256: 018e00484d5c43798b83fdd8d6d8f2a16dafc43ad3e4117ae47dfa16d1c3d530
+RAW_DATA_MODIFIED: NO
+PREVIOUS_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+ROUTE_SIMULATION_PERFORMED: NO
+========== REPORT END ==========

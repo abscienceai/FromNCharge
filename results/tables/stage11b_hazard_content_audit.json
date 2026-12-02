@@ -1,0 +1,387 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.11B",
+  "generated_utc": "2026-11-07T23:58:12.630165+00:00",
+  "sources": {
+    "usgs_san_francisco": {
+      "status": "AUDITED",
+      "event_count": 888,
+      "valid_2025_dates": 888,
+      "invalid_dates": 0,
+      "magnitude_ge_2_5": 71,
+      "magnitude_ge_4_0": 1,
+      "largest_magnitudes": [
+        [
+          4.29,
+          "nc75240492"
+        ],
+        [
+          3.95,
+          "nc75283031"
+        ],
+        [
+          3.9,
+          "nc75283691"
+        ],
+        [
+          3.86,
+          "nc75150752"
+        ],
+        [
+          3.83,
+          "nc75260871"
+        ]
+      ],
+      "monthly_distribution": {
+        "2025-01": 58,
+        "2025-02": 40,
+        "2025-03": 80,
+        "2025-04": 28,
+        "2025-05": 35,
+        "2025-06": 38,
+        "2025-07": 30,
+        "2025-08": 40,
+        "2025-09": 58,
+        "2025-10": 69,
+        "2025-11": 166,
+        "2025-12": 246
+      },
+      "interpretation": "Earthquake observations, not damage or outages"
+    },
+    "usgs_seattle": {
+      "status": "AUDITED",
+      "event_count": 306,
+      "valid_2025_dates": 306,
+      "invalid_dates": 0,
+      "magnitude_ge_2_5": 10,
+      "magnitude_ge_4_0": 0,
+      "largest_magnitudes": [
+        [
+          3.5100000000000002,
+          "uw62071396"
+        ],
+        [
+          3.41,
+          "uw62076946"
+        ],
+        [
+          3.25,
+          "uw62078461"
+        ],
+        [
+          3.23,
+          "uw62074482"
+        ],
+        [
+          2.93,
+          "uw62164416"
+        ]
+      ],
+      "monthly_distribution": {
+        "2025-01": 29,
+        "2025-02": 34,
+        "2025-03": 23,
+        "2025-04": 17,
+        "2025-05": 26,
+        "2025-06": 18,
+        "2025-07": 28,
+        "2025-08": 33,
+        "2025-09": 24,
+        "2025-10": 26,
+        "2025-11": 24,
+        "2025-12": 24
+      },
+      "interpretation": "Earthquake observations, not damage or outages"
+    },
+    "noaa_expanded": {
+      "status": "COUNTY_AND_ZONE_AUDITED",
+      "counts": {
+        "national_rows": 72360,
+        "CALIFORNIA_ALL": 1689,
+        "CALIFORNIA_Z": 894,
+        "WASHINGTON_ALL": 196,
+        "WASHINGTON_Z": 149,
+        "CALIFORNIA_C": 795,
+        "WASHINGTON_C": 47,
+        "CALIFORNIA_SF_COUNTY": 5,
+        "WA_ZONE_NAME_KEYWORD_MATCHES": 8
+      },
+      "washington_top_zones": [
+        {
+          "zone": "OKANOGAN HIGHLANDS",
+          "events": 15
+        },
+        {
+          "zone": "CENTRAL CHELAN COUNTY",
+          "events": 12
+        },
+        {
+          "zone": "NORTHEAST MOUNTAINS",
+          "events": 11
+        },
+        {
+          "zone": "SPOKANE AREA",
+          "events": 10
+        },
+        {
+          "zone": "SOUTH WASHINGTON CASCADES",
+          "events": 6
+        },
+        {
+          "zone": "WESTERN CHELAN COUNTY",
+          "events": 6
+        },
+        {
+          "zone": "WESTERN OKANOGAN COUNTY",
+          "events": 5
+        },
+        {
+          "zone": "NORTHWEST BLUE MOUNTAINS",
+          "events": 4
+        },
+        {
+          "zone": "NORTH COAST",
+          "events": 4
+        },
+        {
+          "zone": "SOUTH WASHINGTON COAST",
+          "events": 4
+        },
+        {
+          "zone": "WILLAPA HILLS",
+          "events": 4
+        },
+        {
+          "zone": "EASTERN COLUMBIA RIVER GORGE",
+          "events": 3
+        },
+        {
+          "zone": "LOWER COLUMBIA BASIN",
+          "events": 3
+        },
+        {
+          "zone": "NORTHEAST BLUE MOUNTAINS",
+          "events": 3
+        },
+        {
+          "zone": "OKANOGAN VALLEY",
+          "events": 3
+        }
+      ],
+      "washington_event_types": [
+        {
+          "event_type": "Wildfire",
+          "events": 38
+        },
+        {
+          "event_type": "Heavy Snow",
+          "events": 36
+        },
+        {
+          "event_type": "High Wind",
+          "events": 33
+        },
+        {
+          "event_type": "Flood",
+          "events": 30
+        },
+        {
+          "event_type": "Winter Weather",
+          "events": 22
+        },
+        {
+          "event_type": "Thunderstorm Wind",
+          "events": 11
+        },
+        {
+          "event_type": "Strong Wind",
+          "events": 9
+        },
+        {
+          "event_type": "Heavy Rain",
+          "events": 4
+        },
+        {
+          "event_type": "Frost/Freeze",
+          "events": 3
+        },
+        {
+          "event_type": "Funnel Cloud",
+          "events": 2
+        },
+        {
+          "event_type": "Avalanche",
+          "events": 2
+        },
+        {
+          "event_type": "Dust Storm",
+          "events": 2
+        },
+        {
+          "event_type": "Heat",
+          "events": 2
+        },
+        {
+          "event_type": "Winter Storm",
+          "events": 1
+        },
+        {
+          "event_type": "Coastal Flood",
+          "events": 1
+        }
+      ],
+      "zone_keyword_examples": [
+        {
+          "zone": "EAST PUGET SOUND LOWLANDS",
+          "event_type": "Winter Weather",
+          "event_id": "1236054"
+        },
+        {
+          "zone": "CASCADES OF SNOHOMISH AND KING COUNTIES",
+          "event_type": "Heavy Snow",
+          "event_id": "1236092"
+        },
+        {
+          "zone": "EAST PUGET SOUND LOWLANDS",
+          "event_type": "Winter Weather",
+          "event_id": "1236082"
+        },
+        {
+          "zone": "CASCADES OF SNOHOMISH AND KING COUNTIES",
+          "event_type": "High Wind",
+          "event_id": "1236112"
+        },
+        {
+          "zone": "SEATTLE AND VICINITY",
+          "event_type": "High Wind",
+          "event_id": "1236116"
+        },
+        {
+          "zone": "SEATTLE AND VICINITY",
+          "event_type": "Strong Wind",
+          "event_id": "1236125"
+        },
+        {
+          "zone": "SEATTLE AND VICINITY",
+          "event_type": "Winter Weather",
+          "event_id": "1236073"
+        },
+        {
+          "zone": "CITY OF SEATTLE",
+          "event_type": "Heat",
+          "event_id": "1294922"
+        }
+      ],
+      "zone_csv": "results/tables/stage11b_noaa_2025_washington_zones.csv",
+      "zone_csv_sha256": "3a53d6900d478d13b77f11ca066e8d3a04b6d27b24822ab5b63f5ef7ae94dc76",
+      "geographical_limitation": "Forecast-zone events are not assigned to Seattle or King County automatically"
+    },
+    "dwd_daily": {
+      "status": "COMPLETE_2025_STATION_SERIES",
+      "station": "Berlin-Tempelhof 00433",
+      "days": 365,
+      "precipitation_days": 365,
+      "temperature_days": 365,
+      "annual_precipitation_mm": 458.5,
+      "maximum_daily_rainfall_mm": 24.7,
+      "rainiest_days": [
+        {
+          "date": "2025-07-12",
+          "rain_mm": 24.7
+        },
+        {
+          "date": "2025-07-21",
+          "rain_mm": 22.9
+        },
+        {
+          "date": "2025-01-09",
+          "rain_mm": 12.5
+        },
+        {
+          "date": "2025-04-18",
+          "rain_mm": 12.2
+        },
+        {
+          "date": "2025-11-15",
+          "rain_mm": 12.1
+        }
+      ],
+      "maximum_temperature_c": 37.6,
+      "minimum_temperature_c": -11.6,
+      "quality_levels": {
+        "9": 365
+      },
+      "csv": "results/tables/stage11b_berlin_tempelhof_daily_2025.csv",
+      "csv_sha256": "01432590f0b7d4c724223989a63b82e4ff0b15f2f81f68f4e3f3c4081cd778d8",
+      "scope": "One meteorological station, not whole Berlin"
+    },
+    "london_flood_schema": {
+      "status": "ODS_SCHEMA_INSPECTED",
+      "sheets": [
+        {
+          "sheet_name": "tblAllData",
+          "xml_row_elements": 85984,
+          "nonempty_rows": 85983,
+          "rows_with_2025_typed_date": 4249,
+          "sample_rows": [
+            [
+              "DATE",
+              "AREA",
+              "CODE",
+              "WARNING / ALERT AREA NAME",
+              "TYPE"
+            ],
+            [
+              "2006-01-31T13:55:34",
+              "SW - Devon",
+              "113WACT2a",
+              "Devon Coast (North)",
+              "Flood Watch"
+            ],
+            [
+              "2006-01-31T16:33:10",
+              "SW - North Wessex",
+              "112WACTAVN",
+              "Porlock to Avonmouth",
+              "Flood Watch"
+            ],
+            [
+              "2006-02-08T11:19:45",
+              "ANG - Eastern",
+              "054WATBT1",
+              "Tidal Rivers Bure, Ant and Thurne",
+              "Flood Watch"
+            ],
+            [
+              "2006-02-08T11:25:26",
+              "ANG - Eastern",
+              "054WATBT2",
+              "Tidal River Yare",
+              "Flood Watch"
+            ],
+            [
+              "2006-02-08T11:32:20",
+              "ANG - Eastern",
+              "054WATBT3",
+              "Tidal River Waveney",
+              "Flood Watch"
+            ],
+            [
+              "2006-02-09T11:19:43",
+              "ANG - Eastern",
+              "054WATBT1",
+              "Tidal Rivers Bure, Ant and Thurne",
+              "Flood Watch"
+            ]
+          ]
+        }
+      ],
+      "verified_2025_london_warning_count": null,
+      "reason": "London geographical identifiers and warning issue-date columns must be identified before filtering"
+    }
+  },
+  "historical_road_closures_verified": false,
+  "historical_power_outages_verified": false,
+  "synthetic_records_generated": false,
+  "raw_sources_modified": false
+}

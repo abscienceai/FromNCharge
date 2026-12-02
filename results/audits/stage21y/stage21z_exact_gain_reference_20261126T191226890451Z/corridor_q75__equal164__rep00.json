@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "method": "Exact training-gain MILP; randomized training-cost objective; nonuniform alternative search; site-map exclusion",
+  "holdout_used_in_candidate_selection": false,
+  "input": "results/audits/stage21y/stage21z_primary_inputs_fixed_20261126T190218642436Z/corridor_q75__equal164__rep00_site1/input.npz",
+  "input_sha256": "5e6068c84521344b38823c1334c010d88bee0e7b1d9fea7581d5b611efb9ef84",
+  "n_stations": 101,
+  "n_slots": 144,
+  "n_eligible_edges": 782,
+  "seed": 20261128,
+  "trials_requested": 6,
+  "trials_solved": 6,
+  "stop_reason": "TRIAL_LIMIT",
+  "reference_training_gain": 6657,
+  "reference_cost": 2838.476585,
+  "cost_cap": 2980.400415,
+  "frozen_holdout_total": 1591,
+  "baseline": {
+    "training_gain": 6657,
+    "holdout_total": 1594,
+    "holdout_net_gain": 3,
+    "gross_loss": 11,
+    "worst_loss": 11,
+    "mixed": true,
+    "stations_with_loss": 1,
+    "site_map_digest": "fbb22a891c2ff4d8791e43b024f4c03852458b4c3e24948f5eb510dc7062e963",
+    "outcome_digest": "2efd9da32c4cb6b1502756ecf3633df39f2dec53cadfa6a4a71d48e0d28a6bca",
+    "worst_stations": [
+      "New Cross"
+    ]
+  },
+  "alternative_maps": 6,
+  "different_station_effect_patterns": 1,
+  "mixed_alternatives": 6,
+  "alternatives": [
+    {
+      "training_gain": 6657,
+      "holdout_total": 1594,
+      "holdout_net_gain": 3,
+      "gross_loss": 11,
+      "worst_loss": 11,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "cd0e093a7d3f3f63cae5c017ec39a3b4b20083804964345c6da9b24653cc8d91",
+      "outcome_digest": "2efd9da32c4cb6b1502756ecf3633df39f2dec53cadfa6a4a71d48e0d28a6bca",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2838.476585
+    },
+    {
+      "training_gain": 6657,
+      "holdout_total": 1594,
+      "holdout_net_gain": 3,
+      "gross_loss": 11,
+      "worst_loss": 11,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "ed521f59f745f0b44c340ecfa0db91d6d3caf48b8d0d8581b5320ffb35b35995",
+      "outcome_digest": "2efd9da32c4cb6b1502756ecf3633df39f2dec53cadfa6a4a71d48e0d28a6bca",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2838.476585
+    },
+    {
+      "training_gain": 6657,
+      "holdout_total": 1594,
+      "holdout_net_gain": 3,
+      "gross_loss": 11,
+      "worst_loss": 11,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "6a8dd941a3793a4bf12dba03b581d586d2d1e8fb7f3b0e4aa3b948e90408b040",
+      "outcome_digest": "2efd9da32c4cb6b1502756ecf3633df39f2dec53cadfa6a4a71d48e0d28a6bca",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2838.476585
+    },
+    {
+      "training_gain": 6657,
+      "holdout_total": 1594,
+      "holdout_net_gain": 3,
+      "gross_loss": 11,
+      "worst_loss": 11,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "a3b41c4d25fce54a90d09b37a451c5dfbc12bc8fb84e092c9e80d8fb53adf562",
+      "outcome_digest": "2efd9da32c4cb6b1502756ecf3633df39f2dec53cadfa6a4a71d48e0d28a6bca",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2853.460831
+    },
+    {
+      "training_gain": 6657,
+      "holdout_total": 1594,
+      "holdout_net_gain": 3,
+      "gross_loss": 11,
+      "worst_loss": 11,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "2d6f53eb544f57c4bcd1c38f7dd3028d445f0d831b1bf54943a4594cf6ac6da3",
+      "outcome_digest": "2efd9da32c4cb6b1502756ecf3633df39f2dec53cadfa6a4a71d48e0d28a6bca",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2853.492339
+    },
+    {
+      "training_gain": 6657,
+      "holdout_total": 1594,
+      "holdout_net_gain": 3,
+      "gross_loss": 11,
+      "worst_loss": 11,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "d2628e6eab53c43800ea47400ee0334848b25df5be8d64a69917a2cd44ac7255",
+      "outcome_digest": "2efd9da32c4cb6b1502756ecf3633df39f2dec53cadfa6a4a71d48e0d28a6bca",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2853.492339
+    }
+  ],
+  "mask": "corridor_q75__equal164__rep00"
+}

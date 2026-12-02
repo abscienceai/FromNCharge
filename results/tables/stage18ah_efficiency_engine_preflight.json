@@ -1,0 +1,169 @@
+{
+  "18ab_audit_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+  "18af_audit_sha256": "273013460915d558798426a497a1355ebe557f9a299f4ed11c4510867685bdbb",
+  "18ag_audit_sha256": "7c9ca038bd1a0837ca2b466ac09efa77ebfb33ef057a2d2e44dca7900da846bf",
+  "18r_audit_path": "results/tables/stage18r_seattle_measured_window_completion_audit.json",
+  "18r_audit_sha256": "056c65e21b49ef1919660aeef375db2418f95ed4d9b406ecba6ce26c182b088c",
+  "18r_audit_status": "SEATTLE_EPFL_SESSION_WEIGHTED_15MIN_STOP_AND_DIRECTED_RETURN_AUDITED",
+  "calculation_keyword_line_numbers": [
+    4,
+    37,
+    39,
+    40,
+    273,
+    275,
+    284,
+    292,
+    297,
+    300,
+    301,
+    762,
+    765,
+    766,
+    767,
+    769,
+    875,
+    876,
+    877,
+    878,
+    879,
+    880,
+    881,
+    885,
+    888,
+    894,
+    947,
+    976,
+    982,
+    984,
+    990,
+    992,
+    1029,
+    1030,
+    1031,
+    1032,
+    1067,
+    1073
+  ],
+  "efficiency_keyword_line_numbers": [
+    5,
+    52,
+    142,
+    276,
+    900,
+    901,
+    1062
+  ],
+  "engine_lines": 1143,
+  "engine_modified": false,
+  "engine_path": "src/simulation/stage18r_seattle_measured_window_completion.py",
+  "engine_sha256": "fdd4ef1b8a661f5b0cf900f11a81d836e80fa5d7707198c1e9f41d6dae9b0021",
+  "existing_results_modified": false,
+  "manuscript_modified": false,
+  "numeric_point9_literals": [
+    {
+      "line": 52,
+      "value": 0.9
+    },
+    {
+      "line": 293,
+      "value": 0.9
+    }
+  ],
+  "proposed_efficiency_values": [
+    0.8,
+    0.9,
+    0.95
+  ],
+  "selected_upstream_audit_fields": {
+    "epfl_session_csv": "results/tables/stage18r_epfl_session_median_15min_energy.csv",
+    "epfl_session_sha256": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+    "joint_scenario_split_rows": 8568,
+    "observed_15min_windows": 751,
+    "qualified_epfl_sessions": 447,
+    "road_return_route_summary": {
+      "ROAD_0000BP_R00": {
+        "dc_station_pairs_reachable": 4851
+      },
+      "ROAD_0010BP_R00": {
+        "dc_station_pairs_reachable": 4851
+      },
+      "ROAD_0010BP_R01": {
+        "dc_station_pairs_reachable": 4818
+      },
+      "ROAD_0010BP_R02": {
+        "dc_station_pairs_reachable": 4851
+      },
+      "ROAD_0050BP_R00": {
+        "dc_station_pairs_reachable": 4818
+      },
+      "ROAD_0050BP_R01": {
+        "dc_station_pairs_reachable": 4818
+      },
+      "ROAD_0050BP_R02": {
+        "dc_station_pairs_reachable": 4686
+      }
+    },
+    "session_median_modelled_battery_kwh_eta90": {
+      "p10": 4.3351516,
+      "p50": 7.601917,
+      "p90": 9.847786800000002
+    },
+    "source_17r2_sha256": "e990815e4ff7041f1226dcd75b863ecf919aba34117f157caf2b1e8c1d50a7bc",
+    "source_18q_sha256": "ec927e9627b9c4d9af2fd3867c673cd64717cbe579637ac58892e7691173c5b1",
+    "source_epfl_session_coverage_csv_sha256": "e6201182ca7ecc3a31014e5bb9633544bc5d0a81fe8ff5fc50dc03963466d1c6",
+    "source_epfl_window_csv_sha256": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+    "source_road_db_sha256": "bc2c228e58c9ef002417cbfb0cc9c31a5a6a30684bdba366d94f2cde0302ca39",
+    "status": "SEATTLE_EPFL_SESSION_WEIGHTED_15MIN_STOP_AND_DIRECTED_RETURN_AUDITED",
+    "summary_csv": "results/tables/stage18r_seattle_measured_window_completion_summary.csv",
+    "summary_sha256": "00e2b015ba74295e13a5231951ca579fec606499795fcf79c8575a1079614d42",
+    "verified_epfl_sessions": 1878
+  },
+  "simulation_performed": false,
+  "source_excerpt_path": "results/tables/stage18ah_efficiency_code_excerpts.txt",
+  "source_excerpt_sha256": "4f55e4a78f7b116f0361141be20cd43a3a9caaa28b5a94f4aaae8c4b57dc1f57",
+  "stage": "0.18AH",
+  "status": "SEATTLE_STAGE18R_EFFICIENCY_ENGINE_AND_UPSTREAM_SOURCE_INVENTORIED",
+  "top_level_functions": [
+    {
+      "end": 60,
+      "name": "sha",
+      "start": 55
+    },
+    {
+      "end": 69,
+      "name": "load_json",
+      "start": 63
+    },
+    {
+      "end": 75,
+      "name": "checked",
+      "start": 72
+    },
+    {
+      "end": 80,
+      "name": "csv_lines",
+      "start": 78
+    },
+    {
+      "end": 91,
+      "name": "immutable",
+      "start": 83
+    },
+    {
+      "end": 103,
+      "name": "write_csv",
+      "start": 94
+    },
+    {
+      "end": 107,
+      "name": "val",
+      "start": 106
+    },
+    {
+      "end": 1139,
+      "name": "main",
+      "start": 110
+    }
+  ]
+}

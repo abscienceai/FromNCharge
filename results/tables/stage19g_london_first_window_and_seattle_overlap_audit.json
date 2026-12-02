@@ -1,0 +1,35 @@
+{
+  "bin_overlap_is_equivalent_to_same_integral": false,
+  "common_447_replay_statuses": {
+    "BOTH_CAPS_EXACT_6_DECIMALS": 447
+  },
+  "detail_csv": "results/tables/stage19g_london_first_window_and_seattle_overlap.csv",
+  "detail_csv_sha256": "3f82e1ca4bcf714c2357d9dc5cbec7f5d871a694876c0553e23c8252fdb6dd97",
+  "first_window_power_gate_diagnostics": {
+    "common_sessions_first_run_all_15_at_least_50kw": 116,
+    "common_sessions_first_run_has_over_50kw": 299
+  },
+  "london_replay_statuses": {
+    "BOTH_CAPS_EXACT_6_DECIMALS": 1650
+  },
+  "london_total_epfl_sessions": 1650,
+  "manuscript_modified": false,
+  "method_of_replay": "15_CONSECUTIVE_ONE_MINUTE_POWER_SAMPLES_CLIPPED_TO_11_OR_50_KW",
+  "mission_simulations_run": false,
+  "original_19d_audit_sha256": "89fb4c15269f089b9c80a07fa4a0c563e859463f9ce3efece108c02a9b606275",
+  "original_19f_audit_sha256": "e95dc94d715e9fc6503aefada564f916744d8c39258116f22b3cd81bf4777cb3",
+  "original_files_modified": false,
+  "original_stage13b_windows_sha256": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+  "original_stage18q_windows_sha256": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+  "processed_power_sha256": "bcf7495ca581448b55d173172686f8345ea5412015c2e8a37dcadf3edf5aa74b",
+  "raw_xlsx_reintegrated": false,
+  "seattle_common_sessions": 447,
+  "selected_bin_timestamp_overlap": {
+    "common_sessions_with_14_or_more_shared_timestamps": 158,
+    "common_sessions_with_at_least_one_shared_timestamp": 227,
+    "common_sessions_with_no_shared_timestamp": 220
+  },
+  "stage": "0.19G",
+  "stage19d_paired_csv_sha256": "d82b73d9827c41cc881f87dbd401fd2296743fb07afeda89f6edc9262b8d0458",
+  "status": "STAGE13B_LONDON_1650_FIRST_WINDOWS_REPRODUCED_AND_18Q_TIME_OVERLAP_SCREENED"
+}

@@ -1,0 +1,61 @@
+{
+  "stage": "0.20D-4",
+  "created_utc": "2026-11-23T15:21:17.598930+00:00",
+  "source_file": "results/tables/stage20b_london_adverse_assignment_switches.csv",
+  "source_rows": 184,
+  "source_columns": [
+    "cohort",
+    "loss_unit",
+    "loss_fraction",
+    "replicate",
+    "vehicle_profile_assumed",
+    "initial_soc_assumed",
+    "reserve_policy",
+    "measured_charging_group",
+    "measured_charging_sessions",
+    "power_cap_kw",
+    "energy_quantile",
+    "ac_energy_15min_kwh",
+    "assumed_battery_energy_eta_090_kwh",
+    "service_limit_minutes_assumed",
+    "scene_minutes_assumed",
+    "mission_deadline_minutes_assumed",
+    "service_feasible_delta_two_minus_one",
+    "one_port_service_feasible",
+    "two_port_service_feasible",
+    "one_port_assigned_stations",
+    "two_port_assigned_stations",
+    "assignment_change_category",
+    "newly_assigned_stations",
+    "stations_losing_assignment",
+    "stations_switching_charger_site",
+    "common_stations_queue_wait_increased",
+    "common_stations_queue_wait_decreased",
+    "example_switched_stations",
+    "example_lost_stations",
+    "charger_site_identity_resolved",
+    "frozen_assignment_counterfactual_performed"
+  ],
+  "unique_incident_ids": 0,
+  "stage16d_negative_scenarios": 22,
+  "complete_scenario_join_available": false,
+  "key_reconciliation": "INSUFFICIENT_JOIN_FIELDS",
+  "producer_scripts": [
+    {
+      "file": "src/validation/stage20b_assignment_mechanism_audit.py",
+      "lines": [
+        26
+      ]
+    }
+  ],
+  "related_audits": [
+    "results/tables/stage20b_london_assignment_switch_audit.json"
+  ],
+  "input_sha256": {
+    "results/tables/stage20b_london_adverse_assignment_switches.csv": "6c314ce61ad0d4bbe51d0137fc420f706799134db3a82c9fdb0c499fc3ab6c2f",
+    "results/tables/stage16d_london_equal164_charge_mission_scenarios.csv": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+    "results/tables/stage16cc_london_holdout_identity_manifest.csv": "b002d21997832490660a0a3a9b8b6bab96d47d0c3660b67f1cc900b1d4354f42"
+  },
+  "simulation_executed": false,
+  "event_level_causality_verified": false
+}

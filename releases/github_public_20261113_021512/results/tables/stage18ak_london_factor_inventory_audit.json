@@ -1,0 +1,723 @@
+{
+  "factors": {
+    "arrival_reserve_soc_fraction_assumed": {
+      "all_levels": [
+        0.1,
+        0.15,
+        0.2
+      ],
+      "levels_by_profile": {
+        "scenario_H": [
+          0.2
+        ],
+        "scenario_L": [
+          0.1
+        ],
+        "scenario_M": [
+          0.15
+        ]
+      },
+      "varies_within_a_profile": false
+    },
+    "assumed_charge_efficiency": {
+      "all_levels": [
+        0.9
+      ],
+      "levels_by_profile": {
+        "scenario_H": [
+          0.9
+        ],
+        "scenario_L": [
+          0.9
+        ],
+        "scenario_M": [
+          0.9
+        ]
+      },
+      "varies_within_a_profile": false
+    },
+    "battery_kwh_assumed": {
+      "all_levels": [
+        80.0,
+        140.0,
+        240.0
+      ],
+      "levels_by_profile": {
+        "scenario_H": [
+          240.0
+        ],
+        "scenario_L": [
+          80.0
+        ],
+        "scenario_M": [
+          140.0
+        ]
+      },
+      "varies_within_a_profile": false
+    },
+    "completion_deadline_min_assumed": {
+      "all_levels": [
+        60.0,
+        120.0
+      ],
+      "levels_by_profile": {
+        "scenario_H": [
+          60.0,
+          120.0
+        ],
+        "scenario_L": [
+          60.0,
+          120.0
+        ],
+        "scenario_M": [
+          60.0,
+          120.0
+        ]
+      },
+      "varies_within_a_profile": true
+    },
+    "pre_event_charge_min_assumed": {
+      "all_levels": [
+        15.0
+      ],
+      "levels_by_profile": {
+        "scenario_H": [
+          15.0
+        ],
+        "scenario_L": [
+          15.0
+        ],
+        "scenario_M": [
+          15.0
+        ]
+      },
+      "varies_within_a_profile": false
+    },
+    "pre_event_charger_kw_assumed": {
+      "all_levels": [
+        0.0,
+        11.0,
+        50.0
+      ],
+      "levels_by_profile": {
+        "scenario_H": [
+          0.0,
+          11.0,
+          50.0
+        ],
+        "scenario_L": [
+          0.0,
+          11.0,
+          50.0
+        ],
+        "scenario_M": [
+          0.0,
+          11.0,
+          50.0
+        ]
+      },
+      "varies_within_a_profile": true
+    },
+    "scene_aux_kw_assumed": {
+      "all_levels": [
+        1.0,
+        2.5,
+        5.0
+      ],
+      "levels_by_profile": {
+        "scenario_H": [
+          5.0
+        ],
+        "scenario_L": [
+          1.0
+        ],
+        "scenario_M": [
+          2.5
+        ]
+      },
+      "varies_within_a_profile": false
+    },
+    "scene_duration_min_assumed": {
+      "all_levels": [
+        30.0,
+        90.0
+      ],
+      "levels_by_profile": {
+        "scenario_H": [
+          30.0,
+          90.0
+        ],
+        "scenario_L": [
+          30.0,
+          90.0
+        ],
+        "scenario_M": [
+          30.0,
+          90.0
+        ]
+      },
+      "varies_within_a_profile": true
+    },
+    "starting_soc_fraction_assumed": {
+      "all_levels": [
+        0.1,
+        0.15,
+        0.25,
+        0.5
+      ],
+      "levels_by_profile": {
+        "scenario_H": [
+          0.1,
+          0.15,
+          0.25,
+          0.5
+        ],
+        "scenario_L": [
+          0.1,
+          0.15,
+          0.25,
+          0.5
+        ],
+        "scenario_M": [
+          0.1,
+          0.15,
+          0.25,
+          0.5
+        ]
+      },
+      "varies_within_a_profile": true
+    },
+    "traction_kwh_per_km_assumed": {
+      "all_levels": [
+        0.3,
+        0.65,
+        1.2
+      ],
+      "levels_by_profile": {
+        "scenario_H": [
+          1.2
+        ],
+        "scenario_L": [
+          0.3
+        ],
+        "scenario_M": [
+          0.65
+        ]
+      },
+      "varies_within_a_profile": false
+    }
+  },
+  "geometry_rows": 16480,
+  "limitations": {
+    "independent_capacity_effect_demonstrated": false,
+    "independent_traction_effect_demonstrated": false,
+    "manuscript_modified": false,
+    "new_energy_simulation_performed": false,
+    "previous_results_modified": false,
+    "raw_data_modified": false,
+    "stage14c_candidate_files_not_yet_reconciled": true
+  },
+  "potentially_profile_aliased_factors": [
+    "battery_kwh_assumed",
+    "traction_kwh_per_km_assumed",
+    "scene_aux_kw_assumed",
+    "arrival_reserve_soc_fraction_assumed"
+  ],
+  "profiles": [
+    "scenario_H",
+    "scenario_L",
+    "scenario_M"
+  ],
+  "source_13a_audit_sha256": "b5b61155c8f668a2a0ab64caa304f55383d84a4dc7c948fa938f70f5bbc2dffc",
+  "source_13a_geometry_sha256": "8c22d58169bcfbe3ac37fe2e4f49f276588ae0ba1857ca8b28d826a615d0144a",
+  "source_13a_rows": 432,
+  "source_13a_sensitivity_sha256": "01d40369ce3187a2ae9f13da81f2761f306683f847f4fdff1c209d37fa49aca9",
+  "source_18af_audit_sha256": "273013460915d558798426a497a1355ebe557f9a299f4ed11c4510867685bdbb",
+  "source_engine_candidates": [
+    {
+      "matched_output_identifiers": [
+        "stage13a_london_energy_feasibility_sensitivity.csv",
+        "stage13a_london_fire_roundtrip_geometry.csv"
+      ],
+      "path": "src/simulation/stage13a_london_energy.py",
+      "relevant_excerpts": [
+        {
+          "line": 47,
+          "text": ")"
+        },
+        {
+          "line": 48,
+          "text": ""
+        },
+        {
+          "line": 49,
+          "text": "ROUNDTRIP = ("
+        },
+        {
+          "line": 50,
+          "text": "    TABLES / \"stage13a_london_fire_roundtrip_geometry.csv\""
+        },
+        {
+          "line": 51,
+          "text": ")"
+        },
+        {
+          "line": 52,
+          "text": ""
+        },
+        {
+          "line": 53,
+          "text": "SENSITIVITY = ("
+        },
+        {
+          "line": 54,
+          "text": "    TABLES /"
+        },
+        {
+          "line": 55,
+          "text": "    \"stage13a_london_energy_feasibility_sensitivity.csv\""
+        },
+        {
+          "line": 56,
+          "text": ")"
+        },
+        {
+          "line": 57,
+          "text": ""
+        },
+        {
+          "line": 58,
+          "text": "REPORT = ("
+        }
+      ],
+      "sha256": "bf5409714aa50b440e189c7a5c6004811e5f259cc4321244ade1d10293469235"
+    },
+    {
+      "matched_output_identifiers": [
+        "stage13a_london_fire_roundtrip_geometry.csv"
+      ],
+      "path": "src/simulation/stage14a_london_charger_access.py",
+      "relevant_excerpts": [
+        {
+          "line": 26,
+          "text": "T = ROOT / \"results/tables\""
+        },
+        {
+          "line": 27,
+          "text": ""
+        },
+        {
+          "line": 28,
+          "text": "META = T / \"stage13a_london_mission_energy_envelope.json\""
+        },
+        {
+          "line": 29,
+          "text": "ROUTES = T / \"stage13a_london_fire_roundtrip_geometry.csv\""
+        },
+        {
+          "line": 30,
+          "text": "INCIDENTS = T / \"london_2025_incident_road_snap.csv\""
+        },
+        {
+          "line": 31,
+          "text": "CHARGERS = T / \"london_charging_road_snap.csv\""
+        },
+        {
+          "line": 32,
+          "text": ""
+        }
+      ],
+      "sha256": "8c4ca218cb7f2e0ced2ff9ef579c55807406bffac3d75ac6daca851164ab6933"
+    },
+    {
+      "matched_output_identifiers": [
+        "stage13a_london_fire_roundtrip_geometry.csv"
+      ],
+      "path": "src/simulation/stage14b_london_capacity.py",
+      "relevant_excerpts": [
+        {
+          "line": 33,
+          "text": ""
+        },
+        {
+          "line": 34,
+          "text": "CHARGERS = T / \"london_charging_road_snap.csv\""
+        },
+        {
+          "line": 35,
+          "text": "STATION_ACCESS = T / \"stage14a_london_station_charger_access.csv\""
+        },
+        {
+          "line": 36,
+          "text": "MISSIONS = T / \"stage13a_london_fire_roundtrip_geometry.csv\""
+        },
+        {
+          "line": 37,
+          "text": ""
+        },
+        {
+          "line": 38,
+          "text": "DIST = T / \"stage14b_station_site_bidirectional_matrix.csv\""
+        },
+        {
+          "line": 39,
+          "text": "STRESS = T / \"stage14b_site_capacity_stress.csv\""
+        }
+      ],
+      "sha256": "4ea1e1e643feb7dcfbf62c711ce1ff0e4e48e2a59593982bfd0f57334bbbaa5c"
+    },
+    {
+      "matched_output_identifiers": [
+        "stage14c"
+      ],
+      "path": "src/simulation/stage14c_energy_capacity.py",
+      "relevant_excerpts": [
+        {
+          "line": 19,
+          "text": "C13 = T / 'stage13c_empirical_transfer_audit.json'"
+        },
+        {
+          "line": 20,
+          "text": "B14 = T / 'stage14b_london_capacity_audit.json'"
+        },
+        {
+          "line": 21,
+          "text": ""
+        },
+        {
+          "line": 22,
+          "text": "OUT = T / 'stage14c_energy_capacity_coupling.csv'"
+        },
+        {
+          "line": 23,
+          "text": "AUDIT = T / 'stage14c_energy_capacity_coupling_audit.json'"
+        },
+        {
+          "line": 24,
+          "text": ""
+        },
+        {
+          "line": 25,
+          "text": "GROUPS = ('EPFL_ALL', 'KIT_AC')"
+        },
+        {
+          "line": 26,
+          "text": "SOCS = (0.15, 0.25)"
+        }
+      ],
+      "sha256": "0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359"
+    },
+    {
+      "matched_output_identifiers": [
+        "stage14c"
+      ],
+      "path": "src/simulation/stage14d_joint_road_site.py",
+      "relevant_excerpts": [
+        {
+          "line": 22,
+          "text": "        'stage13b_empirical_charging_envelopes.json',"
+        },
+        {
+          "line": 23,
+          "text": "        'stage14a_london_charger_network_audit.json',"
+        },
+        {
+          "line": 24,
+          "text": "        'stage14b_london_capacity_audit.json',"
+        },
+        {
+          "line": 25,
+          "text": "        'stage14c_energy_capacity_coupling_audit.json',"
+        },
+        {
+          "line": 26,
+          "text": "    )"
+        },
+        {
+          "line": 27,
+          "text": "}"
+        },
+        {
+          "line": 28,
+          "text": ""
+        },
+        {
+          "line": 1002,
+          "text": "            sha(FILES["
+        },
+        {
+          "line": 1003,
+          "text": "                'stage14b_london_capacity_audit.json'"
+        },
+        {
+          "line": 1004,
+          "text": "            ]),"
+        },
+        {
+          "line": 1005,
+          "text": "        'input_stage14c_sha256':"
+        },
+        {
+          "line": 1006,
+          "text": "            sha(FILES["
+        },
+        {
+          "line": 1007,
+          "text": "                'stage14c_energy_capacity_coupling_audit.json'"
+        },
+        {
+          "line": 1008,
+          "text": "            ]),"
+        },
+        {
+          "line": 1009,
+          "text": "        'graph_baseline_matrix_max_abs_error_m':"
+        },
+        {
+          "line": 1010,
+          "text": "            max(delta_out, delta_back),"
+        }
+      ],
+      "sha256": "4d75af53bcc8a2fd35fb36d4983a8b713ebbe3e6895a0756ded5ed531d1bef23"
+    },
+    {
+      "matched_output_identifiers": [
+        "stage13a_london_fire_roundtrip_geometry.csv",
+        "stage14c"
+      ],
+      "path": "src/validation/stage16d_model_contract.py",
+      "relevant_excerpts": [
+        {
+          "line": 57,
+          "text": "patterns = ("
+        },
+        {
+          "line": 58,
+          "text": "    \"stage13a*.py\","
+        },
+        {
+          "line": 59,
+          "text": "    \"stage14b*.py\","
+        },
+        {
+          "line": 60,
+          "text": "    \"stage14c*.py\","
+        },
+        {
+          "line": 61,
+          "text": "    \"stage14d*.py\","
+        },
+        {
+          "line": 62,
+          "text": "    \"stage15d*.py\","
+        },
+        {
+          "line": 63,
+          "text": "    \"stage15e*.py\","
+        },
+        {
+          "line": 116,
+          "text": "    \"stage16cc_london_holdout_identity_manifest.csv\","
+        },
+        {
+          "line": 117,
+          "text": "    \"stage14b_station_assignments.csv\","
+        },
+        {
+          "line": 118,
+          "text": "    \"stage14b_station_site_bidirectional_matrix.csv\","
+        },
+        {
+          "line": 119,
+          "text": "    \"stage13a_london_fire_roundtrip_geometry.csv\","
+        },
+        {
+          "line": 120,
+          "text": "    \"stage15h_station_level_coupled_outcomes.csv\","
+        },
+        {
+          "line": 121,
+          "text": "]"
+        },
+        {
+          "line": 122,
+          "text": ""
+        }
+      ],
+      "sha256": "cabfcdfe0d67d2ffbd5ada1e264fc0768bb50254a11d2f2336e728fb711975d7"
+    },
+    {
+      "matched_output_identifiers": [
+        "stage13a_london_energy_feasibility_sensitivity.csv",
+        "stage13a_london_fire_roundtrip_geometry.csv",
+        "stage14c",
+        "stage14C"
+      ],
+      "path": "src/validation/stage18ak_london_factor_inventory.py",
+      "relevant_excerpts": [
+        {
+          "line": 201,
+          "text": "    # The previously completed London capacity-coupling"
+        },
+        {
+          "line": 202,
+          "text": "    # studies may already contain useful energy variation."
+        },
+        {
+          "line": 203,
+          "text": "    audit_candidates = sorted({"
+        },
+        {
+          "line": 204,
+          "text": "        *T.glob('stage14c*json'),"
+        },
+        {
+          "line": 205,
+          "text": "        *T.glob('stage14C*json'),"
+        },
+        {
+          "line": 206,
+          "text": "    })"
+        },
+        {
+          "line": 207,
+          "text": ""
+        },
+        {
+          "line": 208,
+          "text": "    stage14 = []"
+        },
+        {
+          "line": 252,
+          "text": "    engine_candidates = []"
+        },
+        {
+          "line": 253,
+          "text": ""
+        },
+        {
+          "line": 254,
+          "text": "    needles = ("
+        },
+        {
+          "line": 255,
+          "text": "        'stage13a_london_energy_feasibility_sensitivity.csv',"
+        },
+        {
+          "line": 256,
+          "text": "        'stage13a_london_fire_roundtrip_geometry.csv',"
+        },
+        {
+          "line": 257,
+          "text": "        'stage14c',"
+        },
+        {
+          "line": 258,
+          "text": "        'stage14C'"
+        },
+        {
+          "line": 259,
+          "text": "    )"
+        },
+        {
+          "line": 260,
+          "text": ""
+        },
+        {
+          "line": 261,
+          "text": "    for p in sorted("
+        },
+        {
+          "line": 357,
+          "text": "        'profiles': profiles,"
+        },
+        {
+          "line": 358,
+          "text": "        'factors': factor_report,"
+        },
+        {
+          "line": 359,
+          "text": "        'potentially_profile_aliased_factors': aliased,"
+        },
+        {
+          "line": 360,
+          "text": "        'stage14c_audit_candidates': stage14,"
+        },
+        {
+          "line": 361,
+          "text": "        'source_engine_candidates': engine_candidates,"
+        },
+        {
+          "line": 362,
+          "text": "        'limitations': {"
+        },
+        {
+          "line": 363,
+          "text": "            'stage14c_candidate_files_not_yet_reconciled': True,"
+        },
+        {
+          "line": 364,
+          "text": "            'independent_capacity_effect_demonstrated': False,"
+        },
+        {
+          "line": 365,
+          "text": "            'independent_traction_effect_demonstrated': False,"
+        },
+        {
+          "line": 366,
+          "text": "            'new_energy_simulation_performed': False,"
+        }
+      ],
+      "sha256": "2de48fb01950ebbe39a847ef8f6d63c1e7066f1b599c15d729c41a975ad97002"
+    }
+  ],
+  "stage": "0.18AK",
+  "stage14c_audit_candidates": [
+    {
+      "keys": [
+        "actual_charger_vehicle_compatibility",
+        "capacity_configurations_reused",
+        "charge_caps_kw",
+        "charge_time_added_to_mission_deadline",
+        "charger_registry_year",
+        "charger_site_proxies",
+        "charging_before_emergency_dispatch_assumed",
+        "counterfactual_energy_sensitivity_rows",
+        "counterfactual_scenarios_generated",
+        "energy_quantiles",
+        "generated_utc",
+        "historical_charger_operational_status",
+        "holdout_2025_station_incident_pairs",
+        "initial_socs",
+        "limitations",
+        "measured_energy_quantiles",
+        "observed_charger_queue",
+        "observed_emergency_vehicle_soc",
+        "observed_power_outage_timelines",
+        "observed_road_failure_timelines",
+        "output_csv",
+        "output_sha256",
+        "policy_definitions",
+        "pre_event_charging_optional",
+        "raw_source_data_modified",
+        "reserve_policies",
+        "road_graph_modified",
+        "simultaneous_hypothetical_station_requests",
+        "stage",
+        "stage13a_audit_sha256",
+        "stage13b_audit_sha256",
+        "stage13c_audit_sha256",
+        "stage14b_audit_sha256",
+        "status",
+        "vehicle_profiles",
+        "verified_2025_station_incident_pairs",
+        "verified_live_chargers"
+      ],
+      "path": "results/tables/stage14c_energy_capacity_coupling_audit.json",
+      "sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+      "source_files_verified_this_stage": false,
+      "status": "OPTIONAL_PRE_EVENT_ENERGY_CAPACITY_COUPLING_COMPLETED"
+    }
+  ],
+  "status": "LONDON_13A_FACTOR_CONFOUNDING_AND_14C_ENGINE_CANDIDATES_INVENTORIED"
+}

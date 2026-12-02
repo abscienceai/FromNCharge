@@ -1,0 +1,30 @@
+{
+  "mask": "corridor_q50__equal164__rep00",
+  "rep": 3,
+  "soc": 0.17,
+  "outcome_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "outcome_changes": [],
+  "station_details": [
+    {
+      "station": "Hammersmith",
+      "standard_site": 247,
+      "minimax_site": 247,
+      "frozen_train": 123,
+      "standard_train": 122,
+      "minimax_train": 122,
+      "frozen_holdout": 25,
+      "standard_holdout": 23,
+      "minimax_holdout": 23,
+      "train_delta": 0,
+      "holdout_delta": 0,
+      "standard_loss": 2,
+      "minimax_loss": 2
+    }
+  ],
+  "standard_worst_stations": [
+    "Hammersmith"
+  ],
+  "minimax_worst_stations": [
+    "Hammersmith"
+  ]
+}

@@ -1,0 +1,68 @@
+[LIVE] Road nodes verified: 1443008
+[LIVE] Road edges loaded: 600000
+[LIVE] Road edges loaded: 1200000
+[LIVE] Road edges loaded: 1800000
+[LIVE] Road edges loaded: 2400000
+[LIVE] Directed graph and reverse ready: 2754488
+[LIVE] Physical road-segment proxies: 1558956 | road masks: 7 | site masks: 17
+[LIVE] Road mask: ROAD_0000BP_R00 | physical segments removed: 0 | directed arcs removed: 0
+[LIVE] Road mask: ROAD_0000BP_R00 | incidents: 25 /101
+[LIVE] Road mask: ROAD_0000BP_R00 | incidents: 50 /101
+[LIVE] Road mask: ROAD_0000BP_R00 | incidents: 75 /101
+[LIVE] Road mask: ROAD_0000BP_R00 | incidents: 100 /101
+[LIVE] Road mask: ROAD_0000BP_R00 | incidents: 101 /101
+[LIVE] Completed road mask: ROAD_0000BP_R00 | joint scenarios: 17
+[LIVE] Road mask: ROAD_0010BP_R00 | physical segments removed: 1558 | directed arcs removed: 2767
+[LIVE] Road mask: ROAD_0010BP_R00 | incidents: 25 /101
+[LIVE] Road mask: ROAD_0010BP_R00 | incidents: 50 /101
+[LIVE] Road mask: ROAD_0010BP_R00 | incidents: 75 /101
+[LIVE] Road mask: ROAD_0010BP_R00 | incidents: 100 /101
+[LIVE] Road mask: ROAD_0010BP_R00 | incidents: 101 /101
+[LIVE] Completed road mask: ROAD_0010BP_R00 | joint scenarios: 34
+[LIVE] Road mask: ROAD_0010BP_R01 | physical segments removed: 1558 | directed arcs removed: 2777
+[LIVE] Road mask: ROAD_0010BP_R01 | incidents: 25 /101
+[LIVE] Road mask: ROAD_0010BP_R01 | incidents: 50 /101
+[LIVE] Road mask: ROAD_0010BP_R01 | incidents: 75 /101
+[LIVE] Road mask: ROAD_0010BP_R01 | incidents: 100 /101
+[LIVE] Road mask: ROAD_0010BP_R01 | incidents: 101 /101
+[LIVE] Completed road mask: ROAD_0010BP_R01 | joint scenarios: 51
+[LIVE] Road mask: ROAD_0010BP_R02 | physical segments removed: 1558 | directed arcs removed: 2761
+[LIVE] Road mask: ROAD_0010BP_R02 | incidents: 25 /101
+[LIVE] Road mask: ROAD_0010BP_R02 | incidents: 50 /101
+[LIVE] Road mask: ROAD_0010BP_R02 | incidents: 75 /101
+[LIVE] Road mask: ROAD_0010BP_R02 | incidents: 100 /101
+[LIVE] Road mask: ROAD_0010BP_R02 | incidents: 101 /101
+[LIVE] Completed road mask: ROAD_0010BP_R02 | joint scenarios: 68
+[LIVE] Road mask: ROAD_0050BP_R00 | physical segments removed: 7794 | directed arcs removed: 13725
+[LIVE] Completed road mask: ROAD_0050BP_R00 | joint scenarios: 85
+[LIVE] Road mask: ROAD_0050BP_R01 | physical segments removed: 7794 | directed arcs removed: 13769
+[LIVE] Road mask: ROAD_0050BP_R01 | incidents: 25 /101
+[LIVE] Road mask: ROAD_0050BP_R01 | incidents: 50 /101
+[LIVE] Road mask: ROAD_0050BP_R01 | incidents: 75 /101
+[LIVE] Road mask: ROAD_0050BP_R01 | incidents: 100 /101
+[LIVE] Road mask: ROAD_0050BP_R01 | incidents: 101 /101
+[LIVE] Completed road mask: ROAD_0050BP_R01 | joint scenarios: 102
+[LIVE] Road mask: ROAD_0050BP_R02 | physical segments removed: 7794 | directed arcs removed: 13766
+[LIVE] Road mask: ROAD_0050BP_R02 | incidents: 25 /101
+[LIVE] Road mask: ROAD_0050BP_R02 | incidents: 50 /101
+[LIVE] Road mask: ROAD_0050BP_R02 | incidents: 75 /101
+[LIVE] Road mask: ROAD_0050BP_R02 | incidents: 100 /101
+[LIVE] Road mask: ROAD_0050BP_R02 | incidents: 101 /101
+[LIVE] Completed road mask: ROAD_0050BP_R02 | joint scenarios: 119
+
+========== FROMNCHARGE 0.17T ==========
+STATUS: SF_PAIRED_RANDOM_ROAD_SEGMENT_AND_DC_SITE_LOSS_AUDITED
+INCIDENT_COUNT: 101
+ROAD_MASK_COUNT: 7
+SITE_MASK_COUNT: 17
+JOINT_SCENARIO_COUNT: 119
+EVENT_SCENARIO_ROWS: 12019
+STAGE17S_REPLAYED_EVENT_SCENARIOS_EXACT: 1717
+ROAD_MASK_INVENTORY: [{'road_mask_id': 'ROAD_0000BP_R00', 'loss_fraction_of_unique_endpoint_pairs': 0.0, 'road_rep': 0, 'seed': 20261109, 'physical_endpoint_pair_total': 1558956, 'physical_endpoint_pairs_removed': 0, 'directed_arcs_removed': 0, 'removed_pair_keys_sha256': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'}, {'road_mask_id': 'ROAD_0010BP_R00', 'loss_fraction_of_unique_endpoint_pairs': 0.001, 'road_rep': 0, 'seed': 20262109, 'physical_endpoint_pair_total': 1558956, 'physical_endpoint_pairs_removed': 1558, 'directed_arcs_removed': 2767, 'removed_pair_keys_sha256': '5de517b7a8031c7079bc081a0aad68657ea15c7e8b1a456136f8c71e130e4256'}, {'road_mask_id': 'ROAD_0010BP_R01', 'loss_fraction_of_unique_endpoint_pairs': 0.001, 'road_rep': 1, 'seed': 20262110, 'physical_endpoint_pair_total': 1558956, 'physical_endpoint_pairs_removed': 1558, 'directed_arcs_removed': 2777, 'removed_pair_keys_sha256': '73e5f99c7b8b2b10267b280315a49389f63631855ce8bdf138b43a0f8437d7e1'}, {'road_mask_id': 'ROAD_0010BP_R02', 'loss_fraction_of_unique_endpoint_pairs': 0.001, 'road_rep': 2, 'seed': 20262111, 'physical_endpoint_pair_total': 1558956, 'physical_endpoint_pairs_removed': 1558, 'directed_arcs_removed': 2761, 'removed_pair_keys_sha256': '1904060ce77112e76da5d34156ad6826e93a5f26e38fdadf393ebc397e7ddfe1'}, {'road_mask_id': 'ROAD_0050BP_R00', 'loss_fraction_of_unique_endpoint_pairs': 0.005, 'road_rep': 0, 'seed': 20263109, 'physical_endpoint_pair_total': 1558956, 'physical_endpoint_pairs_removed': 7794, 'directed_arcs_removed': 13725, 'removed_pair_keys_sha256': '071ec4d3afa7ea0c9676dc7b9cee7efa49b94b3ef6e4041ff7262f54b4562528'}, {'road_mask_id': 'ROAD_0050BP_R01', 'loss_fraction_of_unique_endpoint_pairs': 0.005, 'road_rep': 1, 'seed': 20263110, 'physical_endpoint_pair_total': 1558956, 'physical_endpoint_pairs_removed': 7794, 'directed_arcs_removed': 13769, 'removed_pair_keys_sha256': 'd6e1c845fc830a3b7bab2bc3d2b6899e4a5caf66f69715d12f72db675a2a739f'}, {'road_mask_id': 'ROAD_0050BP_R02', 'loss_fraction_of_unique_endpoint_pairs': 0.005, 'road_rep': 2, 'seed': 20263111, 'physical_endpoint_pair_total': 1558956, 'physical_endpoint_pairs_removed': 7794, 'directed_arcs_removed': 13766, 'removed_pair_keys_sha256': '706850e4888d2cf3fb81806553f2bc07f0ada4ac93cc7ac46c8a8a0c89825d2a'}]
+BY_ROAD_AND_SITE: {'road=0.0000,site=0.00': {'n': 1, 'reserve_safe_mean': 5.0, 'reserve_safe_min': 5, 'reserve_safe_max': 5}, 'road=0.0000,site=0.10': {'n': 3, 'reserve_safe_mean': 5.0, 'reserve_safe_min': 5, 'reserve_safe_max': 5}, 'road=0.0000,site=0.25': {'n': 3, 'reserve_safe_mean': 5.0, 'reserve_safe_min': 5, 'reserve_safe_max': 5}, 'road=0.0000,site=0.50': {'n': 3, 'reserve_safe_mean': 4.3333, 'reserve_safe_min': 3, 'reserve_safe_max': 5}, 'road=0.0000,site=0.75': {'n': 3, 'reserve_safe_mean': 1.6667, 'reserve_safe_min': 0, 'reserve_safe_max': 5}, 'road=0.0000,site=0.90': {'n': 3, 'reserve_safe_mean': 0.0, 'reserve_safe_min': 0, 'reserve_safe_max': 0}, 'road=0.0000,site=1.00': {'n': 1, 'reserve_safe_mean': 0.0, 'reserve_safe_min': 0, 'reserve_safe_max': 0}, 'road=0.0010,site=0.00': {'n': 3, 'reserve_safe_mean': 3.6667, 'reserve_safe_min': 3, 'reserve_safe_max': 5}, 'road=0.0010,site=0.10': {'n': 9, 'reserve_safe_mean': 3.6667, 'reserve_safe_min': 3, 'reserve_safe_max': 5}, 'road=0.0010,site=0.25': {'n': 9, 'reserve_safe_mean': 3.6667, 'reserve_safe_min': 3, 'reserve_safe_max': 5}, 'road=0.0010,site=0.50': {'n': 9, 'reserve_safe_mean': 2.7778, 'reserve_safe_min': 0, 'reserve_safe_max': 5}, 'road=0.0010,site=0.75': {'n': 9, 'reserve_safe_mean': 1.2222, 'reserve_safe_min': 0, 'reserve_safe_max': 5}, 'road=0.0010,site=0.90': {'n': 9, 'reserve_safe_mean': 0.0, 'reserve_safe_min': 0, 'reserve_safe_max': 0}, 'road=0.0010,site=1.00': {'n': 3, 'reserve_safe_mean': 0.0, 'reserve_safe_min': 0, 'reserve_safe_max': 0}, 'road=0.0050,site=0.00': {'n': 3, 'reserve_safe_mean': 2.6667, 'reserve_safe_min': 0, 'reserve_safe_max': 5}, 'road=0.0050,site=0.10': {'n': 9, 'reserve_safe_mean': 2.6667, 'reserve_safe_min': 0, 'reserve_safe_max': 5}, 'road=0.0050,site=0.25': {'n': 9, 'reserve_safe_mean': 2.6667, 'reserve_safe_min': 0, 'reserve_safe_max': 5}, 'road=0.0050,site=0.50': {'n': 9, 'reserve_safe_mean': 1.7778, 'reserve_safe_min': 0, 'reserve_safe_max': 5}, 'road=0.0050,site=0.75': {'n': 9, 'reserve_safe_mean': 0.8889, 'reserve_safe_min': 0, 'reserve_safe_max': 5}, 'road=0.0050,site=0.90': {'n': 9, 'reserve_safe_mean': 0.0, 'reserve_safe_min': 0, 'reserve_safe_max': 0}, 'road=0.0050,site=1.00': {'n': 3, 'reserve_safe_mean': 0.0, 'reserve_safe_min': 0, 'reserve_safe_max': 0}}
+EVENT_SHA256: 1dee2df827ff6b9d0d585800c1d3f67fa6f2d5ddb82dbd2f9f374849583dad2f
+SUMMARY_SHA256: 882975f2b0cfaf1dd4a06720441ee85605ae7d8058adfd8ec9183a4e7063c9d4
+AUDIT_SHA256: 0bcd8df28721fc2ee9e1154d884b882d6561fa0075aa4ca251fe4cbac7027911
+OBSERVED_CASCADING_FAILURE: NO
+OBSERVED_EV_MISSION_COMPLETION: NO
+PRISM_MODIFIED: NO

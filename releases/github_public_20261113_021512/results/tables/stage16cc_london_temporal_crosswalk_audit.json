@@ -1,0 +1,14 @@
+{
+  "stage": "0.16C-C-TEMPORAL-CROSSWALK",
+  "status": "LONDON_HOLDOUT_COHORT_CROSSWALK_VERIFIED",
+  "generated_utc": "2026-11-08T22:11:31.927481+00:00",
+  "source_original_sha256": "d45de1dbf986e2caec11b47987269212ab2036d3b15c28565e79fcef7663bd12",
+  "source_dated_sha256": "cfac0eb81eaaa51d1ff3a2a168d2682acdc76ee998892a70e76fc89984453d49",
+  "cohort_method": "VERIFIED_2025_Q4_DATE",
+  "training_pairs": 13384,
+  "holdout_pairs": 3096,
+  "manifest_csv": "results/tables/stage16cc_london_holdout_identity_manifest.csv",
+  "manifest_sha256": "b002d21997832490660a0a3a9b8b6bab96d47d0c3660b67f1cc900b1d4354f42",
+  "source_data_modified": false,
+  "prism_modified": false
+}

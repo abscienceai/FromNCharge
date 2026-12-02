@@ -1,0 +1,28 @@
+========== FROMNCHARGE STAGE 0.18AT ==========
+AR_VERIFIED_SOURCE_FILES: 42
+COMPLETE_FIGURE_SETS: 5
+VERIFIED_FIGURE_FILES: 15
+VERIFIED_FIGURE: berlin_excess_access_loss FORMATS: pdf,png,svg
+VERIFIED_FIGURE: four_city_overview FORMATS: pdf,png,svg
+VERIFIED_FIGURE: london_refit_effect FORMATS: pdf,png,svg
+VERIFIED_FIGURE: seattle_charge_essential FORMATS: pdf,png,svg
+VERIFIED_FIGURE: sf_reserve_safe FORMATS: pdf,png,svg
+OTHER_DISCOVERED_FIGURE_CANDIDATES: 5
+CANDIDATE_NOT_INCLUDED: results/figures/fig14_sf_site_loss.pdf
+CANDIDATE_NOT_INCLUDED: results/figures/fig15_sf_joint_loss.pdf
+CANDIDATE_NOT_INCLUDED: results/figures/fig16_london_equal164_routes.pdf
+CANDIDATE_NOT_INCLUDED: results/figures/fig17_london_equal164_assignment.pdf
+CANDIDATE_NOT_INCLUDED: results/figures/stage18ae_contact_sheet.png
+========== FINAL 0.18AT ==========
+STATUS: FIVE_VERIFIED_FIGURES_FIFTEEN_FORMATS_PACKAGED_FOR_MANUSCRIPT_HANDOFF
+FIGURE_ZIP: CREATED results/release/stage18at_verified_original_figures.zip
+FIGURE_ZIP_SHA256: 365465df808415acbf89b446a014780a1556a382eb8e5a5b0e9ef46314dfc866
+FIGURE_MANIFEST: CREATED c1f895e1f4b05171120a4378e7f3e9cfd4466a9a858cdb0884c33b9fad72fb26
+OTHER_FIGURE_INVENTORY: CREATED 7c2a0a2fe8f4affa5c721fe0d2ba4c21890a2cb34d8b5912d4b91d4127fc2c3a
+AUDIT: CREATED ac6ef3e84df520f0980f4ba2f65788b0a8dfce69fa3ce85e7d32b58348c475fc
+RAW_DATA_MODIFIED: NO
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+NEW_SIMULATIONS: NO
+GITHUB_PUBLISHED: NO
+========== REPORT END =========

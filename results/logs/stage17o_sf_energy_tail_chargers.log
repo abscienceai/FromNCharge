@@ -1,0 +1,40 @@
+[LIVE] H reserve failures joined: 101 | threshold km: 7.916667
+[LIVE] Charging source candidates: 20
+
+========== FROMNCHARGE 0.17O ==========
+STATUS: SF_ENERGY_TAIL_AND_CHARGING_SOURCE_DISCOVERY_AUDITED
+HOLDOUT_H_30MIN_SOC25_ROUTABLE: 43963
+HOLDOUT_H_30MIN_SOC25_RESERVE_FEASIBLE: 43862
+HOLDOUT_H_30MIN_SOC25_RESERVE_FAILURES: 101
+H_30MIN_SOC25_RESERVE_DISTANCE_THRESHOLD_KM: 7.916666667
+H_FAILURE_ROUNDTRIP_KM_MIN: 8.5832
+H_FAILURE_ROUNDTRIP_KM_MEDIAN: 16.040828
+H_FAILURE_ROUNDTRIP_KM_MAX: 16.623388
+CHARGING_FILE_CANDIDATES: 20
+CHARGING_FILES_WITH_SCHEMA_PREVIEW:
+  data/raw/charging/san_francisco/afdc_station_snapshot.json | bytes: 10643466 | schema: ["station_locator_url", "total_results", "station_counts", "latitude", "longitude", "location_country", "precision", "offset", "fuel_stations"]
+  data/raw/energy/kit/charging.csv | bytes: 1252 | schema: ["charging_uuid", "date", "car_brand", "car_model", "car_battery_size"]
+  data/raw/energy/kit/charging.parquet | bytes: 1476 | schema: []
+  data/raw/energy/kit/ev-charging_hf.parquet | bytes: 22382024820 | schema: []
+  data/raw/energy/kit/ev-charging_lf.parquet | bytes: 422470722 | schema: []
+  results/tables/berlin_charging_road_snap.csv | bytes: 670596 | schema: ["source_id", "source_type", "latitude", "longitude", "access_code", "source_status", "analysis_access_candidate", "ac_ports", "dc_ports", "power_kw", "commission_date", "nearest_osm_node_id", "straight_line_snap_m", "snap_quality"]
+  results/tables/london_charging_road_snap.csv | bytes: 76449 | schema: ["source_id", "source_type", "latitude", "longitude", "access_code", "source_status", "analysis_access_candidate", "ac_ports", "dc_ports", "power_kw", "commission_date", "nearest_osm_node_id", "straight_line_snap_m", "snap_quality"]
+  results/tables/san_francisco_charging_road_snap.csv | bytes: 327131 | schema: ["source_id", "source_type", "latitude", "longitude", "access_code", "source_status", "analysis_access_candidate", "ac_ports", "dc_ports", "power_kw", "commission_date", "nearest_osm_node_id", "straight_line_snap_m", "snap_quality"]
+  results/tables/seattle_charging_road_snap.csv | bytes: 183863 | schema: ["source_id", "source_type", "latitude", "longitude", "access_code", "source_status", "analysis_access_candidate", "ac_ports", "dc_ports", "power_kw", "commission_date", "nearest_osm_node_id", "straight_line_snap_m", "snap_quality"]
+  results/tables/stage08_charging_audit.json | bytes: 3963 | schema: ["project", "stage", "execution_utc", "synthetic_records_created", "sources"]
+  results/tables/stage10d_charger_graph_audit.json | bytes: 4633 | schema: ["project", "stage", "generated_utc", "charger_snap", "london_incident_schema", "synthetic_records_created", "raw_files_modified", "existing_road_graphs_modified", "official_city_boundaries_applied", "real_time_charger_occupancy_known"]
+  results/tables/stage10e_charger_distance_flags.csv | bytes: 275 | schema: ["city", "source_id", "snap_distance_m", "over_3000m"]
+  results/tables/stage13b_empirical_charging_envelopes.json | bytes: 5623 | schema: ["stage", "generated_utc", "tasks", "theoretical_15min_battery_gain_eta_090_kwh", "source_raw_modified", "existing_road_graphs_modified", "synthetic_measurements_generated", "assumed_charge_efficiency", "caveats", "windows_csv", "windows_csv_sha256"]
+  results/tables/stage14a_london_charger_loss_stress.csv | bytes: 2732 | schema: ["scenario", "candidate_removal_fraction", "replicate", "seed", "original_candidate_rows", "removed_candidate_rows", "remaining_candidate_rows", "remaining_unique_road_nodes", "station_reachable_fraction", "station_within_2km_fraction", "station_within_5km_fraction", "station_within_10km_fraction", 
+  results/tables/stage14a_london_charger_network_audit.json | bytes: 4131 | schema: ["stage", "status", "created_utc", "empirical_2025_station_incident_pairs", "distinct_2025_incidents", "fire_stations", "split_counts", "charger_registry_snapshot_year", "charger_registry_complete_for_london", "charger_registry_source", "charger_qc", "access_flag_values", "status_flag_values", "snap
+  results/tables/stage14a_london_incident_charger_access.csv | bytes: 763542 | schema: ["incident_number", "incident_date_2025", "nearest_2026_candidate_source_id", "incident_to_charger_km", "charger_to_incident_km", "both_directions_routable", "operational_availability_verified"]
+  results/tables/stage14a_london_station_charger_access.csv | bytes: 4149 | schema: ["station_name", "nearest_2026_candidate_source_id", "station_to_charger_km", "charger_to_station_km", "both_directions_routable", "operational_availability_verified"]
+  results/tables/stage15e_dispatch_charging_coupled.csv | bytes: 109998 | schema: ["road_case", "road_replicate", "road_arcs_removed", "site_loss_fraction", "site_replicate", "site_seed", "surviving_site_proxies", "assumed_ports_per_site", "vehicle_profile", "initial_soc", "measured_source", "median_ac_15min_kwh", "reserve_policy", "holdout_pairs", "old_nocharge_feasible", "new_n
+  results/tables/stage15e_dispatch_charging_coupled_audit.json | bytes: 1591 | schema: ["stage", "status", "created_utc", "stations", "observed_station_incident_pairs", "holdout_station_incident_pairs", "train_station_incident_pairs", "road_cases", "site_loss_masks", "scenario_rows", "original_stage15a_exact_reproductions", "stage15d_nocharge_reference_checks", "source_stage15a_audit_
+  results/tables/stage17n_sf_precharge_energy_feasibility_audit.json | bytes: 2682 | schema: ["stage", "status", "created_utc", "project_root", "stage17m_audit_sha256", "stage17l_audit_sha256", "source_roundtrip_csv_sha256", "vehicle_profiles", "initial_soc_grid", "scene_dwell_minutes", "eligible_incidents", "routable_incidents", "route_status_counts", "cohort_counts", "simulation_scenarios
+H_FAILURE_SHA256: 92b178633fe27314a1b833582656b4cf6c37fd0af6073bf668049ea5bd29f08a
+CHARGING_INVENTORY_SHA256: b0e314a146c3edde9d5f95c6c016917a701bcab77831b3c76e6df9d16b632ca4
+AUDIT_SHA256: 6811f981ed8c1225556640609afff4a3037c226ad6324d73dafcedcd9b2af969
+CHARGER_ACCESS_CALCULATED: NO
+PRISM_MODIFIED: NO
+========== END ==========

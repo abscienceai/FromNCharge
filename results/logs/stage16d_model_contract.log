@@ -1,0 +1,229 @@
+========== STAGE 0.16C-D MODEL CONTRACT ==========
+
+AUDIT: stage16cc_london_equal164_mission_route_audit.json
+  status = LONDON_EQUAL164_HOLDOUT_DIRECTED_ROUTES_AUDITED
+  mask_audit_sha256 = 4430003bc6018d4d458662670022b3b237c35c377dca7f6581ec54d33581aef9
+  preflight_sha256 = ece19abe0b8cdbdfbd28abade8ff70c2a9cba17df1add32cfcfb7e2e54ea7673
+  road_sqlite_sha256 = 44dee039f0d5c78be20b1b52e30d5e0c37ebd6d3f3197ab46852d7e0e20b5966
+  mission_pairs_sha256 = d45de1dbf986e2caec11b47987269212ab2036d3b15c28565e79fcef7663bd12
+  holdout_manifest_sha256 = b002d21997832490660a0a3a9b8b6bab96d47d0c3660b67f1cc900b1d4354f42
+  dated_mission_pairs_sha256 = cfac0eb81eaaa51d1ff3a2a168d2682acdc76ee998892a70e76fc89984453d49
+  incident_snap_sha256 = 1cb18da06ab62374046b750c08e87f9b5b488f0ee3fb92f8064207389cff7319
+  station_source = results/tables/london_station_road_snap.csv
+  station_source_sha256 = c4b40333352b8d90534805a62e567b25e9c1150b2aceb728b3727d93cd301284
+  holdout_pairs = 3096
+  station_count = 101
+  mask_count = 33
+  arcs_removed_per_mask = 164
+  summary_sha256 = 45aa65d7cf70d93c7231477106bf1fde8c44527319d2ddd6e725ee9d244e79e5
+  checkpoint_dir = results/tables/stage16cc_london_equal164_checkpoints
+  source_data_modified = False
+
+AUDIT: stage16cb_london_equal164_closure_audit.json
+  status = LONDON_EQUAL_164_DIRECTED_ARC_CLOSURE_MASKS_VERIFIED
+  road_sqlite_sha256 = 44dee039f0d5c78be20b1b52e30d5e0c37ebd6d3f3197ab46852d7e0e20b5966
+  graph_node_index_order = Sorted road_nodes.osm_id; Stage16B edge counts independently reproduced
+  scenario_masks = 33
+  mask_csv = results/tables/stage16cb_london_equal164_closure_masks.csv
+  mask_csv_sha256 = 850d5de96e7744c02e445cf9faf50e74d9dfe680733478f1d5b2032786d5b9b2
+  summary_sha256 = 7114ecae5508723cafa0ee8d820325ec55da28e4f717ccca3de568ef442a6b25
+
+AUDIT: stage16a_anchor_mask_audit.json
+  status = ALTERNATE_ROAD_ANCHOR_AND_SITE_MASK_SENSITIVITY_VERIFIED
+  fire_stations = 101
+  full_station_incident_pairs = 16480
+  holdout_pairs = 3096
+  charger_site_masks = 26
+  scenario_results = 624
+  exact_stage15g_scenario_controls = 64
+  graph_matrix_error_m = 0.0004999984485039022
+  input_stage15a_audit_sha256 = ea2651a0433cc63daec4d693984cb3731ce6242301583d3dbc07d72100a178aa
+  input_stage15d_audit_sha256 = 89617788b19730017ca6f2d5719e6a791050fb3fc21ca5c74b2c19a0a60aa3db
+  input_stage15g_audit_sha256 = 68f27f21acc5b54cd0e59a9d3c258f60c4003442cd440d2fe1d3398a131ef125
+  input_stage15i_audit_sha256 = 7b12945154be4e897892b3568bebf539ec287f8c7619129929ae5c6f56b89582
+  script_sha256 = e8d9e423a899530d033ad7b94044a19ff33efaf48274d28e5c47f16cc7efa892
+  alternatives_sha256 = fa4d43b223096781ddbc8bcaf9323ae3277d4c9514f18beb6c4889103c1d370a
+  site_masks_csv = results/tables/stage16a_site_mask_manifest.csv
+  site_masks_sha256 = a4765e66e8dea73dad31f5b9bf780e1e596211c90d12d095bafd0f59bd02165c
+  scenarios_csv = results/tables/stage16a_anchor_mask_sensitivity.csv
+  scenarios_sha256 = 2bc77eb00834c4f0e1a8d78948794c97793b817cb5747d5a64c58bb10652c0de
+  summary_sha256 = 3d7e753e57e978441061b253c4bd9e955531cd832388842e5fd40b40c85ff49f
+  source_data_modified = False
+
+AUDIT: stage16b_topology_mechanism_audit.json
+  status = ROAD_TOPOLOGY_AND_PAIRED_MECHANISMS_VERIFIED
+  stations = 101
+  holdout_pairs = 3096
+  scenario_cells_reused = 624
+  original_station_site_matrix_max_error_m = 0.0004999984485039022
+  source_stage16a_audit_sha256 = bbedd98b2011d3ea7898ebaef0e03c1adbe36649117e9d6ed08f1acc26034b07
+  network_sha256 = 1b29ba600876aa4624a0637ed30c1c97ca255db4772cbe68216ef865655985ae
+  mechanisms_sha256 = 8a086918733bc918aefe728a8d6e3f78061ba25392bc731c9c5957ce8f1d4228
+  raw_sources_modified = False
+
+AUDIT: stage15h_station_cluster_audit.json
+  status = STATION_CLUSTER_PAIRED_BOOTSTRAP_COMPLETED
+  stations = 101
+  holdout_pairs = 3096
+  input_scenarios = 640
+  station_outcome_rows = 64640
+  station_cluster_count = 101
+  fixed_loss_mask_repetitions_at_90pct = 3
+  effect_aggregation_across_fixed_masks = paired mean, not pooled mask samples
+  source_stage15e_sha256 = 0829696bf7b0e7aea68fe669fb0d0cdcdd5bee6c0bb8fdb35dd46bddd168576f
+  source_stage15g_sha256 = 68f27f21acc5b54cd0e59a9d3c258f60c4003442cd440d2fe1d3398a131ef125
+  station_csv = results/tables/stage15h_station_level_coupled_outcomes.csv
+  station_sha256 = 4baa68f080a6a39de7ec154eb295a1552bedfb400b8f88c757bc7a5af03c0f65
+  contrasts_sha256 = cb8501213e7272ddb2b08eef99699339f989f9d3519e23b944a93b9a06de614f
+
+AUDIT: stage14b_london_capacity_audit.json
+  status = SIMULTANEOUS_SITE_CAPACITY_STRESS_COMPLETED
+  real_station_incident_pair_weights = 16480
+  fire_stations_with_hypothetical_requests = 101
+  station_assignment_rows = 16968
+  station_site_matrix_file = results/tables/stage14b_station_site_bidirectional_matrix.csv
+  station_site_matrix_sha256 = af5345776e14191c457f6abde2ea5300df96115229ebc998525ab9a7fc6804ec
+  stress_csv_sha256 = 4fe30835afb3894420e0a017e1bbc8c9b3ee2fd8fad8f8bf6e6cc2b25e52ba2e
+  assignment_csv = results/tables/stage14b_station_assignments.csv
+  assignment_csv_sha256 = 095d13d0b2a6c8a1a0eb72133ecaf746e9346c68ceba2c47cc3374bc09e77445
+  stage14a_audit_sha256 = 3664f1ad123270c2683f95047791f5c1a6f1f44037df2aebadf42ca9990c9f2b
+  road_graph_modified = False
+
+AUDIT: stage14d_joint_road_site_audit.json
+  status = HYPOTHETICAL_ROAD_AND_SITE_FAILURE_PILOT_COMPLETED
+  station_selection = 20 evenly spaced ranks by 2026 nearest-charger distance
+  selected_2025_station_incident_pair_weight = 3080
+  full_2025_station_incident_pairs = 16480
+  road_graph_variants = 5
+  paired_site_loss_masks = 8
+  paired_geography_scenarios = 40
+  energy_scenario_rows = 160
+  station_diagnostic_rows = 800
+  input_stage14b_sha256 = c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568
+  input_stage14c_sha256 = d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d
+  graph_baseline_matrix_max_abs_error_m = 0.0004999735101591796
+  raw_sources_modified = False
+  original_road_graph_modified = False
+  anchor_sha256 = bed0571a2e94d379b5c16ff0dcad3042cb0378781bfd8040925acfd84107021b
+  summary_sha256 = 2b7b8b2a972ff47d7c54c316e09a29a7a521007ac1e85a20f3acebf2dd59ae12
+  station_csv = results/tables/stage14d_station_route_changes.csv
+  station_sha256 = a62ea153a3baf4c27af4d644bebaa2b25d4d1d846ef9c19e70d1118e9c8e7005
+
+AUDIT: stage13a_london_mission_energy_envelope.json
+  status = COUNTERFACTUAL_ENERGY_ENVELOPE_COMPUTED
+  verified_pairs = 16480
+  stations = 101
+  train_pairs = 13384
+  test_pairs = 3096
+  scenario_rows = 432
+  roundtrip_csv_sha256 = 8c22d58169bcfbe3ac37fe2e4f49f276588ae0ba1857ca8b28d826a615d0144a
+  sensitivity_csv_sha256 = 01d40369ce3187a2ae9f13da81f2761f306683f847f4fdff1c209d37fa49aca9
+  empirical_pair_input_sha256 = cfac0eb81eaaa51d1ff3a2a168d2682acdc76ee998892a70e76fc89984453d49
+  raw_source_files_modified = False
+  existing_road_graph_modified = False
+  counterfactual_scenario_results_generated = True
+
+========== SOURCE FUNCTION MAP ==========
+
+SCRIPT: src/simulation/stage13a_london_energy.py
+FUNCTIONS: checksum, atomic_csv, load_verified_inputs, calculate_directed_returns, sensitivity_analysis, main
+
+SCRIPT: src/simulation/stage14b_london_capacity.py
+FUNCTIONS: digest, checked, write_csv, load_previous, load_candidate_sites, build_distance_matrix, survivor_sites, allocate, main
+
+SCRIPT: src/simulation/stage14c_energy_capacity.py
+FUNCTIONS: sha, check_csv, finite, read_csv, validated_inputs, load_site_matrix, load_assignments, load_measured_energy, load_missions, load_original_baselines, build_mission_thresholds, precompute_feasibility, main
+
+SCRIPT: src/simulation/stage14d_joint_road_site.py
+FUNCTIONS: sha, trusted, rows, write, distances, anchor_path, blocked_graph, nearest, energy, main
+
+SCRIPT: src/simulation/stage15d_dispatch_routes.py
+FUNCTIONS: sha, rows, checked, write, multi_routes, main
+
+SCRIPT: src/simulation/stage15e_joint_dispatch_charge.py
+FUNCTIONS: sha, source, read, write, mission_tables, read_dispatch, disrupted_thresholds, stage15a_index, main
+
+SCRIPT: src/simulation/stage15g_strict_assignment_audit.py
+FUNCTIONS: sha, checked, rows, write, strict_assignment, weighted_finish, additional_gain, refkey, main
+
+SCRIPT: src/simulation/stage15h_cluster_bootstrap.py
+FUNCTIONS: digest, validated_file, table_rows, write_table, scenario_key, per_station_values, exact, main, outcome, do_contrast
+
+SCRIPT: src/simulation/stage15i_incident_cluster_robustness.py
+FUNCTIONS: sha, verified, get_rows, write_csv, case_key, main, select, calculate
+
+SCRIPT: src/simulation/stage16a_anchor_mask_robustness.py
+FUNCTIONS: verified, save, arc_norm, make_alternatives, extended_masks, incident_details, gain_sum, original_index, main
+
+SCRIPT: src/simulation/stage16b_topology_mechanisms.py
+FUNCTIONS: digest, read, verify, save, key, pp, main
+
+SCRIPT: src/validation/stage16c_london_edge_budget_preflight.py
+FUNCTIONS: sha, summarize_csv, summarize_json, identify_python, identify_roads, main
+
+SCRIPT: src/validation/stage16cb_london_equal_budget.py
+FUNCTIONS: sha, read, save, findpaths, variant_label, alternatives, main, weight
+
+SCRIPT: src/validation/stage16cc_london_equal164_routes.py
+FUNCTIONS: sha, read, columns, save, col, norm, node_column, index_value, graph_from_sqlite, incident_indices, station_sources, select_station_mapping, main
+
+========== TABLE SCHEMA AND FIRST ROW ==========
+
+TABLE: stage16cb_london_equal164_closure_summary.csv
+COLUMNS: ['mask_id', 'road_variant', 'replicate', 'seed', 'original_target_pairs', 'original_directed_arcs', 'kept_target_pairs', 'dropped_target_pairs', 'equal_directed_arc_budget', 'one_way_kept', 'two_way_kept', 'kept_endpoint_pairs_sha256', 'routing_recomputed']
+FIRST_ROW: {'mask_id': 'original101__equal164__rep00', 'road_variant': 'original101', 'replicate': '0', 'seed': '20261109', 'original_target_pairs': '101', 'original_directed_arcs': '168', 'kept_target_pairs': '99', 'dropped_target_pairs': '2', 'equal_directed_arc_budget': '164', 'one_way_kept': '34', 'two_way_kept': '65', 'kept_endpoint_pairs_sha256': 'e0511654552babbd033857203c81b8368b381660d897b07840a4fd343bf19124', 'routing_recomputed': 'NO'}
+
+TABLE: stage16cb_london_equal164_closure_masks.csv
+COLUMNS: ['mask_id', 'road_variant', 'replicate', 'source_graph_node_index', 'target_graph_node_index', 'station_name', 'directed_arc_count_at_pair', 'observed_closure']
+FIRST_ROW: {'mask_id': 'original101__equal164__rep00', 'road_variant': 'original101', 'replicate': '0', 'source_graph_node_index': '190', 'target_graph_node_index': '810971', 'station_name': 'Lambeth', 'directed_arc_count_at_pair': '2', 'observed_closure': 'NO'}
+
+TABLE: stage16cc_london_equal164_mission_route_sensitivity.csv
+COLUMNS: ['mask_id', 'road_variant', 'replicate', 'retained_target_pairs', 'removed_directed_arcs', 'holdout_pairs', 'newly_unreachable', 'detoured_gt10m', 'median_extra_km_reachable', 'p95_extra_km_reachable', 'checkpoint_sha256']
+FIRST_ROW: {'mask_id': 'original101__equal164__rep00', 'road_variant': 'original101', 'replicate': '0', 'retained_target_pairs': '99', 'removed_directed_arcs': '164', 'holdout_pairs': '3096', 'newly_unreachable': '21', 'detoured_gt10m': '706', 'median_extra_km_reachable': '0.0', 'p95_extra_km_reachable': '0.953292', 'checkpoint_sha256': 'd82c3b956703f64bce171826335c76c9eccea2f6537925eb6ab34ae77cef4194'}
+
+TABLE: stage16cc_london_holdout_identity_manifest.csv
+COLUMNS: ['incident_number', 'station_name', 'dated_source_date', 'dated_source_split', 'crosswalk_method']
+FIRST_ROW: {'incident_number': '184644-01102025', 'station_name': 'Southall', 'dated_source_date': '2025-10-01', 'dated_source_split': 'holdout', 'crosswalk_method': 'VERIFIED_2025_Q4_DATE'}
+
+TABLE: stage14b_station_assignments.csv
+COLUMNS: ['loss_unit', 'loss_fraction', 'replicate', 'seed', 'assumed_ports_per_proxy', 'remaining_proxy_sites', 'remaining_registry_rows', 'removed_units', 'station_name', 'historical_pair_weight', 'assigned', 'site_position', 'roundtrip_km', 'queue_wait_min', 'service_finish_min']
+FIRST_ROW: {'loss_unit': 'record', 'loss_fraction': '0', 'replicate': '1', 'seed': '20261109', 'assumed_ports_per_proxy': '1', 'remaining_proxy_sites': '357', 'remaining_registry_rows': '578', 'removed_units': '0', 'station_name': 'Acton', 'historical_pair_weight': '160', 'assigned': '1', 'site_position': '34', 'roundtrip_km': '0.07045', 'queue_wait_min': '0.0', 'service_finish_min': '15.1409'}
+
+TABLE: stage14b_station_site_bidirectional_matrix.csv
+COLUMNS: ['station_name', 'charger_road_node_osm_id', 'station_to_site_km', 'site_to_station_km', 'same_site_roundtrip_km', 'charger_operational_verified']
+FIRST_ROW: {'station_name': 'Acton', 'charger_road_node_osm_id': '108474', 'station_to_site_km': '15.51575', 'site_to_station_km': '15.912278', 'same_site_roundtrip_km': '31.428028', 'charger_operational_verified': '0'}
+
+TABLE: stage13a_london_fire_roundtrip_geometry.csv
+COLUMNS: ['incident_number', 'station_name', 'date', 'split', 'dispatch_count', 'observed_outbound_travel_s', 'outbound_distance_m', 'return_distance_m', 'roundtrip_distance_m']
+FIRST_ROW: {'incident_number': '000007-01012025', 'station_name': 'Stanmore', 'date': '2025-01-01', 'split': 'train', 'dispatch_count': '1', 'observed_outbound_travel_s': '230.0', 'outbound_distance_m': '2813.5699932578864', 'return_distance_m': '2757.8537856757794', 'roundtrip_distance_m': '5571.423778933666'}
+
+TABLE: stage15h_station_level_coupled_outcomes.csv
+COLUMNS: ['road_case', 'road_replicate', 'site_loss_fraction', 'site_replicate', 'ports_per_site', 'vehicle_profile', 'starting_soc', 'measured_source', 'reserve_policy', 'station_name', 'holdout_pairs_at_station', 'strict_old_geometry_feasible', 'strict_disrupted_frozen_feasible', 'strict_disrupted_refitted_feasible']
+FIRST_ROW: {'road_case': 'all_anchor_arcs', 'road_replicate': '1', 'site_loss_fraction': '0.0', 'site_replicate': '1', 'ports_per_site': '1', 'vehicle_profile': 'scenario_H', 'starting_soc': '0.25', 'measured_source': 'EPFL', 'reserve_policy': 'physical_nonnegative', 'station_name': 'Acton', 'holdout_pairs_at_station': '21', 'strict_old_geometry_feasible': '19', 'strict_disrupted_frozen_feasible': '0', 'strict_disrupted_refitted_feasible': '0'}
+
+========== ROUTE CHECKPOINTS ==========
+CHECKPOINT_DIR: /home/msoylu/alper/FromNCharge/results/tables/stage16cc_london_equal164_checkpoints
+EXISTS: True
+CHECKPOINT: {"name": "corridor_q25__equal164__rep00.csv", "bytes": 425058}
+CHECKPOINT: {"name": "corridor_q25__equal164__rep00.json", "bytes": 244, "json_keys": ["mask_id", "source_signature", "csv_sha256", "row_count"]}
+CHECKPOINT: {"name": "corridor_q25__equal164__rep01.csv", "bytes": 425490}
+CHECKPOINT: {"name": "corridor_q25__equal164__rep01.json", "bytes": 244, "json_keys": ["mask_id", "source_signature", "csv_sha256", "row_count"]}
+CHECKPOINT: {"name": "corridor_q25__equal164__rep02.csv", "bytes": 425497}
+CHECKPOINT: {"name": "corridor_q25__equal164__rep02.json", "bytes": 244, "json_keys": ["mask_id", "source_signature", "csv_sha256", "row_count"]}
+CHECKPOINT: {"name": "corridor_q25__equal164__rep03.csv", "bytes": 425698}
+CHECKPOINT: {"name": "corridor_q25__equal164__rep03.json", "bytes": 244, "json_keys": ["mask_id", "source_signature", "csv_sha256", "row_count"]}
+
+========== FINAL CONTRACT ==========
+SOURCE_SCRIPTS: 14
+AUDIT_FILES: 8
+CSV_SCHEMAS: 8
+CHECKPOINT_DIRECTORY_FOUND: True
+CONTRACT_ZIP: /home/msoylu/alper/FromNCharge/results/tables/stage16d_model_contract.zip
+CONTRACT_ZIP_BYTES: 112104
+CONTRACT_ZIP_SHA256: 3559b0ce152df1aacfba80f968430c03d18dcaa56b1d3a8e418261238055a509
+RAW_DATA_MODIFIED: NO
+PREVIOUS_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+MISSION_SIMULATION_PERFORMED: NO
+STAGE: 0.16C-D-MODEL-CONTRACT
+========== REPORT END ==========

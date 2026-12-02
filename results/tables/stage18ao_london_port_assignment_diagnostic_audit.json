@@ -1,0 +1,62 @@
+{
+  "assignment_change_associations": {
+    "negative_with_assignment_changed": 184
+  },
+  "limits": {
+    "assignment_change_proves_causation": false,
+    "increasing_port_capacity_must_improve_greedy_heuristic": false,
+    "manuscript_modified": false,
+    "prior_outputs_modified": false,
+    "same_site_position_guarantees_identical_dispatch": false,
+    "source_files_modified": false,
+    "station_site_index_is_verified_live_charger": false
+  },
+  "matched_port_contrasts": 24192,
+  "negative_csv": "results/tables/stage18ao_london_two_port_negative_pairs.csv",
+  "negative_csv_sha256": "e01c4297ef5be9f6d7e8605e749a81a1affb22b1247535e5cd7837417b678d9b",
+  "negative_unique_14b_configurations": 16,
+  "signs": {
+    "negative": 184,
+    "positive": 5047,
+    "zero": 18961
+  },
+  "source_14b_audit_sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+  "source_14b_station_assignments_sha256": "095d13d0b2a6c8a1a0eb72133ecaf746e9346c68ceba2c47cc3374bc09e77445",
+  "source_14c_audit_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+  "source_14c_csv_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "source_18am_audit_sha256": "9d77d60656a24401a3b0405c7265a2fed90655b5a55cd3b0570cdb408a3c6e8d",
+  "stage": "0.18AO",
+  "status": "LONDON_24192_PORT_CONTRASTS_AND_14B_ASSIGNMENT_ASSOCIATION_AUDITED",
+  "strata_sign_counts": {
+    "all_2025|scenario_H": {
+      "negative": 36,
+      "positive": 868,
+      "zero": 3128
+    },
+    "all_2025|scenario_L": {
+      "negative": 70,
+      "positive": 1268,
+      "zero": 2694
+    },
+    "all_2025|scenario_M": {
+      "negative": 8,
+      "positive": 857,
+      "zero": 3167
+    },
+    "holdout_oct_dec|scenario_H": {
+      "negative": 14,
+      "positive": 780,
+      "zero": 3238
+    },
+    "holdout_oct_dec|scenario_L": {
+      "negative": 54,
+      "positive": 934,
+      "zero": 3044
+    },
+    "holdout_oct_dec|scenario_M": {
+      "negative": 2,
+      "positive": 340,
+      "zero": 3690
+    }
+  }
+}

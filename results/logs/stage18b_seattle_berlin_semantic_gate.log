@@ -1,0 +1,63 @@
+========== FROMNCHARGE STAGE 0.18B ==========
+
+========== SEATTLE 2025 FULL RECORD AUDIT ==========
+MONTH: 2025-01 ROWS: 10780 BROAD_ENVELOPE: 10749 UNPARSED_DATES: 0 MONTH_MISMATCH: 0
+MONTH: 2025-02 ROWS: 10147 BROAD_ENVELOPE: 10123 UNPARSED_DATES: 0 MONTH_MISMATCH: 0
+MONTH: 2025-03 ROWS: 10886 BROAD_ENVELOPE: 10853 UNPARSED_DATES: 0 MONTH_MISMATCH: 0
+MONTH: 2025-04 ROWS: 10361 BROAD_ENVELOPE: 10334 UNPARSED_DATES: 0 MONTH_MISMATCH: 0
+MONTH: 2025-05 ROWS: 10596 BROAD_ENVELOPE: 10582 UNPARSED_DATES: 0 MONTH_MISMATCH: 0
+MONTH: 2025-06 ROWS: 9590 BROAD_ENVELOPE: 9586 UNPARSED_DATES: 0 MONTH_MISMATCH: 0
+MONTH: 2025-07 ROWS: 10275 BROAD_ENVELOPE: 10266 UNPARSED_DATES: 0 MONTH_MISMATCH: 0
+MONTH: 2025-08 ROWS: 9863 BROAD_ENVELOPE: 9838 UNPARSED_DATES: 0 MONTH_MISMATCH: 0
+MONTH: 2025-09 ROWS: 9235 BROAD_ENVELOPE: 9233 UNPARSED_DATES: 0 MONTH_MISMATCH: 0
+MONTH: 2025-10 ROWS: 9584 BROAD_ENVELOPE: 9559 UNPARSED_DATES: 0 MONTH_MISMATCH: 0
+MONTH: 2025-11 ROWS: 8874 BROAD_ENVELOPE: 8859 UNPARSED_DATES: 0 MONTH_MISMATCH: 0
+MONTH: 2025-12 ROWS: 9108 BROAD_ENVELOPE: 9107 UNPARSED_DATES: 0 MONTH_MISMATCH: 0
+SOURCE_ROWS: 119299
+DISTINCT_INCIDENT_IDS: 119299
+MULTIROW_INCIDENT_IDS: 0
+CROSS_MONTH_INCIDENT_IDS: 0
+COORDINATE_COUNTS: {'BROAD_SEATTLE_ENVELOPE': 119089, 'MISSING_OR_INVALID': 201, 'OUTSIDE_DIAGNOSTIC_ENVELOPE': 9}
+TOP_EVENT_TYPES: [('Aid Response', 57619), ('Medic Response', 10784), ('Auto Fire Alarm', 7053), ('Aid Response Yellow', 4748), ('Triaged Incident', 3649), ('Nurseline/AMR', 3416), ('Illegal Burn', 2712), ('MVI - Motor Vehicle Incident', 2509), ('Rescue Elevator', 2130), ('Investigate Out Of Service', 1926), ('Medic Response- Overdose', 1809), ('Rubbish Fire', 1714), ('Low Acuity Response', 1562), ('Automatic Fire Alarm Resd', 1283), ('Alarm Bell', 1172)]
+
+========== BERLIN MISSION DATA RESOLUTION ==========
+SOURCE: data/raw/berlin/BFw_mission_data_daily.csv ROWS: 3226 DELIMITER: ',' ENCODING: utf-8-sig
+FIELDS: ["mission_created_date", "mission_count_all", "mission_count_ems", "mission_count_ems_critical", "mission_count_ems_critical_cpr", "mission_count_fire", "mission_count_technical_rescue", "mission_count_rd1", "mission_count_rd2", "mission_count_rd3", "mission_count_rd4", "mission_count_rd5", "response_time_ems_critical_mean", "response_time_ems_critical_median", "response_time_ems_critical_std", "response_time_ems_critical_cpr_mean", "response_time_ems_critical_cpr_median", "response_time_ems_critical_cpr_std", "response_time_fire_time_to_first_pump_mean", "response_time_fire_time_to_first_pump_median", "response_time_fire_time_to_first_pump_std", "response_time_fire_time_to_first_ladder_mean", "response_time_fire_time_to_first_ladder_median", "response_time_fire_time_to_first_ladder_std", "response_time_fire_time_to_full_crew_mean", "response_time_fire_time_to_full_crew_median", "response_time_fire_time_to_full_crew_std", "response_time_technical_rescue_mean", "response_time_technical_rescue_median", "response_time_technical_rescue_std"]
+FIRST_ROWS: [["mission_created_date", "mission_count_all", "mission_count_ems", "mission_count_ems_critical", "mission_count_ems_critical_cpr", "mission_count_fire", "mission_count_technical_rescue", "mission_count_rd1", "mission_count_rd2", "mission_count_rd3", "mission_count_rd4", "mission_count_rd5", "response_time_ems_critical_mean", "response_time_ems_critical_median", "response_time_ems_critical_std"], ["2018-01-01", "2229", "1781", "1019", "22", "393", "55", "129", "466", "459", "67", "5", "591.0940919037199", "560.0", "192.78287109269564"], ["2018-01-02", "1240", "1164", "987", "17", "34", "42", "74", "342", "232", "40", "2", "609.3820224719101", "569.0", "205.85133417088167"]]
+SOURCE: data/raw/berlin/BFw_mission_data_monthly.csv ROWS: 108 DELIMITER: ',' ENCODING: utf-8-sig
+FIELDS: ["mission_created_month", "mission_count_all", "mission_count_ems", "mission_count_ems_critical", "mission_count_ems_critical_cpr", "mission_count_fire", "mission_count_technical_rescue", "mission_count_rd1", "mission_count_rd2", "mission_count_rd3", "mission_count_rd4", "mission_count_rd5", "response_time_ems_critical_mean", "response_time_ems_critical_median", "response_time_ems_critical_std", "response_time_ems_critical_cpr_mean", "response_time_ems_critical_cpr_median", "response_time_ems_critical_cpr_std", "response_time_fire_time_to_first_pump_mean", "response_time_fire_time_to_first_pump_median", "response_time_fire_time_to_first_pump_std", "response_time_fire_time_to_first_ladder_mean", "response_time_fire_time_to_first_ladder_median", "response_time_fire_time_to_first_ladder_std", "response_time_fire_time_to_full_crew_mean", "response_time_fire_time_to_full_crew_median", "response_time_fire_time_to_full_crew_std", "response_time_technical_rescue_mean", "response_time_technical_rescue_median", "response_time_technical_rescue_std"]
+FIRST_ROWS: [["mission_created_month", "mission_count_all", "mission_count_ems", "mission_count_ems_critical", "mission_count_ems_critical_cpr", "mission_count_fire", "mission_count_technical_rescue", "mission_count_rd1", "mission_count_rd2", "mission_count_rd3", "mission_count_rd4", "mission_count_rd5", "response_time_ems_critical_mean", "response_time_ems_critical_median", "response_time_ems_critical_std"], ["2018-01", "40698", "38114", "32348", "575", "1399", "1166", "2297", "10747", "8015", "1472", "88", "613.0043754700212", "575.0", "205.48094945100948"], ["2018-02", "37116", "35023", "30418", "503", "980", "1097", "2053", "9971", "7165", "1409", "103", "624.057181581743", "584.0", "210.5868779507653"]]
+
+BERLIN_BNA_ENCODING: utf-8-sig
+BERLIN_BNA_HEADER_CANDIDATES: [{"line_number": 4, "preview": "Die Liste beinhaltet die Ladeeinrichtungen aller Betreiberinnen und Betreiber, die das Anzeigeverfahren der Bundesnetzagentur ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"}, {"line_number": 6, "preview": "Die Zahl der öffentlich zugänglichen Ladeeinrichtungen in Deutschland ist daher größer als hier dargestellt. ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"}, {"line_number": 11, "preview": "Ladeeinrichtungs-ID;Betreiber;Anzeigename (Karte);Status;Art der Ladeeinrichtung;Anzahl Ladepunkte;Nennleistung Ladeeinrichtung [kW];Inbetriebnahmedatum;Straße;Hausnummer;Adresszusatz;Postleitzahl;Ort;Kreis/kreisfreie Stadt;Bundesland;Breitengrad;Längengrad;Standortbezeichnung;Informationen zum Parkraum;Bezahlsysteme;Öffnungszeiten;Öffnungszeiten: Wochentage;Öffnungszeiten: Tageszeiten;Steckertypen1;Nennleistung Stecker1;EVSE-ID1;Public Key1;Steckertypen2;Nennleistung Stecker2;EVSE-ID2;Public Key2;Steckertypen3;Nennleistung Stecker3;EVSE-ID3;Pu"}, {"line_number": 12, "preview": "1010338;Albwerk Elektro- und Kommunikationstechnik GmbH;Albwerk Elektro- und Kommunikationstechnik GmbH;In Betrieb;Normalladeeinrichtung;2;22;11.01.2020;Am Berg;1;;72535;Heroldstatt;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,442398;9,659075;;Keine Beschränkung;\"RFID-Karte;Onlinezahlungsverfahren\";247;\"Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag\";\"00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59\";AC Typ 2 Steckdose;22;DEAEWE002501;CA49E2E0941DA7B788E787D6E500C316D6A2084FEB651A270"}, {"line_number": 13, "preview": "1063962;smopi® - Multi Chargepoint Solution GmbH;smopi;In Betrieb;Normalladeeinrichtung;4;22;23.11.2022;Albstraße;15;;72535;Heroldstatt;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,449424;9,672201;;;\"Onlinezahlungsverfahren;RFID-Karte\";Keine Angabe;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;;;;;;;;"}, {"line_number": 14, "preview": "1063963;smopi® - Multi Chargepoint Solution GmbH;smopi;In Betrieb;Normalladeeinrichtung;4;22;23.11.2022;Albstraße;15;;72535;Heroldstatt;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,449424;9,672201;;;\"Onlinezahlungsverfahren;RFID-Karte\";Keine Angabe;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;;;;;;;;"}, {"line_number": 15, "preview": "1063964;smopi® - Multi Chargepoint Solution GmbH;smopi;In Betrieb;Normalladeeinrichtung;2;22;23.11.2022;Albstraße;15;;72535;Heroldstatt;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,449424;9,672201;;;\"Onlinezahlungsverfahren;RFID-Karte\";Keine Angabe;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;;;;;;;;;;;;;;;;"}, {"line_number": 16, "preview": "1160637;Albwerk Elektro- und Kommunikationstechnik GmbH;Albwerk Elektro- und Kommunikationstechnik GmbH;In Betrieb;Normalladeeinrichtung;1;22;09.07.2026;Lange Str.;53;;72535;Heroldstatt;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,446067;9,668408;;Keine Beschränkung;\"Onlinezahlungsverfahren;RFID-Karte\";247;\"Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag\";\"00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59\";AC Typ 2 Steckdose;22;DEAEWE011101;3059 3013 0607 2A86 48CE 3D02 0106 082A 8648 "}]
+
+========== SEATTLE GRAPH AND CHARGING PROXY ==========
+ROAD_NODE_FIELDS: ['osm_id', 'lon', 'lat']
+ROAD_EDGE_FIELDS: ['edge_id', 'osm_way_id', 'segment_index', 'from_node', 'to_node', 'length_m', 'highway', 'oneway_tag', 'maxspeed_tag', 'bridge_tag', 'tunnel_tag']
+CHARGER_COUNTS: {'rows': 1814, 'has_nearest_road_node': 1814, 'analysis_access_candidate': 1705, 'dc_ports_reported_rows': 179, 'positive_dc_ports_rows': 179}
+CHARGER_SOURCE_TYPES: {'AFDC station': 1814}
+CHARGER_SOURCE_STATUS: {'E': 1789, 'T': 22, 'P': 3}
+CHARGER_SNAP_QUALITY: {'LE_150M': 1808, 'LE_500M': 3, 'GT_500M': 3}
+
+========== BERLIN GRAPH AND CHARGING PROXY ==========
+ROAD_NODE_FIELDS: ['osm_id', 'lon', 'lat']
+ROAD_EDGE_FIELDS: ['edge_id', 'osm_way_id', 'segment_index', 'from_node', 'to_node', 'length_m', 'highway', 'oneway_tag', 'maxspeed_tag', 'bridge_tag', 'tunnel_tag']
+CHARGER_COUNTS: {'rows': 4953, 'has_nearest_road_node': 4953}
+CHARGER_SOURCE_TYPES: {'Normalladeeinrichtung': 4259, 'Schnellladeeinrichtung': 694}
+CHARGER_SOURCE_STATUS: {'not_live_verified': 4953}
+CHARGER_SNAP_QUALITY: {'LE_150M': 4951, 'GT_500M': 2}
+
+========== FINAL 0.18B ==========
+STATUS: SEATTLE_BERLIN_SEMANTIC_GATE_COMPLETED
+SEATTLE_SOURCE_ROWS: 119299
+SEATTLE_DISTINCT_INCIDENT_IDS: 119299
+SEATTLE_CROSS_MONTH_IDS: 0
+BERLIN_MISSION_FILES: 2
+REPORT_STATUS: CREATED
+REPORT_PATH: results/tables/stage18b_seattle_berlin_semantic_gate.json
+REPORT_SHA256: f593f5a717901525f9b92efcaa29f2c616357d2a017030500b4eb1cdc6d0d391
+RAW_DATA_MODIFIED: NO
+PREVIOUS_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+NEW_MISSION_SIMULATION_PERFORMED: NO
+========== REPORT END ==========

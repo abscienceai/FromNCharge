@@ -1,0 +1,69 @@
+[LIVE] Baseline references loaded: 4 from Stage13A, 4 from Stage15C
+[LIVE] Loading London graph and SCC labels
+[LIVE] baseline routed 1/101 stations
+[LIVE] baseline routed 10/101 stations
+[LIVE] baseline routed 20/101 stations
+[LIVE] baseline routed 30/101 stations
+[LIVE] baseline routed 40/101 stations
+[LIVE] baseline routed 50/101 stations
+[LIVE] baseline routed 60/101 stations
+[LIVE] baseline routed 70/101 stations
+[LIVE] baseline routed 80/101 stations
+[LIVE] baseline routed 90/101 stations
+[LIVE] baseline routed 100/101 stations
+[LIVE] baseline routed 101/101 stations
+[LIVE] Original route geometry maximum distance mismatch (metres): 0.0 0.0
+[LIVE] Eight mission baselines reproduced (4 Stage13A + 4 Stage15C)
+[LIVE] Road variant 1/5 pair rows: 16480 summaries: 8
+[LIVE] half_anchor_arcs_rep1 routed 1/101 stations
+[LIVE] half_anchor_arcs_rep1 routed 10/101 stations
+[LIVE] half_anchor_arcs_rep1 routed 20/101 stations
+[LIVE] half_anchor_arcs_rep1 routed 30/101 stations
+[LIVE] half_anchor_arcs_rep1 routed 40/101 stations
+[LIVE] half_anchor_arcs_rep1 routed 50/101 stations
+[LIVE] half_anchor_arcs_rep1 routed 60/101 stations
+[LIVE] half_anchor_arcs_rep1 routed 70/101 stations
+[LIVE] half_anchor_arcs_rep1 routed 80/101 stations
+[LIVE] half_anchor_arcs_rep1 routed 90/101 stations
+[LIVE] half_anchor_arcs_rep1 routed 100/101 stations
+[LIVE] half_anchor_arcs_rep1 routed 101/101 stations
+[LIVE] Road variant 2/5 pair rows: 32960 summaries: 16
+[LIVE] half_anchor_arcs_rep2 routed 1/101 stations
+[LIVE] half_anchor_arcs_rep2 routed 10/101 stations
+[LIVE] half_anchor_arcs_rep2 routed 20/101 stations
+[LIVE] half_anchor_arcs_rep2 routed 30/101 stations
+[LIVE] half_anchor_arcs_rep2 routed 40/101 stations
+[LIVE] half_anchor_arcs_rep2 routed 50/101 stations
+[LIVE] half_anchor_arcs_rep2 routed 60/101 stations
+[LIVE] half_anchor_arcs_rep2 routed 70/101 stations
+[LIVE] half_anchor_arcs_rep2 routed 80/101 stations
+[LIVE] half_anchor_arcs_rep2 routed 90/101 stations
+[LIVE] half_anchor_arcs_rep2 routed 100/101 stations
+[LIVE] half_anchor_arcs_rep2 routed 101/101 stations
+[LIVE] Road variant 3/5 pair rows: 49440 summaries: 24
+[LIVE] half_anchor_arcs_rep3 routed 1/101 stations
+[LIVE] half_anchor_arcs_rep3 routed 10/101 stations
+[LIVE] half_anchor_arcs_rep3 routed 20/101 stations
+[LIVE] half_anchor_arcs_rep3 routed 30/101 stations
+[LIVE] half_anchor_arcs_rep3 routed 40/101 stations
+[LIVE] half_anchor_arcs_rep3 routed 50/101 stations
+[LIVE] half_anchor_arcs_rep3 routed 60/101 stations
+[LIVE] half_anchor_arcs_rep3 routed 70/101 stations
+[LIVE] half_anchor_arcs_rep3 routed 80/101 stations
+[LIVE] half_anchor_arcs_rep3 routed 90/101 stations
+[LIVE] half_anchor_arcs_rep3 routed 100/101 stations
+[LIVE] half_anchor_arcs_rep3 routed 101/101 stations
+[LIVE] Road variant 4/5 pair rows: 65920 summaries: 32
+[LIVE] all_anchor_arcs_rep1 routed 1/101 stations
+[LIVE] all_anchor_arcs_rep1 routed 10/101 stations
+[LIVE] all_anchor_arcs_rep1 routed 20/101 stations
+[LIVE] all_anchor_arcs_rep1 routed 30/101 stations
+[LIVE] all_anchor_arcs_rep1 routed 40/101 stations
+[LIVE] all_anchor_arcs_rep1 routed 50/101 stations
+[LIVE] all_anchor_arcs_rep1 routed 60/101 stations
+[LIVE] all_anchor_arcs_rep1 routed 70/101 stations
+[LIVE] all_anchor_arcs_rep1 routed 80/101 stations
+[LIVE] all_anchor_arcs_rep1 routed 90/101 stations
+[LIVE] all_anchor_arcs_rep1 routed 100/101 stations
+[LIVE] all_anchor_arcs_rep1 routed 101/101 stations
+[LIVE] Road variant 5/5 pair rows: 82400 summaries: 40

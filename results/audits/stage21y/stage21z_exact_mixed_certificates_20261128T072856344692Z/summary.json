@@ -1,0 +1,563 @@
+{
+  "scope": "32 primary masks, site replicate 1, M SOC 0.15, 90% site loss, physical_nonnegative",
+  "comparison": "Exact training gain and baseline cost + max(60 seconds, 5%)",
+  "holdout_oracle_used_only_to_test_mathematical_existence": true,
+  "not_deployment_policy": true,
+  "not_proof_for_all_206": true,
+  "source": "results/audits/stage21y/stage21z_primary32_exactgain_20261128T053201105293Z",
+  "counts": {
+    "ALREADY_NONMIXED": 8,
+    "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS": 23,
+    "AVOIDABLE_UNDER_MATCHED_CONSTRAINTS": 1
+  },
+  "cases": [
+    {
+      "classification": "ALREADY_NONMIXED",
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "tests": {},
+      "mask": "corridor_q25__equal164__rep00",
+      "input_sha256": "bfe9b4df3f098ea6e702fb62c44f8019e4d7ad8e4f096b62e9877652147f024e"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "reference_training_gain": 6511,
+      "reference_training_cost": 2728.0848012226897,
+      "cost_cap": 2864.489041283824,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q25__equal164__rep01",
+      "input_sha256": "79fbe4b4293d33d7ca1060505eabb2d966cd1b2d6f0346cd8aa8aca862dec324"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "reference_training_gain": 6515,
+      "reference_training_cost": 2726.8978566663773,
+      "cost_cap": 2863.242749499696,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q25__equal164__rep02",
+      "input_sha256": "ae7ba6fc39f1f151712bfa759cf1f0f890c15a5400b2a5c4dfd5379640a2b2e4"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "reference_training_gain": 6588,
+      "reference_training_cost": 2783.956119787887,
+      "cost_cap": 2923.1539257772815,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q25__equal164__rep03",
+      "input_sha256": "c58f906f87e710cfe3bcc1f6bca0549bafe46eedf5d2da6ea39ee9429d2dee1b"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "reference_training_gain": 6523,
+      "reference_training_cost": 2727.294527238326,
+      "cost_cap": 2863.659253600242,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q25__equal164__rep04",
+      "input_sha256": "e1e8a49f3bab954456b009e88c75a0ea711646dd8dddee5cb0f4c85dbd0c3f1e"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "reference_training_gain": 6511,
+      "reference_training_cost": 2727.9617805400458,
+      "cost_cap": 2864.359869567048,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q25__equal164__rep05",
+      "input_sha256": "aa99df6030c09abfb3a6103072578d52f134288c1dafa3f4a36bdef1ee9e0eb0"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "reference_training_gain": 6561,
+      "reference_training_cost": 2741.101526543014,
+      "cost_cap": 2878.156602870165,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q25__equal164__rep06",
+      "input_sha256": "278da078e8329adf0092072d527c5b4fb1351073a262eb2ceabcdf13076c0dc0"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "reference_training_gain": 6552,
+      "reference_training_cost": 2725.1487016436145,
+      "cost_cap": 2861.406136725795,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q25__equal164__rep07",
+      "input_sha256": "2a5d5118ebd22ba852b85b3275976a1f91ee6abaa88cd6b4235fd6d9ad65685a"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "reference_training_gain": 6655,
+      "reference_training_cost": 2835.8441179723527,
+      "cost_cap": 2977.6363238709705,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q50__equal164__rep00",
+      "input_sha256": "c166339ce3c88b3bb299604d06b101172208e48b3f31c291e75c85d077084bec"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "reference_training_gain": 6672,
+      "reference_training_cost": 2833.5574998878137,
+      "cost_cap": 2975.2353748822043,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q50__equal164__rep01",
+      "input_sha256": "16231771ecb3800c32696df708f8ca15946cfc86c2b3f4ae1a34187b887600cb"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "reference_training_gain": 6655,
+      "reference_training_cost": 2835.8441179723527,
+      "cost_cap": 2977.6363238709705,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q50__equal164__rep02",
+      "input_sha256": "06882bcc015bdd2a654de7337176aa297924af64ddea43106622b65af5dcd44d"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "reference_training_gain": 6655,
+      "reference_training_cost": 2835.8441179723527,
+      "cost_cap": 2977.6363238709705,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q50__equal164__rep03",
+      "input_sha256": "cca444d505e16712cd8b907c5b42d20a18e4476a36bfd75228ded3a696f0f872"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "reference_training_gain": 6655,
+      "reference_training_cost": 2835.8441179723527,
+      "cost_cap": 2977.6363238709705,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q50__equal164__rep04",
+      "input_sha256": "f91221b0a2bc1d1b57c6482bbd2a7d3b5df80bf92ca8ac25ac5131dc6f1b5876"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "reference_training_gain": 6655,
+      "reference_training_cost": 2835.8441179723527,
+      "cost_cap": 2977.6363238709705,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q50__equal164__rep05",
+      "input_sha256": "33e65d3536b3a7ee5c763e004f67039dcbe9c1d1f793007d7e1a07ff9519656b"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "reference_training_gain": 6656,
+      "reference_training_cost": 2835.410912814242,
+      "cost_cap": 2977.181458454954,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q50__equal164__rep06",
+      "input_sha256": "9e48eaf6d509516c534f4742ee59710148d76c814784133a8a60a9baf33f88b5"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 2,
+      "reference_training_gain": 6655,
+      "reference_training_cost": 2835.8441179723527,
+      "cost_cap": 2977.6363238709705,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q50__equal164__rep07",
+      "input_sha256": "e71611c91ea7d33dc4fc987a9165efe657ca480895a099a64f25cd04785fc353"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "reference_training_gain": 6657,
+      "reference_training_cost": 2838.476585384625,
+      "cost_cap": 2980.4004146538564,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q75__equal164__rep00",
+      "input_sha256": "5e6068c84521344b38823c1334c010d88bee0e7b1d9fea7581d5b611efb9ef84"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "reference_training_gain": 6655,
+      "reference_training_cost": 2837.7634713415264,
+      "cost_cap": 2979.6516449086025,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q75__equal164__rep01",
+      "input_sha256": "e2ec76f8d082e59cfeed92d881af82eaea83c59bbef1472c705d085fd0951214"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "reference_training_gain": 6645,
+      "reference_training_cost": 2839.2668593689887,
+      "cost_cap": 2981.230202337438,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q75__equal164__rep02",
+      "input_sha256": "61a145950c80b38b371b4d9c7f2e454831058db3b710d0f190cab1af96becd28"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "reference_training_gain": 6646,
+      "reference_training_cost": 2839.2668593689887,
+      "cost_cap": 2981.230202337438,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q75__equal164__rep03",
+      "input_sha256": "1cf389efc5c290167fe97f7b9434bf8e2de0d795e08e6689785e4aeadd778ccc"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "reference_training_gain": 6657,
+      "reference_training_cost": 2838.6183697229953,
+      "cost_cap": 2980.5492882091453,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q75__equal164__rep04",
+      "input_sha256": "8db64c28d63839802f7c8b86367d530af230f1e7a15db05984d23da34779981a"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "reference_training_gain": 6645,
+      "reference_training_cost": 2839.2668593689887,
+      "cost_cap": 2981.230202337438,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q75__equal164__rep05",
+      "input_sha256": "512fae81b4ac34ff06db758d229e3da5e18857cbbc1d35da1ee173cf144a2ee3"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "reference_training_gain": 6654,
+      "reference_training_cost": 2838.8932941664284,
+      "cost_cap": 2980.83795887475,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q75__equal164__rep06",
+      "input_sha256": "c30493df6324f560748d748dfd39fd8155fac1cab1bc2f003a112722ac5256aa"
+    },
+    {
+      "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 11,
+      "reference_training_gain": 6647,
+      "reference_training_cost": 2836.271287065378,
+      "cost_cap": 2978.084851418647,
+      "tests": {
+        "NO_LOSS": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "corridor_q75__equal164__rep07",
+      "input_sha256": "6120f8b2bd1578d71e3f1af0be64255eafb909ad11e37baee3e0d5cb56a0b7fa"
+    },
+    {
+      "classification": "ALREADY_NONMIXED",
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "tests": {},
+      "mask": "original101__equal164__rep00",
+      "input_sha256": "d2385eae469ab71f2b57f419e14974ee2e6c6cbf9a4e6cb453a7ce80cef95de7"
+    },
+    {
+      "classification": "ALREADY_NONMIXED",
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "tests": {},
+      "mask": "original101__equal164__rep01",
+      "input_sha256": "9e9eead2c41b3984353bd1dfc290ae0168acf209bbf730c8db86a8348a030708"
+    },
+    {
+      "classification": "ALREADY_NONMIXED",
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "tests": {},
+      "mask": "original101__equal164__rep02",
+      "input_sha256": "1d194f7b697b9c46f98b341d65022c1b0686e03b466a13fc7a5651b33f6546a6"
+    },
+    {
+      "classification": "ALREADY_NONMIXED",
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "tests": {},
+      "mask": "original101__equal164__rep03",
+      "input_sha256": "ba4c4d3198996d3a91776548102d0a34d5002e3afc82e7685a76e3479625b015"
+    },
+    {
+      "classification": "ALREADY_NONMIXED",
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "tests": {},
+      "mask": "original101__equal164__rep04",
+      "input_sha256": "d8c6c934c093313fc18d753d63e6c15fa234d5177634b6b6ffffc80114d3fd01"
+    },
+    {
+      "classification": "AVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+      "baseline_mixed": true,
+      "baseline_worst": 9,
+      "reference_training_gain": 6503,
+      "reference_training_cost": 2805.083700177784,
+      "cost_cap": 2945.3378851866732,
+      "tests": {
+        "NO_LOSS": {
+          "status": "FEASIBLE_WITNESS",
+          "solver_status": 0,
+          "training_gain": 6503,
+          "holdout_total": 1568,
+          "worst_loss": 0,
+          "net_change_from_standard": 4
+        },
+        "NO_GAIN": {
+          "status": "PROVEN_INFEASIBLE",
+          "solver_status": 2
+        }
+      },
+      "mask": "original101__equal164__rep05",
+      "input_sha256": "4a0c5d8c950855cc94a998addb0263a157bd05b3ce24b7ed819b8991c0a29115"
+    },
+    {
+      "classification": "ALREADY_NONMIXED",
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "tests": {},
+      "mask": "original101__equal164__rep06",
+      "input_sha256": "4286a26f9a33fe06a6741612ed4e10a8a049080e50fe59f7356ed74846d14e61"
+    },
+    {
+      "classification": "ALREADY_NONMIXED",
+      "baseline_mixed": false,
+      "baseline_worst": 0,
+      "tests": {},
+      "mask": "original101__equal164__rep07",
+      "input_sha256": "0547d77c23373fa9bc6773407cb8a5b8f88d7ad6cd76474e62e60ad88be1a80f"
+    }
+  ]
+}

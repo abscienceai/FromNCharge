@@ -1,0 +1,63 @@
+========== FROMNCHARGE STAGE 0.18P ==========
+SEATTLE_JOINT_ENERGY_AND_TURKISH_DRAFT_SHA256: VERIFIED
+CHARGING_RELATED_ARTIFACTS_DISCOVERED: 29
+ARTIFACT_CLASSES: {'MEASURED_CHARGING_DERIVED_CANDIDATE': 7, 'CHARGER_INFRASTRUCTURE_NOT_POWER_TRACE': 3, 'OTHER_RELEVANT_FILE': 6, 'EPFL_MEASUREMENT_WORKBOOK_CANDIDATE': 2, 'KIT_HIGH_FREQUENCY_MEASUREMENTS_CANDIDATE': 1, 'KIT_LOW_FREQUENCY_MEASUREMENTS_CANDIDATE': 1, 'SESSION_LINKAGE_CANDIDATE': 4, 'STAGE_09_AUDIT_CANDIDATE': 5}
+
+========== CHARGING EVIDENCE CANDIDATES ==========
+EVIDENCE_FILE: STAGE_09_AUDIT_CANDIDATE results/tables/stage09b_energy_audit.json BYTES: 11315
+EVIDENCE_FILE: STAGE_09_AUDIT_CANDIDATE results/tables/stage09c_energy_linkage.json BYTES: 1542
+EVIDENCE_FILE: STAGE_09_AUDIT_CANDIDATE results/tables/stage09d_hf_epfl_diagnostic.json BYTES: 2325
+EVIDENCE_FILE: STAGE_09_AUDIT_CANDIDATE results/tables/stage09e_temporal_alignment.json BYTES: 9091
+EVIDENCE_FILE: STAGE_09_AUDIT_CANDIDATE results/tables/stage09f_verified_energy.json BYTES: 4444
+EVIDENCE_FILE: SESSION_LINKAGE_CANDIDATE results/tables/epfl_ccs_session_linkage.csv BYTES: 145666
+  HEADER: ccs|session|arrival_excel_serial|departure_excel_serial|reported_energy_wh|reported_pmax_w|observed_power_points|observed_positive_points|observed_peak_ac_w|observed_mean_ac_w
+EVIDENCE_FILE: SESSION_LINKAGE_CANDIDATE results/tables/epfl_verified_session_crosswalk.csv BYTES: 115365
+  HEADER: connector|observed_session_id|official_session_id|start_delta_min|end_delta_min|temporal_overlap_fraction|linkage_method
+EVIDENCE_FILE: SESSION_LINKAGE_CANDIDATE results/tables/london_station_crosswalk.csv BYTES: 6774
+  HEADER: deployed_station|mobilisation_rows|official_station|easting|northing|valid_grid|status
+EVIDENCE_FILE: SESSION_LINKAGE_CANDIDATE results/tables/stage16cc_london_temporal_crosswalk_audit.json BYTES: 672
+  AUDIT_STATUS_CANDIDATE: LONDON_HOLDOUT_COHORT_CROSSWALK_VERIFIED
+EVIDENCE_FILE: EPFL_MEASUREMENT_WORKBOOK_CANDIDATE data/raw/energy/epfl_dc/Measurement_data.xlsx BYTES: 23558382
+EVIDENCE_FILE: EPFL_MEASUREMENT_WORKBOOK_CANDIDATE data/raw/energy/epfl_dc/Session_data.xlsx BYTES: 204514
+EVIDENCE_FILE: KIT_LOW_FREQUENCY_MEASUREMENTS_CANDIDATE data/raw/energy/kit/ev-charging_lf.parquet BYTES: 422470722
+EVIDENCE_FILE: KIT_HIGH_FREQUENCY_MEASUREMENTS_CANDIDATE data/raw/energy/kit/ev-charging_hf.parquet BYTES: 22382024820
+EVIDENCE_FILE: MEASURED_CHARGING_DERIVED_CANDIDATE data/processed/energy/epfl_observed_ccs_power.csv BYTES: 3589137
+  HEADER: ccs|session|excel_datetime_serial|ac_power_w|setpoint_w|request_w|cumulative_energy_wh|soc_percent
+EVIDENCE_FILE: MEASURED_CHARGING_DERIVED_CANDIDATE results/tables/epfl_temporal_candidates.csv BYTES: 179197
+  HEADER: connector|observed_id|observed_points|first_excel_serial|last_excel_serial|candidate_count|candidate_id|category|arrival_delta_min|departure_delta_min|candidate_overlap_fraction
+EVIDENCE_FILE: MEASURED_CHARGING_DERIVED_CANDIDATE results/tables/stage17r2_sf_epfl_coverage_correction_audit.json BYTES: 2239
+  AUDIT_STATUS_CANDIDATE: SF_EPFL_EXPLICIT_COVERAGE_CORRECTED_COMPARISON_AUDITED
+EVIDENCE_FILE: MEASURED_CHARGING_DERIVED_CANDIDATE results/tables/stage17r2_sf_epfl_coverage_qc.csv BYTES: 181045
+  HEADER: source|session_key|coverage_status|sample_resolution|observed_interval_min|observed_bins|observed_ac_kwh_cap_50kw|qc_decision|modelled_battery_kwh_eta90
+EVIDENCE_FILE: MEASURED_CHARGING_DERIVED_CANDIDATE results/tables/stage17r2_sf_epfl_reference_energy_comparison.csv BYTES: 1133
+  HEADER: incident_number|origin_station_number|selected_dc_proxy_source_id|battery_energy_required_kwh|ac_input_required_kwh_eta90|valid_epfl_15min_windows|valid_epfl_session_count|window_energy_meets_requirement|window_fraction|session_median_energ
+EVIDENCE_FILE: MEASURED_CHARGING_DERIVED_CANDIDATE results/tables/stage17r_sf_epfl_15min_envelope_audit.json BYTES: 2792
+  AUDIT_STATUS_CANDIDATE: SF_EPFL_COVERAGE_GATE_UNRESOLVED_NO_CAPACITY_COMPARISON
+EVIDENCE_FILE: MEASURED_CHARGING_DERIVED_CANDIDATE results/tables/stage17r_sf_epfl_measured_window_qc.csv BYTES: 212613
+  HEADER: source|session_key|sample_resolution|coverage_status|observed_interval_min|observed_bins|observed_ac_kwh_cap_50kw|qc_decision|battery_kwh_eta_0_90
+EVIDENCE_FILE: CHARGER_INFRASTRUCTURE_NOT_POWER_TRACE data/raw/charging/berlin/bna_charging_snapshot.csv BYTES: 55559083
+EVIDENCE_FILE: OTHER_RELEVANT_FILE data/raw/charging/london/tfl_rapid_chargers.json BYTES: 328115
+EVIDENCE_FILE: CHARGER_INFRASTRUCTURE_NOT_POWER_TRACE data/raw/charging/san_francisco/afdc_station_snapshot.json BYTES: 10643466
+EVIDENCE_FILE: CHARGER_INFRASTRUCTURE_NOT_POWER_TRACE data/raw/charging/seattle/afdc_station_snapshot.json BYTES: 5933434
+EVIDENCE_FILE: OTHER_RELEVANT_FILE data/raw/energy/kit/charging.csv BYTES: 1252
+  HEADER: charging_uuid|date|car_brand|car_model|car_battery_size
+EVIDENCE_FILE: OTHER_RELEVANT_FILE data/raw/energy/kit/charging.parquet BYTES: 1476
+EVIDENCE_FILE: OTHER_RELEVANT_FILE data/raw/energy/kit/temperature.csv BYTES: 1460960
+  HEADER: time|temperature_celsius
+EVIDENCE_FILE: OTHER_RELEVANT_FILE data/raw/energy/kit/temperature.parquet BYTES: 31063
+EVIDENCE_FILE: OTHER_RELEVANT_FILE data/raw/energy/kit/zenodo_record_17866847.json BYTES: 26715
+  AUDIT_STATUS_CANDIDATE: published
+
+========== FINAL 0.18P ==========
+STATUS: CHARGING_MEASUREMENT_ARTIFACT_PROVENANCE_GATE_AUDITED
+ARTIFACT_COUNT: 29
+INVENTORY_CSV_STATUS: CREATED
+AUDIT_STATUS: CREATED
+INVENTORY_SHA256: 122a4ee17702732fc054d07104739c7b2d16e0644df6667d014db1579c0eb6d5
+AUDIT_SHA256: 8894dd81ce73efff5ff832f7ec119acfeb99f8f8e28f18fcc725d6006cc4f0c0
+MEASURED_CHARGING_MODEL_CALIBRATED: NO
+HF_FULL_READ_PERFORMED: NO
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+GITHUB_UPLOAD_PERFORMED: NO
+========== REPORT END =========

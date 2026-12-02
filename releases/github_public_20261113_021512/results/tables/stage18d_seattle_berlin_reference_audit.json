@@ -1,0 +1,35 @@
+{
+  "berlin_2026_review_months": 11,
+  "berlin_exception_csv": "results/tables/stage18d_berlin_2026_quality_exceptions.csv",
+  "berlin_exception_sha256": "e7fd12eb1c899fc40e769090ea445ada3f6004e078b1ff6ec9b9896e8ebc07de",
+  "berlin_primary_csv": "results/tables/stage18d_berlin_2018_2025_monthly_baseline.csv",
+  "berlin_primary_months": 96,
+  "berlin_primary_sha256": "eafe916f3a3030a3a3c8b0a7f2a3b5163ab3ff5e3252ba27b1a51cb100f85869",
+  "berlin_primary_years": "2018-2025",
+  "charging_availability_verified": false,
+  "existing_raw_sources_modified": false,
+  "historical_2025_vehicle_origins_known": false,
+  "historical_electric_vehicle_fleet_verified": false,
+  "manuscript_modified": false,
+  "previous_results_modified": false,
+  "road_route_simulation_completed": false,
+  "seattle_official_feature_count": 36,
+  "seattle_official_source_url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Fire_Stations/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CSTNID%2CADDRESS&returnGeometry=true&outSR=4326&f=json",
+  "seattle_reference_classifications": {
+    "NUMERIC_STATION_REFERENCE_CANDIDATE": 34,
+    "STATION_ID_REQUIRES_MANUAL_REVIEW": 2
+  },
+  "seattle_snap_quality_counts": {
+    "LE_100M": 35,
+    "LE_250M": 1
+  },
+  "seattle_snapshot_path": "data/raw/seattle/stations/official_seattle_fire_stations_arcgis_snapshot.json",
+  "seattle_snapshot_sha256": "d3aa2998403c2775d759e46107e55a0b32d29836e6fcb91c71a89f16bca1e285",
+  "seattle_source_catalog_last_updated": "2023-11-30",
+  "seattle_station_locations_2025_verified": false,
+  "seattle_station_snap_csv": "results/tables/stage18d_seattle_official_station_road_snaps.csv",
+  "seattle_station_snap_sha256": "06e9b43fe359a64f9c1f42e2bcca74af2b4676d8dc307effd9917a1faa1f30cb",
+  "stage": "0.18D",
+  "status": "STATION_REFERENCE_AND_BERLIN_BASELINE_AUDITED",
+  "upstream_18c_sha256": "593d50335515e3e5f43567546633e2cd0eb0251cfb3e6a0b3195ad9349a89fbe"
+}

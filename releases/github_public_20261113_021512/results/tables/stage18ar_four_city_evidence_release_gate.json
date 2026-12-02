@@ -1,0 +1,102 @@
+{
+  "audit_sources": {
+    "AA": {
+      "path": "results/tables/stage18aa_berlin_independent_graph_replay_audit.json",
+      "sha256": "b9e5d9c0cc31705435c8c68fcd580fb711f1c4d6f5edb84cf1b3a50137151c67"
+    },
+    "AB": {
+      "path": "results/tables/stage18ab_four_city_comparability_audit.json",
+      "sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0"
+    },
+    "AC": {
+      "path": "results/tables/stage18ac_four_city_mechanism_readiness_audit.json",
+      "sha256": "5d4c4ac5630dcc6968b6a4f240243f267b77af112129656a683beac9f9d162b5"
+    },
+    "AD": {
+      "path": "results/tables/stage18ad_four_city_figures_audit.json",
+      "sha256": "6b2f40dabda7c741244c9c74ce2d4df0dacc4d2e48414733a9e44b9c1ce1b6f8"
+    },
+    "AF": {
+      "path": "results/tables/stage18af_existing_sensitivity_evidence_audit.json",
+      "sha256": "273013460915d558798426a497a1355ebe557f9a299f4ed11c4510867685bdbb"
+    },
+    "AG": {
+      "path": "results/tables/stage18ag_seattle_soc_dwell_robustness_audit.json",
+      "sha256": "7c9ca038bd1a0837ca2b466ac09efa77ebfb33ef057a2d2e44dca7900da846bf"
+    },
+    "AH": {
+      "path": "results/tables/stage18ah_efficiency_engine_preflight.json",
+      "sha256": "95491e40f9506c5768e82af23cc7c17d4d334210faa918a11c01e638360e7d52"
+    },
+    "AI": {
+      "path": "results/tables/stage18ai_seattle_eta_sensitivity_audit.json",
+      "sha256": "dae7520bdc32755ddce5892027756b5b09f8136c48d3dd06f71d47f33ef14f65"
+    },
+    "AJ": {
+      "path": "results/tables/stage18aj_eta_robustness_independent_audit.json",
+      "sha256": "d9d66764a14fef9333e4bd8c224f80a060c112e85f75074ad0ebfdb3f4d2f0bc"
+    },
+    "AK": {
+      "path": "results/tables/stage18ak_london_factor_inventory_audit.json",
+      "sha256": "9d96e1f9329fb19d5ddc20cc6f397842c9e5ef0c9ee8a4af832eae6d3216d5c3"
+    },
+    "AL": {
+      "path": "results/tables/stage18al_london14c_evidence_scope_audit.json",
+      "sha256": "389521cd43f997a5b0c22c5772182d70c3be7cddb50c609b5b71566652667c72"
+    },
+    "AM": {
+      "path": "results/tables/stage18am_london14c_matched_contrasts_audit.json",
+      "sha256": "9d77d60656a24401a3b0405c7265a2fed90655b5a55cd3b0570cdb408a3c6e8d"
+    },
+    "AO": {
+      "path": "results/tables/stage18ao_london_port_assignment_diagnostic_audit.json",
+      "sha256": "c5aee2ef4e89f3fcda2619a157a3830a84adf10a3d24aa6e69431137fb6a9523"
+    },
+    "AP": {
+      "path": "results/tables/stage18ap_london_port_mask_mechanism_audit.json",
+      "sha256": "dd8427606dc73034d3a19b204133d788534766ce3179179909c90e2d3049e600"
+    },
+    "AQ": {
+      "path": "results/tables/stage18aq_london_port_station_diagnostic_audit.json",
+      "sha256": "f0b3f2abfb2c534b338c71099eb4f9b7f500c35eff158a43e61061b2b8662ffe"
+    },
+    "Z": {
+      "path": "results/tables/stage18z_berlin_joint_independent_audit.json",
+      "sha256": "3fbd9fd56bea950af8ab284e0a4db9569ff75cf90f4d439901b34c9982ad9b93"
+    }
+  },
+  "berlin_bfs": 35,
+  "berlin_heap": 4,
+  "eta_p50_changed_cells": {
+    "80to90": 13,
+    "90to95": 1
+  },
+  "figure_files": 15,
+  "four_cities": 4,
+  "manifest_entries": 42,
+  "manifest_path": "results/reports/stage18ar_evidence_manifest.csv",
+  "manifest_sha256": "68346354137cfe8635bd19013b2ad69595dbc2f12ee9f68e13125f20f35c853b",
+  "manuscript_modified": false,
+  "new_simulations": false,
+  "notes_path": "results/reports/stage18ar_scientific_claims_TR.md",
+  "notes_sha256": "06fbb2e245003b0bd43554d7d83c19693816b7091aee7dfca890b68e3e2e2586",
+  "port_negative_masks": 16,
+  "port_reassigned_masks": 82,
+  "port_signs": {
+    "negative_cases": 184,
+    "positive_cases": 5047,
+    "zero_cases": 18961
+  },
+  "previous_results_modified": false,
+  "source_csvs": 9,
+  "source_data_modified": false,
+  "stage": "0.18AR",
+  "status": "FOUR_CITY_SCIENTIFIC_EVIDENCE_LOCKED_WITH_NONPOOLABLE_AND_HEURISTIC_LIMITATIONS",
+  "unresolved_limits": [
+    "London port monotonicity associated with heuristic reassignment, not causally proven",
+    "London vehicle physical factors profile-aliased",
+    "Berlin not mission-level and chargers not live verified",
+    "Four city outcomes nonpoolable",
+    "No independently verified field EV mission completion"
+  ]
+}

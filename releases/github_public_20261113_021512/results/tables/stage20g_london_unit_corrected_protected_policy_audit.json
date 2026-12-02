@@ -1,0 +1,914 @@
+{
+  "candidate_sites_complete_survivor_universe": false,
+  "candidate_sites_definition": "union of assigned sites in original 1 and 2 port arms",
+  "cohort_results": {
+    "all_2025": {
+      "corrected_adverse_vs_one": 0,
+      "corrected_beats_reoptimized": 114,
+      "corrected_differs_old_20e": 175,
+      "corrected_worse_reoptimized": 2955,
+      "original_adverse_vs_one": 114,
+      "pairs": 12096
+    },
+    "holdout_oct_dec": {
+      "corrected_adverse_vs_one": 0,
+      "corrected_beats_reoptimized": 70,
+      "corrected_differs_old_20e": 160,
+      "corrected_worse_reoptimized": 1994,
+      "original_adverse_vs_one": 70,
+      "pairs": 12096
+    }
+  },
+  "corrected_csv": "results/tables/stage20g_london_unit_corrected_protected_policy.csv",
+  "corrected_csv_sha256": "8b3a20ec3d635b0ab10aa5a1984f0f6cfd3433e9409eee69e4807d8eb6bdf228",
+  "corrected_holdout_comparison": {
+    "configs": 12096,
+    "corrected_protected_adverse": 0,
+    "corrected_protected_total": 24262619,
+    "reoptimized_adverse": 70,
+    "reoptimized_total": 24295259,
+    "train_mask_profile_selected_adverse": 32,
+    "train_mask_profile_selected_total": 24295289,
+    "train_mask_selected_adverse": 70,
+    "train_mask_selected_total": 24295259
+  },
+  "corrected_pair_totals": {
+    "corrected_adverse_vs_one": 0,
+    "corrected_beats_reoptimized": 184,
+    "corrected_differs_old_20e": 335,
+    "corrected_equals_reoptimized": 19059,
+    "corrected_worse_reoptimized": 4949,
+    "old_20e_overstates_corrected": 327,
+    "old_20e_understates_corrected": 8,
+    "original_adverse_vs_one": 184,
+    "pairs": 24192
+  },
+  "distance_matrix_unit": "km",
+  "manuscript_modified": false,
+  "mask_profile_train_policy_counts": {
+    "protected": 5,
+    "reoptimized": 247
+  },
+  "mask_train_policy_counts": {
+    "reoptimized": 84
+  },
+  "maximum_service_finish_replay_error_min": 5.0000000008765255e-05,
+  "new_assignment_service_finish_formula": "(outbound_km + returning_km)/30*60 + wait_min + 15",
+  "old_20e_20f_protected_findings_superseded_pending_corrected_validation": true,
+  "old_results_modified": false,
+  "original14b_assigned_service_records_checked": 16371,
+  "original14c_replay_mismatches": 0,
+  "original14c_reproduced_rows": 48384,
+  "original_stage20e_audit_sha256": "9bc7b7d903e521d4788bce081148c78079dcd9899273b54cb066f999de4e072d",
+  "original_stage20f_audit_sha256": "00cd543cbe7bdd7875f340399a76dcaf23a22d7914f39f4761768b9893df9a8f",
+  "per_mask_new_assignment_summary": [
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.0,
+        1
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.25,
+        1
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "record",
+        0.25,
+        2
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.25,
+        3
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.25,
+        4
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.25,
+        5
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.25,
+        6
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.25,
+        7
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.25,
+        8
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.25,
+        9
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.25,
+        10
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "record",
+        0.5,
+        1
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "record",
+        0.5,
+        2
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.5,
+        3
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "record",
+        0.5,
+        4
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.5,
+        5
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.5,
+        6
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.5,
+        7
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "record",
+        0.5,
+        8
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 99,
+      "mask": [
+        "record",
+        0.5,
+        9
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "record",
+        0.5,
+        10
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 93,
+      "mask": [
+        "record",
+        0.75,
+        1
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 96,
+      "mask": [
+        "record",
+        0.75,
+        2
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 97,
+      "mask": [
+        "record",
+        0.75,
+        3
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 92,
+      "mask": [
+        "record",
+        0.75,
+        4
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 98,
+      "mask": [
+        "record",
+        0.75,
+        5
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 94,
+      "mask": [
+        "record",
+        0.75,
+        6
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 93,
+      "mask": [
+        "record",
+        0.75,
+        7
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 89,
+      "mask": [
+        "record",
+        0.75,
+        8
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 93,
+      "mask": [
+        "record",
+        0.75,
+        9
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 95,
+      "mask": [
+        "record",
+        0.75,
+        10
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 56,
+      "mask": [
+        "record",
+        0.9,
+        1
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 56,
+      "mask": [
+        "record",
+        0.9,
+        2
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 54,
+      "mask": [
+        "record",
+        0.9,
+        3
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 53,
+      "mask": [
+        "record",
+        0.9,
+        4
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 57,
+      "mask": [
+        "record",
+        0.9,
+        5
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 56,
+      "mask": [
+        "record",
+        0.9,
+        6
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 51,
+      "mask": [
+        "record",
+        0.9,
+        7
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 53,
+      "mask": [
+        "record",
+        0.9,
+        8
+      ],
+      "max_new_service_finish_min": 58.076012,
+      "newly_assigned": 1
+    },
+    {
+      "candidate_sites": 54,
+      "mask": [
+        "record",
+        0.9,
+        9
+      ],
+      "max_new_service_finish_min": 47.946454,
+      "newly_assigned": 1
+    },
+    {
+      "candidate_sites": 56,
+      "mask": [
+        "record",
+        0.9,
+        10
+      ],
+      "max_new_service_finish_min": 53.144189999999995,
+      "newly_assigned": 2
+    },
+    {
+      "candidate_sites": 0,
+      "mask": [
+        "record",
+        1.0,
+        1
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "road_node_proxy",
+        0.0,
+        1
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "road_node_proxy",
+        0.25,
+        1
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "road_node_proxy",
+        0.25,
+        2
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "road_node_proxy",
+        0.25,
+        3
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "road_node_proxy",
+        0.25,
+        4
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "road_node_proxy",
+        0.25,
+        5
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "road_node_proxy",
+        0.25,
+        6
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "road_node_proxy",
+        0.25,
+        7
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "road_node_proxy",
+        0.25,
+        8
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "road_node_proxy",
+        0.25,
+        9
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "road_node_proxy",
+        0.25,
+        10
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "road_node_proxy",
+        0.5,
+        1
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 99,
+      "mask": [
+        "road_node_proxy",
+        0.5,
+        2
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 98,
+      "mask": [
+        "road_node_proxy",
+        0.5,
+        3
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "road_node_proxy",
+        0.5,
+        4
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "road_node_proxy",
+        0.5,
+        5
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "road_node_proxy",
+        0.5,
+        6
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "road_node_proxy",
+        0.5,
+        7
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 101,
+      "mask": [
+        "road_node_proxy",
+        0.5,
+        8
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 98,
+      "mask": [
+        "road_node_proxy",
+        0.5,
+        9
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 100,
+      "mask": [
+        "road_node_proxy",
+        0.5,
+        10
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 84,
+      "mask": [
+        "road_node_proxy",
+        0.75,
+        1
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 85,
+      "mask": [
+        "road_node_proxy",
+        0.75,
+        2
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 83,
+      "mask": [
+        "road_node_proxy",
+        0.75,
+        3
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 83,
+      "mask": [
+        "road_node_proxy",
+        0.75,
+        4
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 78,
+      "mask": [
+        "road_node_proxy",
+        0.75,
+        5
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 80,
+      "mask": [
+        "road_node_proxy",
+        0.75,
+        6
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 89,
+      "mask": [
+        "road_node_proxy",
+        0.75,
+        7
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 81,
+      "mask": [
+        "road_node_proxy",
+        0.75,
+        8
+      ],
+      "max_new_service_finish_min": 52.130696,
+      "newly_assigned": 1
+    },
+    {
+      "candidate_sites": 81,
+      "mask": [
+        "road_node_proxy",
+        0.75,
+        9
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 81,
+      "mask": [
+        "road_node_proxy",
+        0.75,
+        10
+      ],
+      "max_new_service_finish_min": 52.130696,
+      "newly_assigned": 1
+    },
+    {
+      "candidate_sites": 36,
+      "mask": [
+        "road_node_proxy",
+        0.9,
+        1
+      ],
+      "max_new_service_finish_min": 59.155036,
+      "newly_assigned": 2
+    },
+    {
+      "candidate_sites": 36,
+      "mask": [
+        "road_node_proxy",
+        0.9,
+        2
+      ],
+      "max_new_service_finish_min": 59.163504,
+      "newly_assigned": 4
+    },
+    {
+      "candidate_sites": 36,
+      "mask": [
+        "road_node_proxy",
+        0.9,
+        3
+      ],
+      "max_new_service_finish_min": 59.088614,
+      "newly_assigned": 3
+    },
+    {
+      "candidate_sites": 36,
+      "mask": [
+        "road_node_proxy",
+        0.9,
+        4
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 36,
+      "mask": [
+        "road_node_proxy",
+        0.9,
+        5
+      ],
+      "max_new_service_finish_min": 44.398552,
+      "newly_assigned": 1
+    },
+    {
+      "candidate_sites": 36,
+      "mask": [
+        "road_node_proxy",
+        0.9,
+        6
+      ],
+      "max_new_service_finish_min": 56.43265,
+      "newly_assigned": 5
+    },
+    {
+      "candidate_sites": 36,
+      "mask": [
+        "road_node_proxy",
+        0.9,
+        7
+      ],
+      "max_new_service_finish_min": 58.666888,
+      "newly_assigned": 3
+    },
+    {
+      "candidate_sites": 36,
+      "mask": [
+        "road_node_proxy",
+        0.9,
+        8
+      ],
+      "max_new_service_finish_min": 56.507408,
+      "newly_assigned": 4
+    },
+    {
+      "candidate_sites": 36,
+      "mask": [
+        "road_node_proxy",
+        0.9,
+        9
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    },
+    {
+      "candidate_sites": 36,
+      "mask": [
+        "road_node_proxy",
+        0.9,
+        10
+      ],
+      "max_new_service_finish_min": 49.88067,
+      "newly_assigned": 1
+    },
+    {
+      "candidate_sites": 0,
+      "mask": [
+        "road_node_proxy",
+        1.0,
+        1
+      ],
+      "max_new_service_finish_min": null,
+      "newly_assigned": 0
+    }
+  ],
+  "source14b_assignment_sha256": "095d13d0b2a6c8a1a0eb72133ecaf746e9346c68ceba2c47cc3374bc09e77445",
+  "source14c_results_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "source_20e_results_sha256": "d445311cbd094b296408c2d673466a12f233c6362498f0a1cf886d5928754eaf",
+  "source_files_modified": false,
+  "stage": "0.20G",
+  "stage14b_source_sha256": "4ea1e1e643feb7dcfbf62c711ce1ff0e4e48e2a59593982bfd0f57334bbbaa5c",
+  "stage14c_source_sha256": "0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359",
+  "status": "LONDON_KM_SERVICE_TIME_CORRECTED_PROTECTED_SECOND_PORT_AND_TRAIN_HOLDOUT_REPLAY_AUDITED"
+}

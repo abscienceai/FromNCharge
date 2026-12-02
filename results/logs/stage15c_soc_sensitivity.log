@@ -1,0 +1,11 @@
+[LIVE] Loading London graph and SCC labels
+[LIVE] 101 stations, 357 site proxies, original route matrix verified
+[LIVE] intact site loss: 0.0 rep: 1 rows: 192
+[LIVE] intact site loss: 0.9 rep: 1 rows: 384
+[LIVE] intact site loss: 0.9 rep: 2 rows: 576
+[LIVE] intact site loss: 0.9 rep: 3 rows: 768
+[LIVE] all_anchor_arcs site loss: 0.0 rep: 1 rows: 960
+[LIVE] all_anchor_arcs site loss: 0.9 rep: 1 rows: 1152
+[LIVE] all_anchor_arcs site loss: 0.9 rep: 2 rows: 1344
+[LIVE] all_anchor_arcs site loss: 0.9 rep: 3 rows: 1536
+[LIVE] Complete: 1536 results; 256 SOC curves; Stage15A exact checks: 128

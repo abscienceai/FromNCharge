@@ -1,0 +1,74 @@
+{
+  "stage": "0.14B",
+  "status": "SIMULTANEOUS_SITE_CAPACITY_STRESS_COMPLETED",
+  "generated_utc": "2026-11-08T02:34:19.153150+00:00",
+  "real_station_incident_pair_weights": 16480,
+  "fire_stations_with_hypothetical_requests": 101,
+  "charger_registry_year": 2026,
+  "routable_registry_rows": 578,
+  "road_node_site_proxies": 357,
+  "candidate_qc": {
+    "source_rows": 583,
+    "access_0": 583,
+    "status_not_live_verified": 583,
+    "outside_main_scc": 5,
+    "routable_rows": 578,
+    "road_node_proxies": 357
+  },
+  "assumed_simultaneous_requests": 101,
+  "assumed_ports_per_proxy": [
+    1,
+    2
+  ],
+  "assumed_speed_kmh": 30.0,
+  "assumed_charge_minutes": 15.0,
+  "queue_start_minutes": [
+    0,
+    15,
+    30,
+    45
+  ],
+  "maximum_service_minutes": 60.0,
+  "loss_units": [
+    "record",
+    "road_node_proxy"
+  ],
+  "loss_fractions": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    1.0
+  ],
+  "intermediate_loss_repetitions": 10,
+  "stress_configurations": 168,
+  "station_assignment_rows": 16968,
+  "station_site_matrix_file": "results/tables/stage14b_station_site_bidirectional_matrix.csv",
+  "station_site_matrix_sha256": "af5345776e14191c457f6abde2ea5300df96115229ebc998525ab9a7fc6804ec",
+  "stress_csv": "results/tables/stage14b_site_capacity_stress.csv",
+  "stress_csv_sha256": "4fe30835afb3894420e0a017e1bbc8c9b3ee2fd8fad8f8bf6e6cc2b25e52ba2e",
+  "assignment_csv": "results/tables/stage14b_station_assignments.csv",
+  "assignment_csv_sha256": "095d13d0b2a6c8a1a0eb72133ecaf746e9346c68ceba2c47cc3374bc09e77445",
+  "stage14a_audit_sha256": "3664f1ad123270c2683f95047791f5c1a6f1f44037df2aebadf42ca9990c9f2b",
+  "limitations": [
+    "2026 chargers combined with 2025 station data.",
+    "All charger access flags are unverified.",
+    "Road-node proxies are not verified physical sites.",
+    "One simultaneous hypothetical request per station.",
+    "One or two ports per site are assumptions.",
+    "Charging duration fixed at 15 minutes.",
+    "Transit speed 30 km/h is an assumption.",
+    "No observed real charger queues.",
+    "No actual vehicle-to-charger compatibility validation.",
+    "Road-node failures are correlated scenario assumptions.",
+    "Ten random replicates are not confidence intervals.",
+    "Pair-weighted results are not observed mission success.",
+    "Battery SOC and mission energy not yet coupled.",
+    "Road network remains fully functional.",
+    "No historical power outages reconstructed."
+  ],
+  "raw_data_modified": false,
+  "road_graph_modified": false,
+  "empirical_missions_modified": false
+}

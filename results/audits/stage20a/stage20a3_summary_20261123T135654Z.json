@@ -1,0 +1,25 @@
+{
+  "stage": "0.20A-3",
+  "source_counts_reconciled": true,
+  "excluded_session_count": 1431,
+  "accepted_session_count": 447,
+  "coverage_decisions": {
+    "INSUFFICIENT_CONTIGUOUS_COVERAGE": 1431
+  },
+  "diagnostic_flags_excluded": {
+    "OVER50_POINTS_PRESENT": 1410,
+    "OBSERVED_SPAN_LT15": 258,
+    "NO_COMPLETE_15MIN_WINDOWS": 1431,
+    "NO_ACCEPTED_POWER_POINTS": 544
+  },
+  "diagnostic_flags_included": {
+    "OVER50_POINTS_PRESENT": 316
+  },
+  "flag_interpretation": "Co-occurring diagnostics only. Not exclusive causal exclusion reasons or a filter replay.",
+  "input_sha256": {
+    "/home/msoylu/alper/FromNCharge/results/tables/stage18q_epfl_verified_session_sampling_coverage.csv": "e6201182ca7ecc3a31014e5bb9633544bc5d0a81fe8ff5fc50dc03963466d1c6",
+    "/home/msoylu/alper/FromNCharge/results/tables/stage18r_epfl_session_median_15min_energy.csv": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+    "/home/msoylu/alper/FromNCharge/results/tables/stage18q_epfl_nonoverlap_15min_ac_input_windows.csv": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+    "/home/msoylu/alper/FromNCharge/src/validation/stage18q_epfl_measured_windows.py": "52f9319c39d5442bba61ff4663a535ce6d22d42e00e988d4ee4131d1773d8e0a"
+  }
+}

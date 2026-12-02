@@ -1,0 +1,59 @@
+{
+  "stage": "21Y-5",
+  "status": "INDEPENDENT_MINIMAX_BOUND_CONFIRMED",
+  "target_training_gain": 6655,
+  "standard_training_gain": 6657,
+  "standard_training_cost": 2838.476585,
+  "training_cost_limit": 2980.400415,
+  "random_diversity": {
+    "draws": 80,
+    "unique_slot_assignments_exact": 80,
+    "unique_slot_assignments_near": 80,
+    "unique_site_maps": 8,
+    "gain_gap_distribution": {
+      "0": 80
+    },
+    "near_gain_tolerance": 6
+  },
+  "cap3": {
+    "cap": 3,
+    "cost_constraint_enabled": false,
+    "eligible_edges": 308,
+    "solver_status_code": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "solver_optimal": false,
+    "solver_proven_infeasible": true,
+    "feasible": false
+  },
+  "cap4": {
+    "cap": 4,
+    "cost_constraint_enabled": true,
+    "eligible_edges": 318,
+    "solver_status_code": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "solver_optimal": true,
+    "solver_proven_infeasible": false,
+    "feasible": true,
+    "training_gain": 6655,
+    "training_gain_gap": 2,
+    "training_cost": 2837.055436,
+    "training_worst_station_loss": 4,
+    "holdout_total": 1593,
+    "holdout_worst_station_loss": 0,
+    "holdout_gross_station_loss": 0,
+    "selected_slots": 64
+  },
+  "holdout_used_in_optimization": false,
+  "limitations": [
+    "Single London pilot condition",
+    "M/15% nonnegative, not reserve-safe operation",
+    "Randomized ensemble is not uniform sampling",
+    "Shared incident observations across configurations"
+  ],
+  "source_sha256": {
+    "results/audits/stage21x/stage21x_soc_reserve.py": "b7ac2792146740a4d47cb78c0e1a795af1c27ca07cb4b7719288943eaf3d1cfe",
+    "results/audits/stage21h/stage21h_raca_pilot.py": "eaef2f91c23bd73e1cd60319e50aae30fb2403689784bbc026ef4ecd6c78d297",
+    "results/audits/stage21x/stage21x_soc_reserve_sensitivity_20261125T213905483215Z.json": "9c9dc5d81025f2370381a6aacd8b58191794978ea354e20dca646156e28e2cd1",
+    "results/audits/stage21y/stage21y4_randomized_pilot_20261125T220410749946Z.json": "bf6a3b2358abcf3e2aae46f0f94756cf4aec35c031f9cac91c218ae924165356"
+  }
+}

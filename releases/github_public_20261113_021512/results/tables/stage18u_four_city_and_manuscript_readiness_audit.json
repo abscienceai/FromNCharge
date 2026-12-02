@@ -1,0 +1,216 @@
+{
+  "entire_project_tex_inventory": [
+    {
+      "bytes": 2241,
+      "contains_18t_section": false,
+      "is_complete_standalone_master": false,
+      "path": "results/manuscript/stage18o_seattle_validated_results_TR_draft.tex",
+      "sha256": "e51872ed9fe4c6f88b441dcfcec154cf252114e01ffdfdeb4e56337dfc0b1ee1"
+    },
+    {
+      "bytes": 4744,
+      "contains_18t_section": true,
+      "is_complete_standalone_master": false,
+      "path": "results/manuscript/stage18t_seattle_verified_results_TR.tex",
+      "sha256": "a4615d0a3beb2192cafb91295c71375d3d3a3b3ccb0cd642778d76e23506d1a5"
+    },
+    {
+      "bytes": 1983,
+      "contains_18t_section": false,
+      "is_complete_standalone_master": false,
+      "path": "results/manuscript_fragments/stage16g_london_equal164_results.tex",
+      "sha256": "a4c24a434010248020a32d06c139f7df290763f24fa04307cecfb5f5e9377cf5"
+    }
+  ],
+  "filename_matched_inventory_csv": "results/tables/stage18u_four_city_evidence_inventory.csv",
+  "filename_matched_inventory_sha256": "cec78611b65c716d93ae5b1034c0a877e47438fdd0359fe10b24f0ddc291a05c",
+  "four_city_filename_evidence": {
+    "berlin": {
+      "by_source_group": {
+        "AUDIT_OR_TABLE": 13,
+        "PROCESSED": 1,
+        "RAW": 4
+      },
+      "examples_by_group": {
+        "AUDIT_OR_TABLE": [
+          "results/tables/berlin_charging_road_snap.csv",
+          "results/tables/berlin_monthly_audit.csv",
+          "results/tables/berlin_source_audit.json",
+          "results/tables/stage10c_parts/berlin_build.json",
+          "results/tables/stage10c_parts/berlin_quality.json",
+          "results/tables/stage11b_berlin_tempelhof_daily_2025.csv",
+          "results/tables/stage18a_seattle_berlin_readiness_inventory.json",
+          "results/tables/stage18b_seattle_berlin_semantic_gate.json",
+          "results/tables/stage18c_berlin_daily_monthly_reconciliation.csv",
+          "results/tables/stage18c_seattle_berlin_cohort_audit.json"
+        ],
+        "PROCESSED": [
+          "data/processed/roads/berlin/berlin_roads.sqlite3"
+        ],
+        "RAW": [
+          "data/raw/berlin/BFw_mission_data_daily.csv",
+          "data/raw/berlin/BFw_mission_data_monthly.csv",
+          "data/raw/charging/berlin/bna_charging_snapshot.csv",
+          "data/raw/hazards/berlin/tageswerte_KL_00433_19480101_20251231_hist.zip"
+        ]
+      },
+      "named_evidence_files": 18
+    },
+    "london": {
+      "by_source_group": {
+        "AUDIT_OR_TABLE": 113,
+        "PROCESSED": 2,
+        "RAW": 4
+      },
+      "examples_by_group": {
+        "AUDIT_OR_TABLE": [
+          "results/tables/ea_2025_london_text_candidates.csv",
+          "results/tables/london_2025_fire_route_pilot.csv",
+          "results/tables/london_2025_fire_routed_dispatches.csv",
+          "results/tables/london_2025_fire_station_incident_pairs.csv",
+          "results/tables/london_2025_fire_station_incident_pairs_dated.csv",
+          "results/tables/london_2025_incident_road_snap.csv",
+          "results/tables/london_charging_road_snap.csv",
+          "results/tables/london_detailed_audit.json",
+          "results/tables/london_linkage_quality_audit.json",
+          "results/tables/london_relational_audit.json"
+        ],
+        "PROCESSED": [
+          "data/processed/london/london_linked.sqlite3",
+          "data/processed/roads/london/london_roads.sqlite3"
+        ],
+        "RAW": [
+          "data/raw/charging/london/tfl_rapid_chargers.json",
+          "data/raw/hazards/london/ea_historic_flood_warnings.zip",
+          "data/raw/london/LFB_incidents_2024_plus.xlsx",
+          "data/raw/london/LFB_mobilisations_2025_plus.csv"
+        ]
+      },
+      "named_evidence_files": 119
+    },
+    "san_francisco": {
+      "by_source_group": {
+        "AUDIT_OR_TABLE": 55,
+        "PROCESSED": 1,
+        "RAW": 17
+      },
+      "examples_by_group": {
+        "AUDIT_OR_TABLE": [
+          "results/tables/san_francisco_charging_road_snap.csv",
+          "results/tables/stage10c_parts/san_francisco_build.json",
+          "results/tables/stage10c_parts/san_francisco_quality.json",
+          "results/tables/stage12a_san_francisco_2025_permit_date_candidates.csv",
+          "results/tables/stage12b_san_francisco_2025_permit_candidates.csv",
+          "results/tables/stage17c_sf_geometry_dispatch_audit.json",
+          "results/tables/stage17c_sf_monthly_quality.csv",
+          "results/tables/stage17d_sf_response_unit_structure_audit.json",
+          "results/tables/stage17d_sf_unit_area_summary.csv",
+          "results/tables/stage17e_sf_canonical_cohorts_audit.json"
+        ],
+        "PROCESSED": [
+          "data/processed/roads/san_francisco/san_francisco_roads.sqlite3"
+        ],
+        "RAW": [
+          "data/raw/charging/san_francisco/afdc_station_snapshot.json",
+          "data/raw/hazards/san_francisco/usgs_2025_m1plus.geojson",
+          "data/raw/infrastructure/san_francisco/sf_dem_esf4_fire_stations_layer0.json",
+          "data/raw/infrastructure/san_francisco/sf_facilities_fsr_20261108.json",
+          "data/raw/infrastructure/san_francisco/sfmta_current_permitted_closures.csv",
+          "data/raw/san_francisco/calls_2025/san_francisco_2025-01.csv",
+          "data/raw/san_francisco/calls_2025/san_francisco_2025-02.csv",
+          "data/raw/san_francisco/calls_2025/san_francisco_2025-03.csv",
+          "data/raw/san_francisco/calls_2025/san_francisco_2025-04.csv",
+          "data/raw/san_francisco/calls_2025/san_francisco_2025-05.csv"
+        ]
+      },
+      "named_evidence_files": 73
+    },
+    "seattle": {
+      "by_source_group": {
+        "AUDIT_OR_TABLE": 52,
+        "PROCESSED": 1,
+        "RAW": 16
+      },
+      "examples_by_group": {
+        "AUDIT_OR_TABLE": [
+          "results/tables/noaa_2025_seattle_named_zones.csv",
+          "results/tables/seattle_charging_road_snap.csv",
+          "results/tables/stage10c_parts/seattle_build.json",
+          "results/tables/stage10c_parts/seattle_quality.json",
+          "results/tables/stage12a_seattle_2025_permit_date_candidates.csv",
+          "results/tables/stage12b_seattle_2025_permit_candidates.csv",
+          "results/tables/stage18a_seattle_berlin_readiness_inventory.json",
+          "results/tables/stage18b_seattle_berlin_semantic_gate.json",
+          "results/tables/stage18c_seattle_2025_candidate_incidents.csv",
+          "results/tables/stage18c_seattle_berlin_cohort_audit.json"
+        ],
+        "PROCESSED": [
+          "data/processed/roads/seattle/seattle_roads.sqlite3"
+        ],
+        "RAW": [
+          "data/raw/charging/seattle/afdc_station_snapshot.json",
+          "data/raw/hazards/seattle/usgs_2025_m1plus.geojson",
+          "data/raw/infrastructure/seattle/sdot_current_permitted_closures.csv",
+          "data/raw/seattle/calls_2025/seattle_2025-01.csv",
+          "data/raw/seattle/calls_2025/seattle_2025-02.csv",
+          "data/raw/seattle/calls_2025/seattle_2025-03.csv",
+          "data/raw/seattle/calls_2025/seattle_2025-04.csv",
+          "data/raw/seattle/calls_2025/seattle_2025-05.csv",
+          "data/raw/seattle/calls_2025/seattle_2025-06.csv",
+          "data/raw/seattle/calls_2025/seattle_2025-07.csv"
+        ]
+      },
+      "named_evidence_files": 69
+    }
+  },
+  "known_source_anchors": {
+    "berlin_official_charger_snapshot": {
+      "present": true,
+      "relative_path": "data/raw/charging/berlin/bna_charging_snapshot.csv",
+      "size_bytes": 55559083
+    },
+    "london_station_crosswalk": {
+      "present": true,
+      "relative_path": "results/tables/london_station_crosswalk.csv",
+      "size_bytes": 6774
+    },
+    "london_tfl_rapid_chargers": {
+      "present": true,
+      "relative_path": "data/raw/charging/london/tfl_rapid_chargers.json",
+      "size_bytes": 328115
+    },
+    "seattle_afdc": {
+      "present": true,
+      "relative_path": "data/raw/charging/seattle/afdc_station_snapshot.json",
+      "size_bytes": 5933434
+    },
+    "seattle_road_graph": {
+      "present": true,
+      "relative_path": "data/processed/roads/seattle/seattle_roads.sqlite3",
+      "size_bytes": 501780480
+    },
+    "sf_afdc": {
+      "present": true,
+      "relative_path": "data/raw/charging/san_francisco/afdc_station_snapshot.json",
+      "size_bytes": 10643466
+    }
+  },
+  "limitations": {
+    "absence_of_named_file_is_not_proof_of_absence_of_data": true,
+    "file_presence_does_not_verify_data_eligibility": true,
+    "no_access_to_prism_cloud_storage": true,
+    "no_existing_manuscript_modified": true,
+    "no_github_upload": true,
+    "no_previous_results_modified": true,
+    "no_raw_data_modified": true,
+    "source_inventory_only_not_new_city_simulation": true
+  },
+  "scan_errors": [],
+  "source_18s_audit_sha256": "578ace98cdcc8dc75b53334bb6281649d5a7078455ea51aa275e9d8305efd06c",
+  "source_18t_audit_sha256": "081ae6a423743c88b414d14c07507dffa32beafcbe17b7bd61f1175467105162",
+  "source_18t_turkish_fragment_sha256": "a4615d0a3beb2192cafb91295c71375d3d3a3b3ccb0cd642778d76e23506d1a5",
+  "stage": "0.18U",
+  "standalone_master_candidate_count": 0,
+  "standalone_master_paths": [],
+  "status": "FOUR_CITY_EVIDENCE_AND_PRISM_TEX_LOCATION_INVENTORY_AUDITED"
+}

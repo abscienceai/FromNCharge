@@ -1,0 +1,9 @@
+========== FROMNCHARGE 0.16C-D PILOT ==========
+[LIVE] Upstream SHA256 and 33 masks verified
+[LIVE] Pilot mask: corridor_q75__equal164__rep03 | Holdout routes: 3096
+[LIVE] Unreachable: 0 | Detoured >10m: 393
+[LIVE] Loading London graph and SCC labels
+[LIVE] Charger baseline max error m: 0.0005
+[LIVE] Charger routes recomputed; directed arcs removed: 164
+PRIMARY_INPUT_PASS: corridor_q75__equal164__rep03|rep=2|loss=0.5|ports=2|profile=scenario_M|SOC=0.15|physical_nonnegative|EPFL|trainJanSep_holdoutOctDec TRAIN: 11829 REFITTED: 2777 FROZEN: 2734
+CERT_RESULT: ('corridor_q75__equal164__rep03', 0.5, 2, 2, 'scenario_M', 0.15) CLASS: AVOIDABLE_ALL_VALID_EDGES NO_LOSS: FEASIBLE_WITNESS NO_GAIN: PROVEN_INFEASIBLE

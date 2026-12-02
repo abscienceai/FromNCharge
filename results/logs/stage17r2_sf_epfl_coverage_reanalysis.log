@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/msoylu/alper/FromNCharge/src/validation/stage17r2_sf_epfl_coverage_reanalysis.py", line 511, in <module>
+    main()
+  File "/home/msoylu/alper/FromNCharge/src/validation/stage17r2_sf_epfl_coverage_reanalysis.py", line 337, in main
+    x['battery_energy_needed_kwh']
+    ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'battery_energy_needed_kwh'

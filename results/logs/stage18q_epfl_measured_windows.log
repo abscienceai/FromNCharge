@@ -1,0 +1,39 @@
+========== FROMNCHARGE STAGE 0.18Q ==========
+INTEGRATION_AND_GAP_REJECTION_SELFTEST: PASSED
+SOURCE_LINEAGE_18N_TO_18P: VERIFIED
+STAGE09F_AUDIT_KEYS: ['epfl', 'kit', 'project', 'stage', 'synthetic_data_generated', 'timestamp_utc']
+STAGE17R2_AUDIT_KEYS: ['ac_power_cap_kw_assumed', 'accepted_distinct_sessions', 'accepted_windows', 'case_comparison_is_observed_sf_charging_success', 'case_csv', 'case_csv_sha256', 'charger_availability_verified', 'charger_compatibility_verified', 'charging_efficiency_assumed', 'coverage_counts', 'created_utc', 'explicit_accepted_coverage_label', 'measured_battery_kwh_eta90_stats', 'observed_ev_missions', 'original_sources_modified', 'precharge_reserve_breached_cases_excluded', 'previous_stage_outputs_modified', 'prism_modified', 'project_root', 'qc_counts', 'reserve_safe_cases', 'resolution_counts', 'session_median_battery_kwh_eta90_stats', 'source_counts', 'source_stage13b_sha256', 'source_stage17q_sha256', 'source_stage17r_sha256', 'source_window_path', 'source_windows_sha256', 'stage', 'status', 'window_qc_csv', 'window_qc_sha256']
+KIT_HF_FULL_READ: NO
+VERIFIED_EPFL_CROSSWALK_SESSIONS: 1878
+SESSION_LINKAGE_ROWS: 1878 UNIQUE_KEYS: 1878
+STAGE17R2_QC_DECISIONS: {'ACCEPTED_EPFL_15MIN': 1650, 'EXCLUDED_NOT_EPFL_DC': 18}
+OBSERVED_POWER_ROWS: 61816
+BAD_TIMESTAMP_ROWS: 0
+INVALID_POWER_VALUES: 0
+MEASURED_SESSION_KEYS: 1878 MATCHED_VERIFIED: 1878 UNMATCHED: 0 VERIFIED_WITHOUT_POWER: 0
+SAMPLE_UNMATCHED_KEYS: []
+SESSION_COVERAGE_STATUS: {'INSUFFICIENT_CONTIGUOUS_COVERAGE': 1431, 'COMPLETE_15MIN_WINDOWS': 447}
+COMPLETE_15MIN_AC_WINDOWS: 751
+POSITIVE_ENERGY_WINDOWS: 751
+WINDOWS_PER_CONNECTOR: {'CCS1': 414, 'CCS2': 337}
+MEASURED_15MIN_ENERGY_KWH_MEDIAN: 7.897050
+MEASURED_15MIN_ENERGY_KWH_P90: 10.892200
+
+========== FINAL 0.18Q ==========
+STATUS: EPFL_VERIFIED_SESSION_15MIN_MEASURED_AC_WINDOW_COVERAGE_AUDITED
+CROSSWALK_VERIFIED_SESSIONS: 1878
+MATCHED_POWER_SESSIONS: 1878
+WINDOWS_15MIN: 751
+SESSION_CSV_STATUS: IDENTICAL_REUSED
+WINDOW_CSV_STATUS: IDENTICAL_REUSED
+AUDIT_STATUS: CREATED
+SESSION_SHA256: e6201182ca7ecc3a31014e5bb9633544bc5d0a81fe8ff5fc50dc03963466d1c6
+WINDOW_SHA256: 408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf
+AUDIT_SHA256: ec927e9627b9c4d9af2fd3867c673cd64717cbe579637ac58892e7691173c5b1
+DELIVERED_DC_ENERGY_VERIFIED: NO
+KIT_HF_FULL_READ_PERFORMED: NO
+RAW_DATA_MODIFIED: NO
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+GITHUB_UPLOAD_PERFORMED: NO
+========== REPORT END ==========

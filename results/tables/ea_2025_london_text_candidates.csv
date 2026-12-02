@@ -1,0 +1,248 @@
+date_time,area,code,warning_area_name,warning_type
+2025-01-01T17:21:28,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-01-01T17:49:07,Kent S London and E Sussex,064WAC1ShepSwale,Isle of Sheppey and coast from Kemsley to Seasalter,Flood Alert
+2025-01-02T08:38:51,Kent S London and E Sussex,064WAF8UpBeult,River Beult from Pluckley and Bethersden to Stilebridge,Flood Alert
+2025-01-02T08:45:24,Kent S London and E Sussex,064WAF8LowMed,Lower River Medway,Flood Alert
+2025-01-03T07:50:07,Kent S London and E Sussex,064WAC1ShepSwale,Isle of Sheppey and coast from Kemsley to Seasalter,Flood Alert
+2025-01-03T08:09:47,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-01-03T08:53:38,Kent S London and E Sussex,063WAT23Central,Tidal Thames riverside from the Thames Barrier to Putney Bridge,Flood Alert
+2025-01-03T12:44:08,Kent S London and E Sussex,064WAC1WhitMar,Coast from Whitstable to Margate,Flood Alert
+2025-01-03T12:47:08,Kent S London and E Sussex,064WAT1MedEst,"Tidal Medway, Medway estuary and Isle of Grain",Flood Alert
+2025-01-03T12:49:02,Kent S London and E Sussex,064WAT1ThamesEst,Coast from Dartford to Allhallows,Flood Alert
+2025-01-05T06:32:15,Kent S London and E Sussex,064WAF6UpStour,Upper River Stour,Flood Alert
+2025-01-05T06:53:10,Kent S London and E Sussex,064WAF352,Rivers Tillingham and Brede,Flood Alert
+2025-01-05T06:53:10,Kent S London and E Sussex,064WAF351,River Rother and its tributaries from Turks Bridge to the Royal Military Canal,Flood Alert
+2025-01-05T07:25:37,Kent S London and E Sussex,064WAF321,Upper River Medway,Flood Alert
+2025-01-05T07:35:35,Kent S London and E Sussex,064WAF8LowTeise,River Teise and Lesser Teise area from Horsmonden to Yalding,Flood Alert
+2025-01-05T07:41:22,Kent S London and E Sussex,064WAF8UpTeise,River Teise area from Lamberhurst to Goudhurst,Flood Alert
+2025-01-05T07:45:29,Kent S London and E Sussex,064WAF8UpBeult,River Beult from Pluckley and Bethersden to Stilebridge,Flood Alert
+2025-01-05T07:49:54,Kent S London and E Sussex,064WAF324,Rivers Eden and Eden Brook,Flood Alert
+2025-01-05T08:58:00,Kent S London and E Sussex,064WAF8Bourne,River Bourne from Hadlow to East Peckham,Flood Alert
+2025-01-05T09:09:24,Kent S London and E Sussex,064WAF32UpprMole,"Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",Flood Alert
+2025-01-05T09:09:24,Kent S London and E Sussex,064WAF32MdleMole,River Mole and its tributaries from Kinnersley Manor to South Hersham,Flood Alert
+2025-01-05T09:36:34,Kent S London and E Sussex,064WAF8LowMed,Lower River Medway,Flood Alert
+2025-01-05T09:59:49,Kent S London and E Sussex,064WAF32Redhill,Redhill Brook at Redhill and Salfords Stream at Salfords,Flood Alert
+2025-01-05T10:03:13,Kent S London and E Sussex,064WAF7Darent,River Darent from Westerham to Dartford,Flood Alert
+2025-01-05T10:58:11,Herts and North London,062WAF28UpColne,Upper River Colne and Radlett Brook,Flood Alert
+2025-01-05T11:14:44,Herts and North London,062WAF53LLTribs,Lower Lee tributaries,Flood Alert
+2025-01-05T11:21:03,Herts and North London,062WAF55Ingrebrn,River Ingrebourne at Harold Park and Hornchurch,Flood Alert
+2025-01-05T11:34:01,Kent S London and E Sussex,064FWF8A1,Rivers Eden and Eden Brook from Crowhurst to Penshurst,Flood Warning
+2025-01-05T11:36:06,Herts and North London,062WAF28LowColne,Lower River Colne and Frays River,Flood Alert
+2025-01-05T11:40:04,Herts and North London,062WAF28Pinn,River Pinn and Woodridings Stream,Flood Alert
+2025-01-05T12:45:01,Kent S London and E Sussex,064WAF8MidMed,Middle River Medway,Flood Alert
+2025-01-05T13:19:41,Herts and North London,062WAF46MidLee,River Lee at Hertford,Flood Alert
+2025-01-05T14:02:05,Herts and North London,062WAF54MdRoding,Middle River Roding,Flood Alert
+2025-01-05T14:35:14,Herts and North London,062WAF54Cripsey,Cripsey Brook in Epping Forest District Council,Flood Alert
+2025-01-05T14:55:56,Kent S London and E Sussex,064FWF8LngFld,Lingfield,Flood Warning
+2025-01-05T15:58:21,"East Anglia - Essex, Norfolk and Suffolk",054WAFSF4FG,"The River Gipping, from downstream of Needham Market, to upstream of London Road Bridge, Ipswich",Flood Alert
+2025-01-05T17:35:18,Kent S London and E Sussex,064FWF8Lamberhurst,River Teise in Lamberhurst and Goudhurst,Flood Warning
+2025-01-05T18:08:12,Herts and North London,062WAF51Stort,River Stort and Stansted Brook catchment,Flood Alert
+2025-01-05T18:10:19,Herts and North London,062WAF28Colnbrk,Colne Brook at Iver and Colnbrook,Flood Alert
+2025-01-05T18:12:42,Herts and North London,062WAF28MidColne,Middle River Colne,Flood Alert
+2025-01-05T18:14:58,Herts and North London,062WAF54UpRoding,Upper Roding,Flood Alert
+2025-01-05T18:49:30,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-01-05T19:14:05,Kent S London and E Sussex,064FWF32Brockham,River Mole at Brockham and Pixham,Flood Warning
+2025-01-06T01:09:08,Kent S London and E Sussex,064FWF32Leathrhd,River Mole at Leatherhead and Fetcham,Flood Warning
+2025-01-06T06:35:13,Kent S London and E Sussex,064FWF8LVenice,Little Venice Country Park and Marina,Flood Warning
+2025-01-06T06:52:30,Kent S London and E Sussex,064WAF6LowStour,Lower River Stour,Flood Alert
+2025-01-06T06:57:58,Kent S London and E Sussex,064WAF8LowBeult,River Beult from Stilebridge to Hampstead Lock at Yalding,Flood Alert
+2025-01-06T07:51:52,Kent S London and E Sussex,064FWF8LowerMed,River Medway between Yalding and Maidstone,Flood Warning
+2025-01-06T08:50:46,Kent S London and E Sussex,064WAB6TidalStour,Tidal River Stour area from Fordwich to Stonar Cut,Flood Alert
+2025-01-06T09:52:37,"East Anglia - Essex, Norfolk and Suffolk",054WAFSF4FG,"The River Gipping, from downstream of Needham Market, to upstream of London Road Bridge, Ipswich",Update Flood Alert
+2025-01-06T17:54:20,Kent S London and E Sussex,064FWF8Yalding,"River Medway, River Teise and River Beult at Yalding",Flood Warning
+2025-01-06T19:36:59,Kent S London and E Sussex,064WAB6TidalStour,Tidal River Stour area from Fordwich to Stonar Cut,Update Flood Alert
+2025-01-06T19:59:32,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-01-07T09:38:42,Kent S London and E Sussex,064WAB6TidalStour,Tidal River Stour area from Fordwich to Stonar Cut,Update Flood Alert
+2025-01-07T10:48:12,Herts and North London,062WAF28LowColne,Lower River Colne and Frays River,Flood Alert
+2025-01-07T18:45:18,Kent S London and E Sussex,064WAB6TidalStour,Tidal River Stour area from Fordwich to Stonar Cut,Update Flood Alert
+2025-01-14T08:17:40,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-01-15T08:31:06,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-01-16T08:43:01,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-01-26T13:55:41,Kent S London and E Sussex,064WAF7Darent,River Darent from Westerham to Dartford,Flood Alert
+2025-01-26T13:55:41,Kent S London and E Sussex,064WAF43Ravnsbrn,"Ravensbourne area in the London Boroughs of Lewisham, Bromley, Greenwich and Croydon",Flood Alert
+2025-01-26T16:09:35,Kent S London and E Sussex,064WAF32UpprMole,"Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",Flood Alert
+2025-01-26T16:09:35,Kent S London and E Sussex,064WAF32MdleMole,River Mole and its tributaries from Kinnersley Manor to South Hersham,Flood Alert
+2025-01-26T18:14:48,Kent S London and E Sussex,064WAF351,River Rother and its tributaries from Turks Bridge to the Royal Military Canal,Flood Alert
+2025-01-26T20:30:52,Kent S London and E Sussex,064WAF324,Rivers Eden and Eden Brook,Flood Alert
+2025-01-26T20:35:39,Kent S London and E Sussex,064WAF321,Upper River Medway,Flood Alert
+2025-01-26T22:11:05,Kent S London and E Sussex,064WAF32Redhill,Redhill Brook at Redhill and Salfords Stream at Salfords,Flood Alert
+2025-01-27T06:29:52,Kent S London and E Sussex,064WAF8MidMed,Middle River Medway,Flood Alert
+2025-01-27T06:29:52,Kent S London and E Sussex,064WAF8UpBeult,River Beult from Pluckley and Bethersden to Stilebridge,Flood Alert
+2025-01-27T06:29:52,Kent S London and E Sussex,064WAF8Bourne,River Bourne from Hadlow to East Peckham,Flood Alert
+2025-01-27T06:29:52,Kent S London and E Sussex,064WAF8LowMed,Lower River Medway,Flood Alert
+2025-01-27T08:28:23,Herts and North London,062WAF28LowColne,Lower River Colne and Frays River,Flood Alert
+2025-01-27T10:31:13,Kent S London and E Sussex,064FWF32Brockham,River Mole at Brockham and Pixham,Flood Warning
+2025-01-27T13:18:22,Herts and North London,062WAF28Colnbrk,Colne Brook at Iver and Colnbrook,Flood Alert
+2025-01-27T16:17:17,Kent S London and E Sussex,064FWF32Leathrhd,River Mole at Leatherhead and Fetcham,Flood Warning
+2025-01-28T07:51:13,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-01-29T07:30:20,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-01-29T17:28:41,Herts and North London,062WAF47Mimram,River Mimram in Hertfordshire,Flood Alert
+2025-01-30T07:46:55,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-01-31T08:51:36,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-02-01T07:28:04,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-02-02T08:31:22,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-02-03T11:24:55,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-02-10T08:30:34,Herts and North London,062WAF28LowColne,Lower River Colne and Frays River,Flood Alert
+2025-02-13T07:05:41,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-02-22T09:53:00,Kent S London and E Sussex,064WAF32MdleMole,River Mole and its tributaries from Kinnersley Manor to South Hersham,Flood Alert
+2025-02-23T16:48:47,Kent S London and E Sussex,064WAF7Darent,River Darent from Westerham to Dartford,Flood Alert
+2025-02-23T16:54:12,Kent S London and E Sussex,064WAF32UpprMole,"Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",Flood Alert
+2025-02-23T19:09:03,Herts and North London,062WAF28UpColne,Upper River Colne and Radlett Brook,Flood Alert
+2025-02-24T07:54:03,Herts and North London,062WAF28LowColne,Lower River Colne and Frays River,Flood Alert
+2025-02-24T09:26:37,Kent S London and E Sussex,064WAF324,Rivers Eden and Eden Brook,Flood Alert
+2025-02-24T09:39:44,Kent S London and E Sussex,064WAF321,Upper River Medway,Flood Alert
+2025-02-24T11:08:35,Kent S London and E Sussex,064WAF32Redhill,Redhill Brook at Redhill and Salfords Stream at Salfords,Flood Alert
+2025-02-24T11:26:40,Kent S London and E Sussex,064WAF351,River Rother and its tributaries from Turks Bridge to the Royal Military Canal,Flood Alert
+2025-02-24T16:00:07,Kent S London and E Sussex,064WAF8LowMed,Lower River Medway,Flood Alert
+2025-02-24T16:48:36,Herts and North London,062WAF28Colnbrk,Colne Brook at Iver and Colnbrook,Flood Alert
+2025-02-24T17:45:43,Kent S London and E Sussex,064WAF8MidMed,Middle River Medway,Flood Alert
+2025-02-27T08:31:41,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-02-27T11:00:02,Herts and North London,062WAB36TidCrane,Tidal River Crane,Flood Alert
+2025-02-27T18:12:46,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-02-28T07:30:23,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-03-01T08:47:30,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-03-02T08:52:53,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-03-03T08:33:38,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-03-04T08:57:07,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-03-13T07:52:49,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-03-15T09:06:50,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-03-29T07:22:43,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-03-29T18:14:19,Kent S London and E Sussex,064WAC1ShepSwale,Isle of Sheppey and coast from Kemsley to Seasalter,Flood Alert
+2025-03-30T09:21:37,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-03-30T09:24:37,Kent S London and E Sussex,063WAT23Central,Tidal Thames riverside from the Thames Barrier to Putney Bridge,Flood Alert
+2025-03-30T09:57:35,Kent S London and E Sussex,064WAC303,Coast from St Margaret's at Cliffe to Sandgate,Flood Alert
+2025-03-30T10:00:48,Kent S London and E Sussex,064WAC304,Coast from Ramsgate to Kingsdown,Flood Alert
+2025-03-30T10:03:39,Kent S London and E Sussex,064WAT1ThamesEst,Coast from Dartford to Allhallows,Flood Alert
+2025-03-30T10:05:52,Kent S London and E Sussex,064WAC305,Coast from Sandgate to Dungeness,Flood Alert
+2025-03-30T10:09:19,Kent S London and E Sussex,064WAC306,Coast from Fairlight to Dungeness including the Tidal Rother,Flood Alert
+2025-03-30T10:15:20,Kent S London and E Sussex,064WAT1MedEst,"Tidal Medway, Medway estuary and Isle of Grain",Flood Alert
+2025-03-30T10:22:59,Kent S London and E Sussex,064FWC6F,"Coast at St Margaret's at Cliffe, Dover, Folkestone and Sandgate",Flood Warning
+2025-03-30T10:25:56,Kent S London and E Sussex,064FWC8B,Coast from Littlestone Golf Course to Dungeness,Flood Warning
+2025-03-30T10:27:24,Kent S London and E Sussex,064WAC1WhitMar,Coast from Whitstable to Margate,Flood Alert
+2025-03-30T18:24:04,Kent S London and E Sussex,064WAF8LowMed,Lower River Medway,Flood Alert
+2025-03-30T19:57:05,Kent S London and E Sussex,064WAT1ThamesEst,Coast from Dartford to Allhallows,Update Flood Alert
+2025-03-30T20:05:14,Kent S London and E Sussex,064WAT1MedEst,"Tidal Medway, Medway estuary and Isle of Grain",Update Flood Alert
+2025-03-30T20:11:29,Kent S London and E Sussex,064WAC1WhitMar,Coast from Whitstable to Margate,Update Flood Alert
+2025-03-30T20:18:38,Kent S London and E Sussex,064WAC1ShepSwale,Isle of Sheppey and coast from Kemsley to Seasalter,Update Flood Alert
+2025-03-31T09:05:32,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-04-01T18:07:43,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-04-28T12:41:35,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-04-29T08:54:31,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-04-30T09:12:53,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-05-01T09:29:43,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-05-01T10:45:19,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-05-01T18:59:15,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-05-27T18:14:20,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-05-28T18:19:58,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-06-13T16:10:25,Herts and North London,062WAF36Yeadings,Yeading Brooks in London Boroughs of Harrow and Hillingdon,Flood Alert
+2025-06-13T16:10:25,Herts and North London,062WAF28Pinn,River Pinn and Woodridings Stream,Flood Alert
+2025-06-13T16:10:25,Herts and North London,062WAF53LLTribs,Lower Lee tributaries,Flood Alert
+2025-06-13T16:10:25,Herts and North London,062WAB55BeamRom,Rivers Beam and Rom,Flood Alert
+2025-06-13T16:10:25,Herts and North London,062WAF38BrentBks,"Silk Stream and the Deans, Edgware, Dollis, Mutton and Wealdstone Brooks",Flood Alert
+2025-06-13T16:29:15,Kent S London and E Sussex,064WAF331,Rivers on the Isle of Sheppey,Flood Alert
+2025-06-13T16:36:32,Kent S London and E Sussex,064WAF32MdleMole,River Mole and its tributaries from Kinnersley Manor to South Hersham,Flood Alert
+2025-06-13T16:45:04,Kent S London and E Sussex,064WAF32Redhill,Redhill Brook at Redhill and Salfords Stream at Salfords,Flood Alert
+2025-06-13T16:55:17,Kent S London and E Sussex,064WAF32UpprMole,"Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",Flood Alert
+2025-06-13T17:01:43,Kent S London and E Sussex,064WAF7Darent,River Darent from Westerham to Dartford,Flood Alert
+2025-06-13T17:09:34,Kent S London and E Sussex,064WAF43Ravnsbrn,"Ravensbourne area in the London Boroughs of Lewisham, Bromley, Greenwich and Croydon",Flood Alert
+2025-06-13T17:09:35,Kent S London and E Sussex,064WAF7ShutCray,Shuttle and Cray,Flood Alert
+2025-06-13T17:09:35,Kent S London and E Sussex,064WAF40BevBrook,"Beverley Brook area in Merton, Sutton, Kingston upon Thames, Richmond upon Thames and Wandsworth",Flood Alert
+2025-06-13T17:09:35,Kent S London and E Sussex,064WAF33Hogsmill,River Hogsmill area from Ewell to Kingston upon Thames,Flood Alert
+2025-06-13T17:09:35,Kent S London and E Sussex,064WAF41Wandle,"River Wandle area in the London Boroughs of Wandsworth, Merton, Lambeth, Croydon and Sutton",Flood Alert
+2025-06-13T17:09:35,Kent S London and E Sussex,064WAF35RiverRythe,River Rythe from Oxshott to Thames Ditton,Flood Alert
+2025-06-13T17:26:11,Herts and North London,062WAF55Ingrebrn,River Ingrebourne at Harold Park and Hornchurch,Flood Alert
+2025-06-13T17:26:11,Herts and North London,062WAF51CanonsBK,Canons Brook from Harlow to Parndon Mead,Flood Alert
+2025-06-13T17:26:11,Herts and North London,062WAF51Stort,River Stort and Stansted Brook catchment,Flood Alert
+2025-06-26T18:37:32,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-07-06T15:51:33,Herts and North London,062WAF28UpColne,Upper River Colne and Radlett Brook,Flood Alert
+2025-07-06T16:14:53,Kent S London and E Sussex,064WAF9PentStrm,Pent Stream in Folkestone,Flood Alert
+2025-07-07T08:56:20,Herts and North London,062WAF53LowerLee,Lower River Lee from Hoddesdon to Canning Town,Flood Alert
+2025-07-18T15:39:21,Herts and North London,062WAB55BeamRom,Rivers Beam and Rom,Flood Alert
+2025-07-18T15:40:06,Kent S London and E Sussex,064WAF35RiverRythe,River Rythe from Oxshott to Thames Ditton,Flood Alert
+2025-07-18T15:40:06,Kent S London and E Sussex,064WAF41Wandle,"River Wandle area in the London Boroughs of Wandsworth, Merton, Lambeth, Croydon and Sutton",Flood Alert
+2025-07-18T15:40:06,Kent S London and E Sussex,064WAF33Hogsmill,River Hogsmill area from Ewell to Kingston upon Thames,Flood Alert
+2025-07-18T15:40:06,Kent S London and E Sussex,064WAF40BevBrook,"Beverley Brook area in Merton, Sutton, Kingston upon Thames, Richmond upon Thames and Wandsworth",Flood Alert
+2025-07-18T15:40:06,Kent S London and E Sussex,064WAF7ShutCray,Shuttle and Cray,Flood Alert
+2025-07-18T15:40:06,Kent S London and E Sussex,064WAF43Ravnsbrn,"Ravensbourne area in the London Boroughs of Lewisham, Bromley, Greenwich and Croydon",Flood Alert
+2025-07-18T15:44:10,Herts and North London,062WAF53LLTribs,Lower Lee tributaries,Flood Alert
+2025-07-18T15:48:22,Herts and North London,062WAF28Pinn,River Pinn and Woodridings Stream,Flood Alert
+2025-07-18T15:52:16,Herts and North London,062WAF36Yeadings,Yeading Brooks in London Boroughs of Harrow and Hillingdon,Flood Alert
+2025-07-18T15:54:18,Herts and North London,062WAF38BrentBks,"Silk Stream and the Deans, Edgware, Dollis, Mutton, Wembley and Wealdstone Brooks",Flood Alert
+2025-07-19T11:26:58,Herts and North London,062WAF28UpColne,Upper River Colne and Radlett Brook,Flood Alert
+2025-07-19T13:07:23,Herts and North London,062WAF38Brent,River Brent from Hendon to Brentford,Flood Alert
+2025-07-19T13:15:44,Herts and North London,062FWF28Boreham,Radlett and Borehamwood Brooks at Borehamwood,Flood Warning
+2025-07-19T14:17:05,Herts and North London,062FWF38SilkStrm,Silk Stream at Edgware and Colindale,Flood Warning
+2025-08-11T18:24:24,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-08-12T19:22:13,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-08-29T09:26:48,Kent S London and E Sussex,064WAF7ShutCray,Shuttle and Cray,Flood Alert
+2025-09-08T18:10:27,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-09-09T18:25:20,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-09-21T19:10:55,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-10-04T12:52:38,Kent S London and E Sussex,064WAC304,Coast from Ramsgate to Kingsdown,Flood Alert
+2025-10-04T12:59:06,Kent S London and E Sussex,064WAC303,Coast from St Margaret's at Cliffe to Sandgate,Flood Alert
+2025-10-04T19:02:28,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood Alert
+2025-10-05T17:57:08,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-10-06T17:36:21,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-10-08T16:58:37,Kent S London and E Sussex,064WAC1ShepSwale,Isle of Sheppey and coast from Kemsley to Seasalter,Flood Alert
+2025-10-08T19:34:30,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-10-09T09:47:59,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-10-09T18:34:13,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-10-10T08:00:30,Kent S London and E Sussex,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Update Flood Alert
+2025-10-22T17:11:00,Kent S London and E Sussex,064WAC305,Coast from Sandgate to Dungeness,Flood alert
+2025-10-22T17:21:00,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-10-22T17:43:00,Kent S London and E Sussex,064WAC306,Coast from Fairlight to Dungeness including the Tidal Rother,Flood alert
+2025-10-22T19:27:00,Kent S London and E Sussex,064WAF32 MdleMole,River Mole and its tributaries from Kinnersley Manor to South Hersham,Flood alert
+2025-10-22T19:27:00,Kent S London and E Sussex,064WAF32 UpprMole,"Ifield Brook, Upper River Mole, Gatwick Stream, Burstow Stream and Salfords Stream",Flood alert
+2025-10-23T08:02:00,Kent S London and E Sussex,064WAF7 Darent,River Darent from Westerham to Dartford,Flood alert
+2025-10-23T09:39:00,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-10-23T10:42:00,Kent S London and E Sussex,064WAF6UpStour,Upper River Stour,Flood alert
+2025-10-23T18:24:00,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-10-24T15:53:00,Kent S London and E Sussex,064WAC1WhitMar,Coast from Whitstable to Margate,Flood alert
+2025-10-24T15:55:00,Kent S London and E Sussex,064WAC1ShepSwale,Isle of Sheppey and Coast from Kemsley to Seasalter,Flood alert
+2025-10-24T15:56:00,Kent S London and E Sussex,064WAT1MedEst,"Tidal Medway, Medway Estuary and Isle of Grain",Flood alert
+2025-10-24T15:57:00,Kent S London and E Sussex,064WAT1ThamesEst,Coast from Dartford to Allhallows,Flood alert
+2025-10-25T07:53:00,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-10-30T10:21:00,Kent S London and E Sussex,064WAF8LowMed,Lower River Medway,Flood alert
+2025-11-05T15:42:00,Kent S London and E Sussex,064WAC303,Coast from St Margaret's at Cliffe to Sandgate,Flood alert
+2025-11-05T16:29:00,Kent S London and E Sussex,064WAT1ThamesEst,Coast from Dartford to Allhallows,Flood alert
+2025-11-05T16:38:00,Kent S London and E Sussex,064WAC1WhitMar,Coast from Whitstable to Margate,Flood alert
+2025-11-05T16:45:00,Kent S London and E Sussex,064WAT1MedEst,"Tidal Medway, Medway estuary and Isle of Grain",Flood alert
+2025-11-05T16:52:00,Kent S London and E Sussex,064WAC1ShepSwale,Isle of Sheppey and coast from Kemsley to Seasalter,Flood alert
+2025-11-06T08:42:00,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-11-06T13:02:00,Kent S London and E Sussex,064WAC303,Coast from St Margaret's at Cliffe to Sandgate,Flood alert
+2025-11-06T15:29:00,Kent S London and E Sussex,064WAC1ShepSwale,Isle of Sheppey and coast from Kemsley to Seasalter,Flood alert
+2025-11-06T15:34:00,Kent S London and E Sussex,064WAT1ThamesEst,Coast from Dartford to Allhallows,Flood alert
+2025-11-06T15:38:00,Kent S London and E Sussex,064WAC1WhitMar,Coast from Whitstable to Margate,Flood alert
+2025-11-06T15:43:00,Kent S London and E Sussex,064WAT1MedEst,"Tidal Medway, Medway estuary and Isle of Grain",Flood alert
+2025-11-06T15:49:00,Kent S London and E Sussex,064WAC304,Coast from Ramsgate to Kingsdown,Flood alert
+2025-11-06T17:19:00,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-11-07T07:31:00,Herts and North London,063WAT23Central,Tidal Thames riverside from the Thames Barrier to Putney Bridge,Flood alert
+2025-11-07T07:41:00,Kent S London and E Sussex,064WAC1ShepSwale,Isle of Sheppey and coast from Kemsley to Seasalter,Flood alert
+2025-11-07T07:52:00,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-11-07T08:08:00,Herts and North London,063WAT23Central,Tidal Thames riverside from the Thames Barrier to Putney Bridge,Flood alert
+2025-11-07T17:59:00,Kent S London and E Sussex,064WAC1ShepSwale,Isle of Sheppey and coast from Kemsley to Seasalter,Flood alert
+2025-11-08T08:36:00,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-11-09T09:13:00,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-11-13T16:09:00,Herts and North London,062WAF28UpColne,Upper River Colne and Radlett Brook,Flood alert
+2025-11-19T08:36:24,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-12-05T08:43:09,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-12-05T15:44:20,Kent S London and E Sussex,064WAF351,River Rother and its tributaries from Turks Bridge to the Royal Military Canal,Flood alert
+2025-12-05T15:45:45,Kent S London and E Sussex,064WAF324,Rivers Eden and Eden Brook,Flood alert
+2025-12-05T15:47:20,Kent S London and E Sussex,064WAF321,Upper River Medway,Flood alert
+2025-12-05T16:18:58,Kent S London and E Sussex,064WAF32MdleMole,River Mole and its tributaries from Kinnersley Manor to South Hersham,Flood alert
+2025-12-05T16:19:08,Kent S London and E Sussex,064WAF32UpprMole,"Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",Flood alert
+2025-12-05T16:22:57,Herts and North London,062WAF28UpColne,Upper River Colne and Radlett Brook,Flood alert
+2025-12-06T13:14:00,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-12-07T08:05:33,Kent S London and E Sussex,064WAC1ShepSwale,Isle of Sheppey and coast from Kemsley to Seasalter,Flood alert
+2025-12-07T08:42:52,Herts and North London,063WAT23Central,Tidal Thames riverside from the Thames Barrier to Putney Bridge,Flood alert
+2025-12-08T09:09:15,Herts and North London,063WAT23West,Tidal Thames riverside from Putney Bridge to Teddington Weir,Flood alert
+2025-12-18T13:25:55,Kent S London and E Sussex,064WAF321,Upper River Medway,Flood alert
+2025-12-18T16:03:06,Kent S London and E Sussex,064WAF32UpprMole,"Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",Flood alert
+2025-12-18T16:24:09,Kent S London and E Sussex,064WAF32Redhill,Redhill Brook at Redhill and Salfords Stream at Salfords,Flood alert
+2025-12-18T16:28:34,Kent S London and E Sussex,064WAF32MdleMole,River Mole and its tributaries from Kinnersley Manor to South Hersham,Flood alert
+2025-12-18T16:57:29,Herts and North London,062WAF28UpColne,Upper River Colne and Radlett Brook,Flood alert
+2025-12-18T17:11:41,Kent S London and E Sussex,064WAF8UpTeise,River Teise area from Lamberhurst to Goudhurst,Flood alert
+2025-12-18T17:18:40,Kent S London and E Sussex,064WAF351,River Rother and its tributaries from Turks Bridge to the Royal Military Canal,Flood alert
+2025-12-18T17:46:45,Kent S London and E Sussex,064WAF8MidMed,Middle River Medway,Flood alert
+2025-12-19T09:32:02,Herts and North London,062WAF28LowColne,Lower River Colne and Frays River,Flood alert
+2025-12-19T14:02:20,Kent S London and E Sussex,064FWF32Leathrhd,River Mole at Leatherhead and Fetcham,Flood warning

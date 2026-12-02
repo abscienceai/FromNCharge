@@ -1,0 +1,42 @@
+{
+  "directed_route_simulation_performed": false,
+  "eligible_station_proxy_count": 33,
+  "incident_snap_pilot_csv": "results/tables/stage18e_seattle_incident_snap_pilot.csv",
+  "incident_snap_pilot_rows": 1024,
+  "incident_snap_pilot_sha256": "00dd469f412dbe5df0823eb6d02b2addfb71d9768b6b41e2b5920879ca48059e",
+  "incident_snap_quality": {
+    "LE_100M": 1024
+  },
+  "manuscript_modified": false,
+  "note": "Official station GIS is a reference/proxy, not an observed 2025 dispatch origin. The coordinate envelope and selected pilot are diagnostic, not real vehicle missions.",
+  "numeric_id_format_warnings": [],
+  "numeric_station_candidates": 34,
+  "observed_vehicle_departure_stations": false,
+  "official_snapshot_sha256": "d3aa2998403c2775d759e46107e55a0b32d29836e6fcb91c71a89f16bca1e285",
+  "other_station_reference_features": 2,
+  "pilot_samples_by_split": {
+    "holdout": 512,
+    "train": 512
+  },
+  "previous_results_modified": false,
+  "road_edge_qc": {},
+  "road_graph_directed_edge_rows": 3605778,
+  "road_graph_path": "data/processed/roads/seattle/seattle_roads.sqlite3",
+  "road_graph_size_bytes": 501780480,
+  "source_data_modified": false,
+  "stage": "0.18E",
+  "station_gate_csv": "results/tables/stage18e_seattle_station_origin_gate.csv",
+  "station_gate_sha256": "47f50f33a76457b835bd57a88d9886a38d9f47fd9fc2fb7b38bfe7e1fd6cbd0e",
+  "station_graph_incidence_counts": {
+    "BOTH_DIRECTIONS_PRESENT": 33,
+    "DIRECTIONAL_INCIDENCE_INCOMPLETE": 1
+  },
+  "station_reference_features": 36,
+  "status": "SEATTLE_STATION_ORIGIN_AND_SPATIAL_PILOT_AUDITED",
+  "unclassified_reference_labels": [
+    "HMC",
+    "SFD HQ"
+  ],
+  "upstream_18c_sha256": "593d50335515e3e5f43567546633e2cd0eb0251cfb3e6a0b3195ad9349a89fbe",
+  "upstream_18d_sha256": "b5707684ec3011ee7a7bd9cdb6784b2990287e4397800e9e3c2d5edae2baeed6"
+}

@@ -1,0 +1,203 @@
+========== FROMNCHARGE STAGE 0.18AH ==========
+ENGINE_SHA256_VERIFIED: fdd4ef1b8a661f5b0cf900f11a81d836e80fa5d7707198c1e9f41d6dae9b0021
+UPSTREAM_18R_AUDIT_SHA256_VERIFIED: 056c65e21b49ef1919660aeef375db2418f95ed4d9b406ecba6ce26c182b088c
+ENGINE_LINES: 1143 FUNCTIONS: 8
+NUMERIC_0_90_LITERAL_LINES: [52, 293]
+EFFICIENCY_RELATED_LINES: [5, 52, 142, 276, 900, 901, 1062]
+FUNCTIONS: [('sha', 55, 60), ('load_json', 63, 69), ('checked', 72, 75), ('csv_lines', 78, 80), ('immutable', 83, 91), ('write_csv', 94, 103), ('val', 106, 107), ('main', 110, 1139)]
+STAGE18R_RELEVANT_AUDIT_FIELDS:
+18R_FIELD: epfl_session_csv 'results/tables/stage18r_epfl_session_median_15min_energy.csv'
+18R_FIELD: epfl_session_sha256 'd88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b'
+18R_FIELD: joint_scenario_split_rows 8568
+18R_FIELD: observed_15min_windows 751
+18R_FIELD: qualified_epfl_sessions 447
+18R_FIELD: road_return_route_summary {'ROAD_0000BP_R00': {'dc_station_pairs_reachable': 4851}, 'ROAD_0010BP_R00': {'dc_station_pairs_reachable': 4851}, 'ROAD_0010BP_R01': {'dc_station_pairs_reachable': 4818}, 'ROAD_0010BP_R02': {'dc_station_pairs_reachable': 4851}, 'ROAD_0050BP_R00': {'dc_station_pairs_reachable': 4
+18R_FIELD: session_median_modelled_battery_kwh_eta90 {'p10': 4.3351516, 'p50': 7.601917, 'p90': 9.847786800000002}
+18R_FIELD: source_17r2_sha256 'e990815e4ff7041f1226dcd75b863ecf919aba34117f157caf2b1e8c1d50a7bc'
+18R_FIELD: source_18q_sha256 'ec927e9627b9c4d9af2fd3867c673cd64717cbe579637ac58892e7691173c5b1'
+18R_FIELD: source_epfl_session_coverage_csv_sha256 'e6201182ca7ecc3a31014e5bb9633544bc5d0a81fe8ff5fc50dc03963466d1c6'
+18R_FIELD: source_epfl_window_csv_sha256 '408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf'
+18R_FIELD: source_road_db_sha256 'bc2c228e58c9ef002417cbfb0cc9c31a5a6a30684bdba366d94f2cde0302ca39'
+18R_FIELD: status 'SEATTLE_EPFL_SESSION_WEIGHTED_15MIN_STOP_AND_DIRECTED_RETURN_AUDITED'
+18R_FIELD: summary_csv 'results/tables/stage18r_seattle_measured_window_completion_summary.csv'
+18R_FIELD: summary_sha256 '00e2b015ba74295e13a5231951ca579fec606499795fcf79c8575a1079614d42'
+18R_FIELD: verified_epfl_sessions 1878
+========== EFFICIENCY CODE EXCERPTS ==========
+00001: #!/usr/bin/env python3
+00002: """FromNCharge 0.18R — measured-profile 15-min DC stop, directed return.
+00003: 
+00004: Counterfactual completion under measured EPFL session-median AC inputs,
+00005: assumed eta=0.90, 50-kW gate, 15-min charger dwell, and fixed Seattle
+00006: station/nearest-available-DC choices. Not observed Seattle charging.
+00007: """
+00008: import csv
+00009: import gc
+00034: ]}
+00035: Q = T / 'stage18q_epfl_measured_15min_coverage_audit.json'
+00036: HELPER = ROOT / 'src/simulation/stage18l_seattle_road_disruption.py'
+00037: SESS = T / 'stage18r_epfl_session_median_15min_energy.csv'
+00038: GEO = T / 'stage18r_seattle_dc_to_station_directed_returns.csv'
+00039: SUMMARY = T / 'stage18r_seattle_measured_window_completion_summary.csv'
+00040: AUDIT = T / 'stage18r_seattle_measured_window_completion_audit.json'
+00041: 
+00042: STATUS = {
+00043:     'g': 'SEATTLE_33_STATION_1024_INCIDENT_DIRECTED_ROUNDTRIP_PILOT_AUDITED',
+00044:     'h': 'SEATTLE_24_SCENARIO_TRANSFERRED_ENERGY_ENVELOPE_PILOT_AUDITED',
+00049:     'n': 'SEATTLE_119_JOINT_CELL_ARRIVAL_RESERVE_EFFECTS_INDEPENDENTLY_AUDITED',
+00050:     'o': 'SEATTLE_PAIRED_DC_SOURCE_SHIFT_AND_TURKISH_RESULTS_DRAFT_AUDITED',
+00051: }
+00052: ETA = 0.90
+00053: 
+00054: 
+00055: def sha(p):
+00056:     h = hashlib.sha256()
+00139:         raise RuntimeError('Stage SHA lineage mismatch')
+00140: 
+00141:     if (
+00142:         float(r2['charging_efficiency_assumed']) != ETA
+00143:         or float(r2['ac_power_cap_kw_assumed']) != 50
+00144:     ):
+00145:         raise RuntimeError(
+00146:             'Inconsistent 0.17R2 reference assumptions'
+00270:                 'official_session_id':
+00271:                     row['official_session_id'],
+00272:                 'accepted_15min_windows': len(v),
+00273:                 'session_median_ac_input_kwh':
+00274:                     val(np.median(v)),
+00275:                 'session_median_modelled_battery_kwh_eta90':
+00276:                     val(ETA * np.median(v)),
+00277:                 'source_is_measured_ccs_not_seattle_ev':
+00278:                     'YES',
+00279:             })
+00280: 
+00281:     session_battery = np.sort(
+00282:         np.array([
+00283:             float(
+00284:                 r['session_median_modelled_battery_kwh_eta90']
+00285:             )
+00286:             for r in session_rows
+00287:         ])
+00288:     )
+00289: 
+00290:     # These values are modelled battery energy, not
+00291:     # observed delivered DC energy of emergency vehicles.
+00292:     p10, p50, p90 = np.quantile(
+00293:         session_battery, [.1, .5, .9]
+00294:     )
+00295: 
+00296:     print(
+00297:         'EPFL_SESSION_MEDIAN_15MIN_ENVELOPES:',
+00298:         len(session_rows),
+00299:         'WINDOWS:', n_windows,
+00300:         'ETA90_KWH_P10_P50_P90:',
+00301:         val(p10), val(p50), val(p90),
+00302:         flush=True
+00303:     )
+00304: 
+00305:     k = d['k']
+00759:                     & ~need_charge
+00760:                 )
+00761: 
+00762:                 completion = {}
+00763: 
+00764:                 for tag, available_energy in (
+00765:                     ('p10', p10),
+00766:                     ('p50', p50),
+00767:                     ('p90', p90)
+00768:                 ):
+00769:                     completion[tag] = (
+00770:                         capacity_ok
+00771:                         & (
+00772:                             required_charge
+00773:                             <= available_energy + 1e-9
+00872:                             int(nocharge_via_dc[ids].sum()),
+00873:                         'direct_nocharge_reserve_safe':
+00874:                             int(direct_safe[ids].sum()),
+00875:                         'one_15min_session_p10_completion':
+00876:                             int(completion['p10'][ids].sum()),
+00877:                         'one_15min_session_p50_completion':
+00878:                             int(completion['p50'][ids].sum()),
+00879:                         'one_15min_session_p90_completion':
+00880:                             int(completion['p90'][ids].sum()),
+00881:                         'direct_or_one_15min_p50_completion':
+00882:                             int(
+00883:                                 (
+00884:                                     direct_safe
+00885:                                     | completion['p50']
+00886:                                 )[ids].sum()
+00887:                             ),
+00888:                         'mean_completion_count_across_447_session_medians':
+00889:                             val(
+00890:                                 float(
+00891:                                     eligible_session_counts[ids].sum()
+00892:                                 ) / len(session_battery)
+00893:                             ),
+00894:                         'needed_battery_kwh_median_given_charge_required':
+00895:                             val(np.median(vals))
+00896:                             if len(vals)
+00897:                             else '',
+00898:                         'accepted_measured_epfl_sessions':
+00899:                             len(session_battery),
+00900:                         'eta_battery_from_meter_ac_assumed':
+00901:                             ETA,
+00902:                         'charger_live_compatibility_observed':
+00903:                             'NO',
+00904:                         'real_emergency_ev_mission_observed':
+00905:                             'NO'
+00944:             r['site_mask_id'] == 'L100_R00'
+00945:             and (
+00946:                 r['dc_topology_opportunities'] != 0
+00947:                 or r['one_15min_session_p50_completion'] != 0
+00948:             )
+00949:         ):
+00950:             raise RuntimeError(
+00951:                 'Total DC loss control failed'
+00973:             )
+00974:         ):
+00975:             print(
+00976:                 'FOCUS_COMPLETION:',
+00977:                 r['road_mask_id'],
+00978:                 r['site_mask_id'],
+00979:                 r['profile'],
+00980:                 'DC_ARRIVAL_SAFE:',
+00981:                 r['reserve_safe_dc_arrivals'],
+00982:                 'RETURN_P50_15MIN:',
+00983:                 r[
+00984:                     'one_15min_session_p50_completion'
+00985:                 ],
+00986:                 'DIRECT_NOCHARGE:',
+00987:                 r[
+00988:                     'direct_nocharge_reserve_safe'
+00989:                 ],
+00990:                 'DIRECT_OR_DC_P50:',
+00991:                 r[
+00992:                     'direct_or_one_15min_p50_completion'
+00993:                 ],
+00994:                 flush=True
+00995:             )
+00996: 
+01026:         'qualified_epfl_sessions':
+01027:             len(session_rows),
+01028:         'observed_15min_windows': n_windows,
+01029:         'session_median_modelled_battery_kwh_eta90': {
+01030:             'p10': float(p10),
+01031:             'p50': float(p50),
+01032:             'p90': float(p90)
+01033:         },
+01034:         'geometry_return_rows':
+01035:             len(geometry),
+01059:             'return_route':
+01060:                 'directed DC to same selected station, recomputed per road mask',
+01061:             'energy':
+01062:                 '30/90-min scene auxiliary plus traction and one measured 15-min EPFL AC session-median envelope times eta=0.90',
+01063:             'charging_auxiliary_energy':
+01064:                 'not modelled; zero additional charging-dwell load assumption',
+01065:             'battery_headroom_and_reserve_floor_enforced':
+========== FINAL 0.18AH ==========
+STATUS: SEATTLE_STAGE18R_EFFICIENCY_ENGINE_AND_UPSTREAM_SOURCE_INVENTORIED
+EXCERPTS: CREATED SHA256: 4f55e4a78f7b116f0361141be20cd43a3a9caaa28b5a94f4aaae8c4b57dc1f57
+AUDIT_STATUS: CREATED SHA256: 95491e40f9506c5768e82af23cc7c17d4d334210faa918a11c01e638360e7d52
+EFFICIENCY_080_095_SIMULATED: NO
+SOURCE_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

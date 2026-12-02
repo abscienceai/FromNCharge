@@ -1,0 +1,8 @@
+[LIVE] Loading London graph and SCC labels
+[LIVE] Original graph and 101 holdout station clusters verified
+[LIVE] Audited road intact rep 1 | scenario cells: 128
+[LIVE] Audited road half_anchor_arcs rep 1 | scenario cells: 256
+[LIVE] Audited road half_anchor_arcs rep 2 | scenario cells: 384
+[LIVE] Audited road half_anchor_arcs rep 3 | scenario cells: 512
+[LIVE] Audited road all_anchor_arcs rep 1 | scenario cells: 640
+[LIVE] Bootstrap finished: 32 contrasts, 2000 station-cluster replicates

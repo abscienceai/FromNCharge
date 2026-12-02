@@ -1,0 +1,183 @@
+{
+  "stage": "0.13B",
+  "generated_utc": "2026-11-08T02:04:33.515447+00:00",
+  "tasks": {
+    "epfl": {
+      "status": "MEASURED_WINDOWS_EXTRACTED",
+      "source_file": "data/raw/energy/epfl_dc/Measurement_data.xlsx",
+      "source_sha256": "a0a489e2897ec79235ed914376ab7751ab21c68418543234a60042eaee73a89c",
+      "verified_crosswalk_sha256": "09662aa7dbb7a41d4c77687998a8d11cd1695f047e3c209b3b4f37311af4de25",
+      "sheets": [
+        {
+          "sheet_name": "CCS1",
+          "grid_rows_scanned": 646681,
+          "header_row": 1,
+          "columns": {
+            "session": 2,
+            "power": 3,
+            "time": 0,
+            "ccs": 1
+          },
+          "first_nonempty_rows": [
+            [
+              "Date and time",
+              "CCS",
+              "Session",
+              "P (W)",
+              "Pset (W)",
+              "Preq (W)",
+              "TotalCapacity",
+              "RemainingCapacity",
+              "BulkCapacity",
+              "Energy (Wh)",
+              "SOC (%)",
+              "Ctrl_t (0 = False, 1 = True)",
+              "Ctrl_s (0 = False, 1 = True)",
+              "None"
+            ]
+          ]
+        },
+        {
+          "sheet_name": "CCS2",
+          "grid_rows_scanned": 646681,
+          "header_row": 1,
+          "columns": {
+            "session": 2,
+            "power": 3,
+            "time": 0,
+            "ccs": 1
+          },
+          "first_nonempty_rows": [
+            [
+              "Date and time",
+              "CCS",
+              "Session",
+              "P (W)",
+              "Pset (W)",
+              "Preq (W)",
+              "TotalCapacity",
+              "RemainingCapacity",
+              "BulkCapacity",
+              "Energy (Wh)",
+              "SOC (%)",
+              "Ctrl_t (0 = False, 1 = True)",
+              "Ctrl_s (0 = False, 1 = True)",
+              "None"
+            ]
+          ]
+        }
+      ],
+      "counts": {
+        "rows_with_session_id": 61816,
+        "usable_ac_power_rows": 61816,
+        "duplicate_minute_events": 0,
+        "sessions_without_complete_15min": 228,
+        "distinct_plug_session_pairs": 1878,
+        "sessions_with_15min_window": 1650
+      },
+      "interpretation": "Measured grid-side AC station input. Swiss DC charging sessions, 2022-2023. No battery energy or London emergency fleet charging observed.",
+      "distribution": {
+        "sessions_with_windows": 1650,
+        "observed_ac_kwh_uncapped": {
+          "p10": 10.55617,
+          "median": 20.09652,
+          "p90": 34.04364,
+          "max": 40.78845,
+          "illustrative_battery_gain_median_eta_090_kwh": 18.08687
+        },
+        "observed_ac_kwh_cap_11kw": {
+          "p10": 2.56667,
+          "median": 2.75,
+          "p90": 2.75,
+          "max": 2.75,
+          "illustrative_battery_gain_median_eta_090_kwh": 2.475
+        },
+        "observed_ac_kwh_cap_50kw": {
+          "p10": 10.30585,
+          "median": 12.5,
+          "p90": 12.5,
+          "max": 12.5,
+          "illustrative_battery_gain_median_eta_090_kwh": 11.25
+        }
+      }
+    },
+    "kit": {
+      "status": "MEASURED_WINDOWS_EXTRACTED",
+      "source_file": "data/raw/energy/kit/ev-charging_lf.parquet",
+      "source_bytes": 422470722,
+      "schema_columns": [
+        "charging_uuid",
+        "timestamp_ns",
+        "u_l1_v",
+        "u_l2_v",
+        "u_l3_v",
+        "i_l1_a",
+        "i_l2_a",
+        "i_l3_a",
+        "p_l1_w",
+        "p_l2_w",
+        "p_l3_w",
+        "q_l1_var",
+        "q_l2_var",
+        "q_l3_var",
+        "s_l1_va",
+        "s_l2_va",
+        "s_l3_va",
+        "phi_l1_degree",
+        "phi_l2_degree",
+        "phi_l3_degree",
+        "soc_percent",
+        "setpoint_a"
+      ],
+      "counts": {
+        "one_second_bins": 514023,
+        "distinct_sessions": 18,
+        "sessions_with_15min_window": 18
+      },
+      "interpretation": "KIT LF phase active-power measurements. One-second bin averaging approximation; 25 or more valid samples per second. Passenger EV AC charging, not electric emergency fleet battery energy.",
+      "distribution": {
+        "sessions_with_windows": 18,
+        "observed_ac_kwh_uncapped": {
+          "p10": 0.61508,
+          "median": 1.44963,
+          "p90": 1.55937,
+          "max": 2.54503,
+          "illustrative_battery_gain_median_eta_090_kwh": 1.30467
+        },
+        "observed_ac_kwh_cap_11kw": {
+          "p10": 0.61508,
+          "median": 1.44963,
+          "p90": 1.55764,
+          "max": 2.54503,
+          "illustrative_battery_gain_median_eta_090_kwh": 1.30467
+        },
+        "observed_ac_kwh_cap_50kw": {
+          "p10": 0.61508,
+          "median": 1.44963,
+          "p90": 1.55937,
+          "max": 2.54503,
+          "illustrative_battery_gain_median_eta_090_kwh": 1.30467
+        }
+      }
+    }
+  },
+  "theoretical_15min_battery_gain_eta_090_kwh": {
+    "11kw": 2.475,
+    "50kw": 11.25
+  },
+  "source_raw_modified": false,
+  "existing_road_graphs_modified": false,
+  "synthetic_measurements_generated": false,
+  "assumed_charge_efficiency": 0.9,
+  "caveats": [
+    "Measured AC power is not battery-side energy.",
+    "One 15-minute observation per charging session.",
+    "Clipping to 11 or 50 kW is counterfactual.",
+    "Charger power response to clipping not observed.",
+    "No observed emergency vehicle charging.",
+    "No real London charger availability confirmed.",
+    "No observed mission completion inferred."
+  ],
+  "windows_csv": "results/tables/stage13b_measured_ac_15min_windows.csv",
+  "windows_csv_sha256": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b"
+}

@@ -1,0 +1,31 @@
+{
+  "bfs_cases": 35,
+  "heap_distance_cases": 4,
+  "interaction_contrasts": 18,
+  "interaction_positive_zero_negative": [
+    14,
+    4,
+    0
+  ],
+  "limitations": {
+    "all_35_distance_distributions_independently_recomputed": false,
+    "all_35_reachability_counts_independently_recomputed": true,
+    "historical_road_closures_observed": false,
+    "manuscript_modified": false,
+    "operational_fast_DC_chargers_observed": false,
+    "previous_results_modified": false,
+    "real_EV_missions_observed": false,
+    "source_files_modified": false
+  },
+  "max_interaction_extra_nodes": 6416,
+  "output_csv": "results/tables/stage18aa_berlin_independent_bfs_replay.csv",
+  "output_sha256": "ab157dc48923d0b4d3ac1e9549007f848da20fc546911dcf45c093f7f9f4973c",
+  "selected_paired_road_extra_median_m": 0.0,
+  "source_registry_sha256": "7f512ae7fec51b214362ffeee1ca8a0c87c7644bf5aa826e52d7341eb1d90eb9",
+  "source_road_sha256": "11fe6b67a095eaa4aa3a3611a0af92db6bf93130d46b1d54d473fa756b2c329d",
+  "stage": "0.18AA",
+  "stage18x_audit_sha256": "9074300a401aa370a112f9dcca4c459bd4853c04203f8fc59579dcb632325cd6",
+  "stage18y_audit_sha256": "2fdbc2c81cde47f4a7898f02e99f9932d81f85df86fecfa9b4babd07c4b86f41",
+  "stage18z_audit_sha256": "3fbd9fd56bea950af8ab284e0a4db9569ff75cf90f4d439901b34c9982ad9b93",
+  "status": "BERLIN_35_BFS_REACHABILITY_AND_4_HEAP_DISTANCE_CASES_INDEPENDENTLY_REPLAYED"
+}

@@ -1,0 +1,249 @@
+{
+  "stage": "0.17M",
+  "status": "SF_SAME_STATION_DIRECTED_ROUNDTRIP_GEOMETRY_VERIFIED",
+  "generated_utc": "2026-11-08T20:04:27.236925+00:00",
+  "project_root": ".",
+  "stage17l_sha256": "378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784",
+  "stage17i_sha256": "233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3",
+  "stage17l_csv_sha256": "0e3458d51767096c480786d1658afe38a6374708c89001de8d23d174a189d24b",
+  "station_count": 40,
+  "eligible_incidents": 172835,
+  "status_counts": {
+    "SAME_STATION_ROUNDTRIP_FOUND": 172472,
+    "NO_OUTBOUND_ROUTE": 342,
+    "SNAP_GT_250M": 21
+  },
+  "split_status_counts": {
+    "train": {
+      "SAME_STATION_ROUNDTRIP_FOUND": 128509,
+      "NO_OUTBOUND_ROUTE": 275,
+      "SNAP_GT_250M": 16
+    },
+    "holdout": {
+      "SAME_STATION_ROUNDTRIP_FOUND": 43963,
+      "NO_OUTBOUND_ROUTE": 67,
+      "SNAP_GT_250M": 5
+    }
+  },
+  "roundtrip_routable_incidents": 172472,
+  "outbound_minimum_station_has_return_route": 172472,
+  "different_station_min_roundtrip_vs_min_outbound": 12684,
+  "minimum_roundtrip_median_m": 1654.896,
+  "minimum_roundtrip_p90_m": 2769.047,
+  "minimum_roundtrip_outbound_median_m": 820.29,
+  "minimum_roundtrip_return_median_m": 832.763,
+  "max_17l_shortest_outbound_difference_m": 0.000499954,
+  "per_station_reachability": {
+    "1": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "2": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "3": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "4": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "5": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "6": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "7": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "8": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "9": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "10": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "11": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "12": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "13": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "14": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "15": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "16": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "17": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "18": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "19": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "20": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "21": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "22": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "23": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "24": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "26": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "28": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "29": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "31": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "32": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "34": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "35": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "36": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "38": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "39": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "40": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "41": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "42": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "43": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "44": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    },
+    "51": {
+      "outbound_reachable": 172476,
+      "return_reachable": 172501,
+      "same_station_roundtrip_reachable": 172476
+    }
+  },
+  "result_csv": "results/tables/stage17m_sf_directed_roundtrip_mission_geometry.csv",
+  "result_sha256": "61e7b99075f9174e3a0b5ee1ecef91fc008683a4ec14c1f635ed1011ad4bf6b0",
+  "same_station_return_required": true,
+  "origin_scenario": "Minimum directed roundtrip among 40 contemporary station proxies; counterfactual not reconstructed actual vehicle origins.",
+  "actual_dispatch_origin_observed": false,
+  "observed_ev_success": false,
+  "charging_calculated": false,
+  "energy_calculated": false,
+  "raw_data_modified": false,
+  "previous_results_modified": false,
+  "prism_modified": false
+}

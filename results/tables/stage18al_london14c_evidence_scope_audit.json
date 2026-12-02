@@ -1,0 +1,93 @@
+{
+  "capacity_configurations": 168,
+  "csv_columns": [
+    "cohort",
+    "loss_unit",
+    "loss_fraction",
+    "replicate",
+    "ports_per_proxy_assumed",
+    "assigned_stations_from_14b",
+    "energy_reachable_assigned_stations",
+    "net_positive_precharge_stations",
+    "vehicle_profile_assumed",
+    "initial_soc_assumed",
+    "reserve_policy",
+    "measured_charging_group",
+    "measured_charging_sessions",
+    "power_cap_kw",
+    "energy_quantile",
+    "ac_energy_15min_kwh",
+    "assumed_battery_energy_eta_090_kwh",
+    "service_limit_minutes_assumed",
+    "scene_minutes_assumed",
+    "mission_deadline_minutes_assumed",
+    "real_station_incident_pairs",
+    "no_precharge_feasible_pairs",
+    "service_constrained_feasible_pairs",
+    "no_precharge_feasible_fraction",
+    "service_constrained_feasible_fraction",
+    "gain_percentage_points",
+    "mission_pair_gain_count",
+    "interpretation"
+  ],
+  "descriptive_grouping": [
+    "vehicle_profile_assumed",
+    "measured_charging_group",
+    "energy_quantile",
+    "loss_fraction",
+    "initial_soc_assumed"
+  ],
+  "descriptive_outcome_candidates": [
+    "no_precharge_feasible_fraction",
+    "service_constrained_feasible_fraction"
+  ],
+  "factor_identifiability": {
+    "arrival_reserve_soc_fraction_assumed": {
+      "causal_effect_established": false,
+      "in_14c_csv": false,
+      "within_profile_variation": "NOT_DETERMINABLE_FROM_THIS_CSV"
+    },
+    "battery_kwh_assumed": {
+      "causal_effect_established": false,
+      "in_14c_csv": false,
+      "within_profile_variation": "NOT_DETERMINABLE_FROM_THIS_CSV"
+    },
+    "scene_aux_kw_assumed": {
+      "causal_effect_established": false,
+      "in_14c_csv": false,
+      "within_profile_variation": "NOT_DETERMINABLE_FROM_THIS_CSV"
+    },
+    "traction_kwh_per_km_assumed": {
+      "causal_effect_established": false,
+      "in_14c_csv": false,
+      "within_profile_variation": "NOT_DETERMINABLE_FROM_THIS_CSV"
+    }
+  },
+  "factor_inventory_csv": "results/tables/stage18al_london14c_column_factor_inventory.csv",
+  "factor_inventory_sha256": "fe311c58648520b941d3bd2e6f93544bac62ce8b6cd62198e66f7c30dd9c1559",
+  "grouped_outcome_csv": "results/tables/stage18al_london14c_grouped_outcome_summary.csv",
+  "grouped_outcome_sha256": "4fad0dddc73bd2986723ebcc4eafcd02a90a23d634bbf3b657f6fc228af1d00d",
+  "limitations": {
+    "descriptive_groups_are_not_independent_observations": true,
+    "manuscript_modified": false,
+    "no_new_simulations": true,
+    "original_sources_modified": false,
+    "prior_results_modified": false,
+    "profile_attributes_not_independent_effects": true,
+    "real_vehicle_charging_observed": false
+  },
+  "profiles": {
+    "scenario_H": 16128,
+    "scenario_L": 16128,
+    "scenario_M": 16128
+  },
+  "scenario_rows": 48384,
+  "source_14c_engine_sha256": "0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359",
+  "source_14c_result_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "source_stage13a_sha256": "b5b61155c8f668a2a0ab64caa304f55383d84a4dc7c948fa938f70f5bbc2dffc",
+  "source_stage14b_sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+  "source_stage14c_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+  "source_stage18ak_sha256": "9d96e1f9329fb19d5ddc20cc6f397842c9e5ef0c9ee8a4af832eae6d3216d5c3",
+  "stage": "0.18AL",
+  "status": "LONDON_14C_48384_SOURCE_ROWS_AND_PHYSICAL_FACTOR_IDENTIFIABILITY_AUDITED"
+}

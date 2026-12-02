@@ -1,0 +1,5 @@
+city,annual_reliability_source,annual_saidi_min,annual_saifi,city_specific_psps_tract_in_postsr2b,observed_charger_outage_timeline,observed_disaster_road_closure_timeline
+san_francisco,EIA-861 PG&E utility-wide 2025,272.6,1.63,0,NOT_ESTABLISHED,NOT_ESTABLISHED
+seattle,EIA-861 City of Seattle utility 2025,157.8,1.038,NOT_APPLICABLE,NOT_ESTABLISHED,NOT_ESTABLISHED
+berlin,2025_CITY_RELEVANT_RELIABILITY_NOT_YET_ACQUIRED,,,NOT_APPLICABLE,NOT_ESTABLISHED,NOT_ESTABLISHED
+london,2025_CITY_RELEVANT_RELIABILITY_NOT_YET_ACQUIRED,,,NOT_APPLICABLE,NOT_ESTABLISHED,NOT_ESTABLISHED

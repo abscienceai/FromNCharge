@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "figure_count": 7,
+  "pdf_sha256": {
+    "fig01_study_workflow.pdf": "1464060c00dadbbb2b7e0d49495de7a98c23d47c087cf922c2152c2008577aba",
+    "fig02_measured_charge_profiles.pdf": "7b375d9f670ef74996806f043de1cdca976fade4207f18954cbbc5d9958322bc",
+    "fig03_london_local_risk_severity.pdf": "ecd0a401be385d3598fd7525fa2a2d9cedca48421c4c84f2d426076020d8210a",
+    "fig04_london_station_redistribution.pdf": "1626d96b00b58b0ce389601d49b9b13e9aed1a55d34622e19cc861516b6a1b4f",
+    "fig05_gain_tolerance_response.pdf": "5e1a8f8f2e51c6dd2c9163d7294c0ba7c09b3d40c5c7068fde318c4111a3402b",
+    "supp_raca_tradeoff.pdf": "41befeec774b601071695c2e84f62a4214ad76acb9ad1d778a2cd14fa3fcacbc",
+    "fig05_seattle_nominal_measured_threshold.pdf": "0251abb2b4a1ed86fbba6e3b5b54031ac7367d7a1c90b8ed20ebb9b3caccc048"
+  },
+  "source_sha256": {
+    "risk_csv": "c9b6235c830b14b75ebc177a3bfe7313f6e442ceb1eb991fa24a30324e9a119d",
+    "full206": "98d4b978bdcb968ba0b027cafa9729feb2ca63ace7a47ca28bf4a80e356d930e",
+    "relax_1_2": "c279a3678bce9bc21d5c1174902c0293bab5a4feeac9f496104046a24637e894",
+    "relax_5_10": "3c32e5cdd634db70d37e0a2e059f5423bb57550018c39fc650ff96aadff9aba6",
+    "independent_cpsat": "22d6ab87be6a71f83a9bb79ecb6fc7d32286456ef067a297f52fc12ec495ffea"
+  }
+}

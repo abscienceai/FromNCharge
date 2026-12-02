@@ -1,0 +1,99 @@
+{
+  "stage": "0.20C-1",
+  "validation": "REVIEW_REQUIRED",
+  "source": "results/tables/stage19l_seattle_holdout_event_decisions.csv.gz",
+  "source_sha256": "87fae369a41e1262fb5ce39d2f4fdea5d808384fc2a1964a3a0268dddfc476c1",
+  "source_columns": [
+    "road_mask_id",
+    "site_mask_id",
+    "incident_number",
+    "temporal_split",
+    "profile",
+    "initial_soc_fraction",
+    "scene_dwell_min",
+    "postincident_dc_opportunity",
+    "direct_nocharge_reserve_safe",
+    "reserve_safe_dc_arrival",
+    "capacity_eligible_dc_return",
+    "charge_required_kwh",
+    "nominal_battery_kwh",
+    "measured_session_p50_battery_kwh",
+    "nominal_direct_or_15min_feasible",
+    "measured_direct_or_p50_feasible",
+    "nominal_false_safe_p50",
+    "charge_essential_nominal_feasible",
+    "false_safe_reference_sessions_of_447",
+    "false_safe_reference_session_fraction",
+    "actual_emergency_ev_charging_observed"
+  ],
+  "field_mappings": {
+    "false_safe_p10": null,
+    "false_safe_p50": null,
+    "false_safe_p90": null,
+    "charge_essential_nominal_feasible": "charge_essential_nominal_feasible",
+    "direct_nocharge_reserve_safe": "direct_nocharge_reserve_safe",
+    "dc_stops_requiring_charge": null
+  },
+  "condition_columns": [
+    "profile",
+    "initial_soc_fraction",
+    "scene_dwell_min",
+    "road_mask_id",
+    "site_mask_id"
+  ],
+  "holdout_cells": 1462272,
+  "unique_holdout_incidents": 512,
+  "incident_cell_count_distribution": {
+    "minimum": 2856,
+    "maximum": 2856
+  },
+  "gate_results": {
+    "false_safe_p10": {
+      "cells": 0,
+      "unique_incidents": 0,
+      "unknown_flags": 0,
+      "validation": "NOT_AVAILABLE"
+    },
+    "false_safe_p50": {
+      "cells": 0,
+      "unique_incidents": 0,
+      "unknown_flags": 0,
+      "validation": "NOT_AVAILABLE"
+    },
+    "false_safe_p90": {
+      "cells": 0,
+      "unique_incidents": 0,
+      "unknown_flags": 0,
+      "validation": "NOT_AVAILABLE"
+    },
+    "charge_essential_nominal_feasible": {
+      "cells": 3212,
+      "unique_incidents": 46,
+      "unknown_flags": 0,
+      "validation": "PASS"
+    },
+    "direct_nocharge_reserve_safe": {
+      "cells": 835567,
+      "unique_incidents": 512,
+      "unknown_flags": 0,
+      "validation": "PASS"
+    },
+    "dc_stops_requiring_charge": {
+      "cells": 0,
+      "unique_incidents": 0,
+      "unknown_flags": 0,
+      "validation": "NOT_AVAILABLE"
+    }
+  },
+  "false_safe_by_incident": {
+    "10": {},
+    "50": {},
+    "90": {}
+  },
+  "limitations": [
+    "Scenario cells are not statistically independent missions.",
+    "The grid is researcher-defined.",
+    "Unique incident counts do not establish population risk.",
+    "Only existing event decisions are audited in this stage."
+  ]
+}

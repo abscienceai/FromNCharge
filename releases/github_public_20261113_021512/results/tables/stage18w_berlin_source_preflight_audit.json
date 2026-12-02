@@ -1,0 +1,587 @@
+{
+  "scientific_limits": {
+    "berlin_charger_operation_live_verified": false,
+    "berlin_incident_level_coordinates_verified": false,
+    "berlin_road_dc_counterfactuals_executed": false,
+    "berlin_vehicle_mission_energy_simulated": false,
+    "file_presence_not_equivalent_to_data_eligibility": true,
+    "manuscript_modified": false,
+    "old_results_modified": false,
+    "raw_sources_modified": false
+  },
+  "source_records": {
+    "berlin_chargers": {
+      "large_file_sha256_skipped": false,
+      "path": "data/raw/charging/berlin/bna_charging_snapshot.csv",
+      "schema": {
+        "columns": [
+          "Ladesäulenregister Bundesnetzagentur",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "delimiter": "';'",
+        "encoding": "utf-8-sig",
+        "first_two_rows": [
+          {
+            "": "",
+            "Ladesäulenregister Bundesnetzagentur": ""
+          },
+          {
+            "": "",
+            "Ladesäulenregister Bundesnetzagentur": "Hinweis: "
+          }
+        ],
+        "row_count": 116453
+      },
+      "sha256": "cdd8e38f1fa7e8512bd97caa8cf77e9f875436be1f8fe3fe1f2bd9789a504c5b",
+      "size_bytes": 55559083
+    },
+    "berlin_charging_road_snap": {
+      "large_file_sha256_skipped": false,
+      "path": "results/tables/berlin_charging_road_snap.csv",
+      "schema": {
+        "columns": [
+          "source_id",
+          "source_type",
+          "latitude",
+          "longitude",
+          "access_code",
+          "source_status",
+          "analysis_access_candidate",
+          "ac_ports",
+          "dc_ports",
+          "power_kw",
+          "commission_date",
+          "nearest_osm_node_id",
+          "straight_line_snap_m",
+          "snap_quality"
+        ],
+        "delimiter": "','",
+        "encoding": "utf-8-sig",
+        "first_two_rows": [
+          {
+            "ac_ports": "",
+            "access_code": "public_registry",
+            "analysis_access_candidate": "0",
+            "commission_date": "30.06.2023",
+            "dc_ports": "",
+            "latitude": "52.510055",
+            "longitude": "13.377592",
+            "nearest_osm_node_id": "13341406022",
+            "power_kw": "",
+            "snap_quality": "LE_150M",
+            "source_id": "BNA:csv_row_41713",
+            "source_status": "not_live_verified",
+            "source_type": "Normalladeeinrichtung",
+            "straight_line_snap_m": "19.82"
+          },
+          {
+            "ac_ports": "",
+            "access_code": "public_registry",
+            "analysis_access_candidate": "0",
+            "commission_date": "06.03.2023",
+            "dc_ports": "",
+            "latitude": "52.52742",
+            "longitude": "13.457838",
+            "nearest_osm_node_id": "4680947199",
+            "power_kw": "",
+            "snap_quality": "LE_150M",
+            "source_id": "BNA:csv_row_41714",
+            "source_status": "not_live_verified",
+            "source_type": "Schnellladeeinrichtung",
+            "straight_line_snap_m": "18.77"
+          }
+        ],
+        "row_count": 4953
+      },
+      "sha256": "7f512ae7fec51b214362ffeee1ca8a0c87c7644bf5aa826e52d7341eb1d90eb9",
+      "size_bytes": 670596
+    },
+    "berlin_daily": {
+      "large_file_sha256_skipped": false,
+      "path": "data/raw/berlin/BFw_mission_data_daily.csv",
+      "schema": {
+        "columns": [
+          "mission_created_date",
+          "mission_count_all",
+          "mission_count_ems",
+          "mission_count_ems_critical",
+          "mission_count_ems_critical_cpr",
+          "mission_count_fire",
+          "mission_count_technical_rescue",
+          "mission_count_rd1",
+          "mission_count_rd2",
+          "mission_count_rd3",
+          "mission_count_rd4",
+          "mission_count_rd5",
+          "response_time_ems_critical_mean",
+          "response_time_ems_critical_median",
+          "response_time_ems_critical_std",
+          "response_time_ems_critical_cpr_mean",
+          "response_time_ems_critical_cpr_median",
+          "response_time_ems_critical_cpr_std",
+          "response_time_fire_time_to_first_pump_mean",
+          "response_time_fire_time_to_first_pump_median",
+          "response_time_fire_time_to_first_pump_std",
+          "response_time_fire_time_to_first_ladder_mean",
+          "response_time_fire_time_to_first_ladder_median",
+          "response_time_fire_time_to_first_ladder_std",
+          "response_time_fire_time_to_full_crew_mean",
+          "response_time_fire_time_to_full_crew_median",
+          "response_time_fire_time_to_full_crew_std",
+          "response_time_technical_rescue_mean",
+          "response_time_technical_rescue_median",
+          "response_time_technical_rescue_std"
+        ],
+        "delimiter": "','",
+        "encoding": "utf-8-sig",
+        "first_two_rows": [
+          {
+            "mission_count_all": "2229",
+            "mission_count_ems": "1781",
+            "mission_count_ems_critical": "1019",
+            "mission_count_ems_critical_cpr": "22",
+            "mission_count_fire": "393",
+            "mission_count_rd1": "129",
+            "mission_count_rd2": "466",
+            "mission_count_rd3": "459",
+            "mission_count_rd4": "67",
+            "mission_count_rd5": "5",
+            "mission_count_technical_rescue": "55",
+            "mission_created_date": "2018-01-01",
+            "response_time_ems_critical_cpr_mean": "509.1764705882353",
+            "response_time_ems_critical_cpr_median": "489.0",
+            "response_time_ems_critical_cpr_std": "118.18800451722969",
+            "response_time_ems_critical_mean": "591.0940919037199",
+            "response_time_ems_critical_median": "560.0",
+            "response_time_ems_critical_std": "192.78287109269564",
+            "response_time_fire_time_to_first_ladder_mean": "905.5970149253732",
+            "response_time_fire_time_to_first_ladder_median": "803.0",
+            "response_time_fire_time_to_first_ladder_std": "339.0347286985237",
+            "response_time_fire_time_to_first_pump_mean": "668.6219512195122",
+            "response_time_fire_time_to_first_pump_median": "612.0",
+            "response_time_fire_time_to_first_pump_std": "291.7046761879941",
+            "response_time_fire_time_to_full_crew_mean": "842.2689999999999",
+            "response_time_fire_time_to_full_crew_median": "791.417",
+            "response_time_fire_time_to_full_crew_std": "164.1828128160801",
+            "response_time_technical_rescue_mean": "799.7209302325581",
+            "response_time_technical_rescue_median": "788.0",
+            "response_time_technical_rescue_std": "308.67006006424793"
+          },
+          {
+            "mission_count_all": "1240",
+            "mission_count_ems": "1164",
+            "mission_count_ems_critical": "987",
+            "mission_count_ems_critical_cpr": "17",
+            "mission_count_fire": "34",
+            "mission_count_rd1": "74",
+            "mission_count_rd2": "342",
+            "mission_count_rd3": "232",
+            "mission_count_rd4": "40",
+            "mission_count_rd5": "2",
+            "mission_count_technical_rescue": "42",
+            "mission_created_date": "2018-01-02",
+            "response_time_ems_critical_cpr_mean": "557.5294117647059",
+            "response_time_ems_critical_cpr_median": "510.0",
+            "response_time_ems_critical_cpr_std": "175.62179450706668",
+            "response_time_ems_critical_mean": "609.3820224719101",
+            "response_time_ems_critical_median": "569.0",
+            "response_time_ems_critical_std": "205.85133417088167",
+            "response_time_fire_time_to_first_ladder_mean": "585.5714285714286",
+            "response_time_fire_time_to_first_ladder_median": "594.0",
+            "response_time_fire_time_to_first_ladder_std": "131.21225988015428",
+            "response_time_fire_time_to_first_pump_mean": "530.5384615384615",
+            "response_time_fire_time_to_first_pump_median": "515.5",
+            "response_time_fire_time_to_first_pump_std": "107.75833360598364",
+            "response_time_fire_time_to_full_crew_mean": "690.2709333333333",
+            "response_time_fire_time_to_full_crew_median": "654.644",
+            "response_time_fire_time_to_full_crew_std": "112.56120548805352",
+            "response_time_technical_rescue_mean": "872.5277777777778",
+            "response_time_technical_rescue_median": "783.5",
+            "response_time_technical_rescue_std": "315.7925617608687"
+          }
+        ],
+        "row_count": 3225
+      },
+      "sha256": "d762c8513eca879d462702ed19fcc997a8ef21311dc0779b5b571124bef8f32d",
+      "size_bytes": 957059
+    },
+    "berlin_monthly": {
+      "large_file_sha256_skipped": false,
+      "path": "data/raw/berlin/BFw_mission_data_monthly.csv",
+      "schema": {
+        "columns": [
+          "mission_created_month",
+          "mission_count_all",
+          "mission_count_ems",
+          "mission_count_ems_critical",
+          "mission_count_ems_critical_cpr",
+          "mission_count_fire",
+          "mission_count_technical_rescue",
+          "mission_count_rd1",
+          "mission_count_rd2",
+          "mission_count_rd3",
+          "mission_count_rd4",
+          "mission_count_rd5",
+          "response_time_ems_critical_mean",
+          "response_time_ems_critical_median",
+          "response_time_ems_critical_std",
+          "response_time_ems_critical_cpr_mean",
+          "response_time_ems_critical_cpr_median",
+          "response_time_ems_critical_cpr_std",
+          "response_time_fire_time_to_first_pump_mean",
+          "response_time_fire_time_to_first_pump_median",
+          "response_time_fire_time_to_first_pump_std",
+          "response_time_fire_time_to_first_ladder_mean",
+          "response_time_fire_time_to_first_ladder_median",
+          "response_time_fire_time_to_first_ladder_std",
+          "response_time_fire_time_to_full_crew_mean",
+          "response_time_fire_time_to_full_crew_median",
+          "response_time_fire_time_to_full_crew_std",
+          "response_time_technical_rescue_mean",
+          "response_time_technical_rescue_median",
+          "response_time_technical_rescue_std"
+        ],
+        "delimiter": "','",
+        "encoding": "utf-8-sig",
+        "first_two_rows": [
+          {
+            "mission_count_all": "40698",
+            "mission_count_ems": "38114",
+            "mission_count_ems_critical": "32348",
+            "mission_count_ems_critical_cpr": "575",
+            "mission_count_fire": "1399",
+            "mission_count_rd1": "2297",
+            "mission_count_rd2": "10747",
+            "mission_count_rd3": "8015",
+            "mission_count_rd4": "1472",
+            "mission_count_rd5": "88",
+            "mission_count_technical_rescue": "1166",
+            "mission_created_month": "2018-01",
+            "response_time_ems_critical_cpr_mean": "524.7880085653105",
+            "response_time_ems_critical_cpr_median": "509.0",
+            "response_time_ems_critical_cpr_std": "132.011038139471",
+            "response_time_ems_critical_mean": "613.0043754700212",
+            "response_time_ems_critical_median": "575.0",
+            "response_time_ems_critical_std": "205.48094945100948",
+            "response_time_fire_time_to_first_ladder_mean": "688.8201634877385",
+            "response_time_fire_time_to_first_ladder_median": "644.5",
+            "response_time_fire_time_to_first_ladder_std": "218.9071151194156",
+            "response_time_fire_time_to_first_pump_mean": "608.2373913043479",
+            "response_time_fire_time_to_first_pump_median": "573.0",
+            "response_time_fire_time_to_first_pump_std": "198.17145435092183",
+            "response_time_fire_time_to_full_crew_mean": "760.6461710794302",
+            "response_time_fire_time_to_full_crew_median": "728.77",
+            "response_time_fire_time_to_full_crew_std": "156.0498312745763",
+            "response_time_technical_rescue_mean": "831.5272727272727",
+            "response_time_technical_rescue_median": "776.0",
+            "response_time_technical_rescue_std": "335.7204612617345"
+          },
+          {
+            "mission_count_all": "37116",
+            "mission_count_ems": "35023",
+            "mission_count_ems_critical": "30418",
+            "mission_count_ems_critical_cpr": "503",
+            "mission_count_fire": "980",
+            "mission_count_rd1": "2053",
+            "mission_count_rd2": "9971",
+            "mission_count_rd3": "7165",
+            "mission_count_rd4": "1409",
+            "mission_count_rd5": "103",
+            "mission_count_technical_rescue": "1097",
+            "mission_created_month": "2018-02",
+            "response_time_ems_critical_cpr_mean": "534.4162436548223",
+            "response_time_ems_critical_cpr_median": "512.5",
+            "response_time_ems_critical_cpr_std": "150.6922257817066",
+            "response_time_ems_critical_mean": "624.057181581743",
+            "response_time_ems_critical_median": "584.0",
+            "response_time_ems_critical_std": "210.5868779507653",
+            "response_time_fire_time_to_first_ladder_mean": "683.5610119047619",
+            "response_time_fire_time_to_first_ladder_median": "657.0",
+            "response_time_fire_time_to_first_ladder_std": "173.43262541012763",
+            "response_time_fire_time_to_first_pump_mean": "603.0767295597484",
+            "response_time_fire_time_to_first_pump_median": "586.0",
+            "response_time_fire_time_to_first_pump_std": "149.9628850787072",
+            "response_time_fire_time_to_full_crew_mean": "827.2728522954089",
+            "response_time_fire_time_to_full_crew_median": "769.343",
+            "response_time_fire_time_to_full_crew_std": "315.0438331933289",
+            "response_time_technical_rescue_mean": "810.9458563535911",
+            "response_time_technical_rescue_median": "741.0",
+            "response_time_technical_rescue_std": "325.5363415593446"
+          }
+        ],
+        "row_count": 107
+      },
+      "sha256": "590a1bc69c5c8929843ae768cbd42c1902f672bfab6e34b8bcce0380e8196691",
+      "size_bytes": 35452
+    },
+    "berlin_roads": {
+      "large_file_sha256_skipped": false,
+      "path": "data/processed/roads/berlin/berlin_roads.sqlite3",
+      "schema": {
+        "table_count": 6,
+        "tables": {
+          "node_rtree": {
+            "columns": [
+              {
+                "name": "osm_id",
+                "primary_key": false,
+                "type": "INT"
+              },
+              {
+                "name": "min_lon",
+                "primary_key": false,
+                "type": "REAL"
+              },
+              {
+                "name": "max_lon",
+                "primary_key": false,
+                "type": "REAL"
+              },
+              {
+                "name": "min_lat",
+                "primary_key": false,
+                "type": "REAL"
+              },
+              {
+                "name": "max_lat",
+                "primary_key": false,
+                "type": "REAL"
+              }
+            ],
+            "row_count_computed": false
+          },
+          "node_rtree_node": {
+            "columns": [
+              {
+                "name": "nodeno",
+                "primary_key": true,
+                "type": "INTEGER"
+              },
+              {
+                "name": "data",
+                "primary_key": false,
+                "type": ""
+              }
+            ],
+            "row_count_computed": false
+          },
+          "node_rtree_parent": {
+            "columns": [
+              {
+                "name": "nodeno",
+                "primary_key": true,
+                "type": "INTEGER"
+              },
+              {
+                "name": "parentnode",
+                "primary_key": false,
+                "type": ""
+              }
+            ],
+            "row_count_computed": false
+          },
+          "node_rtree_rowid": {
+            "columns": [
+              {
+                "name": "rowid",
+                "primary_key": true,
+                "type": "INTEGER"
+              },
+              {
+                "name": "nodeno",
+                "primary_key": false,
+                "type": ""
+              }
+            ],
+            "row_count_computed": false
+          },
+          "road_edges": {
+            "columns": [
+              {
+                "name": "edge_id",
+                "primary_key": true,
+                "type": "INTEGER"
+              },
+              {
+                "name": "osm_way_id",
+                "primary_key": false,
+                "type": "INTEGER"
+              },
+              {
+                "name": "segment_index",
+                "primary_key": false,
+                "type": "INTEGER"
+              },
+              {
+                "name": "from_node",
+                "primary_key": false,
+                "type": "INTEGER"
+              },
+              {
+                "name": "to_node",
+                "primary_key": false,
+                "type": "INTEGER"
+              },
+              {
+                "name": "length_m",
+                "primary_key": false,
+                "type": "REAL"
+              },
+              {
+                "name": "highway",
+                "primary_key": false,
+                "type": "TEXT"
+              },
+              {
+                "name": "oneway_tag",
+                "primary_key": false,
+                "type": "TEXT"
+              },
+              {
+                "name": "maxspeed_tag",
+                "primary_key": false,
+                "type": "TEXT"
+              },
+              {
+                "name": "bridge_tag",
+                "primary_key": false,
+                "type": "TEXT"
+              },
+              {
+                "name": "tunnel_tag",
+                "primary_key": false,
+                "type": "TEXT"
+              }
+            ],
+            "row_count_computed": false
+          },
+          "road_nodes": {
+            "columns": [
+              {
+                "name": "osm_id",
+                "primary_key": true,
+                "type": "INTEGER"
+              },
+              {
+                "name": "lon",
+                "primary_key": false,
+                "type": "REAL"
+              },
+              {
+                "name": "lat",
+                "primary_key": false,
+                "type": "REAL"
+              }
+            ],
+            "row_count_computed": false
+          }
+        }
+      },
+      "sha256": "11fe6b67a095eaa4aa3a3611a0af92db6bf93130d46b1d54d473fa756b2c329d",
+      "size_bytes": 141996032
+    },
+    "berlin_source_audit": {
+      "large_file_sha256_skipped": false,
+      "path": "results/tables/berlin_source_audit.json",
+      "sha256": "f675dcdc9ce5cc102453232b436e7abc34252378576c1fca0de4b766ab7c6001",
+      "size_bytes": 726,
+      "top_level_keys": [
+        "artificial_records_generated",
+        "data_type",
+        "dataset",
+        "first_month",
+        "flag_rule",
+        "last_month",
+        "possible_incomplete_months",
+        "project",
+        "raw_file",
+        "record_count",
+        "sha256",
+        "snapshot_utc",
+        "source_url"
+      ]
+    },
+    "london_18v2_audit": {
+      "large_file_sha256_skipped": false,
+      "path": "results/tables/stage18v2_london_actual_schema_reconciliation_audit.json",
+      "sha256": "ceec9b483b1dcd5633e750a4fcd0c158faec5e4c8d66a24c4726bc915ed2e7e3",
+      "size_bytes": 2604,
+      "top_level_keys": [
+        "holdout_pairs_per_scenario",
+        "masks",
+        "measured_source_labels",
+        "method_limits",
+        "refit_vs_frozen_mean_pp",
+        "refit_vs_frozen_sign_counts",
+        "reserve_policy_labels",
+        "scenario_file",
+        "scenario_level_nocharge_arithmetic_checked",
+        "scenario_rows",
+        "scenario_sha256",
+        "source_16cb_audit_sha256",
+        "source_16cc_audit_sha256",
+        "source_16d_audit_sha256",
+        "source_18s_audit_sha256",
+        "source_18u_audit_sha256",
+        "stage",
+        "station_aggregates_reconciled",
+        "station_column_map",
+        "station_file",
+        "station_level_nocharge_aggregation_performed",
+        "station_outcome_rows",
+        "station_sha256",
+        "status",
+        "summary_csv",
+        "summary_sha256"
+      ]
+    }
+  },
+  "stage": "0.18W",
+  "status": "BERLIN_REAL_SOURCE_SCHEMAS_AND_LONDON_LINEAGE_INVENTORIED",
+  "verified_london_18v2_audit_sha256": "ceec9b483b1dcd5633e750a4fcd0c158faec5e4c8d66a24c4726bc915ed2e7e3"
+}

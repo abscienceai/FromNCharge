@@ -1,0 +1,24 @@
+{
+  "joint_events_checked": 121856,
+  "manuscript_original_updated": false,
+  "paired_0_90_event_comparisons": 21504,
+  "paired_csv": "results/tables/stage18o_seattle_dc_loss_source_shift_paired.csv",
+  "paired_mechanism_rows": 42,
+  "paired_sha256": "0d33bc157b060fd79975f5ab0d1500f4f4f860819e7c8332aa692be2b1814501",
+  "previous_results_modified": false,
+  "raw_sources_modified": false,
+  "scientific_limitation": "Fixed pilot; no live charger status, charge delivery or postcharge completion",
+  "stage": "0.18O",
+  "status": "SEATTLE_PAIRED_DC_SOURCE_SHIFT_AND_TURKISH_RESULTS_DRAFT_AUDITED",
+  "turkish_latex_draft": "results/manuscript/stage18o_seattle_validated_results_TR_draft.tex",
+  "turkish_latex_draft_sha256": "e51872ed9fe4c6f88b441dcfcec154cf252114e01ffdfdeb4e56337dfc0b1ee1",
+  "upstream_audit_sha256": {
+    "g": "a8620fe8b10485bf1e00a1bada6f103e183d199e755184681730675a3635079a",
+    "h": "48680caacb825fce0484434b0945788126fe563eac318c8d9ff16101e8717fb5",
+    "j": "79b848eb6dbc0581c7f28038f74bed99d3c906f86816ac02fbc1a3493fdb187e",
+    "k": "0df567162084e88abc28b14755431824b94fb2cc16d231bbf3b140241a4198c6",
+    "l": "9e26076385276d8abf3830ee071e8d0348d21a20c82bbe19e4b26da6ad673e84",
+    "m": "6523f1ca427192b6573102f55a3a3064611806d040fa14ed695aa30a09942c96",
+    "n": "8ec6d9d0e5bdde22df38101937688a4ac66ab44f7c7947b7baba4ba4e2a003ed"
+  }
+}

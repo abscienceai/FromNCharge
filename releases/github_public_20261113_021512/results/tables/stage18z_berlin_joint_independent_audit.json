@@ -1,0 +1,32 @@
+{
+  "contrasts": 18,
+  "example": {
+    "excess_vs_additive_nodes": 6416,
+    "joint_loss": 18284,
+    "road_loss_bp": 50,
+    "road_only_loss": 11815,
+    "road_rep": 1,
+    "site_loss_percent": 90,
+    "site_only_loss": 53,
+    "site_rep": 1
+  },
+  "interaction_max": 6416,
+  "interaction_min": 0,
+  "limitations": {
+    "actual_charger_usable": false,
+    "csv_reconciled": true,
+    "full_road_dijkstra_independently_rerun": false,
+    "manuscript_modified": false,
+    "observed_cascading_failures": false,
+    "observed_emergency_missions": false,
+    "prior_data_modified": false
+  },
+  "source_18x_audit_sha256": "9074300a401aa370a112f9dcca4c459bd4853c04203f8fc59579dcb632325cd6",
+  "source_18x_csv_sha256": "12eca0e2dec0b7387c7643b16ad471197b76b3539c5e7a3df67030dff1e7ad4a",
+  "source_18y_audit_sha256": "2fdbc2c81cde47f4a7898f02e99f9932d81f85df86fecfa9b4babd07c4b86f41",
+  "source_18y_csv_sha256": "3ff6d00afbf0a90fc61ce7e8c0ff4b28bb77846b4be30f362167232efb720b65",
+  "source_out_csv": "results/tables/stage18z_berlin_interaction_18_pairs.csv",
+  "source_out_sha256": "70a5990f65d8562add4120c2a1e89324d6da3a229d2e1baf3f1f86c0ba38013a",
+  "stage": "0.18Z",
+  "status": "BERLIN_35_CSV_JOINT_CELLS_AND_18_INTERACTION_CONTRASTS_RECONCILED"
+}

@@ -1,0 +1,115 @@
+deployed_station,mobilisation_rows,official_station,easting,northing,valid_grid,status
+Soho,10119,Soho,529857,180943,True,unique_name_match
+Paddington,8510,Paddington,526152,181698,True,unique_name_match
+Lambeth,7900,Lambeth,530519,178762,True,unique_name_match
+North Kensington,7865,North Kensington,524129,181840,True,unique_name_match
+West Hampstead,6945,West Hampstead,525395,185192,True,unique_name_match
+Hammersmith,6837,Hammersmith,523370,178974,True,unique_name_match
+Brixton,6701,Brixton,531422,175558,True,unique_name_match
+Kentish Town,6533,Kentish Town,528935,185398,True,unique_name_match
+Euston,6378,Euston,529774,182632,True,unique_name_match
+Tottenham,6243,Tottenham,533680,189940,True,unique_name_match
+Croydon,5662,Croydon,532006,165012,True,unique_name_match
+Stoke Newington,5615,Stoke Newington,533396,186590,True,unique_name_match
+Shoreditch,5502,Shoreditch,532912,182583,True,unique_name_match
+Ilford,5353,Ilford,544975,186886,True,unique_name_match
+Chelsea,5294,Chelsea,527144,178055,True,unique_name_match
+Plumstead,5125,Plumstead,545308,178571,True,unique_name_match
+Dagenham,5044,Dagenham,549610,186704,True,unique_name_match
+Homerton,5003,Homerton,535728,185107,True,unique_name_match
+West Norwood,4917,West Norwood,531822,171359,True,unique_name_match
+Bethnal Green,4840,Bethnal Green,535132,182783,True,unique_name_match
+Kensington,4831,Kensington,525716,179770,True,unique_name_match
+Tooting,4798,Tooting,527799,172578,True,unique_name_match
+Islington,4719,Islington,531701,184079,True,unique_name_match
+Norbury,4638,Norbury,530758,169202,True,unique_name_match
+Fulham,4443,Fulham,525033,176974,True,unique_name_match
+Walthamstow,4429,Walthamstow,536654,189715,True,unique_name_match
+Whitechapel,4410,Whitechapel,534054,181352,True,unique_name_match
+Southall,4405,Southall,512903,180403,True,unique_name_match
+Poplar,4248,Poplar,537874,180976,True,unique_name_match
+Holloway,4240,Holloway,530689,186423,True,unique_name_match
+Hendon,4207,Hendon,522811,189269,True,unique_name_match
+Dowgate,4206,Dowgate,532630,180736,True,unique_name_match
+Northolt,4132,Northolt,513830,185249,True,unique_name_match
+Stratford,4104,Stratford,539560,184675,True,unique_name_match
+Hornsey,3992,Hornsey,529838,189178,True,unique_name_match
+Barking,3974,Barking,544993,183329,True,unique_name_match
+Hillingdon,3930,Hillingdon,507462,182601,True,unique_name_match
+Peckham,3892,Peckham,533583,176745,True,unique_name_match
+Feltham,3873,Feltham,510290,174708,True,unique_name_match
+East Greenwich,3843,East Greenwich,540498,178387,True,unique_name_match
+Heston,3821,Heston,515160,176417,True,unique_name_match
+Plaistow,3808,Plaistow,541084,182189,True,unique_name_match
+Clapham,3801,Clapham,529234,175632,True,unique_name_match
+Wandsworth,3764,Wandsworth,525054,174592,True,unique_name_match
+Old Kent Road,3747,Old Kent Road,533845,178213,True,unique_name_match
+Stanmore,3707,Stanmore,517994,190797,True,unique_name_match
+Enfield,3704,Enfield,534836,197513,True,unique_name_match
+Wembley,3689,Wembley,517685,185011,True,unique_name_match
+Sutton,3642,Sutton,524620,164847,True,unique_name_match
+Finchley,3616,Finchley,526201,190362,True,unique_name_match
+Bromley,3560,Bromley,540392,169485,True,unique_name_match
+Willesden,3449,Willesden,522376,184302,True,unique_name_match
+Edmonton,3446,Edmonton,533753,193814,True,unique_name_match
+Lewisham,3428,Lewisham,538127,174995,True,unique_name_match
+New Cross,3393,New Cross,535575,176768,True,unique_name_match
+East Ham,3281,East Ham,542799,182496,True,unique_name_match
+Woodside,3275,Woodside,534950,166974,True,unique_name_match
+Acton,3242,Acton,519679,180078,True,unique_name_match
+Battersea,3134,Battersea,527261,175825,True,unique_name_match
+Shadwell,3051,Shadwell,535006,180901,True,unique_name_match
+Greenwich,3038,Greenwich,538051,176878,True,unique_name_match
+Ealing,3037,Ealing,517100,180585,True,unique_name_match
+Forest Hill,3004,Forest Hill,535961,173319,True,unique_name_match
+Leytonstone,2994,Leytonstone,539332,186557,True,unique_name_match
+Dockhead,2904,Dockhead,534001,179740,True,unique_name_match
+Beckenham,2883,Beckenham,536808,169500,True,unique_name_match
+Harrow,2767,Harrow,513275,189257,True,unique_name_match
+Twickenham,2715,Twickenham,514955,171980,True,unique_name_match
+Deptford,2691,Deptford,536612,178048,True,unique_name_match
+Chiswick,2667,Chiswick,520280,178266,True,unique_name_match
+Lee Green,2611,Lee Green,539929,174972,True,unique_name_match
+Wimbledon,2576,Wimbledon,525437,170042,True,unique_name_match
+Leyton,2563,Leyton,537566,186780,True,unique_name_match
+Southgate,2546,Southgate,529704,194072,True,unique_name_match
+Sidcup,2527,Sidcup,545708,171862,True,unique_name_match
+Mitcham,2469,Mitcham,527209,168066,True,unique_name_match
+Hayes,2468,Hayes,508969,178444,True,unique_name_match
+Park Royal,2448,Park Royal,520444,183306,True,unique_name_match
+Wallington,2439,Wallington,529017,164215,True,unique_name_match
+Orpington,2399,Orpington,547013,165800,True,unique_name_match
+Eltham,2287,Eltham,543204,174418,True,unique_name_match
+Richmond,2273,Richmond,519233,175671,True,unique_name_match
+Millwall,2244,Millwall,537132,179827,True,unique_name_match
+Bexley,2202,Bexley,549705,175770,True,unique_name_match
+Erith,2162,Erith,549828,178494,True,unique_name_match
+Kingston,2076,Kingston,517821,171403,True,unique_name_match
+Romford,2039,Romford,551180,190566,True,unique_name_match
+Hornchurch,1992,Hornchurch,554002,187413,True,unique_name_match
+Woodford,1990,Woodford,540250,192000,True,unique_name_match
+Mill Hill,1989,Mill Hill,521725,192147,True,unique_name_match
+Surbiton,1976,Surbiton,518510,167285,True,unique_name_match
+Barnet,1845,Barnet,525607,195840,True,unique_name_match
+New Malden,1841,New Malden,522157,168132,True,unique_name_match
+Addington,1741,Addington,537692,163268,True,unique_name_match
+Harold Hill,1701,Harold Hill,554101,1911780,False,unique_name_match
+Heathrow,1682,Heathrow,507113,176816,True,unique_name_match
+Ruislip,1648,Ruislip,508404,188886,True,unique_name_match
+Chingford,1646,Chingford,538194,194198,True,unique_name_match
+Purley,1630,Purley,530719,160856,True,unique_name_match
+Hainault,1320,Hainault,545820,191811,True,unique_name_match
+Wennington,1167,Wennington,554197,180915,True,unique_name_match
+Biggin Hill,504,Biggin Hill,541862,159133,True,unique_name_match
+Surrey,6,,,,False,unmatched
+Buckinghamshire,2,,,,False,unmatched
+Watford,1,,,,False,unmatched
+Thamesside,1,,,,False,unmatched
+NULL,1,,,,False,unmatched
+Loughton,1,,,,False,unmatched
+Gerrards Cross,1,,,,False,unmatched
+Fordbridge,1,,,,False,unmatched
+Essex,1,,,,False,unmatched
+Esher,1,,,,False,unmatched
+Epsom,1,,,,False,unmatched
+Borehamwood,1,,,,False,unmatched

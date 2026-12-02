@@ -1,0 +1,92 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.9D",
+  "utc": "2026-11-07T21:37:59.327586+00:00",
+  "synthetic_records_created": false,
+  "epfl": {
+    "status": "DIAGNOSED",
+    "connectors": {
+      "CCS1": {
+        "registered_session_keys": 1129,
+        "observed_session_keys": 1129,
+        "exact_key_matches": 1129,
+        "unmatched_observed_keys": 0,
+        "registered_without_observed_key": 0,
+        "measurement_rows": 36184,
+        "id_found_on_other_connector": 0,
+        "registered_id_samples": [
+          "278",
+          "897",
+          "958",
+          "1046",
+          "1095"
+        ],
+        "unmatched_observed_samples": [],
+        "missing_observation_samples": [],
+        "cross_connector_samples": []
+      },
+      "CCS2": {
+        "registered_session_keys": 749,
+        "observed_session_keys": 749,
+        "exact_key_matches": 0,
+        "unmatched_observed_keys": 749,
+        "registered_without_observed_key": 749,
+        "measurement_rows": 25632,
+        "id_found_on_other_connector": 749,
+        "registered_id_samples": [
+          "1342",
+          "1352",
+          "1450",
+          "1655",
+          "1229"
+        ],
+        "unmatched_observed_samples": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "missing_observation_samples": [
+          "1130",
+          "1131",
+          "1132",
+          "1133",
+          "1134",
+          "1135",
+          "1136",
+          "1137"
+        ],
+        "cross_connector_samples": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    },
+    "automatic_id_remapping": false,
+    "source_records_modified": false
+  },
+  "kit_hf": {
+    "doi": "10.5281/zenodo.17866847",
+    "expected_bytes": 22382024820,
+    "expected_md5": "dc692e948cb53e0362553be6a64a972a",
+    "destination": "/home/msoylu/alper/FromNCharge/data/raw/energy/kit/ev-charging_hf.parquet",
+    "new_server": true,
+    "attempts": 2,
+    "resumed_requests": 0,
+    "restarted_requests": 0,
+    "status": "DOWNLOADED_VERIFIED",
+    "actual_bytes": 22382024820,
+    "sha256": "6289e51e01ee0227eddf791bf3f8146531609f5693a21cdc7f8cb67de11bc174",
+    "downloaded_again": true
+  }
+}

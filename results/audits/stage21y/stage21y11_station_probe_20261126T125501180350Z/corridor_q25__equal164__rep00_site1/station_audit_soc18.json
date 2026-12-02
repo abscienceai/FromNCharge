@@ -1,0 +1,41 @@
+{
+  "mask": "corridor_q25__equal164__rep00",
+  "rep": 1,
+  "soc": 0.18,
+  "outcome_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "outcome_changes": [],
+  "station_details": [
+    {
+      "station": "Kensington",
+      "standard_site": 70,
+      "minimax_site": 71,
+      "frozen_train": 43,
+      "standard_train": 43,
+      "minimax_train": 43,
+      "frozen_holdout": 5,
+      "standard_holdout": 5,
+      "minimax_holdout": 5,
+      "train_delta": 0,
+      "holdout_delta": 0,
+      "standard_loss": 0,
+      "minimax_loss": 0
+    },
+    {
+      "station": "Paddington",
+      "standard_site": 71,
+      "minimax_site": 70,
+      "frozen_train": 71,
+      "standard_train": 71,
+      "minimax_train": 71,
+      "frozen_holdout": 16,
+      "standard_holdout": 16,
+      "minimax_holdout": 16,
+      "train_delta": 0,
+      "holdout_delta": 0,
+      "standard_loss": 0,
+      "minimax_loss": 0
+    }
+  ],
+  "standard_worst_stations": [],
+  "minimax_worst_stations": []
+}

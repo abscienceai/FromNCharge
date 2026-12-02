@@ -1,0 +1,73 @@
+{
+  "stage": "0.21W",
+  "status": "PASS",
+  "scope": "Selected retrospective boundary-stress condition",
+  "training_gain_budgets": [
+    0,
+    2,
+    7
+  ],
+  "train_only_minimax": true,
+  "holdout_used_for_selection": false,
+  "holdout_evaluation_exploratory": true,
+  "cost_tolerance_checked_after_solution": true,
+  "cost_budget_is_optimization_constraint": false,
+  "source_files_modified": false,
+  "results": {
+    "baseline": {
+      "train_gain": 6657,
+      "training_worst_station_loss": 75,
+      "training_completion_cost": 2838.476585384625,
+      "holdout_frozen_total": 1591,
+      "holdout_standard_total": 1594,
+      "holdout_standard_worst_loss": 11
+    },
+    "frontier": [
+      {
+        "allowed_training_gain_gap": 0,
+        "minimum_train_loss_cap": 75,
+        "achieved_training_gain": 6657,
+        "actual_training_gain_gap": 0,
+        "train_worst_station_loss": 75,
+        "train_gross_station_loss": 81,
+        "training_completion_cost": 2838.476585384625,
+        "cost_within_stage21t_limit": true,
+        "holdout_total_feasible": 1594,
+        "holdout_worst_station_loss": 11,
+        "holdout_gross_station_loss": 11,
+        "changed_station_sites_vs_standard": 0,
+        "changed_slots_vs_standard": 14
+      },
+      {
+        "allowed_training_gain_gap": 2,
+        "minimum_train_loss_cap": 4,
+        "achieved_training_gain": 6655,
+        "actual_training_gain_gap": 2,
+        "train_worst_station_loss": 4,
+        "train_gross_station_loss": 6,
+        "training_completion_cost": 2837.0554362879857,
+        "cost_within_stage21t_limit": true,
+        "holdout_total_feasible": 1593,
+        "holdout_worst_station_loss": 0,
+        "holdout_gross_station_loss": 0,
+        "changed_station_sites_vs_standard": 2,
+        "changed_slots_vs_standard": 24
+      },
+      {
+        "allowed_training_gain_gap": 7,
+        "minimum_train_loss_cap": 4,
+        "achieved_training_gain": 6655,
+        "actual_training_gain_gap": 2,
+        "train_worst_station_loss": 4,
+        "train_gross_station_loss": 6,
+        "training_completion_cost": 2837.0554362879857,
+        "cost_within_stage21t_limit": true,
+        "holdout_total_feasible": 1593,
+        "holdout_worst_station_loss": 0,
+        "holdout_gross_station_loss": 0,
+        "changed_station_sites_vs_standard": 2,
+        "changed_slots_vs_standard": 24
+      }
+    ]
+  }
+}

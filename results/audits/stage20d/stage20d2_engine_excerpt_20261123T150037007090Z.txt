@@ -1,0 +1,168 @@
+0085 
+0086 def exact(valid, finish, slots, gain):
+0087     n, m = valid.shape
+0088     if m == 0:
+0089         return np.full(n, -1, int), np.full(n, -1, int)
+0090 
+0091     permitted = valid & (gain[:, slots] > 0)
+0092     objective = np.where(
+0093         permitted,
+0094         -10000. * gain[:, slots] + finish,
+0095         1e12
+0096     )
+0097     rr, cc = linear_sum_assignment(
+0098         np.hstack((objective, np.zeros((n, n))))
+0099     )
+0100     take = cc < m
+0101     r, c = rr[take], cc[take]
+0102 
+0103     if np.any(~permitted[r, c]):
+0104         raise ValueError('Invalid assignment')
+0105 
+0106     sel = np.full(n, -1, int)
+0107     sidx = np.full(n, -1, int)
+0108     sel[r] = slots[c]
+0109     sidx[r] = c
+0110 
+0111     chk, count, score, cost = strict_assignment(
+0112         valid, finish, slots, gain
+0113     )
+0114     if not (
+0115         np.array_equal(chk, sel)
+0500 
+0501         retained = np.flatnonzero(keep)
+0502 
+0503         for ports in (1, 2):
+0504             old_valid, old_finish, old_slots = slot_matrix(
+0505                 out0, back0, retained, ports
+0506             )
+0507             valid, finish, slots = slot_matrix(
+0508                 out1, back1, retained, ports
+0509             )
+0510 
+0511             if not np.array_equal(old_slots, slots):
+0512                 raise ValueError('Paired capacity slots moved')
+0513 
+0514             for pname, soc in (
+0515                 ('scenario_M', .15),
+0516                 ('scenario_H', .25)
+0517             ):
+0518                 source = 'EPFL'
+0519                 policy = 'physical_nonnegative'
+0520 
+0521                 old_train = gains_by_site(
+0522                     original[('train_jan_sep', pname, soc)],
+0523                     profiles[pname], soc, medians[source],
+0524                     out0, back0, policy
+0525                 )
+0526                 old_test = gains_by_site(
+0527                     original[('holdout_oct_dec', pname, soc)],
+0528                     profiles[pname], soc, medians[source],
+0529                     out0, back0, policy
+0530                 )
+0531                 new_train = gains_by_site(
+0532                     new[('train_jan_sep', pname, soc)],
+0533                     profiles[pname], soc, medians[source],
+0534                     out1, back1, policy
+0535                 )
+0536                 new_test = gains_by_site(
+0537                     new[('holdout_oct_dec', pname, soc)],
+0538                     profiles[pname], soc, medians[source],
+0539                     out1, back1, policy
+0540                 )
+0541 
+0542                 old_sel, slot_sel = exact(
+0543                     old_valid, old_finish,
+0544                     old_slots, old_train
+0545                 )
+0546                 ref_sel, _ = exact(
+0547                     valid, finish, slots, new_train
+0548                 )
+0549 
+0550                 old_gain = totals(old_test, old_sel)
+0551                 frozen = totals(new_test, old_sel)
+0552 
+0553                 for i, sl in enumerate(slot_sel):
+0554                     if sl >= 0 and not valid[i, sl]:
+0555                         frozen[i] = 0
+0556 
+0557                 ref_gain = totals(new_test, ref_sel)
+0558 
+0559                 ob = original[
+0560                     ('holdout_oct_dec', pname, soc)
+0561                 ]['baseline']
+0562                 nb = new[
+0563                     ('holdout_oct_dec', pname, soc)
+0564                 ]['baseline']
+0565 
+0566                 old_n = int(ob.sum())
+0567                 new_n = int(nb.sum())
+0568                 old_f = int((ob + old_gain).sum())
+0569                 fr = int((nb + frozen).sum())
+0570                 re = int((nb + ref_gain).sum())
+0570                 re = int((nb + ref_gain).sum())
+0571 
+0572                 if not (
+0573                     0 <= new_n <= fr <= old_f <= 3096
+0574                     and new_n <= re <= 3096
+0575                 ):
+0576                     raise ValueError(
+0577                         'Feasibility monotonicity broken'
+0578                     )
+0579 
+0580                 pilot.append(dict(
+0581                     mask_id=mid,
+0582                     road_variant=maskrow['road_variant'],
+0583                     site_loss_fraction=float(loss),
+0584                     site_replicate=int(rep),
+0585                     site_seed=int(seed),
+0586                     ports_per_site=ports,
+0587                     vehicle_profile=pname,
+0588                     starting_soc=soc,
+0589                     measured_source=source,
+0590                     reserve_policy=policy,
+0591                     holdout_pairs=3096,
+0592                     unreachable_pairs=unreachable,
+0593                     old_nocharge_feasible=old_n,
+0594                     new_nocharge_feasible=new_n,
+0595                     old_charging_feasible=old_f,
+0596                     frozen_charging_feasible=fr,
+0597                     refitted_charging_feasible=re,
+0598                     frozen_vs_old_pp=round(
+0599                         100 * (fr - old_f) / 3096, 6
+0600                     ),
+0601                     refit_vs_old_pp=round(
+0602                         100 * (re - old_f) / 3096, 6
+0603                     ),
+0604                     refit_vs_frozen_pp=round(
+0605                         100 * (re - fr) / 3096, 6
+0606                     ),
+0607                     holdout_used_for_fit=0,
+0608                     observed_outage=0
+0609                 ))
+0610 
+0611                 for i, name in enumerate(names):
+0612                     by_station.append(dict(
+0613                         mask_id=mid,
+0614                         site_loss_fraction=float(loss),
+0615                         site_replicate=int(rep),
+0616                         ports_per_site=ports,
+0617                         vehicle_profile=pname,
+0618                         station_name=name,
+0619                         holdout_pairs=sum(
+0620                             split == 'holdout'
+0621                             for _, split in ids[name]
+0622                         ),
+0623                         old_feasible=int(
+0624                             ob[i] + old_gain[i]
+0625                         ),
+0626                         frozen_feasible=int(
+0627                             nb[i] + frozen[i]
+0628                         ),
+0629                         refitted_feasible=int(
+0630                             nb[i] + ref_gain[i]
+0631                         )
+0632                     ))
+0633 
+0634         print(
+0635             '[LIVE] Completed site mask:',

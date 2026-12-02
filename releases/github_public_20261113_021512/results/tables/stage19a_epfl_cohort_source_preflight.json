@@ -1,0 +1,351 @@
+{
+  "engine_sources": {
+    "london": {
+      "path": "src/simulation/stage14c_energy_capacity.py",
+      "relevant_lines": {
+        "count": 28,
+        "first_25": [
+          [
+            25,
+            "GROUPS = ('EPFL_ALL', 'KIT_AC')"
+          ],
+          [
+            28,
+            "QUANTILES = (('p10', 0.1), ('median', 0.5), ('p90', 0.9))"
+          ],
+          [
+            85,
+            "if c['input_stage13b_windows_sha256'] != b['windows_csv_sha256']:"
+          ],
+          [
+            96,
+            "measured = check_csv(b, 'windows_csv', 'windows_csv_sha256')"
+          ],
+          [
+            273,
+            "session = row['session_key']"
+          ],
+          [
+            275,
+            "key = (source, session)"
+          ],
+          [
+            278,
+            "raise ValueError('Duplicate measured session')"
+          ],
+          [
+            296,
+            "if source == 'EPFL_DC_AC_INPUT':"
+          ],
+          [
+            297,
+            "groups['EPFL_ALL'].append((e11, e50))"
+          ],
+          [
+            300,
+            "groups['KIT_AC'].append((e11, e50))"
+          ],
+          [
+            306,
+            "('EPFL_ALL', 'epfl'),"
+          ],
+          [
+            307,
+            "('KIT_AC', 'kit')"
+          ],
+          [
+            310,
+            "'sessions_with_15min_window'"
+          ],
+          [
+            326,
+            "quant = np.quantile("
+          ],
+          [
+            328,
+            "[q[1] for q in QUANTILES]"
+          ],
+          [
+            332,
+            "QUANTILES[i][0]: float(quant[i])"
+          ],
+          [
+            333,
+            "for i in range(len(QUANTILES))"
+          ],
+          [
+            550,
+            "for quantile, _ in QUANTILES:"
+          ],
+          [
+            551,
+            "ac = energy[source][str(power)][quantile]"
+          ],
+          [
+            606,
+            "source, power, quantile, policy"
+          ],
+          [
+            698,
+            "source, power, quantile, policy"
+          ],
+          [
+            757,
+            "'measured_charging_sessions':"
+          ],
+          [
+            760,
+            "'energy_quantile': quantile,"
+          ],
+          [
+            761,
+            "'ac_energy_15min_kwh': round(ac, 6),"
+          ],
+          [
+            853,
+            "'measured_energy_quantiles': energy,"
+          ]
+        ]
+      },
+      "sha256": "0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359"
+    },
+    "seattle": {
+      "path": "src/simulation/stage18r_seattle_measured_window_completion.py",
+      "relevant_lines": {
+        "count": 95,
+        "first_25": [
+          [
+            4,
+            "Counterfactual completion under measured EPFL session-median AC inputs,"
+          ],
+          [
+            24,
+            "R2 = T / 'stage17r2_sf_epfl_coverage_correction_audit.json'"
+          ],
+          [
+            35,
+            "Q = T / 'stage18q_epfl_measured_15min_coverage_audit.json'"
+          ],
+          [
+            37,
+            "SESS = T / 'stage18r_epfl_session_median_15min_energy.csv'"
+          ],
+          [
+            39,
+            "SUMMARY = T / 'stage18r_seattle_measured_window_completion_summary.csv'"
+          ],
+          [
+            40,
+            "AUDIT = T / 'stage18r_seattle_measured_window_completion_audit.json'"
+          ],
+          [
+            118,
+            "'EPFL_VERIFIED_SESSION_15MIN_MEASURED_AC_WINDOW_COVERAGE_AUDITED'"
+          ],
+          [
+            122,
+            "'SF_EPFL_EXPLICIT_COVERAGE_CORRECTED_COMPARISON_AUDITED'"
+          ],
+          [
+            150,
+            "q['verified_crosswalk_sessions'] != 1878"
+          ],
+          [
+            151,
+            "or q['complete_15min_windows'] != 751"
+          ],
+          [
+            153,
+            "raise RuntimeError('EPFL Q population changed')"
+          ],
+          [
+            168,
+            "# Each verified charging session is one reference unit."
+          ],
+          [
+            169,
+            "session_path = checked("
+          ],
+          [
+            170,
+            "ROOT / q['session_csv'], q['session_sha256']"
+          ],
+          [
+            172,
+            "window_path = checked("
+          ],
+          [
+            173,
+            "ROOT / q['window_csv'], q['window_sha256']"
+          ],
+          [
+            177,
+            "for row in csv_lines(session_path):"
+          ],
+          [
+            180,
+            "row['observed_session_id']"
+          ],
+          [
+            183,
+            "raise RuntimeError('Duplicate measured session')"
+          ],
+          [
+            186,
+            "windows = defaultdict(list)"
+          ],
+          [
+            187,
+            "n_windows = 0"
+          ],
+          [
+            189,
+            "for row in csv_lines(window_path):"
+          ],
+          [
+            192,
+            "row['observed_session_id']"
+          ],
+          [
+            197,
+            "or row['official_session_id']"
+          ],
+          [
+            198,
+            "!= coverage[key]['official_session_id']"
+          ]
+        ]
+      },
+      "sha256": "fdd4ef1b8a661f5b0cf900f11a81d836e80fa5d7707198c1e9f41d6dae9b0021"
+    }
+  },
+  "london_accepted_session_counts": {
+    "EPFL_ALL": 1650,
+    "KIT_AC": 18
+  },
+  "london_measured_energy_groups": {
+    "EPFL_ALL|11|median": "2.75",
+    "EPFL_ALL|11|p10": "2.566667",
+    "EPFL_ALL|11|p90": "2.75",
+    "EPFL_ALL|5E+1|median": "12.5",
+    "EPFL_ALL|5E+1|p10": "10.30585",
+    "EPFL_ALL|5E+1|p90": "12.5",
+    "KIT_AC|11|median": "1.449634",
+    "KIT_AC|11|p10": "0.615076",
+    "KIT_AC|11|p90": "1.557637",
+    "KIT_AC|5E+1|median": "1.449634",
+    "KIT_AC|5E+1|p10": "0.615076",
+    "KIT_AC|5E+1|p90": "1.559367"
+  },
+  "manuscript_modified": false,
+  "nominal_vs_measured_mission_replay_completed": false,
+  "prior_results_modified": false,
+  "protocol_path": "results/reports/stage19a_preregistered_comparisons.md",
+  "protocol_sha256": "d07916f22ef455059c78159d8a136001f95de70813fabeacc473f3906ead631d",
+  "raw_modified": false,
+  "seattle_epfl_unique_session_medians_as_reported_in_18aj": 447,
+  "session_id_crosswalk_completed": false,
+  "source14c_audit_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+  "source14c_result_path": "results/tables/stage14c_energy_capacity_coupling.csv",
+  "source14c_result_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "source14c_rows": 48384,
+  "source18aj_audit_sha256": "d9d66764a14fef9333e4bd8c224f80a060c112e85f75074ad0ebfdb3f4d2f0bc",
+  "source18ar_audit_sha256": "79705e0ca817d29d5a0cc1bf0f5794a99f93621666c6f9d1a41659448fc943a2",
+  "source_related_candidate_total": 23,
+  "source_related_file_candidates_first80": [
+    {
+      "path": "data/processed/energy/epfl_observed_ccs_power.csv",
+      "size_bytes": 3589137
+    },
+    {
+      "path": "data/raw/energy/epfl_dc/Measurement_data.xlsx",
+      "size_bytes": 23558382
+    },
+    {
+      "path": "data/raw/energy/epfl_dc/Session_data.xlsx",
+      "size_bytes": 204514
+    },
+    {
+      "path": "results/tables/epfl_ccs_session_linkage.csv",
+      "size_bytes": 145666
+    },
+    {
+      "path": "results/tables/epfl_temporal_candidates.csv",
+      "size_bytes": 179197
+    },
+    {
+      "path": "results/tables/epfl_verified_session_crosswalk.csv",
+      "size_bytes": 115365
+    },
+    {
+      "path": "results/tables/stage09b_energy_audit.json",
+      "size_bytes": 11315
+    },
+    {
+      "path": "results/tables/stage09c_energy_linkage.json",
+      "size_bytes": 1542
+    },
+    {
+      "path": "results/tables/stage09d_hf_epfl_diagnostic.json",
+      "size_bytes": 2325
+    },
+    {
+      "path": "results/tables/stage09e_temporal_alignment.json",
+      "size_bytes": 9091
+    },
+    {
+      "path": "results/tables/stage09f_verified_energy.json",
+      "size_bytes": 4444
+    },
+    {
+      "path": "results/tables/stage17r2_sf_epfl_coverage_correction_audit.json",
+      "size_bytes": 2239
+    },
+    {
+      "path": "results/tables/stage17r2_sf_epfl_coverage_qc.csv",
+      "size_bytes": 181045
+    },
+    {
+      "path": "results/tables/stage17r2_sf_epfl_reference_energy_comparison.csv",
+      "size_bytes": 1133
+    },
+    {
+      "path": "results/tables/stage17r_sf_epfl_15min_envelope_audit.json",
+      "size_bytes": 2792
+    },
+    {
+      "path": "results/tables/stage17r_sf_epfl_measured_window_qc.csv",
+      "size_bytes": 212613
+    },
+    {
+      "path": "results/tables/stage18ai_eta080_epfl_session_median_15min_energy.csv",
+      "size_bytes": 17034
+    },
+    {
+      "path": "results/tables/stage18ai_eta090_epfl_session_median_15min_energy.csv",
+      "size_bytes": 17067
+    },
+    {
+      "path": "results/tables/stage18ai_eta095_epfl_session_median_15min_energy.csv",
+      "size_bytes": 17098
+    },
+    {
+      "path": "results/tables/stage18q_epfl_measured_15min_coverage_audit.json",
+      "size_bytes": 2827
+    },
+    {
+      "path": "results/tables/stage18q_epfl_nonoverlap_15min_ac_input_windows.csv",
+      "size_bytes": 63072
+    },
+    {
+      "path": "results/tables/stage18q_epfl_verified_session_sampling_coverage.csv",
+      "size_bytes": 166076
+    },
+    {
+      "path": "results/tables/stage18r_epfl_session_median_15min_energy.csv",
+      "size_bytes": 17067
+    }
+  ],
+  "stage": "0.19A",
+  "status": "EPFL_TWO_COHORT_SOURCE_AND_DECISION_PROTOCOL_PREFLIGHT_COMPLETE"
+}

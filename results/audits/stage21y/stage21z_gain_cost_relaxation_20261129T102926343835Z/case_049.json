@@ -1,0 +1,24 @@
+{
+  "identity": [
+    "corridor_q25__equal164__rep06",
+    0.9,
+    1,
+    2,
+    "scenario_H",
+    0.25
+  ],
+  "baseline_classification": "AVOIDABLE_ALL_VALID_EDGES",
+  "input_sha256": "2388c329a38f657ca64e3fdbddc8c0550bb00cc33b2116cd882a896f65a0b824",
+  "scenarios": {
+    "GAIN_MINUS_5_BASE_COST": {
+      "classification": "AVOIDABLE",
+      "inferred_by_set_inclusion": true,
+      "reason": "Baseline feasible witness remains feasible"
+    },
+    "GAIN_MINUS_10_BASE_COST": {
+      "classification": "AVOIDABLE",
+      "inferred_by_set_inclusion": true,
+      "reason": "Baseline feasible witness remains feasible"
+    }
+  }
+}

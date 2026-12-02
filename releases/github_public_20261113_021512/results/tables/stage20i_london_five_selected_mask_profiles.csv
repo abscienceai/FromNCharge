@@ -1,0 +1,6 @@
+loss_unit,loss_fraction,replicate,vehicle_profile,training_configuration_count,holdout_configuration_count,jan_sep_train_protected_minus_reoptimized_sum,train_chosen_policy,holdout_protected_minus_reoptimized_sum,holdout_hybrid_minus_reoptimized_sum,holdout_reoptimized_adverse_configurations,holdout_hybrid_adverse_configurations,holdout_protected_wins_configurations,holdout_reoptimized_wins_configurations,holdout_train_and_holdout_policy_preference_agree,distinct_real_emergency_missions
+record,0.90,3,scenario_H,48,48,296,protected,-6,-6,2,0,2,10,NO,NOT_ESTIMATED
+record,0.90,3,scenario_L,48,48,132,protected,18,18,14,0,14,0,YES,NOT_ESTIMATED
+record,0.90,4,scenario_L,48,48,2,protected,-4,-4,0,0,0,4,NO,NOT_ESTIMATED
+road_node_proxy,0.90,4,scenario_L,48,48,18,protected,10,10,10,0,10,0,YES,NOT_ESTIMATED
+road_node_proxy,0.90,7,scenario_L,48,48,10,protected,12,12,12,0,12,0,YES,NOT_ESTIMATED

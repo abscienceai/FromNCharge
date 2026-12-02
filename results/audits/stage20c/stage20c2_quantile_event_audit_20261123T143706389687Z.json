@@ -1,0 +1,88 @@
+{
+  "stage": "0.20C-2",
+  "validation": "PASS",
+  "reference_quantiles_kwh": {
+    "p10": 4.3351516,
+    "p50": 7.601917,
+    "p90": 9.847786800000002
+  },
+  "input_sha256": {
+    "results/tables/stage19l_seattle_holdout_event_decisions.csv.gz": "87fae369a41e1262fb5ce39d2f4fdea5d808384fc2a1964a3a0268dddfc476c1",
+    "results/tables/stage18r_epfl_session_median_15min_energy.csv": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+    "results/tables/stage19m_p50_false_safe_cases.csv": "432d20dc4e2066fc094ac917659db0e8344ece26719ab03b6d52b5f001ca7784"
+  },
+  "checks": {
+    "all_cells": true,
+    "unique_incidents": true,
+    "fixed_cells_per_incident": true,
+    "charge_essential_count": true,
+    "charge_essential_unique_incidents": true,
+    "direct_feasible_count": true,
+    "nominal_feasible_count": true,
+    "measured_p50_feasible_count": true,
+    "false_safe_counts": true,
+    "p50_case_count": true,
+    "p50_case_ids_match": true,
+    "no_internal_inconsistencies": true
+  },
+  "gate_cells": {
+    "postincident_dc_opportunity": 1370112,
+    "reserve_safe_dc_arrival": 761883,
+    "capacity_eligible_dc_return": 761883,
+    "direct_nocharge_reserve_safe": 835567,
+    "nominal_direct_or_15min_feasible": 838779,
+    "measured_direct_or_p50_feasible": 838777,
+    "charge_essential_nominal_feasible": 3212,
+    "nominal_false_safe_p50": 2
+  },
+  "gate_unique_incidents": {
+    "postincident_dc_opportunity": 512,
+    "reserve_safe_dc_arrival": 512,
+    "capacity_eligible_dc_return": 512,
+    "direct_nocharge_reserve_safe": 512,
+    "nominal_direct_or_15min_feasible": 512,
+    "measured_direct_or_p50_feasible": 512,
+    "charge_essential_nominal_feasible": 46,
+    "nominal_false_safe_p50": 1
+  },
+  "false_safe_cells": {
+    "p10": 109,
+    "p50": 2,
+    "p90": 1
+  },
+  "false_safe_distinct_incidents": {
+    "p10": 2,
+    "p50": 1,
+    "p90": 1
+  },
+  "false_safe_by_incident": {
+    "p10": {
+      "F250162485": 99,
+      "F250148413": 10
+    },
+    "p50": {
+      "F250162485": 2
+    },
+    "p90": {
+      "F250162485": 1
+    }
+  },
+  "distinct_incidents_with_at_least_0p5_kwh_margin": {
+    "p10": [
+      "F250148413",
+      "F250162485"
+    ],
+    "p50": [
+      "F250162485"
+    ],
+    "p90": []
+  },
+  "near_threshold_cells_1e_minus5_kwh": {},
+  "internal_inconsistencies": {},
+  "notes": [
+    "Scenario cells are not independent missions.",
+    "The 46 incidents are eligible somewhere in the defined scenario grid.",
+    "P10/P50/P90 are descriptive energy quantiles, not mission failure probabilities.",
+    "Historical routing and energy inputs were not changed."
+  ]
+}

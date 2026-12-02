@@ -1,0 +1,109 @@
+{
+  "stage": "0.21U",
+  "status": "PASS",
+  "scope": "One extreme boundary-sensitive London pilot",
+  "mask_id": "corridor_q75__equal164__rep00",
+  "site_loss": 0.9,
+  "site_replicate": 1,
+  "ports": 1,
+  "profile": "scenario_M",
+  "soc": 0.15,
+  "sampler": {
+    "random_seed": 20261125,
+    "jitter_scales_seconds": [
+      50.0,
+      250.0,
+      1000.0,
+      5000.0
+    ],
+    "draws_per_scale": 40,
+    "train_gain_max_gap_pairs": 7,
+    "training_completion_cost_relative_tolerance": 0.05,
+    "candidate_selection_uses_holdout": false,
+    "uniform_over_feasible_assignments": false
+  },
+  "results": {
+    "baseline": {
+      "train_gain": 6657,
+      "train_completion_cost": 2838.476585384625,
+      "holdout_frozen_total": 1591,
+      "holdout_standard_total": 1594,
+      "holdout_standard_worst_station_loss": 11,
+      "holdout_standard_gross_station_loss": 11
+    },
+    "generation": {
+      "attempts": 160,
+      "same_as_standard": 0,
+      "higher_train_gain": 0,
+      "below_near_gain": 0,
+      "cost_too_high": 0,
+      "accepted_duplicate": 0,
+      "accepted_exact": 147,
+      "accepted_near_only": 13
+    },
+    "equal_training_gain": {
+      "unique_candidates": 147,
+      "worst_station_loss_min": 11,
+      "worst_station_loss_median": 11.0,
+      "worst_station_loss_max": 11,
+      "holdout_total_min": 1594,
+      "holdout_total_median": 1594.0,
+      "holdout_total_max": 1594,
+      "fewer_local_losses_than_standard": 0,
+      "at_least_standard_holdout_total_and_less_local_loss": 0
+    },
+    "near_training_gain": {
+      "unique_candidates": 13,
+      "worst_station_loss_min": 11,
+      "worst_station_loss_median": 11.0,
+      "worst_station_loss_max": 11,
+      "holdout_total_min": 1592,
+      "holdout_total_median": 1593.0,
+      "holdout_total_max": 1595,
+      "fewer_local_losses_than_standard": 0,
+      "at_least_standard_holdout_total_and_less_local_loss": 0
+    },
+    "structural_diversity": {
+      "equal_training_gain": {
+        "candidate_count": 147,
+        "distinct_slot_assignments": 147,
+        "distinct_station_site_assignments": 8,
+        "distinct_train_gain_vectors": 2,
+        "distinct_holdout_gain_vectors": 1,
+        "distinct_holdout_loss_vectors": 1,
+        "same_station_sites_as_standard": 28,
+        "site_changes_min": 0,
+        "site_changes_median": 2.0,
+        "site_changes_max": 4
+      },
+      "near_training_gain": {
+        "candidate_count": 13,
+        "distinct_slot_assignments": 13,
+        "distinct_station_site_assignments": 11,
+        "distinct_train_gain_vectors": 6,
+        "distinct_holdout_gain_vectors": 4,
+        "distinct_holdout_loss_vectors": 3,
+        "same_station_sites_as_standard": 0,
+        "site_changes_min": 2,
+        "site_changes_median": 4.0,
+        "site_changes_max": 7
+      },
+      "all_accepted": {
+        "candidate_count": 160,
+        "distinct_slot_assignments": 160,
+        "distinct_station_site_assignments": 19,
+        "distinct_train_gain_vectors": 8,
+        "distinct_holdout_gain_vectors": 4,
+        "distinct_holdout_loss_vectors": 3,
+        "same_station_sites_as_standard": 28,
+        "site_changes_min": 0,
+        "site_changes_median": 2.0,
+        "site_changes_max": 7
+      }
+    }
+  },
+  "candidate_count": 160,
+  "candidate_csv": "results/audits/stage21u/stage21u_site_assignment_candidates_20261125T192536189389Z.csv",
+  "source_stage21h_sha256": "eaef2f91c23bd73e1cd60319e50aae30fb2403689784bbc026ef4ecd6c78d297",
+  "historical_inputs_unchanged": true
+}

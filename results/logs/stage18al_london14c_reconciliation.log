@@ -1,0 +1,26 @@
+========== FROMNCHARGE STAGE 0.18AL ==========
+14C_SHA256_AND_48384_ROWS: VERIFIED
+14C_CSV_COLUMNS: ["cohort", "loss_unit", "loss_fraction", "replicate", "ports_per_proxy_assumed", "assigned_stations_from_14b", "energy_reachable_assigned_stations", "net_positive_precharge_stations", "vehicle_profile_assumed", "initial_soc_assumed", "reserve_policy", "measured_charging_group", "measured_charging_sessions", "power_cap_kw", "energy_quantile", "ac_energy_15min_kwh", "assumed_battery_energy_eta_090_kwh", "service_limit_minutes_assumed", "scene_minutes_assumed", "mission_deadline_minutes_assumed", "real_station_incident_pairs", "no_precharge_feasible_pairs", "service_constrained_feasible_pairs", "no_precharge_feasible_fraction", "service_constrained_feasible_fraction", "gain_percentage_points", "mission_pair_gain_count", "interpretation"]
+14C_EXAMPLE_ROW: {"ac_energy_15min_kwh": "2.566667", "assigned_stations_from_14b": "101", "assumed_battery_energy_eta_090_kwh": "2.31", "cohort": "all_2025", "energy_quantile": "p10", "energy_reachable_assigned_stations": "101", "gain_percentage_points": "3.9624", "initial_soc_assumed": "0.15", "interpretation": "COUNTERFACTUAL_OPTIONAL_PRE_EVENT_CHARGING", "loss_fraction": "0.0", "loss_unit": "record", "measured_charging_group": "EPFL_ALL", "measured_charging_sessions": "1650", "mission_deadline_minutes_assumed": "120", "mission_pair_gain_count": "653", "net_positive_precharge_stations": "99", "no_precharge_feasible_fraction": "0.938471", "no_precharge_feasible_pairs": "15466", "ports_per_proxy_assumed": "1", "power_cap_kw": "11", "real_station_incident_pairs": "16480", "replicate": "1", "reserve_policy": "physical_nonnegative", "scene_minutes_assumed": "30", "service_constrained_feasible_fraction": "0.978095", "service_constrained_feasible_pairs": "16119", "service_limit_minutes_assumed": "60.0", "vehicle_profile_assumed": "scenario_L"}
+14C_EXAMPLE_ROW: {"ac_energy_15min_kwh": "2.566667", "assigned_stations_from_14b": "101", "assumed_battery_energy_eta_090_kwh": "2.31", "cohort": "all_2025", "energy_quantile": "p10", "energy_reachable_assigned_stations": "101", "gain_percentage_points": "3.9624", "initial_soc_assumed": "0.15", "interpretation": "COUNTERFACTUAL_OPTIONAL_PRE_EVENT_CHARGING", "loss_fraction": "0.0", "loss_unit": "record", "measured_charging_group": "EPFL_ALL", "measured_charging_sessions": "1650", "mission_deadline_minutes_assumed": "120", "mission_pair_gain_count": "653", "net_positive_precharge_stations": "99", "no_precharge_feasible_fraction": "0.938471", "no_precharge_feasible_pairs": "15466", "ports_per_proxy_assumed": "1", "power_cap_kw": "11", "real_station_incident_pairs": "16480", "replicate": "1", "reserve_policy": "reserve_at_every_leg", "scene_minutes_assumed": "30", "service_constrained_feasible_fraction": "0.978095", "service_constrained_feasible_pairs": "16119", "service_limit_minutes_assumed": "60.0", "vehicle_profile_assumed": "scenario_L"}
+14C_PROFILE_COUNTS: {'scenario_L': 16128, 'scenario_M': 16128, 'scenario_H': 16128}
+14C_PHYSICAL_FACTOR_IDENTIFIABILITY: battery_kwh_assumed {"in_14c_csv": false, "within_profile_variation": "NOT_DETERMINABLE_FROM_THIS_CSV", "causal_effect_established": false}
+14C_PHYSICAL_FACTOR_IDENTIFIABILITY: traction_kwh_per_km_assumed {"in_14c_csv": false, "within_profile_variation": "NOT_DETERMINABLE_FROM_THIS_CSV", "causal_effect_established": false}
+14C_PHYSICAL_FACTOR_IDENTIFIABILITY: scene_aux_kw_assumed {"in_14c_csv": false, "within_profile_variation": "NOT_DETERMINABLE_FROM_THIS_CSV", "causal_effect_established": false}
+14C_PHYSICAL_FACTOR_IDENTIFIABILITY: arrival_reserve_soc_fraction_assumed {"in_14c_csv": false, "within_profile_variation": "NOT_DETERMINABLE_FROM_THIS_CSV", "causal_effect_established": false}
+14C_NUMERIC_OUTCOME_CANDIDATES: ['no_precharge_feasible_fraction', 'service_constrained_feasible_fraction']
+14C_DESCRIPTIVE_GROUPING_COLUMNS: ['vehicle_profile_assumed', 'measured_charging_group', 'energy_quantile', 'loss_fraction', 'initial_soc_assumed']
+14C_OUTCOME_NUMERIC: no_precharge_feasible_fraction VALID: 48384 INVALID_OR_EMPTY: 0
+14C_OUTCOME_NUMERIC: service_constrained_feasible_fraction VALID: 48384 INVALID_OR_EMPTY: 0
+========== FINAL STAGE 0.18AL ==========
+STATUS: LONDON_14C_48384_SOURCE_ROWS_AND_PHYSICAL_FACTOR_IDENTIFIABILITY_AUDITED
+SOURCE_14C_ROWS: 48384 COLUMNS: 28
+PHYSICAL_FACTORS_REVIEWED: 4
+DESCRIPTIVE_GROUPS: 432 OUTCOMES: 2
+INVENTORY_STATUS: CREATED SHA256: fe311c58648520b941d3bd2e6f93544bac62ce8b6cd62198e66f7c30dd9c1559
+GROUPED_STATUS: CREATED SHA256: 4fad0dddc73bd2986723ebcc4eafcd02a90a23d634bbf3b657f6fc228af1d00d
+AUDIT_STATUS: CREATED SHA256: 389521cd43f997a5b0c22c5772182d70c3be7cddb50c609b5b71566652667c72
+RAW_DATA_MODIFIED: NO
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

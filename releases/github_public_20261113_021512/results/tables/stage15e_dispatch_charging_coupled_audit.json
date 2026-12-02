@@ -1,0 +1,32 @@
+{
+  "stage": "0.15E",
+  "status": "FULL_DISPATCH_CHARGING_COUPLING_VERIFIED",
+  "created_utc": "2026-11-08T04:33:42.429059+00:00",
+  "stations": 101,
+  "observed_station_incident_pairs": 16480,
+  "holdout_station_incident_pairs": 3096,
+  "train_station_incident_pairs": 13384,
+  "road_cases": 5,
+  "site_loss_masks": 8,
+  "scenario_rows": 640,
+  "original_stage15a_exact_reproductions": 640,
+  "stage15d_nocharge_reference_checks": 40,
+  "source_stage15a_audit_sha256": "ea2651a0433cc63daec4d693984cb3731ce6242301583d3dbc07d72100a178aa",
+  "source_stage15d_audit_sha256": "89617788b19730017ca6f2d5719e6a791050fb3fc21ca5c74b2c19a0a60aa3db",
+  "road_matrix_max_error_metres": 0.0004999984485039022,
+  "results_csv": "results/tables/stage15e_dispatch_charging_coupled.csv",
+  "results_sha256": "352cd106da22e3bb3b10a553243c34fcf26e507c6eb22ff83f1cdf39a8fc4b01",
+  "model_conditions": [
+    "Historical 2025 dispatch baseline with modeled detour time.",
+    "2026 unverified charger location proxies.",
+    "Train-only pre-event charger assignment; frozen and refitted variants.",
+    "Hypothetical simultaneous charging requests, service slots, battery reserves.",
+    "EPFL/KIT passenger EV energy transferred to hypothetical emergency EVs.",
+    "No observed charger outages, road closures or actual electric fire missions.",
+    "Repeated station-incident pairs are not independent events.",
+    "Stage15D decimal-rounded route diagnostics reused for disrupted mission thresholds."
+  ],
+  "raw_sources_modified": false,
+  "manuscript_modified": false,
+  "previous_results_modified": false
+}

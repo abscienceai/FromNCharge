@@ -1,0 +1,30 @@
+{
+  "stage": "0.16B",
+  "status": "ROAD_TOPOLOGY_AND_PAIRED_MECHANISMS_VERIFIED",
+  "utc": "2026-11-08T06:02:28.721363+00:00",
+  "stations": 101,
+  "holdout_pairs": 3096,
+  "road_variants": 6,
+  "scenario_cells_reused": 624,
+  "paired_decomposition_groups": 80,
+  "exact_stage16a_summary_checks": 80,
+  "stage15d_incident_geometry_checks": 3096,
+  "original_mission_distance_max_error_m": 0.0,
+  "original_station_site_matrix_max_error_m": 0.0004999984485039022,
+  "source_stage16a_audit_sha256": "bbedd98b2011d3ea7898ebaef0e03c1adbe36649117e9d6ed08f1acc26034b07",
+  "network_csv": "results/tables/stage16b_road_network_diagnostics.csv",
+  "network_sha256": "1b29ba600876aa4624a0637ed30c1c97ca255db4772cbe68216ef865655985ae",
+  "mechanisms_csv": "results/tables/stage16b_paired_road_mechanisms.csv",
+  "mechanisms_sha256": "8a086918733bc918aefe728a8d6e3f78061ba25392bc731c9c5957ce8f1d4228",
+  "limitations": [
+    "Road sets are constructed corridor scenarios, not observed failures.",
+    "Degrees and detours are descriptions, not causal explanations.",
+    "Five closure sets do not establish a population relationship with corridor position.",
+    "Loss masks are fixed descriptive draws, not independent outage-rate observations.",
+    "Real operational status of charger proxies is unverified.",
+    "Vehicle and route timing assumptions are hypothetical."
+  ],
+  "raw_sources_modified": false,
+  "earlier_results_modified": false,
+  "manuscript_modified": false
+}

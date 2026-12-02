@@ -1,0 +1,133 @@
+{
+  "stage": "0.13C",
+  "status": "EMPIRICAL_TRANSFER_ANALYSIS_COMPLETED",
+  "created_utc": "2026-11-08T02:12:24.891707+00:00",
+  "empirical_mission_pair_count": 16480,
+  "original_scenarios_reproduced": 432,
+  "source_specific_scenario_rows": 1728,
+  "charging_groups": {
+    "EPFL_ALL": {
+      "session_count": 1650,
+      "ac_15min_cap11_kwh_p10_p50_p90": [
+        2.566667,
+        2.75,
+        2.75
+      ],
+      "ac_15min_cap50_kwh_p10_p50_p90": [
+        10.30585,
+        12.5,
+        12.5
+      ],
+      "assumed_battery_gain_cap11_kwh_p10_p50_p90": [
+        2.31,
+        2.475,
+        2.475
+      ],
+      "assumed_battery_gain_cap50_kwh_p10_p50_p90": [
+        9.275265,
+        11.25,
+        11.25
+      ]
+    },
+    "EPFL_CCS1": {
+      "session_count": 990,
+      "ac_15min_cap11_kwh_p10_p50_p90": [
+        2.566667,
+        2.75,
+        2.75
+      ],
+      "ac_15min_cap50_kwh_p10_p50_p90": [
+        10.782079,
+        12.5,
+        12.5
+      ],
+      "assumed_battery_gain_cap11_kwh_p10_p50_p90": [
+        2.31,
+        2.475,
+        2.475
+      ],
+      "assumed_battery_gain_cap50_kwh_p10_p50_p90": [
+        9.703871,
+        11.25,
+        11.25
+      ]
+    },
+    "EPFL_CCS2": {
+      "session_count": 660,
+      "ac_15min_cap11_kwh_p10_p50_p90": [
+        2.566667,
+        2.75,
+        2.75
+      ],
+      "ac_15min_cap50_kwh_p10_p50_p90": [
+        9.555093,
+        12.433258,
+        12.5
+      ],
+      "assumed_battery_gain_cap11_kwh_p10_p50_p90": [
+        2.31,
+        2.475,
+        2.475
+      ],
+      "assumed_battery_gain_cap50_kwh_p10_p50_p90": [
+        8.599584,
+        11.189932,
+        11.25
+      ]
+    },
+    "KIT_AC": {
+      "session_count": 18,
+      "ac_15min_cap11_kwh_p10_p50_p90": [
+        0.615076,
+        1.449634,
+        1.557637
+      ],
+      "ac_15min_cap50_kwh_p10_p50_p90": [
+        0.615076,
+        1.449634,
+        1.559367
+      ],
+      "assumed_battery_gain_cap11_kwh_p10_p50_p90": [
+        0.553569,
+        1.304671,
+        1.401873
+      ],
+      "assumed_battery_gain_cap50_kwh_p10_p50_p90": [
+        0.553569,
+        1.304671,
+        1.40343
+      ]
+    }
+  },
+  "measured_original_source_counts": {
+    "epfl_sessions": 1650,
+    "kit_sessions": 18
+  },
+  "assumed_ac_to_battery_efficiency": 0.9,
+  "pre_event_charge_minutes": 15.0,
+  "input_stage13a_audit_sha256": "b5b61155c8f668a2a0ab64caa304f55383d84a4dc7c948fa938f70f5bbc2dffc",
+  "input_stage13b_audit_sha256": "438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e",
+  "input_stage13a_roundtrip_sha256": "8c22d58169bcfbe3ac37fe2e4f49f276588ae0ba1857ca8b28d826a615d0144a",
+  "input_stage13a_sensitivity_sha256": "01d40369ce3187a2ae9f13da81f2761f306683f847f4fdff1c209d37fa49aca9",
+  "input_stage13b_windows_sha256": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+  "output_csv": "results/tables/stage13c_empirical_transfer_sensitivity.csv",
+  "output_csv_sha256": "bf46f22a3e4af0759541c7850812d3fc627f3e616e182638600180ab3b0b6e62",
+  "uncertainty_definition": "P10/median/P90 are descriptive percentiles across observed charging-session windows hypothetically applied to fixed real missions. They are not statistical confidence intervals.",
+  "limitations": [
+    "EPFL and KIT technologies are different and are not pooled.",
+    "No observed electric emergency vehicle charging.",
+    "Measured AC input is not measured battery-side energy.",
+    "90% AC-to-battery efficiency is an assumption.",
+    "Clipping a measured profile does not validate charger control.",
+    "KIT low-power charging does not validate 50 kW charging.",
+    "Charging is assumed possible before the emergency call.",
+    "No depot-level backup power or charger access verified.",
+    "Return travel time is predicted, not observed.",
+    "No observed mission completion, road failure or charger outage.",
+    "Repeated station-incident pairs are not independent vehicles."
+  ],
+  "raw_energy_files_modified": false,
+  "existing_road_graphs_modified": false,
+  "synthetic_empirical_records_generated": false,
+  "counterfactual_scenario_outputs_generated": true
+}

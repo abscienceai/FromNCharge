@@ -1,0 +1,428 @@
+{
+  "stage": "0.12B",
+  "generated_utc": "2026-11-08T00:14:57.647238+00:00",
+  "input_manifest_sha256": "baea9bff31fff78787a9e20c62ab224006f751779c01dad68e55fffca6e65d38",
+  "tasks": {
+    "san_francisco_permits": {
+      "status": "SOURCE_DATES_REPAIRED",
+      "source_sha256": "4c1d481973d30c492e8bb7278b62cbcdd34d9f169c515e101c929e64941ff7c9",
+      "start_column": "start_dt",
+      "end_column": "end_dt",
+      "counts": {
+        "source_rows": 4006,
+        "parsed_date_pairs": 4006,
+        "valid_date_intervals": 4006,
+        "interval_start_year_2027": 2529,
+        "interval_start_year_2026": 1477
+      },
+      "date_formats": {
+        "start_YMD_NUM": 4006,
+        "end_YMD_NUM": 4006
+      },
+      "unparsed_examples": [],
+      "candidate_csv": "results/tables/stage12b_san_francisco_2025_permit_candidates.csv",
+      "candidate_sha256": "9967bf0406e4ebe0e71c4491666d15accee720bf1f1db475b8a10ec1a1badfd8",
+      "historical_completeness": "NOT_ESTABLISHED",
+      "disaster_caused_closure": "NOT_ESTABLISHED",
+      "observed_vehicle_blockage": "NOT_ESTABLISHED"
+    },
+    "seattle_permits": {
+      "status": "SOURCE_DATES_REPAIRED",
+      "source_sha256": "325f580f0b7e43db190b0bfa01e403daacd178909a675c7f2ea7b56506c86dfc",
+      "start_column": "start_date",
+      "end_column": "end_date",
+      "counts": {
+        "source_rows": 59,
+        "parsed_date_pairs": 58,
+        "valid_date_intervals": 58,
+        "interval_start_year_2026": 50,
+        "unparsed_date_pairs": 1,
+        "interval_start_year_2027": 8
+      },
+      "date_formats": {
+        "start_Y_MON_D": 58,
+        "end_Y_MON_D": 58,
+        "start_UNSUPPORTED_FORMAT": 1,
+        "end_UNSUPPORTED_FORMAT": 1
+      },
+      "unparsed_examples": [
+        {
+          "start": "2924 Jun 16 12:00:00 AM",
+          "end": "2924 Jun 16 12:00:00 AM"
+        }
+      ],
+      "candidate_csv": "results/tables/stage12b_seattle_2025_permit_candidates.csv",
+      "candidate_sha256": "b9965df59052e2d0c9f78f93320bc36085e67aefeaba4f2578a3aa602e28cdcd",
+      "historical_completeness": "NOT_ESTABLISHED",
+      "disaster_caused_closure": "NOT_ESTABLISHED",
+      "observed_vehicle_blockage": "NOT_ESTABLISHED"
+    },
+    "eia_2025_utility": {
+      "status": "UTILITY_YEAR_ROWS_EXTRACTED",
+      "source_sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396",
+      "workbook_member": "Reliability_2025.xlsx",
+      "workbook_member_sha256": "44384751553f4d6b17723331a8e68b03c166ad2e7a81b97659ae08d79fe91e45",
+      "sheet": "Reliability_States",
+      "year_counts": {
+        "2025": 976,
+        "CAIDI = SAIDI / SAIFI.\nMED- Major Event Days.\nMINUS LOS- Minus Loss of Supply.\nMomentary Interruptions: \"L\" = less than 1 minute, \"F\" = five minutes or less and \"O\" = other.": 1
+      },
+      "ca_wa_rows": 57,
+      "target_utilities": [
+        {
+          "utility_id": "14328",
+          "utility_name": "Pacific Gas & Electric Co.",
+          "state": "CA",
+          "data_year": "2025",
+          "ownership": "Investor Owned",
+          "saidi_all_with_major_days_min_per_year": 272.6,
+          "saifi_all_with_major_days_per_year": 1.63,
+          "caidi_all_with_major_days_min_per_interruption": 167.23926,
+          "saidi_without_major_days_min_per_year": 207.8,
+          "saifi_without_major_days_per_year": 1.502,
+          "reported_customers": 5633083.0,
+          "source_sheet_row": 624
+        },
+        {
+          "utility_id": "15500",
+          "utility_name": "Puget Sound Energy Inc",
+          "state": "WA",
+          "data_year": "2025",
+          "ownership": "Investor Owned",
+          "saidi_all_with_major_days_min_per_year": 580.0,
+          "saifi_all_with_major_days_per_year": 1.6,
+          "caidi_all_with_major_days_min_per_interruption": 362.5,
+          "saidi_without_major_days_min_per_year": 178.0,
+          "saifi_without_major_days_per_year": 1.1,
+          "reported_customers": 1258468.0,
+          "source_sheet_row": 686
+        },
+        {
+          "utility_id": "16868",
+          "utility_name": "City of Seattle - (WA)",
+          "state": "WA",
+          "data_year": "2025",
+          "ownership": "Municipal",
+          "saidi_all_with_major_days_min_per_year": 157.8,
+          "saifi_all_with_major_days_per_year": 1.038,
+          "caidi_all_with_major_days_min_per_interruption": 152.02312,
+          "saidi_without_major_days_min_per_year": 129.3,
+          "saifi_without_major_days_per_year": 0.925,
+          "reported_customers": 527764.0,
+          "source_sheet_row": 741
+        }
+      ],
+      "seattle_or_city_light_candidates": [
+        {
+          "utility_id": "16868",
+          "utility_name": "City of Seattle - (WA)",
+          "state": "WA",
+          "data_year": "2025",
+          "ownership": "Municipal",
+          "saidi_all_with_major_days_min_per_year": 157.8,
+          "saifi_all_with_major_days_per_year": 1.038,
+          "caidi_all_with_major_days_min_per_interruption": 152.02312,
+          "saidi_without_major_days_min_per_year": 129.3,
+          "saifi_without_major_days_per_year": 0.925,
+          "reported_customers": 527764.0,
+          "source_sheet_row": 741
+        }
+      ],
+      "csv": "results/tables/stage12b_eia_2025_ca_wa_utility_reliability.csv",
+      "csv_sha256": "81bf5011f2a4e5fe50ef3144e5b1b3ad74f7a38ed063a820b911896623dd95b5",
+      "geocoded_outage_timestamps_available": false,
+      "utility_service_territory_equals_city": false
+    },
+    "cpuc_pge_2025_psps": {
+      "status": "RESPONSE_SCHEMA_AUDITED_NOT_GEOASSIGNED",
+      "source_sha256": "6dc4b1ebbe520da2d90c96f74f56f458c3455eb3c94d03b34ae6a03be29a6ae0",
+      "sheet": "Response",
+      "excel_total_rows": 80,
+      "nonempty_rows": 79,
+      "first_column_values_top": [
+        [
+          "PSPS_06192025",
+          63
+        ],
+        [
+          "PSPS_01132025",
+          4
+        ],
+        [
+          "PSPS_01202025",
+          4
+        ],
+        [
+          "PSPS_01222025",
+          4
+        ],
+        [
+          "PSPS Data by Census Tract - Non-Spatial",
+          1
+        ],
+        [
+          "From 01/01/2025 through 12/31/2025",
+          1
+        ],
+        [
+          "EVENTID",
+          1
+        ]
+      ],
+      "first_14_nonempty_rows": [
+        {
+          "row": 1,
+          "nonempty_cells": [
+            "1:PSPS Data by Census Tract - Non-Spatial"
+          ]
+        },
+        {
+          "row": 2,
+          "nonempty_cells": [
+            "1:From 01/01/2025 through 12/31/2025"
+          ]
+        },
+        {
+          "row": 4,
+          "nonempty_cells": [
+            "4:ALL IMPACTED CUSTOMERS",
+            "7:NON-CARE / FERA",
+            "10:CARE / FERA",
+            "13:MEDICAL BASELINE",
+            "16:ADVANCED NOTIFICATION"
+          ]
+        },
+        {
+          "row": 5,
+          "nonempty_cells": [
+            "1:EVENTID",
+            "2:EVENTPERIOD",
+            "3:GEOID",
+            "4:Total number of customer accounts de-energized",
+            "5:Median amount of time de-energized (minutes)",
+            "6:Maximum amount of time de-energized (minutes)",
+            "7:Total number of non-CARE / FERA customer accounts de-energized",
+            "8:Median amount of time de-energized",
+            "9:Maximum amount of time de-energized",
+            "10:Total number of CARE / FERA customer accounts de-energized",
+            "11:Median amount of time de-energized",
+            "12:Maximum amount of time de-energized"
+          ]
+        },
+        {
+          "row": 6,
+          "nonempty_cells": [
+            "1:PSPS_01132025",
+            "2:01/12/2025 - 01/15/2025",
+            "3:6029003306",
+            "4:523",
+            "5:3916",
+            "6:3916",
+            "7:369",
+            "8:3916",
+            "9:3916",
+            "10:154",
+            "11:3916",
+            "12:3916"
+          ]
+        },
+        {
+          "row": 7,
+          "nonempty_cells": [
+            "1:PSPS_01132025",
+            "2:01/12/2025 - 01/15/2025",
+            "3:6029005204",
+            "4:5",
+            "5:3864",
+            "6:3864",
+            "7:5",
+            "8:3864",
+            "9:3864",
+            "10:0",
+            "11:0",
+            "12:0"
+          ]
+        },
+        {
+          "row": 8,
+          "nonempty_cells": [
+            "1:PSPS_01132025",
+            "2:01/12/2025 - 01/15/2025",
+            "3:6029006007",
+            "4:54",
+            "5:3887",
+            "6:3916",
+            "7:48",
+            "8:3887",
+            "9:3916",
+            "10:6",
+            "11:3887",
+            "12:3887"
+          ]
+        },
+        {
+          "row": 9,
+          "nonempty_cells": [
+            "1:PSPS_01132025",
+            "2:01/12/2025 - 01/15/2025",
+            "3:6029006202",
+            "4:1",
+            "5:3903",
+            "6:3903",
+            "7:1",
+            "8:3903",
+            "9:3903",
+            "10:0",
+            "11:0",
+            "12:0"
+          ]
+        },
+        {
+          "row": 10,
+          "nonempty_cells": [
+            "1:PSPS_01202025",
+            "2:01/20/2025 - 01/21/2025",
+            "3:6029003306",
+            "4:523",
+            "5:1503",
+            "6:1503",
+            "7:368",
+            "8:1503",
+            "9:1503",
+            "10:155",
+            "11:1503",
+            "12:1503"
+          ]
+        },
+        {
+          "row": 11,
+          "nonempty_cells": [
+            "1:PSPS_01202025",
+            "2:01/20/2025 - 01/21/2025",
+            "3:6029005204",
+            "4:5",
+            "5:1018",
+            "6:1018",
+            "7:5",
+            "8:1017.99999999999",
+            "9:1017.99999999999",
+            "10:0",
+            "11:0",
+            "12:0"
+          ]
+        },
+        {
+          "row": 12,
+          "nonempty_cells": [
+            "1:PSPS_01202025",
+            "2:01/20/2025 - 01/21/2025",
+            "3:6029006007",
+            "4:53",
+            "5:1489",
+            "6:1503",
+            "7:47",
+            "8:1489",
+            "9:1503",
+            "10:6",
+            "11:1489",
+            "12:1489"
+          ]
+        },
+        {
+          "row": 13,
+          "nonempty_cells": [
+            "1:PSPS_01202025",
+            "2:01/20/2025 - 01/21/2025",
+            "3:6029006202",
+            "4:1",
+            "5:1454",
+            "6:1454",
+            "7:1",
+            "8:1454",
+            "9:1454",
+            "10:0",
+            "11:0",
+            "12:0"
+          ]
+        },
+        {
+          "row": 14,
+          "nonempty_cells": [
+            "1:PSPS_01222025",
+            "2:01/22/2025 - 01/24/2025",
+            "3:6029003306",
+            "4:521",
+            "5:2456",
+            "6:2456",
+            "7:365",
+            "8:2456",
+            "9:2456",
+            "10:156",
+            "11:2456",
+            "12:2456"
+          ]
+        },
+        {
+          "row": 15,
+          "nonempty_cells": [
+            "1:PSPS_01222025",
+            "2:01/22/2025 - 01/24/2025",
+            "3:6029005204",
+            "4:5",
+            "5:2185",
+            "6:2185",
+            "7:5",
+            "8:2185",
+            "9:2185",
+            "10:0",
+            "11:0",
+            "12:0"
+          ]
+        }
+      ],
+      "schema_keyword_rows": [
+        {
+          "row": 1,
+          "nonempty_cells": [
+            "1:PSPS Data by Census Tract - Non-Spatial"
+          ]
+        },
+        {
+          "row": 4,
+          "nonempty_cells": [
+            "4:ALL IMPACTED CUSTOMERS",
+            "7:NON-CARE / FERA",
+            "10:CARE / FERA",
+            "13:MEDICAL BASELINE",
+            "16:ADVANCED NOTIFICATION"
+          ]
+        },
+        {
+          "row": 5,
+          "nonempty_cells": [
+            "1:EVENTID",
+            "2:EVENTPERIOD",
+            "3:GEOID",
+            "4:Total number of customer accounts de-energized",
+            "5:Median amount of time de-energized (minutes)",
+            "6:Maximum amount of time de-energized (minutes)",
+            "7:Total number of non-CARE / FERA customer accounts de-energized",
+            "8:Median amount of time de-energized",
+            "9:Maximum amount of time de-energized",
+            "10:Total number of CARE / FERA customer accounts de-energized",
+            "11:Median amount of time de-energized",
+            "12:Maximum amount of time de-energized"
+          ]
+        }
+      ],
+      "raw_response_review_csv": "results/tables/stage12b_cpuc_pge_2025_response_schema_rows.csv",
+      "review_csv_sha256": "6b0054d5fce9ef091ff93cfc9cf32a429bc221b29d1092aba8c40713b7935b06",
+      "tracts_assigned_to_san_francisco": false,
+      "observed_charger_power_loss_established": false,
+      "numeric_total_impacted_customers_computed": false
+    }
+  },
+  "raw_data_modified": false,
+  "road_graphs_modified": false,
+  "synthetic_empirical_records_generated": false
+}

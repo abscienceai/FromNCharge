@@ -1,0 +1,279 @@
+========== FROMNCHARGE STAGE 0.19E ==========
+COMMON_SOURCE_SESSIONS: 447
+LONDON_PROCESSED_COLUMNS: ["ccs", "session", "excel_datetime_serial", "ac_power_w", "setpoint_w", "request_w", "cumulative_energy_wh", "soc_percent"]
+LONDON_PROCESSED_SAMPLE: [{"ccs": "CCS1", "session": "1", "excel_datetime_serial": "44663.810416666667", "ac_power_w": "80238", "setpoint_w": "96600", "request_w": "96600", "cumulative_energy_wh": "668.65", "soc_percent": "82.998732572877003"}, {"ccs": "CCS1", "session": "1", "excel_datetime_serial": "44663.811111111114", "ac_power_w": "40107", "setpoint_w": "44100", "request_w": "44100", "cumulative_energy_wh": "1215.6500000000001", "soc_percent": "84"}, {"ccs": "CCS1", "session": "1", "excel_datetime_serial": "44663.811805555553", "ac_power_w": "36129", "setpoint_w": "44100", "request_w": "44100", "cumulative_energy_wh": "1701.65", "soc_percent": "85"}]
+SEATTLE_WINDOW_COLUMNS: ["connector", "observed_session_id", "official_session_id", "window_number", "start_excel_serial", "end_excel_serial", "duration_min", "max_observation_gap_min", "measured_ac_input_kwh_trapezoidal", "positive_energy", "power_50kw_gate_applied", "battery_delivered_energy_verified"]
+REFERENCE_COMMON_SESSION: {"connector": "ccs1", "observed_session_id": "10"}
+REFERENCE_SEATTLE_WINDOWS: [{"window_number": "1", "start_excel_serial": "44665.7750000000", "end_excel_serial": "44665.7854166667", "duration_min": "15", "max_observation_gap_min": "1.000000", "measured_ac_input_kwh_trapezoidal": "8.59500000"}]
+SEATTLE_GENERATOR_CANDIDATES: 1
+SEATTLE_GENERATOR: src/validation/stage18q_epfl_measured_windows.py SHA256: 52f9319c39d5442bba61ff4663a535ce6d22d42e00e988d4ee4131d1773d8e0a
+SEATTLE_CODE: 1 #!/usr/bin/env python3
+SEATTLE_CODE: 2 """FromNCharge 0.18Q: EPFL measured 15-minute AC energy windows.
+SEATTLE_CODE: 3 
+SEATTLE_CODE: 4 No missing-time filling, DC battery energy assertion,
+SEATTLE_CODE: 5 Seattle charger compatibility assumption, or raw modification.
+SEATTLE_CODE: 6 """
+SEATTLE_CODE: 24 F = T / 'stage09f_verified_energy.json'
+SEATTLE_CODE: 25 R2 = T / 'stage17r2_sf_epfl_coverage_correction_audit.json'
+SEATTLE_CODE: 26 
+SEATTLE_CODE: 27 POWER = R / 'data/processed/energy/epfl_observed_ccs_power.csv'
+SEATTLE_CODE: 28 CROSS = T / 'epfl_verified_session_crosswalk.csv'
+SEATTLE_CODE: 29 LINK = T / 'epfl_ccs_session_linkage.csv'
+SEATTLE_CODE: 30 OLD_QC = T / 'stage17r2_sf_epfl_coverage_qc.csv'
+SEATTLE_CODE: 31 
+SEATTLE_CODE: 33 BOOK2 = R / 'data/raw/energy/epfl_dc/Session_data.xlsx'
+SEATTLE_CODE: 34 
+SEATTLE_CODE: 35 SESSION_OUT = T / 'stage18q_epfl_verified_session_sampling_coverage.csv'
+SEATTLE_CODE: 36 WINDOW_OUT = T / 'stage18q_epfl_nonoverlap_15min_ac_input_windows.csv'
+SEATTLE_CODE: 37 AUDIT_OUT = T / 'stage18q_epfl_measured_15min_coverage_audit.json'
+SEATTLE_CODE: 38 
+SEATTLE_CODE: 39 WINDOW_MIN = 15.0
+SEATTLE_CODE: 40 MAX_GAP_MIN = 2.0
+SEATTLE_CODE: 41 POWER_MAX_W = 50000.0
+SEATTLE_CODE: 42 
+SEATTLE_CODE: 43 
+SEATTLE_CODE: 44 def sha(path):
+SEATTLE_CODE: 45     h = hashlib.sha256()
+SEATTLE_CODE: 161 
+SEATTLE_CODE: 162 
+SEATTLE_CODE: 163 def integrate(run, start, stop):
+SEATTLE_CODE: 164     """Piecewise trapezoidal AC meter input from real observations."""
+SEATTLE_CODE: 165     times = [p[0] for p in run]
+SEATTLE_CODE: 166     powers = [p[1] for p in run]
+SEATTLE_CODE: 167 
+SEATTLE_CODE: 168     if start < times[0] - 1e-7 or stop > times[-1] + 1e-7:
+SEATTLE_CODE: 169         raise RuntimeError('Integration endpoint not covered')
+SEATTLE_CODE: 170 
+SEATTLE_CODE: 171     def power_at(t):
+SEATTLE_CODE: 172         j = bisect.bisect_left(times, t)
+SEATTLE_CODE: 173 
+SEATTLE_CODE: 174         if j < len(times) and abs(times[j] - t) < 1e-7:
+SEATTLE_CODE: 175             return powers[j]
+SEATTLE_CODE: 176 
+SEATTLE_CODE: 177         if j == len(times) and abs(t - times[-1]) < 1e-7:
+SEATTLE_CODE: 178             return powers[-1]
+SEATTLE_CODE: 179 
+SEATTLE_CODE: 180         if j == 0 or j >= len(times):
+SEATTLE_CODE: 181             raise RuntimeError('No measured bracket for interpolation')
+SEATTLE_CODE: 182 
+SEATTLE_CODE: 183         gap = times[j] - times[j - 1]
+SEATTLE_CODE: 184 
+SEATTLE_CODE: 185         if gap > MAX_GAP_MIN + 1e-8:
+SEATTLE_CODE: 186             raise RuntimeError('Forbidden interpolation across gap')
+SEATTLE_CODE: 187 
+SEATTLE_CODE: 188         return (
+SEATTLE_CODE: 189             powers[j - 1]
+SEATTLE_CODE: 190             + (powers[j] - powers[j - 1])
+SEATTLE_CODE: 191             * (t - times[j - 1]) / gap
+SEATTLE_CODE: 192         )
+SEATTLE_CODE: 193 
+SEATTLE_CODE: 194     left = bisect.bisect_right(times, start)
+SEATTLE_CODE: 195     right = bisect.bisect_left(times, stop)
+SEATTLE_CODE: 196 
+SEATTLE_CODE: 197     knots = [(start, power_at(start))]
+SEATTLE_CODE: 198     knots.extend(run[left:right])
+SEATTLE_CODE: 199     knots.append((stop, power_at(stop)))
+SEATTLE_CODE: 200 
+SEATTLE_CODE: 201     energy_wh = 0.0
+SEATTLE_CODE: 202     biggest_gap = 0.0
+SEATTLE_CODE: 203 
+SEATTLE_CODE: 204     for (t1, p1), (t2, p2) in zip(knots, knots[1:]):
+SEATTLE_CODE: 205         gap = max(0.0, t2 - t1)
+SEATTLE_CODE: 206 
+SEATTLE_CODE: 207         if gap > MAX_GAP_MIN + 1e-8:
+SEATTLE_CODE: 208             raise RuntimeError('Large gap in accepted window')
+SEATTLE_CODE: 209 
+SEATTLE_CODE: 210         energy_wh += 0.5 * (p1 + p2) * gap / 60
+SEATTLE_CODE: 211         biggest_gap = max(biggest_gap, gap)
+SEATTLE_CODE: 212 
+SEATTLE_CODE: 213     if (
+SEATTLE_CODE: 214         energy_wh < -1e-8
+SEATTLE_CODE: 215         or energy_wh > POWER_MAX_W * (stop - start) / 60 + 1e-5
+SEATTLE_CODE: 216     ):
+SEATTLE_CODE: 217         raise RuntimeError('Integrated energy beyond accepted bounds')
+SEATTLE_CODE: 218 
+SEATTLE_CODE: 219     return energy_wh / 1000, biggest_gap
+SEATTLE_CODE: 220 
+SEATTLE_CODE: 221 
+SEATTLE_CODE: 222 def make_windows(samples):
+SEATTLE_CODE: 223     """Exclude invalid points and discontinuities; never fill gaps."""
+SEATTLE_CODE: 224     invalid = 0
+SEATTLE_CODE: 225     negative = 0
+SEATTLE_CODE: 226     above_50kw = 0
+SEATTLE_CODE: 254             invalid += 1
+SEATTLE_CODE: 255         elif p < 0:
+SEATTLE_CODE: 256             negative += 1
+SEATTLE_CODE: 257         elif p > POWER_MAX_W:
+SEATTLE_CODE: 258             above_50kw += 1
+SEATTLE_CODE: 259 
+SEATTLE_CODE: 260     # Conflicting duplicates cannot be resolved without source inspection.
+SEATTLE_CODE: 261     if conflicts:
+SEATTLE_CODE: 280     valid_count = 0
+SEATTLE_CODE: 281 
+SEATTLE_CODE: 282     for t, p in unique:
+SEATTLE_CODE: 283         if p is None or p < 0 or p > POWER_MAX_W:
+SEATTLE_CODE: 284             if current:
+SEATTLE_CODE: 285                 runs.append(current)
+SEATTLE_CODE: 286             current = []
+SEATTLE_CODE: 287             continue
+SEATTLE_CODE: 292             gap = t - current[-1][0]
+SEATTLE_CODE: 293             gaps.append(gap)
+SEATTLE_CODE: 294 
+SEATTLE_CODE: 295             if gap > MAX_GAP_MIN + 1e-8 or gap <= 0:
+SEATTLE_CODE: 296                 runs.append(current)
+SEATTLE_CODE: 297                 current = []
+SEATTLE_CODE: 298 
+SEATTLE_CODE: 299         current.append((t, p))
+SEATTLE_CODE: 301     if current:
+SEATTLE_CODE: 302         runs.append(current)
+SEATTLE_CODE: 303 
+SEATTLE_CODE: 304     windows = []
+SEATTLE_CODE: 305 
+SEATTLE_CODE: 306     for run in runs:
+SEATTLE_CODE: 307         if len(run) < 2:
+SEATTLE_CODE: 308             continue
+SEATTLE_CODE: 311         last = run[-1][0]
+SEATTLE_CODE: 312 
+SEATTLE_CODE: 313         count = int(
+SEATTLE_CODE: 314             math.floor((last - first + 1e-8) / WINDOW_MIN)
+SEATTLE_CODE: 315         )
+LONDON_TIMESTAMP_SOURCE_EXCERPTS: 130
+LONDON_CODE: 1 #!/usr/bin/env python3
+LONDON_CODE: 2 """FromNCharge 0.13B: empirical grid-side AC charging envelopes."""
+LONDON_CODE: 3 
+LONDON_CODE: 4 import csv
+LONDON_CODE: 5 import hashlib
+LONDON_CODE: 16 T = ROOT / 'results/tables'
+LONDON_CODE: 17 
+LONDON_CODE: 18 EPFL = ROOT / 'data/raw/energy/epfl_dc/Measurement_data.xlsx'
+LONDON_CODE: 19 CROSS = T / 'epfl_verified_session_crosswalk.csv'
+LONDON_CODE: 20 KIT = ROOT / 'data/raw/energy/kit/ev-charging_lf.parquet'
+LONDON_CODE: 21 
+LONDON_CODE: 22 WINDOWS = T / 'stage13b_measured_ac_15min_windows.csv'
+LONDON_CODE: 23 REPORT = T / 'stage13b_empirical_charging_envelopes.json'
+LONDON_CODE: 61         return None
+LONDON_CODE: 62 
+LONDON_CODE: 63 
+LONDON_CODE: 64 def session_id(x):
+LONDON_CODE: 65     if x is None or str(x).strip() == '':
+LONDON_CODE: 66         return None
+LONDON_CODE: 67 
+LONDON_CODE: 68     if isinstance(x, (int, float)):
+LONDON_CODE: 84     )
+LONDON_CODE: 85 
+LONDON_CODE: 86 
+LONDON_CODE: 87 def minute_key(value, epoch):
+LONDON_CODE: 88     from openpyxl.utils.datetime import from_excel
+LONDON_CODE: 89 
+LONDON_CODE: 90     if isinstance(value, datetime):
+LONDON_CODE: 91         dt = value.replace(tzinfo=None)
+LONDON_CODE: 156     previous = None
+LONDON_CODE: 157     duplicates = 0
+LONDON_CODE: 158 
+LONDON_CODE: 159     for timestamp, power_w in rows:
+LONDON_CODE: 160         if (
+LONDON_CODE: 161             previous is not None
+LONDON_CODE: 162             and timestamp == previous
+LONDON_CODE: 163         ):
+LONDON_CODE: 164             duplicates += 1
+LONDON_CODE: 165             streak = []
+LONDON_CODE: 166 
+LONDON_CODE: 167         elif (
+LONDON_CODE: 168             previous is not None
+LONDON_CODE: 169             and timestamp != previous + 1
+LONDON_CODE: 170         ):
+LONDON_CODE: 171             streak = []
+LONDON_CODE: 172 
+LONDON_CODE: 173         streak.append((
+LONDON_CODE: 174             timestamp, power_w
+LONDON_CODE: 175         ))
+LONDON_CODE: 176 
+LONDON_CODE: 177         previous = timestamp
+LONDON_CODE: 178 
+LONDON_CODE: 179         if len(streak) == 15:
+LONDON_CODE: 180             return streak, duplicates
+LONDON_CODE: 181 
+LONDON_CODE: 196 
+LONDON_CODE: 197     if cross_hash != CROSS_EXPECTED:
+LONDON_CODE: 198         raise ValueError(
+LONDON_CODE: 199             'Verified EPFL session crosswalk '
+LONDON_CODE: 200             'is missing or SHA256 has changed'
+LONDON_CODE: 201         )
+LONDON_CODE: 202 
+LONDON_CODE: 203     wb = load_workbook(
+LONDON_CODE: 245                             'dateandtime',
+LONDON_CODE: 246                             'dataandtime',
+LONDON_CODE: 247                             'datetime',
+LONDON_CODE: 248                             'timestamp',
+LONDON_CODE: 249                             'date',
+LONDON_CODE: 250                             'datatime',
+LONDON_CODE: 251                         )
+LONDON_CODE: 252 
+LONDON_CODE: 253                         if (
+LONDON_CODE: 254                             'session' in names
+LONDON_CODE: 255                             and ('pw' in names or 'p' in names)
+LONDON_CODE: 256                             and any(
+LONDON_CODE: 257                                 c in names
+LONDON_CODE: 258                                 for c in time_names
+LONDON_CODE: 259                             )
+LONDON_CODE: 260                         ):
+LONDON_CODE: 261                             columns = {
+LONDON_CODE: 262                                 'session':
+LONDON_CODE: 263                                     names.index('session'),
+LONDON_CODE: 264                                 'power':
+LONDON_CODE: 265                                     (names.index('pw') if 'pw' in names else names.index('p')),
+LONDON_CODE: 266                                 'time': next(
+LONDON_CODE: 267                                     names.index(c)
+LONDON_CODE: 297                         else None
+LONDON_CODE: 298                     )
+LONDON_CODE: 299 
+LONDON_CODE: 300                 sid = session_id(
+LONDON_CODE: 301                     val('session')
+LONDON_CODE: 302                 )
+LONDON_CODE: 303 
+LONDON_CODE: 304                 if sid is None:
+LONDON_CODE: 305                     continue
+LONDON_CODE: 306 
+LONDON_CODE: 307                 counts[
+LONDON_CODE: 308                     'rows_with_session_id'
+LONDON_CODE: 309                 ] += 1
+LONDON_CODE: 310 
+LONDON_CODE: 311                 timestamp = minute_key(
+LONDON_CODE: 312                     val('time'),
+LONDON_CODE: 313                     wb.epoch
+LONDON_CODE: 314                 )
+LONDON_CODE: 315 
+LONDON_CODE: 318                 )
+LONDON_CODE: 319 
+LONDON_CODE: 320                 if (
+LONDON_CODE: 321                     timestamp is None
+LONDON_CODE: 322                     or power is None
+LONDON_CODE: 323                     or power < 0
+LONDON_CODE: 324                     or power > 200000
+LONDON_CODE: 325                 ):
+LONDON_CODE: 342                 key = (norm(plug), sid)
+LONDON_CODE: 343 
+LONDON_CODE: 344                 runs[key].append((
+LONDON_CODE: 345                     timestamp, power
+LONDON_CODE: 346                 ))
+LONDON_CODE: 347 
+LONDON_CODE: 348                 counts[
+LONDON_CODE: 349                     'usable_ac_power_rows'
+LONDON_CODE: 354                 'grid_rows_scanned': scanned,
+LONDON_CODE: 355                 'header_row': header,
+LONDON_CODE: 356                 'columns': columns,
+LONDON_CODE: 357                 'first_nonempty_rows': previews,
+LONDON_CODE: 358             })
+LONDON_CODE: 359 
+LONDON_CODE: 360         missing_headers = [
+LONDON_CODE: 361             s['sheet_name']
+LONDON_CODE: 387         )
+========== FINAL STAGE 0.19E ==========
+STATUS: EPFL_447_COMMON_SESSIONS_TIMESTAMP_SOURCE_READINESS_AUDITED
+AUDIT: CREATED SHA256: 193cedda28da7d111384e24e947c36095dcd9c4bd0a57dae1cadf905b7508194
+SAME_WINDOW_COMPARISON_COMPLETED: NO
+NEW_SIMULATIONS: NO
+RAW_DATA_MODIFIED: NO
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/msoylu/alper/FromNCharge/src/simulation/stage17s_sf_site_loss.py", line 77, in <module>
+    checksum=audit[key+'_sha256']
+             ~~~~~^^^^^^^^^^^^^^^
+KeyError: 'snap_sha256'

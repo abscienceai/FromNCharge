@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when its bibliographic information becomes available."
+title: "FromNCharge: Mission-energy feasibility and charging infrastructure resilience"
+authors:
+  - family-names: "Bingöl"
+    given-names: "Alper"
+repository-code: "https://github.com/abscienceai/FromNCharge"

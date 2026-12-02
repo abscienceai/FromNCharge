@@ -1,0 +1,91 @@
+[LIVE] Profiling san_francisco 2025 event files
+[LIVE] Profiling seattle 2025 event files
+[LIVE] Profiling Berlin daily/monthly records
+[LIVE] Profiling London linked missions
+[LIVE] san_francisco | status: INCIDENT_DATA_LOCATION_CHECK | rows/days: 369089 | graph: True
+[LIVE] seattle | status: INCIDENT_DATA_GEOCODED | rows/days: 119299 | graph: True
+[LIVE] berlin | status: DAILY_AGGREGATE_ONLY | rows/days: 365 | graph: True
+[LIVE] london | status: LINKED_MISSION_MODEL_READY | rows/days: 16480 | graph: True
+
+========== FROMNCHARGE 0.17B REPORT ==========
+STATUS: FOUR_CITY_READINESS_AUDITED_NOT_ALL_MODELS_VALIDATED
+ONLY_PROJECT_ROOT: /home/msoylu/alper/FromNCharge
+SOURCE_FILE_COUNT: 27
+
+CITY: SAN_FRANCISCO
+READINESS: INCIDENT_DATA_LOCATION_CHECK
+2025_ROWS_OR_DAYS: 369089
+UNIQUE_INCIDENTS: 183325
+2025_MONTHS: 12
+VALID_COORDINATE_ROWS: 0
+DISPATCH_ARRIVAL_ROWS: 287886
+ROAD_GRAPH_SQLITE: 1
+CHARGER_SNAP_ROWS: 3244
+STATION_LINKAGE_PROVEN: 0
+NEXT_ACTION: Validate unit-to-station mapping and dispatch-to-scene times
+ALL_12_FILES: True
+ALL_12_OBSERVED_MONTHS: True
+DATE_PARSED: 369089 / 369089
+SCHEMA_DRIFT: False
+HEADERS: ['call_number', 'unit_id', 'incident_number', 'call_type', 'call_date', 'watch_date', 'received_dttm', 'entry_dttm', 'dispatch_dttm', 'response_dttm', 'on_scene_dttm', 'transport_dttm', 'hospital_dttm', 'call_final_disposition', 'available_dttm', 'address', 'city', 'zipcode_of_incident', 'battalion', 'station_area', 'box', 'original_priority', 'priority', 'final_priority', 'als_unit', 'call_type_group', 'number_of_alarms', 'unit_type', 'unit_sequence_in_call_dispatch', 'fire_prevention_district', 'supervisor_district', 'neighborhoods_analysis_boundaries', 'rowid', 'case_location', 'data_as_of', 'data_loaded_at']
+STATION_RELATED_ARTIFACTS: ['data/raw/charging/san_francisco/afdc_station_snapshot.json']
+
+CITY: SEATTLE
+READINESS: INCIDENT_DATA_GEOCODED
+2025_ROWS_OR_DAYS: 119299
+UNIQUE_INCIDENTS: 119299
+2025_MONTHS: 12
+VALID_COORDINATE_ROWS: 119098
+DISPATCH_ARRIVAL_ROWS: 0
+ROAD_GRAPH_SQLITE: 1
+CHARGER_SNAP_ROWS: 1814
+STATION_LINKAGE_PROVEN: 0
+NEXT_ACTION: Find station origins and observed travel times; otherwise use demand model
+ALL_12_FILES: True
+ALL_12_OBSERVED_MONTHS: True
+DATE_PARSED: 119299 / 119299
+SCHEMA_DRIFT: False
+HEADERS: ['address', 'type', 'datetime', 'latitude', 'longitude', 'report_location', 'incident_number']
+STATION_RELATED_ARTIFACTS: ['data/raw/charging/seattle/afdc_station_snapshot.json']
+
+CITY: BERLIN
+READINESS: DAILY_AGGREGATE_ONLY
+2025_ROWS_OR_DAYS: 365
+UNIQUE_INCIDENTS: not available
+2025_MONTHS: 12
+VALID_COORDINATE_ROWS: 0
+DISPATCH_ARRIVAL_ROWS: 0
+ROAD_GRAPH_SQLITE: 1
+CHARGER_SNAP_ROWS: 4953
+STATION_LINKAGE_PROVEN: 0
+NEXT_ACTION: Use demand aggregates; seek verified geocoded incidents before mission modelling
+DAILY_DATES_COMPLETE: True
+DAILY_MONTHLY_SUMS_MATCH: True
+MONTHLY_MISMATCH_COUNT: 0
+MISMATCH_EXAMPLES: []
+STATION_RELATED_ARTIFACTS: ['data/raw/hazards/berlin/dwd_kl_station_descriptions.txt']
+
+CITY: LONDON
+READINESS: LINKED_MISSION_MODEL_READY
+2025_ROWS_OR_DAYS: 16480
+UNIQUE_INCIDENTS: 13328
+2025_MONTHS: 2025 linked cohort
+VALID_COORDINATE_ROWS: snapped routes
+DISPATCH_ARRIVAL_ROWS: 16480
+ROAD_GRAPH_SQLITE: 1
+CHARGER_SNAP_ROWS: 583
+STATION_LINKAGE_PROVEN: 1
+NEXT_ACTION: Reuse validated London simulations; verify date splits
+LONDON_SPLITS: {'train': 13384, 'holdout': 3096}
+STATION_RELATED_ARTIFACTS: ['data/raw/london/england_fire_stations_2025_official.ods', 'results/tables/london_2025_fire_station_incident_pairs.csv', 'results/tables/stage14a_london_station_charger_access.csv', 'results/tables/london_station_road_snap.csv', 'results/tables/stage15h_station_cluster_audit.json', 'results/tables/london_2025_fire_station_incident_pairs_dated.csv', 'results/tables/london_station_crosswalk.csv']
+
+SOURCE_MANIFEST: results/tables/stage17b_source_months_and_files.csv
+SOURCE_MANIFEST_SHA256: 34c132945f870f4f15d508fe57261e2c5264d38c476a0e557da9c6b372551b38
+CAPABILITY_MATRIX: results/tables/stage17b_four_city_capability_matrix.csv
+CAPABILITY_SHA256: 80eccd3ddbb2cb4248ce16565a11adc75971b2bcf94c4882f7639f66d8f94263
+AUDIT_JSON: results/tables/stage17b_four_city_readiness_audit.json
+AUDIT_SHA256: 98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a
+INPUTS_MODIFIED: NO
+PREVIOUS_RESULTS_MODIFIED: NO
+PRISM_MODIFIED: NO
+========== REPORT END ==========

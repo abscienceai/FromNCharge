@@ -1,0 +1,30 @@
+{
+  "status": "SMOKE_COMPLETE",
+  "completed": 3,
+  "planned": 3,
+  "original_full206_counts": {
+    "UNAVOIDABLE_ALL_VALID_EDGES": 152,
+    "AVOIDABLE_ALL_VALID_EDGES": 54
+  },
+  "scenarios": {
+    "GAIN_MINUS_1_BASE_COST": {
+      "AVOIDABLE": 1,
+      "UNAVOIDABLE": 2
+    },
+    "GAIN_MINUS_2_BASE_COST": {
+      "AVOIDABLE": 1,
+      "UNAVOIDABLE": 2
+    },
+    "EXACT_GAIN_DOUBLE_COST_MARGIN": {
+      "UNAVOIDABLE": 3
+    },
+    "GAIN_MINUS_2_DOUBLE_COST_MARGIN": {
+      "AVOIDABLE": 1,
+      "UNAVOIDABLE": 2
+    }
+  },
+  "holdout_oracle_ex_post": true,
+  "not_causal_capacity_isolation": true,
+  "nonindependent_scenario_configurations": true,
+  "source_summary_sha256": "98d4b978bdcb968ba0b027cafa9729feb2ca63ace7a47ca28bf4a80e356d930e"
+}

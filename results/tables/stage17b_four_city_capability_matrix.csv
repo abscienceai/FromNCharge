@@ -1,0 +1,5 @@
+city,analysis_readiness,observed_2025_rows_or_days,distinct_incident_ids,months_2025,valid_latlon_rows,dispatch_arrival_fields_present_rows,road_graph_file_exists,road_graph_sqlite_open,charger_snap_rows,station_linkage_proven,next_action
+san_francisco,INCIDENT_DATA_LOCATION_CHECK,369089,183325,12,0,287886,1,1,3244,0,Validate unit-to-station mapping and dispatch-to-scene times
+seattle,INCIDENT_DATA_GEOCODED,119299,119299,12,119098,0,1,1,1814,0,Find station origins and observed travel times; otherwise use demand model
+berlin,DAILY_AGGREGATE_ONLY,365,not available,12,0,0,1,1,4953,0,Use demand aggregates; seek verified geocoded incidents before mission modelling
+london,LINKED_MISSION_MODEL_READY,16480,13328,2025 linked cohort,snapped routes,16480,1,1,583,1,Reuse validated London simulations; verify date splits

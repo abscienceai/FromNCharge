@@ -1,0 +1,32 @@
+{
+  "dc_full_loss_mask_id": "L100_R00",
+  "dc_zero_percent_reference_mask_id": "L000_R00",
+  "descriptive_loss_rows": 98,
+  "descriptive_site_loss_csv": "results/tables/stage18n_seattle_joint_site_loss_descriptive.csv",
+  "descriptive_site_loss_sha256": "7c450f0ecc8c092d3dd0383b30880c717d7294f63bd2928409c5240f03d7f883",
+  "event_rows_validated": 121856,
+  "joint_cells_validated": 119,
+  "near_threshold_rounded_comparisons": 0,
+  "paired_0_vs_90_focus_rows": 42,
+  "paired_focus_csv": "results/tables/stage18n_seattle_joint_paired_0_vs_90.csv",
+  "paired_focus_sha256": "ee54ae1bb049a2e851dac10d08b2ede1432b34db92d42e081f413307084504b7",
+  "scenario_split_rows_validated": 8568,
+  "scientific_constraints": {
+    "charging_energy_delivered_modelled": false,
+    "fixed_pilot_not_citywide_population": true,
+    "manuscript_modified": false,
+    "mask_replicates_not_independent_events": true,
+    "near_threshold_independent_check_guard_kwh": 1e-05,
+    "outcome": "Battery reserve at arrival to an eligible AFDC DC proxy",
+    "postcharge_mission_completion_modelled": false,
+    "prior_results_modified": false,
+    "raw_sources_modified": false,
+    "source_route_distances_rounded_to_0_001_m": true,
+    "topological_charger_opportunity_not_live_availability": true
+  },
+  "stage": "0.18N",
+  "status": "SEATTLE_119_JOINT_CELL_ARRIVAL_RESERVE_EFFECTS_INDEPENDENTLY_AUDITED",
+  "upstream_18h_audit_sha256": "48680caacb825fce0484434b0945788126fe563eac318c8d9ff16101e8717fb5",
+  "upstream_18l_audit_sha256": "9e26076385276d8abf3830ee071e8d0348d21a20c82bbe19e4b26da6ad673e84",
+  "upstream_18m_audit_sha256": "6523f1ca427192b6573102f55a3a3064611806d040fa14ed695aa30a09942c96"
+}

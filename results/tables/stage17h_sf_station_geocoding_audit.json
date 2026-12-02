@@ -1,0 +1,60 @@
+{
+  "stage": "0.17H",
+  "status": "SF_INDEPENDENT_STATION_GEO_EVIDENCE_AUDITED",
+  "created_utc": "2026-11-08T19:11:57.522195+00:00",
+  "project_root": "/home/msoylu/alper/FromNCharge",
+  "stage17g_audit_sha256": "551eb89a0a863afc14fe67748890f6aa82537df37752d85f66314e4aa8c2f36f",
+  "stage17g_registry_sha256": "5c2224def1deeea34e37e2671c47acff7d25ab7b034fd44626b91dc7149f678f",
+  "prior_fsr_diagnostic": {
+    "snapshot_present": true,
+    "previous_snapshot_sha256": "7ba1db8e8444af514a505df259763c8520f2391d7cb3b74bfe3fbcadcd7634a3",
+    "rows": 500,
+    "field_frequencies": {},
+    "fire_related_rows": 0
+  },
+  "arcgis_layer": {
+    "service": "https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0",
+    "snapshot_state": "NEW_IMMUTABLE_SNAPSHOT",
+    "snapshot_sha256": "13644c97234f02969d481463a303844ecbc0ebf830ec1049086246de77cf823c",
+    "metadata_last_edit_ms": 1743615568284,
+    "features_reported_count": 46,
+    "features_in_snapshot": 46,
+    "snapshot_complete": true,
+    "error": null
+  },
+  "unparsed_station_labels": [
+    [
+      "30",
+      1
+    ],
+    [
+      "MERF",
+      1
+    ]
+  ],
+  "address_evidence_counts": {
+    "MATCH_HOUSE_AND_STREET": 41,
+    "CONFLICT_STREET": 2,
+    "MATCH_PIER_22": 1
+  },
+  "station_evidence_counts": {
+    "ADDRESS_CORROBORATED_GEOGRAPHIC_POINT": 40,
+    "UNVERIFIED_OR_MISSING_GEOGRAPHIC_POINT": 2,
+    "ADDRESS_CONFLICT_REVIEW": 2,
+    "NO_STATION_NUMBER_MATCH": 1
+  },
+  "independently_geocoded_stations": 40,
+  "station_reference_count": 45,
+  "out_csv": "results/tables/stage17h_sf_independent_station_geocoding.csv",
+  "out_sha256": "9aff74ff85a99441ada8114042d4b314101ea2ed055851154243f3864e70f3d4",
+  "verified_2025_departure_origins": 0,
+  "source_CAD_data_modified": false,
+  "prior_stage_results_modified": false,
+  "prism_manuscript_modified": false,
+  "limitations": [
+    "ArcGIS station points do not independently establish historical locations for each 2025 dispatch.",
+    "Station/address matches do not establish specific vehicle departure origins.",
+    "Incomplete source retrieval cannot be interpreted as complete station coverage.",
+    "The original 500-row municipal snapshot is inspected without modification."
+  ]
+}

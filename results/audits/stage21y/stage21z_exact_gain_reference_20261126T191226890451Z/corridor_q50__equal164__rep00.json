@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "method": "Exact training-gain MILP; randomized training-cost objective; nonuniform alternative search; site-map exclusion",
+  "holdout_used_in_candidate_selection": false,
+  "input": "results/audits/stage21y/stage21z_primary_inputs_fixed_20261126T190218642436Z/corridor_q50__equal164__rep00_site1/input.npz",
+  "input_sha256": "c166339ce3c88b3bb299604d06b101172208e48b3f31c291e75c85d077084bec",
+  "n_stations": 101,
+  "n_slots": 144,
+  "n_eligible_edges": 781,
+  "seed": 20261127,
+  "trials_requested": 6,
+  "trials_solved": 6,
+  "stop_reason": "TRIAL_LIMIT",
+  "reference_training_gain": 6655,
+  "reference_cost": 2835.844118,
+  "cost_cap": 2977.636324,
+  "frozen_holdout_total": 1585,
+  "baseline": {
+    "training_gain": 6655,
+    "holdout_total": 1586,
+    "holdout_net_gain": 1,
+    "gross_loss": 2,
+    "worst_loss": 2,
+    "mixed": true,
+    "stations_with_loss": 1,
+    "site_map_digest": "8b3f0be50252fd551bb92e603d7376c928438737e5887f5ec27ce0f98ef80ce0",
+    "outcome_digest": "d6e66b9cf142f315fc61d33c61a5a19f703317ec0732992780ff0b3e0e23eb8f",
+    "worst_stations": [
+      "Shoreditch"
+    ]
+  },
+  "alternative_maps": 6,
+  "different_station_effect_patterns": 2,
+  "mixed_alternatives": 6,
+  "alternatives": [
+    {
+      "training_gain": 6655,
+      "holdout_total": 1586,
+      "holdout_net_gain": 1,
+      "gross_loss": 2,
+      "worst_loss": 2,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "22a34c1cb3db598409fcbdec6f857f5e17d5eb5a2bb821a87b507c69906ca2f1",
+      "outcome_digest": "d6e66b9cf142f315fc61d33c61a5a19f703317ec0732992780ff0b3e0e23eb8f",
+      "worst_stations": [
+        "Shoreditch"
+      ],
+      "training_cost": 2838.317903
+    },
+    {
+      "training_gain": 6655,
+      "holdout_total": 1586,
+      "holdout_net_gain": 1,
+      "gross_loss": 14,
+      "worst_loss": 12,
+      "mixed": true,
+      "stations_with_loss": 2,
+      "site_map_digest": "47069ea9dfbabc17f27f86863af40ac5027db053f5399dc56656b95f598bdd61",
+      "outcome_digest": "a21ff1d33eba8e49df5c3c5a881805aa59e6e1c5f11bab1b442072528e277405",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2855.562902
+    },
+    {
+      "training_gain": 6655,
+      "holdout_total": 1586,
+      "holdout_net_gain": 1,
+      "gross_loss": 14,
+      "worst_loss": 12,
+      "mixed": true,
+      "stations_with_loss": 2,
+      "site_map_digest": "bb7de4cc6120f687914f48f31bd65fafd98a1e73b2cb0f899a864e4268ca47d9",
+      "outcome_digest": "a21ff1d33eba8e49df5c3c5a881805aa59e6e1c5f11bab1b442072528e277405",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2840.578656
+    },
+    {
+      "training_gain": 6655,
+      "holdout_total": 1586,
+      "holdout_net_gain": 1,
+      "gross_loss": 14,
+      "worst_loss": 12,
+      "mixed": true,
+      "stations_with_loss": 2,
+      "site_map_digest": "6da813c848709f3f5a584f74bccc9fea7ed69c7458a39cab9fd242ba630417ea",
+      "outcome_digest": "a21ff1d33eba8e49df5c3c5a881805aa59e6e1c5f11bab1b442072528e277405",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2838.10487
+    },
+    {
+      "training_gain": 6655,
+      "holdout_total": 1586,
+      "holdout_net_gain": 1,
+      "gross_loss": 14,
+      "worst_loss": 12,
+      "mixed": true,
+      "stations_with_loss": 2,
+      "site_map_digest": "b3daa05cd6af4dc9c39d6b86a95345c1706c1f39d32539b759f08f132d25fec2",
+      "outcome_digest": "a21ff1d33eba8e49df5c3c5a881805aa59e6e1c5f11bab1b442072528e277405",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2868.089116
+    },
+    {
+      "training_gain": 6655,
+      "holdout_total": 1586,
+      "holdout_net_gain": 1,
+      "gross_loss": 2,
+      "worst_loss": 2,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "889158bab260a9fe535448f95df08d39e49b47677aba0c1c732455951b593a27",
+      "outcome_digest": "d6e66b9cf142f315fc61d33c61a5a19f703317ec0732992780ff0b3e0e23eb8f",
+      "worst_stations": [
+        "Shoreditch"
+      ],
+      "training_cost": 2853.30215
+    }
+  ],
+  "mask": "corridor_q50__equal164__rep00"
+}

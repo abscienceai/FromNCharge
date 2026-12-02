@@ -1,0 +1,25 @@
+========== FROMNCHARGE STAGE 0.20H ==========
+[LIVE] Loading London graph and SCC labels
+14B_CANDIDATES_RECONSTRUCTED: 578 SITE_POSITIONS: 357
+14C_MODELS: 168 ENERGY_MAPS: 288 EVENT_PAIRS: 16480
+SOURCE_14B_SURVIVOR_MASKS_REPRODUCED: 84
+RESTRICTED_NEW_ASSIGNMENTS: 29 FULL_SURVIVOR_NEW_ASSIGNMENTS: 29
+FULL_SURVIVOR_VS_RESTRICTED_AND_REOPTIMIZED: {"full_above_reoptimized": 184, "full_above_restricted": 0, "full_adverse": 0, "full_below_reoptimized": 4949, "full_below_restricted": 0, "full_equal_reoptimized": 19059, "full_equal_restricted": 24192, "original_adverse": 184, "pairs": 24192, "restricted_above_reoptimized": 184}
+TRAIN_SELECTED_MASK_POLICIES: {'reoptimized': 84}
+TRAIN_SELECTED_MASK_PROFILE_POLICIES: {'reoptimized': 247, 'full': 5}
+FULL_SURVIVOR_HOLDOUT_POLICY_COMPARISON: {"configs": 12096, "full_adverse": 0, "full_improved": 80, "full_score_sum": 24262619, "limited_adverse": 0, "limited_improved": 80, "limited_score_sum": 24262619, "one_adverse": 0, "one_improved": 0, "one_score_sum": 24262019, "reoptimized_adverse": 70, "reoptimized_improved": 2054, "reoptimized_score_sum": 24295259, "train_mask_adverse": 70, "train_mask_improved": 2054, "train_mask_profile_adverse": 32, "train_mask_profile_improved": 2040, "train_mask_profile_score_sum": 24295289, "train_mask_score_sum": 24295259}
+FULL_SURVIVOR_COHORT_RESULTS: {"all_2025": {"full_above_reoptimized": 114, "full_above_restricted": 0, "full_below_reoptimized": 2955, "full_below_restricted": 0, "original_adverse": 114, "pairs": 12096}, "holdout_oct_dec": {"full_above_reoptimized": 70, "full_above_restricted": 0, "full_below_reoptimized": 1994, "full_below_restricted": 0, "original_adverse": 70, "pairs": 12096}}
+========== FINAL STAGE 0.20H ==========
+STATUS: LONDON_FULL_14B_SURVIVOR_SITE_PROTECTED_POLICY_AND_TRAIN_HOLDOUT_AUDITED
+RESTRICTED_REPLAY_ROWS: 24192 MISMATCHES: 0
+FULL_SURVIVOR_NEW_ASSIGNMENTS: 29
+HOLDOUT_REOPTIMIZED: 24295259 ADVERSE: 70
+HOLDOUT_FULL_SURVIVOR_PROTECTED: 24262619 ADVERSE: 0
+HOLDOUT_TRAIN_SELECTED_MASK_PROFILE: 24295289 ADVERSE: 32
+RESULT_CSV: CREATED SHA256: 8ee66893a229c712f846a1cb0a985ed7ac700d27e7fa1b51b78299d8c62ed8fc
+MASK_CSV: CREATED SHA256: 68e9c2d1f91e01bc44cc0c1947fbb0fc40ec106186fa001245cf12d4b5437d03
+AUDIT: CREATED SHA256: fa0f4d661ea644f5719b0aaae91045a4cbfbf4f12d6173025ce1d328c358c9fc
+FIELD_EFFECT_OBSERVED: NO
+RAW_DATA_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

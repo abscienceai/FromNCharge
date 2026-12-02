@@ -1,0 +1,5428 @@
+{
+  "stage": "0.21A",
+  "status": "FILE_INVENTORY_ONLY",
+  "generated_at_utc": "20261125T074037377205Z",
+  "source_root": "results",
+  "groups": {
+    "SAN_FRANCISCO": [
+      {
+        "path": "results/tables/stage17n_sf_precharge_energy_feasibility_audit.json",
+        "size_bytes": 2682,
+        "stage_number": 17,
+        "priority_score": 10,
+        "metadata": {
+          "stage": "0.17N",
+          "status": "SF_COUNTERFACTUAL_PRECHARGE_ENERGY_ENVELOPE_VERIFIED"
+        }
+      },
+      {
+        "path": "results/tables/stage21a_sf_berlin_evidence_inventory_audit.json",
+        "size_bytes": 135754,
+        "stage_number": 21,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.21A",
+          "status": "SF_BERLIN_EVIDENCE_DISCOVERY_ONLY_NOT_MISSION_REPLAY"
+        }
+      },
+      {
+        "path": "results/tables/stage21b_sf_berlin_existing_experiment_validation_audit.json",
+        "size_bytes": 3650,
+        "stage_number": 21,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.21B",
+          "status": "SF_119_JOINT_SCENARIOS_AND_BERLIN_35_ACCESS_CELLS_18_CONTRASTS_SOURCE_REPLAY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage21b_sf_joint_scenario_endpoint_audit.csv",
+        "size_bytes": 23308,
+        "stage_number": 21,
+        "priority_score": 8,
+        "metadata": {
+          "columns": [
+            "joint_case_id",
+            "road_mask_id",
+            "site_mask_id",
+            "road_loss_fraction",
+            "site_loss_fraction",
+            "historical_incidents_repeated",
+            "distinct_historical_incidents",
+            "outage_class_counts_json",
+            "reserve_safe",
+            "physical_only_reserve_breached",
+            "no_physical_dc_route",
+            "no_outbound_route"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17c_sf_geometry_dispatch_audit.json",
+        "size_bytes": 2485,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17C",
+          "status": "SF_LOCATION_AND_DISPATCH_TIME_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17d_sf_response_unit_structure_audit.json",
+        "size_bytes": 3086,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17D",
+          "status": "SF_RESPONSE_UNIT_AND_INCIDENT_STRUCTURE_VERIFIED"
+        }
+      },
+      {
+        "path": "results/tables/stage17e_sf_canonical_cohorts_audit.json",
+        "size_bytes": 2794,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17E",
+          "status": "SF_INCIDENT_AND_RESPONSE_COHORTS_VERIFIED"
+        }
+      },
+      {
+        "path": "results/tables/stage17f_sf_timing_unit_area_audit.json",
+        "size_bytes": 2009,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17F",
+          "status": "SF_CAD_TIME_COMPONENTS_AND_UNIT_AREA_STABILITY_VERIFIED"
+        }
+      },
+      {
+        "path": "results/tables/stage17g_sf_station_origin_evidence_audit.json",
+        "size_bytes": 1965,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17G",
+          "status": "SF_PRESENT_DAY_STATION_REGISTRY_EVIDENCE_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17h_sf_station_geocoding_audit.json",
+        "size_bytes": 2254,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17H",
+          "status": "SF_INDEPENDENT_STATION_GEO_EVIDENCE_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17i_sf_station_road_snap_audit.json",
+        "size_bytes": 1740,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17I",
+          "status": "SF_STATION_TO_ROAD_NODE_PROXIMITY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17j_sf_directed_graph_preflight_audit.json",
+        "size_bytes": 2889,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17J",
+          "status": "SF_STATION_DIRECTED_EDGE_INCIDENCE_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17k_sf_road_orientation_audit.json",
+        "size_bytes": 8887,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17K",
+          "status": "SF_STORED_EDGE_ORIENTATION_DIAGNOSED_NOT_ROUTE_VALIDATED"
+        }
+      },
+      {
+        "path": "results/tables/stage17l_sf_directed_incident_accessibility_audit.json",
+        "size_bytes": 3350,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17L",
+          "status": "SF_40_STATION_DIRECTIONAL_INCIDENT_ROUTING_VERIFIED",
+          "station_count": 40
+        }
+      },
+      {
+        "path": "results/tables/stage17m_sf_directed_roundtrip_geometry_audit.json",
+        "size_bytes": 7459,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17M",
+          "status": "SF_SAME_STATION_DIRECTED_ROUNDTRIP_GEOMETRY_VERIFIED",
+          "station_count": 40
+        }
+      },
+      {
+        "path": "results/tables/stage17o_sf_energy_tail_charging_source_audit.json",
+        "size_bytes": 2197,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17O",
+          "status": "SF_ENERGY_TAIL_AND_CHARGING_SOURCE_DISCOVERY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17p_sf_charger_detour_audit.json",
+        "size_bytes": 2756,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17P",
+          "status": "SF_H_HOLDOUT_DC_PROXY_DETOUR_GEOMETRY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17q_sf_charge_requirement_empirical_preflight_audit.json",
+        "size_bytes": 4596,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17Q",
+          "status": "SF_CHARGER_15MIN_REQUIREMENTS_AND_MEASURED_SOURCE_PREFLIGHT_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17r2_sf_epfl_coverage_correction_audit.json",
+        "size_bytes": 2239,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17R2",
+          "status": "SF_EPFL_EXPLICIT_COVERAGE_CORRECTED_COMPARISON_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17r_sf_epfl_15min_envelope_audit.json",
+        "size_bytes": 2792,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17R",
+          "status": "SF_EPFL_COVERAGE_GATE_UNRESOLVED_NO_CAPACITY_COMPARISON"
+        }
+      },
+      {
+        "path": "results/tables/stage17s_sf_dc_site_loss_sensitivity_audit.json",
+        "size_bytes": 3423,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17S",
+          "status": "SF_RANDOM_DC_SITE_LOSS_ALTERNATIVE_REROUTING_AUDITED",
+          "scenario_count": 162
+        }
+      },
+      {
+        "path": "results/tables/stage17t_sf_joint_road_site_loss_audit.json",
+        "size_bytes": 11273,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17T",
+          "status": "SF_PAIRED_RANDOM_ROAD_SEGMENT_AND_DC_SITE_LOSS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage_fig14_15_sf_pdf_audit.json",
+        "size_bytes": 1314,
+        "stage_number": -1,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "FIG-14-15B",
+          "status": "SF_FIG14_FIG15_AUDITED_PDF_CREATED"
+        }
+      },
+      {
+        "path": "results/tables/stage17n_sf_energy_scenario_summary.csv",
+        "size_bytes": 8599,
+        "stage_number": 17,
+        "priority_score": 7,
+        "metadata": {
+          "columns": [
+            "vehicle_profile",
+            "initial_soc_fraction",
+            "reserve_soc_fraction",
+            "scene_dwell_minutes",
+            "cohort",
+            "eligible_incidents",
+            "directed_roundtrip_routable",
+            "no_outbound_route",
+            "incident_snap_gt_250m",
+            "physical_zero_floor_feasible",
+            "reserve_floor_feasible",
+            "physical_share_of_routable_pct"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17d_sf_unit_area_summary.csv",
+        "size_bytes": 17781,
+        "stage_number": 17,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "unit_id",
+            "response_rows_with_area",
+            "unique_incident_areas",
+            "most_frequent_incident_area",
+            "most_frequent_incident_area_share",
+            "verified_departure_station",
+            "interpretation"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage21c_sf_joint_scenario_class_counts.csv",
+        "size_bytes": 397,
+        "stage_number": 21,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "outcome_class",
+            "repeated_incident_scenario_cells",
+            "fraction_of_12019_modelled_cells",
+            "distinct_independent_emergency_ev_missions"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17f_sf_unit_area_train_holdout.csv",
+        "size_bytes": 15773,
+        "stage_number": 17,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "unit_id",
+            "train_unique_unit_incident_pairs",
+            "holdout_unique_unit_incident_pairs",
+            "train_distinct_incident_areas",
+            "holdout_distinct_incident_areas",
+            "train_modal_incident_area",
+            "train_modal_share",
+            "holdout_matches_train_modal_incident_area",
+            "holdout_modal_match_share",
+            "numeric_unit_token",
+            "train_area_equals_unit_number",
+            "holdout_area_equals_unit_number"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17o_sf_h_holdout_reserve_deficit_events.csv",
+        "size_bytes": 13275,
+        "stage_number": 17,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "cohort",
+            "modelled_roundtrip_km",
+            "total_demand_kwh",
+            "remaining_energy_kwh",
+            "reserve_requirement_kwh",
+            "reserve_shortfall_kwh",
+            "analytical_distance_limit_km",
+            "incident_latitude",
+            "incident_longitude",
+            "incident_snap_distance_m",
+            "min_roundtrip_station_number"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17p_sf_h_holdout_directed_charger_detours.csv",
+        "size_bytes": 17496,
+        "stage_number": 17,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "cohort",
+            "min_roundtrip_origin_station_number",
+            "direct_station_to_incident_m",
+            "direct_incident_to_station_m",
+            "direct_same_station_roundtrip_m",
+            "routable_dc_proxy_rows",
+            "reserve_safe_precharge_proxy_rows",
+            "physically_reachable_proxy_rows",
+            "hypothetical_access_status",
+            "selected_2026_charger_source_id",
+            "selected_charger_dc_ports_reported"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17s_sf_site_loss_scenarios.csv",
+        "size_bytes": 9155,
+        "stage_number": 17,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "scenario_id",
+            "site_loss_fraction",
+            "replicate",
+            "seed",
+            "source_site_count",
+            "removed_site_count",
+            "surviving_site_count",
+            "reserve_safe_precharge_events",
+            "physical_only_reserve_breached_events",
+            "no_physically_reachable_dc_proxy_events",
+            "original_reserve_safe_cases_still_reserve_safe",
+            "reserve_safe_with_epfl_reference_window_match"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17t_sf_joint_road_site_scenarios.csv",
+        "size_bytes": 13331,
+        "stage_number": 17,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "joint_case_id",
+            "road_mask_id",
+            "site_mask_id",
+            "road_loss_fraction",
+            "site_loss_fraction",
+            "road_seed",
+            "site_seed",
+            "physical_segments_removed",
+            "directed_arcs_removed",
+            "source_sites_removed",
+            "reserve_safe",
+            "physical_only_reserve_breached"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage10c_parts/san_francisco_build.json",
+        "size_bytes": 1102,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {
+          "status": "BUILT"
+        }
+      },
+      {
+        "path": "results/tables/stage10c_parts/san_francisco_quality.json",
+        "size_bytes": 308,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {
+          "status": "COMPONENTS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17c_sf_monthly_quality.csv",
+        "size_bytes": 1807,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "month",
+            "source_rows",
+            "geocoded_regional",
+            "both_dispatch_scene_times",
+            "valid_dispatch_to_scene_0_to_2h",
+            "geocoded_and_valid_time",
+            "location_format_counts_json",
+            "source_sha256"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17e_sf_incident_cohorts.csv",
+        "size_bytes": 16600770,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "cohort",
+            "first_recorded_month",
+            "last_recorded_month",
+            "response_rows",
+            "unique_unit_ids",
+            "distinct_incident_first_response_areas",
+            "unique_call_numbers",
+            "geocoded_response_rows",
+            "valid_time_response_rows",
+            "geocoded_valid_time_response_rows",
+            "incident_latitude"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17e_sf_measured_unit_responses.csv",
+        "size_bytes": 49301719,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "call_number",
+            "call_date",
+            "split",
+            "unit_id",
+            "unit_type",
+            "call_type_group",
+            "incident_first_response_area",
+            "incident_latitude",
+            "incident_longitude",
+            "dispatch_dttm",
+            "on_scene_dttm"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17f_sf_cad_timing_by_unit_type.csv",
+        "size_bytes": 918,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "unit_type",
+            "eligible_response_rows",
+            "missing_enroute_rows",
+            "invalid_enroute_rows",
+            "valid_three_timestamp_rows",
+            "dispatch_to_enroute_median_s",
+            "enroute_to_scene_p10_s",
+            "enroute_to_scene_median_s",
+            "enroute_to_scene_p90_s",
+            "dispatch_to_scene_median_triplet_s",
+            "departure_station_verified"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17g_sf_official_station_registry.csv",
+        "size_bytes": 10385,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "station_number",
+            "listed_address",
+            "latitude",
+            "longitude",
+            "city_fsr_record_matches",
+            "city_fsr_unique_usable_points",
+            "geolocation_evidence",
+            "reference_scope",
+            "official_station_listing_url",
+            "municipal_facilities_url",
+            "independent_2025_address_confirmation",
+            "2025_CAD_departure_station_proven"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17g_sf_unit_station_number_candidates.csv",
+        "size_bytes": 5912,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "unit_id",
+            "naming_hypothesis_station_number",
+            "unit_code_group",
+            "official_station_reference_address",
+            "train_unit_incident_pairs",
+            "holdout_unit_incident_pairs",
+            "train_modal_incident_area",
+            "holdout_modal_area_match_fraction",
+            "evidence",
+            "geographic_origin_confirmed",
+            "specific_2025_dispatch_origin_confirmed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17h_sf_independent_station_geocoding.csv",
+        "size_bytes": 8897,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "station_number",
+            "sffd_current_address",
+            "independent_layer_feature_count",
+            "address_corrob_matching_features",
+            "latitude",
+            "longitude",
+            "geographical_evidence_status",
+            "verified_2025_departure_origin",
+            "station_point_validated_as_of_2025",
+            "geographic_source"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17i_sf_station_nearest_road_nodes.csv",
+        "size_bytes": 4423,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "station_number",
+            "official_list_address",
+            "arcgis_latitude",
+            "arcgis_longitude",
+            "nearest_osm_node_id",
+            "nearest_node_latitude",
+            "nearest_node_longitude",
+            "straight_line_snap_m",
+            "geometric_snap_quality",
+            "directed_graph_reachability_proven",
+            "historical_2025_unit_departure_proven"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17i_sf_unresolved_station_evidence.csv",
+        "size_bytes": 970,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "station_number",
+            "official_list_address",
+            "previous_evidence_status",
+            "arcgis_candidate_count",
+            "arcgis_candidate_fields_json",
+            "verified_2025_departure"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17j_sf_station_directed_degree.csv",
+        "size_bytes": 2488,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "station_number",
+            "nearest_osm_node_id",
+            "station_point_snap_m",
+            "outgoing_edge_rows",
+            "incoming_edge_rows",
+            "edge_connectivity_status",
+            "directed_route_to_incident_verified",
+            "observed_2025_departure_verified"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17k_sf_reverse_edge_sample.csv",
+        "size_bytes": 162417,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "from_node",
+            "to_node",
+            "oneway_tag",
+            "reverse_row_present"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17l_sf_hypothetical_station_incident_routes.csv",
+        "size_bytes": 17456325,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "cohort",
+            "incident_latitude",
+            "incident_longitude",
+            "incident_road_node_osm_id",
+            "incident_snap_distance_m",
+            "nearest_hypothetical_station_number",
+            "station_to_incident_directed_route_m",
+            "road_graph_reachability",
+            "observed_min_dispatch_to_scene_s",
+            "observed_median_dispatch_to_scene_s",
+            "real_vehicle_departure_station_verified"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17m_sf_directed_roundtrip_mission_geometry.csv",
+        "size_bytes": 18263813,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "cohort",
+            "incident_snap_distance_m",
+            "route_status",
+            "nearest_outbound_station_number",
+            "shortest_outbound_m",
+            "outbound_station_return_m",
+            "minimum_roundtrip_station_number",
+            "roundtrip_outbound_m",
+            "roundtrip_return_m",
+            "minimum_same_station_roundtrip_m",
+            "return_to_same_station_required"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17n_sf_reference_event_energy.csv",
+        "size_bytes": 51477023,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "cohort",
+            "profile",
+            "route_status",
+            "roundtrip_km",
+            "initial_soc_fraction",
+            "reserve_soc_fraction",
+            "scene_dwell_minutes",
+            "initial_energy_kwh",
+            "reserve_energy_kwh",
+            "modelled_traction_energy_kwh",
+            "modelled_scene_aux_energy_kwh"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17o_sf_charging_candidate_source_inventory.csv",
+        "size_bytes": 8258,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "relative_path",
+            "size_bytes",
+            "format",
+            "schema_preview_status",
+            "schema_or_first_record_keys_json",
+            "sha256_if_at_most_64mb",
+            "charging_station_or_port_count_verified_here",
+            "operational_status_verified_here"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17p_sf_charger_filter_qc.csv",
+        "size_bytes": 314,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "filter_metric",
+            "value"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17q_sf_15min_charge_requirement.csv",
+        "size_bytes": 14734,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "origin_station_number",
+            "selected_dc_proxy_source_id",
+            "access_class",
+            "battery_energy_at_charger_kwh",
+            "reserve_energy_floor_kwh",
+            "reserve_deficit_at_charger_kwh",
+            "minimum_battery_side_charge_for_return_kwh",
+            "required_average_battery_side_kw_if_15min",
+            "required_average_charger_output_kw_if_eta_0_90",
+            "charge_transfer_empirically_verified",
+            "charger_compatibility_verified"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17r2_sf_epfl_coverage_qc.csv",
+        "size_bytes": 181045,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "source",
+            "session_key",
+            "coverage_status",
+            "sample_resolution",
+            "observed_interval_min",
+            "observed_bins",
+            "observed_ac_kwh_cap_50kw",
+            "qc_decision",
+            "modelled_battery_kwh_eta90"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17r2_sf_epfl_reference_energy_comparison.csv",
+        "size_bytes": 1133,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "origin_station_number",
+            "selected_dc_proxy_source_id",
+            "battery_energy_required_kwh",
+            "ac_input_required_kwh_eta90",
+            "valid_epfl_15min_windows",
+            "valid_epfl_session_count",
+            "window_energy_meets_requirement",
+            "window_fraction",
+            "session_median_energy_meets_requirement",
+            "session_median_fraction",
+            "interpretation"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17r_sf_epfl_measured_window_qc.csv",
+        "size_bytes": 212613,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "source",
+            "session_key",
+            "sample_resolution",
+            "coverage_status",
+            "observed_interval_min",
+            "observed_bins",
+            "observed_ac_kwh_cap_50kw",
+            "qc_decision",
+            "battery_kwh_eta_0_90"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17r_sf_reserve_safe_empirical_charge_envelope.csv",
+        "size_bytes": 1211,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "origin_station_number",
+            "selected_dc_proxy_source_id",
+            "battery_energy_needed_kwh",
+            "ac_input_kwh_needed_at_eta_0_90",
+            "theoretical_battery_kwh_cap_50kw_15min_eta_0_90",
+            "theoretical_limit_satisfied",
+            "epfl_qc_accepted_windows",
+            "epfl_qc_accepted_sessions",
+            "epfl_windows_energy_at_least_requirement",
+            "epfl_windows_matching_fraction",
+            "epfl_session_medians_at_least_requirement"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17s_sf_site_loss_event_outcomes.csv",
+        "size_bytes": 3276301,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "scenario_id",
+            "site_loss_fraction",
+            "replicate",
+            "seed",
+            "site_count",
+            "site_removed_count",
+            "site_surviving_count",
+            "incident_number",
+            "baseline_class",
+            "outage_class",
+            "origin_station_number",
+            "selected_dc_proxy_source_id"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17t_sf_joint_road_site_event_outcomes.csv",
+        "size_bytes": 1846591,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "joint_case_id",
+            "road_mask_id",
+            "site_mask_id",
+            "road_loss_fraction",
+            "site_loss_fraction",
+            "incident_number",
+            "origin_station_number",
+            "outage_class",
+            "selected_dc_source_id",
+            "battery_at_charger_kwh",
+            "minimum_battery_charge_needed_kwh",
+            "epfl_reference_windows_meeting_requirement"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage12a_san_francisco_2025_permit_date_candidates.csv",
+        "size_bytes": 234,
+        "stage_number": 12,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "objectid",
+            "case_num",
+            "case_name",
+            "type",
+            "status",
+            "start_date",
+            "start_time",
+            "start_dt",
+            "end_date",
+            "end_time",
+            "end_dt",
+            "loc_desc"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage12b_san_francisco_2025_permit_candidates.csv",
+        "size_bytes": 295,
+        "stage_number": 12,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "objectid",
+            "case_num",
+            "case_name",
+            "type",
+            "status",
+            "start_date",
+            "start_time",
+            "start_dt",
+            "end_date",
+            "end_time",
+            "end_dt",
+            "loc_desc"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/san_francisco_charging_road_snap.csv",
+        "size_bytes": 327131,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "source_id",
+            "source_type",
+            "latitude",
+            "longitude",
+            "access_code",
+            "source_status",
+            "analysis_access_candidate",
+            "ac_ports",
+            "dc_ports",
+            "power_kw",
+            "commission_date",
+            "nearest_osm_node_id"
+          ]
+        }
+      }
+    ],
+    "SEATTLE": [
+      {
+        "path": "results/tables/stage19n_seattle_false_safe_robustness_audit.json",
+        "size_bytes": 26694,
+        "stage_number": 19,
+        "priority_score": 11,
+        "metadata": {
+          "stage": "0.19N",
+          "status": "SEATTLE_FALSE_SAFE_ETA_ENERGY_MARGIN_AND_INCIDENT_CLUSTER_ROBUSTNESS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18ag_seattle_soc_dwell_robustness_audit.json",
+        "size_bytes": 2262,
+        "stage_number": 18,
+        "priority_score": 11,
+        "metadata": {
+          "stage": "0.18AG",
+          "status": "SEATTLE_2856_SPLIT_QUANTILE_CELLS_AND_3808_MATCHED_SOC_DWELL_CONTRASTS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage19l_seattle_holdout_paired_scenario_summary.csv",
+        "size_bytes": 311724,
+        "stage_number": 19,
+        "priority_score": 9,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "site_mask_id",
+            "profile",
+            "initial_soc_fraction",
+            "scene_dwell_min",
+            "temporal_split",
+            "events",
+            "dc_stops_requiring_charge",
+            "direct_nocharge_reserve_safe",
+            "charge_essential_nominal_feasible",
+            "nominal_direct_or_15min_completion",
+            "measured_direct_or_p50_completion"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage19g_london_first_window_and_seattle_overlap_audit.json",
+        "size_bytes": 1780,
+        "stage_number": 19,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.19G",
+          "status": "STAGE13B_LONDON_1650_FIRST_WINDOWS_REPRODUCED_AND_18Q_TIME_OVERLAP_SCREENED"
+        }
+      },
+      {
+        "path": "results/tables/stage19l_seattle_paired_mission_replay_audit.json",
+        "size_bytes": 5521,
+        "stage_number": 19,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.19L",
+          "status": "SEATTLE_HOLDOUT_PAIRED_NOMINAL_MEASURED_MISSION_REPLAY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18ai_seattle_eta_sensitivity_audit.json",
+        "size_bytes": 2996,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18AI",
+          "status": "SEATTLE_ETA80_90_95_EXACT_REFERENCE_REPLAY_AND_2856_HOLDOUT_CONTRASTS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18c_seattle_berlin_cohort_audit.json",
+        "size_bytes": 8634,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18C",
+          "status": "SEATTLE_CANDIDATE_COHORT_BERLIN_AGGREGATES_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18d_seattle_berlin_reference_audit.json",
+        "size_bytes": 1942,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18D",
+          "status": "STATION_REFERENCE_AND_BERLIN_BASELINE_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18e_seattle_spatial_gate_audit.json",
+        "size_bytes": 1826,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18E",
+          "status": "SEATTLE_STATION_ORIGIN_AND_SPATIAL_PILOT_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18f_seattle_road_semantics_audit.json",
+        "size_bytes": 5614,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18F",
+          "status": "SEATTLE_DIRECTED_ROAD_SEMANTICS_PREFLIGHT_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18g_seattle_directed_roundtrip_audit.json",
+        "size_bytes": 2747,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18G",
+          "status": "SEATTLE_33_STATION_1024_INCIDENT_DIRECTED_ROUNDTRIP_PILOT_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18h_seattle_energy_envelope_audit.json",
+        "size_bytes": 2670,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18H",
+          "status": "SEATTLE_24_SCENARIO_TRANSFERRED_ENERGY_ENVELOPE_PILOT_AUDITED",
+          "scenario_count": 24
+        }
+      },
+      {
+        "path": "results/tables/stage18i_seattle_paired_mechanism_audit.json",
+        "size_bytes": 2886,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18I",
+          "status": "SEATTLE_PAIRED_ASSIGNMENT_CONTINUOUS_SOC_THRESHOLDS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18j_seattle_disruption_design_audit.json",
+        "size_bytes": 2630,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18J",
+          "status": "SEATTLE_DC_PROXY_AND_PAIRED_DISRUPTION_DESIGN_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18k_seattle_physical_road_mask_audit.json",
+        "size_bytes": 1696,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18K",
+          "status": "SEATTLE_PHYSICAL_ROAD_MASK_DESIGN_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18l_seattle_road_disruption_audit.json",
+        "size_bytes": 8675,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18L",
+          "status": "SEATTLE_SEVEN_PHYSICAL_ROAD_MASK_DIRECTED_ENERGY_PILOT_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18m_seattle_joint_topology_audit.json",
+        "size_bytes": 2311,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18M",
+          "status": "SEATTLE_119_JOINT_ROAD_DC_TOPOLOGY_OPPORTUNITY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18n_seattle_joint_energy_independent_audit.json",
+        "size_bytes": 1680,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18N",
+          "status": "SEATTLE_119_JOINT_CELL_ARRIVAL_RESERVE_EFFECTS_INDEPENDENTLY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18o_seattle_joint_mechanism_milestone_audit.json",
+        "size_bytes": 1366,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18O",
+          "status": "SEATTLE_PAIRED_DC_SOURCE_SHIFT_AND_TURKISH_RESULTS_DRAFT_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18r_seattle_measured_window_completion_audit.json",
+        "size_bytes": 3800,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18R",
+          "status": "SEATTLE_EPFL_SESSION_WEIGHTED_15MIN_STOP_AND_DIRECTED_RETURN_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18s_seattle_measured_completion_independent_audit.json",
+        "size_bytes": 1484,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18S",
+          "status": "SEATTLE_8568_EPFL_MEASURED_RETURN_AND_CHARGE_ESSENTIAL_GAINS_INDEPENDENTLY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18t_seattle_manuscript_version_gate_audit.json",
+        "size_bytes": 1832,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18T",
+          "status": "SEATTLE_TURKISH_RESULTS_VERSIONED_MANUSCRIPT_GATE_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18h_seattle_energy_scenario_summary.csv",
+        "size_bytes": 3704,
+        "stage_number": 18,
+        "priority_score": 7,
+        "metadata": {
+          "columns": [
+            "profile",
+            "initial_soc_fraction",
+            "reserve_soc_fraction",
+            "scene_dwell_minutes",
+            "pilot_events",
+            "train_events",
+            "holdout_events",
+            "physical_zero_floor_feasible_events",
+            "reserve_floor_feasible_events",
+            "reserve_feasible_train_events",
+            "reserve_feasible_holdout_events",
+            "reserve_feasible_pct_of_pilot"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18a_seattle_berlin_readiness_inventory.json",
+        "size_bytes": 15147,
+        "stage_number": 18,
+        "priority_score": 6,
+        "metadata": {
+          "stage": "0.18A",
+          "status": "SEATTLE_BERLIN_SOURCE_READINESS_INVENTORIED"
+        }
+      },
+      {
+        "path": "results/tables/stage18ai_eta080_seattle_measured_window_completion_summary.csv",
+        "size_bytes": 1015444,
+        "stage_number": 18,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "site_mask_id",
+            "profile",
+            "initial_soc_fraction",
+            "scene_dwell_min",
+            "temporal_split",
+            "events",
+            "dc_topology_opportunities",
+            "reserve_safe_dc_arrivals",
+            "return_leg_reachable_with_capacity",
+            "dc_stops_requiring_charge",
+            "dc_stops_not_requiring_charge"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ai_eta090_seattle_measured_window_completion_summary.csv",
+        "size_bytes": 1015480,
+        "stage_number": 18,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "site_mask_id",
+            "profile",
+            "initial_soc_fraction",
+            "scene_dwell_min",
+            "temporal_split",
+            "events",
+            "dc_topology_opportunities",
+            "reserve_safe_dc_arrivals",
+            "return_leg_reachable_with_capacity",
+            "dc_stops_requiring_charge",
+            "dc_stops_not_requiring_charge"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ai_eta095_seattle_measured_window_completion_summary.csv",
+        "size_bytes": 1024065,
+        "stage_number": 18,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "site_mask_id",
+            "profile",
+            "initial_soc_fraction",
+            "scene_dwell_min",
+            "temporal_split",
+            "events",
+            "dc_topology_opportunities",
+            "reserve_safe_dc_arrivals",
+            "return_leg_reachable_with_capacity",
+            "dc_stops_requiring_charge",
+            "dc_stops_not_requiring_charge"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18i_seattle_paired_threshold_summary.csv",
+        "size_bytes": 1659,
+        "stage_number": 18,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "profile",
+            "dwell_min_assumed",
+            "temporal_split",
+            "events",
+            "station_assignment_changed_events",
+            "events_with_positive_energy_saving",
+            "minimum_initial_soc_mean_pct",
+            "minimum_initial_soc_median_pct",
+            "minimum_initial_soc_p90_pct",
+            "energy_saving_mean_all_kwh",
+            "energy_saving_median_changed_kwh",
+            "energy_saving_p90_changed_kwh"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18l_seattle_mask_incident_route_summary.csv",
+        "size_bytes": 917296,
+        "stage_number": 18,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "road_loss_fraction",
+            "incident_number",
+            "temporal_split",
+            "exploratory_call_category",
+            "baseline_optimal_station_proxy",
+            "adapted_optimal_station_proxy",
+            "baseline_station_reachable_after_closure",
+            "any_station_roundtrip_reachable",
+            "bidirectional_station_count",
+            "baseline_optimal_roundtrip_m",
+            "frozen_station_roundtrip_after_closure_m"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18l_seattle_road_mask_summary.csv",
+        "size_bytes": 1355,
+        "stage_number": 18,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "road_loss_fraction",
+            "replicate",
+            "removed_physical_segments",
+            "removed_directed_arc_rows",
+            "remaining_directed_node_pairs",
+            "station_event_pairs",
+            "outbound_reachable_pairs",
+            "return_reachable_pairs",
+            "bidirectional_pairs",
+            "incidents_with_any_bidirectional_station",
+            "incidents_without_bidirectional_station"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18m_seattle_joint_dc_reserve_summary.csv",
+        "size_bytes": 767394,
+        "stage_number": 18,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "road_loss_fraction",
+            "site_mask_id",
+            "site_loss_fraction",
+            "profile",
+            "initial_soc_fraction",
+            "scene_dwell_minutes",
+            "temporal_split",
+            "events",
+            "available_dc_proxy_sites",
+            "dc_opportunity_reachable_events",
+            "dc_arrival_reserve_safe_events"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18m_seattle_joint_mask_summary.csv",
+        "size_bytes": 8731,
+        "stage_number": 18,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "road_loss_fraction",
+            "site_mask_id",
+            "site_loss_fraction",
+            "remaining_dc_proxy_sites",
+            "road_reachable_incidents",
+            "dc_opportunity_incidents",
+            "dc_arrival_distance_median_m",
+            "dc_arrival_distance_p90_m",
+            "zero_site_control",
+            "real_dc_operation_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18r_seattle_measured_window_completion_summary.csv",
+        "size_bytes": 1015480,
+        "stage_number": 18,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "site_mask_id",
+            "profile",
+            "initial_soc_fraction",
+            "scene_dwell_min",
+            "temporal_split",
+            "events",
+            "dc_topology_opportunities",
+            "reserve_safe_dc_arrivals",
+            "return_leg_reachable_with_capacity",
+            "dc_stops_requiring_charge",
+            "dc_stops_not_requiring_charge"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18s_seattle_charge_essential_focus_summary.csv",
+        "size_bytes": 7810,
+        "stage_number": 18,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "dc_site_mask_id",
+            "profile",
+            "starting_soc_fraction",
+            "scene_dwell_minutes",
+            "fixed_incident_count",
+            "dc_topology_opportunity",
+            "reserve_safe_arrival",
+            "direct_nocharge_safe",
+            "via_dc_nocharge_safe",
+            "positive_charge_required_for_dc_return",
+            "dc_p10_completion"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ag_seattle_holdout_envelope.csv",
+        "size_bytes": 1880,
+        "stage_number": 18,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "profile",
+            "initial_soc_fraction",
+            "scene_dwell_min",
+            "paired_masks",
+            "holdout_events_per_mask",
+            "median_direct_nocharge",
+            "median_one_15min_p10",
+            "median_one_15min_p50",
+            "median_one_15min_p90",
+            "median_direct_or_p50",
+            "mean_direct_or_p50",
+            "mean_quantile_p90_minus_p10"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ai_seattle_eta_holdout_contrasts.csv",
+        "size_bytes": 204943,
+        "stage_number": 18,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "site_mask_id",
+            "profile",
+            "initial_soc_fraction",
+            "scene_dwell_min",
+            "events",
+            "p50_direct_or_charge_eta80",
+            "p50_direct_or_charge_eta90",
+            "p50_direct_or_charge_eta95",
+            "delta_80_minus90",
+            "delta_95_minus90",
+            "direct_nocharge_unchanged"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18b_seattle_berlin_semantic_gate.json",
+        "size_bytes": 30852,
+        "stage_number": 18,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.18B",
+          "status": "SEATTLE_BERLIN_SEMANTIC_GATE_COMPLETED"
+        }
+      },
+      {
+        "path": "results/tables/stage18h_seattle_energy_event_scenarios.csv",
+        "size_bytes": 5526301,
+        "stage_number": 18,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "temporal_split",
+            "exploratory_call_category",
+            "vehicle_profile_scenario",
+            "initial_soc_fraction",
+            "reserve_soc_fraction",
+            "scene_dwell_minutes_assumed",
+            "min_roundtrip_station_proxy",
+            "outbound_shortest_station_proxy",
+            "proxy_assignment_changed",
+            "minimum_same_station_roundtrip_km",
+            "outbound_best_station_roundtrip_km"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18j_seattle_dc_site_masks.json",
+        "size_bytes": 36986,
+        "stage_number": 18,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.18J",
+          "status": "SEATTLE_DETERMINISTIC_DC_SITE_MASKS_PREPARED"
+        }
+      },
+      {
+        "path": "results/tables/stage18k_seattle_physical_road_masks.json",
+        "size_bytes": 1527312,
+        "stage_number": 18,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.18K",
+          "status": "SEATTLE_PHYSICAL_ROAD_CLOSURE_MASKS_PREPARED"
+        }
+      },
+      {
+        "path": "results/tables/stage18l_seattle_road_energy_scenarios.csv",
+        "size_bytes": 38514,
+        "stage_number": 18,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "road_loss_fraction",
+            "profile",
+            "initial_soc_fraction",
+            "scene_dwell_minutes",
+            "temporal_split",
+            "events",
+            "reserve_safe_adaptive",
+            "reserve_safe_frozen_intact_station",
+            "adaptive_reserve_gain_vs_frozen",
+            "unreachable_no_station",
+            "adaptation_recovers_unreachable_frozen_station"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage10c_parts/seattle_build.json",
+        "size_bytes": 1100,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {
+          "status": "BUILT"
+        }
+      },
+      {
+        "path": "results/tables/stage10c_parts/seattle_quality.json",
+        "size_bytes": 308,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {
+          "status": "COMPONENTS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage19g_london_first_window_and_seattle_overlap.csv",
+        "size_bytes": 149190,
+        "stage_number": 19,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "connector",
+            "observed_session_id",
+            "in_seattle_447_cohort",
+            "13b_reported_cap11_kwh",
+            "13b_reported_cap50_kwh",
+            "first_minute_key",
+            "source_replay_cap50_kwh",
+            "source_replay_cap11_kwh",
+            "first_15_bins_above_50kw",
+            "first_15_bins_at_or_above_50kw",
+            "max_first_bin_timestamp_overlap_with_18q",
+            "replay_status"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ag_seattle_paired_soc_dwell.csv",
+        "size_bytes": 371779,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "factor",
+            "road_mask_id",
+            "site_mask_id",
+            "profile",
+            "fixed_parameter",
+            "fixed_value",
+            "low_level",
+            "high_level",
+            "p50_completion_delta_high_minus_low",
+            "direct_nocharge_delta_high_minus_low",
+            "expected_direction",
+            "direction_violation"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ai_eta080_seattle_dc_to_station_directed_returns.csv",
+        "size_bytes": 1716648,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "station_proxy_number",
+            "dc_source_id",
+            "dc_to_station_directed_m",
+            "dc_to_station_reachable",
+            "actual_dispatch_or_charger_status_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ai_eta090_seattle_dc_to_station_directed_returns.csv",
+        "size_bytes": 1716648,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "station_proxy_number",
+            "dc_source_id",
+            "dc_to_station_directed_m",
+            "dc_to_station_reachable",
+            "actual_dispatch_or_charger_status_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ai_eta095_seattle_dc_to_station_directed_returns.csv",
+        "size_bytes": 1716648,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "station_proxy_number",
+            "dc_source_id",
+            "dc_to_station_directed_m",
+            "dc_to_station_reachable",
+            "actual_dispatch_or_charger_status_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18c_seattle_2025_candidate_incidents.csv",
+        "size_bytes": 16604225,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "source_month",
+            "source_datetime",
+            "source_type",
+            "exploratory_call_category",
+            "latitude",
+            "longitude",
+            "coordinate_diagnostic",
+            "temporal_split",
+            "historical_departure_station_verified",
+            "emergency_vehicle_electric_verified"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18d_seattle_official_station_road_snaps.csv",
+        "size_bytes": 4909,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "official_object_id",
+            "station_id_raw",
+            "station_number_candidate",
+            "official_address",
+            "official_longitude",
+            "official_latitude",
+            "nearest_osm_node_id",
+            "straight_line_snap_m",
+            "snap_quality",
+            "reference_classification",
+            "actual_2025_dispatch_origin_verified",
+            "directed_station_incident_route_verified"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18e_seattle_incident_snap_pilot.csv",
+        "size_bytes": 96509,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "temporal_split",
+            "exploratory_call_category",
+            "source_latitude",
+            "source_longitude",
+            "nearest_road_osm_node_id",
+            "snap_distance_m",
+            "snap_quality",
+            "actual_departure_station_observed",
+            "directed_route_computed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18e_seattle_station_origin_gate.csv",
+        "size_bytes": 5004,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "official_object_id",
+            "station_id_raw",
+            "station_number_candidate",
+            "reference_classification",
+            "eligible_for_proxy_pilot",
+            "official_address",
+            "nearest_osm_node_id",
+            "indegree_at_node",
+            "outdegree_at_node",
+            "road_incidence_status",
+            "snap_distance_m_verified",
+            "snap_quality"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18f_seattle_reverse_arc_sample.csv",
+        "size_bytes": 220552,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "edge_id",
+            "from_node",
+            "to_node",
+            "highway",
+            "oneway_tag",
+            "oneway_semantics",
+            "motor_highway_candidate",
+            "reverse_stored_arc_present"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18f_seattle_station_motor_incidence.csv",
+        "size_bytes": 3078,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "official_object_id",
+            "station_id_raw",
+            "station_number_candidate",
+            "reference_classification",
+            "stage18e_proxy_eligible",
+            "nearest_osm_node_id",
+            "motor_candidate_incoming_edge_rows",
+            "motor_candidate_outgoing_edge_rows",
+            "motor_candidate_both_in_and_out",
+            "whole_network_reachability_proven",
+            "actual_2025_vehicle_origin_proven"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18g_seattle_same_station_roundtrip_pilot.csv",
+        "size_bytes": 135719,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "temporal_split",
+            "exploratory_call_category",
+            "incident_road_node_osm_id",
+            "incident_snap_distance_m",
+            "proxy_stations_tested",
+            "outbound_reachable_stations",
+            "return_reachable_stations",
+            "bidirectionally_reachable_same_stations",
+            "outbound_best_station_number",
+            "outbound_best_m",
+            "outbound_best_station_return_m"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18g_seattle_station_incident_directed_pairs.csv",
+        "size_bytes": 3435362,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "temporal_split",
+            "exploratory_call_category",
+            "station_number_candidate",
+            "station_road_node_osm_id",
+            "incident_road_node_osm_id",
+            "outbound_m",
+            "incident_to_same_station_return_m",
+            "same_station_roundtrip_m",
+            "directional_roundtrip_reachable",
+            "actual_2025_vehicle_origin_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18i_seattle_continuous_soc_thresholds.csv",
+        "size_bytes": 537671,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "temporal_split",
+            "exploratory_call_category",
+            "profile",
+            "dwell_min_assumed",
+            "optimized_station_proxy",
+            "outbound_best_station_proxy",
+            "station_choice_differs",
+            "optimized_roundtrip_km",
+            "outbound_choice_roundtrip_km",
+            "energy_saved_by_roundtrip_choice_kwh",
+            "required_start_soc_optimized_fraction"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18j_seattle_dc_proxy_candidates.csv",
+        "size_bytes": 14214,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "source_id",
+            "source_type",
+            "access_code_snapshot",
+            "snapshot_status",
+            "latitude",
+            "longitude",
+            "reported_dc_ports",
+            "nearest_osm_node_id",
+            "snap_distance_m",
+            "snap_quality",
+            "actual_live_availability_verified",
+            "emergency_vehicle_connector_verified"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18l_seattle_mask_station_incident_routes.csv",
+        "size_bytes": 19663953,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "road_loss_fraction",
+            "incident_number",
+            "temporal_split",
+            "station_proxy_number",
+            "outbound_m",
+            "return_to_same_station_m",
+            "same_station_roundtrip_m",
+            "outbound_reachable",
+            "return_reachable",
+            "same_station_roundtrip_reachable"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18m_seattle_joint_dc_event_opportunity.csv",
+        "size_bytes": 13618739,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "site_mask_id",
+            "incident_number",
+            "temporal_split",
+            "adapted_station_proxy",
+            "candidate_dc_sites_surviving",
+            "dc_sites_in_selected_station_strong_component",
+            "postincident_dc_opportunity",
+            "nearest_eligible_dc_source_id",
+            "station_to_incident_m",
+            "incident_to_eligible_dc_m",
+            "station_incident_dc_precharge_path_m"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18n_seattle_joint_paired_0_vs_90.csv",
+        "size_bytes": 5489,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "road_loss_fraction",
+            "site_replicate",
+            "site_0_mask_id",
+            "site_90_mask_id",
+            "profile",
+            "initial_soc_fraction",
+            "scene_dwell_minutes",
+            "events",
+            "topological_opportunity_at_0",
+            "topological_opportunity_at_90",
+            "reserve_safe_at_0"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18n_seattle_joint_site_loss_descriptive.csv",
+        "size_bytes": 7669,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "physical_road_loss_fraction",
+            "dc_loss_fraction",
+            "dc_mask_replicates",
+            "profile",
+            "starting_soc_fraction",
+            "dwell_minutes",
+            "topology_opportunities_min",
+            "topology_opportunities_max",
+            "reserve_safe_arrival_min",
+            "reserve_safe_arrival_max",
+            "reserve_safe_arrival_mean_over_fixed_masks"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18o_seattle_dc_loss_source_shift_paired.csv",
+        "size_bytes": 6025,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "dc_90_replicate",
+            "profile",
+            "initial_soc_fraction",
+            "scene_dwell_minutes",
+            "paired_incidents",
+            "dc_opportunity_0",
+            "dc_opportunity_90",
+            "nearest_dc_source_changed_events",
+            "events_with_positive_extra_dc_distance",
+            "unique_selected_dc_sources_0",
+            "unique_selected_dc_sources_90"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18r_seattle_dc_to_station_directed_returns.csv",
+        "size_bytes": 1716648,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "station_proxy_number",
+            "dc_source_id",
+            "dc_to_station_directed_m",
+            "dc_to_station_reachable",
+            "actual_dispatch_or_charger_status_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage12a_seattle_2025_permit_date_candidates.csv",
+        "size_bytes": 188,
+        "stage_number": 12,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "permit_number",
+            "permit_type",
+            "project_name",
+            "project_description",
+            "start_date",
+            "end_date",
+            "sunday",
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage12b_seattle_2025_permit_candidates.csv",
+        "size_bytes": 249,
+        "stage_number": 12,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "permit_number",
+            "permit_type",
+            "project_name",
+            "project_description",
+            "start_date",
+            "end_date",
+            "sunday",
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/noaa_2025_seattle_named_zones.csv",
+        "size_bytes": 584,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "EVENT_ID",
+            "EPISODE_ID",
+            "STATE",
+            "CZ_TYPE",
+            "CZ_FIPS",
+            "CZ_NAME",
+            "EVENT_TYPE",
+            "BEGIN_DATE_TIME",
+            "END_DATE_TIME",
+            "BEGIN_LAT",
+            "BEGIN_LON",
+            "END_LAT"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/seattle_charging_road_snap.csv",
+        "size_bytes": 183863,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "source_id",
+            "source_type",
+            "latitude",
+            "longitude",
+            "access_code",
+            "source_status",
+            "analysis_access_candidate",
+            "ac_ports",
+            "dc_ports",
+            "power_kw",
+            "commission_date",
+            "nearest_osm_node_id"
+          ]
+        }
+      }
+    ],
+    "BERLIN": [
+      {
+        "path": "results/tables/stage21a_sf_berlin_evidence_inventory_audit.json",
+        "size_bytes": 135754,
+        "stage_number": 21,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.21A",
+          "status": "SF_BERLIN_EVIDENCE_DISCOVERY_ONLY_NOT_MISSION_REPLAY"
+        }
+      },
+      {
+        "path": "results/tables/stage21b_berlin_joint_scenario_endpoint_audit.csv",
+        "size_bytes": 4444,
+        "stage_number": 21,
+        "priority_score": 8,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "road_endpoint_pair_loss_basis_points",
+            "road_mask_replicate",
+            "removed_endpoint_pair_proxies",
+            "removed_directed_arcs",
+            "site_mask_id",
+            "registry_fast_source_loss_percent",
+            "site_mask_replicate",
+            "surviving_registry_sources",
+            "unique_surviving_road_nodes",
+            "road_nodes",
+            "nodes_with_directional_path"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage21b_sf_berlin_existing_experiment_validation_audit.json",
+        "size_bytes": 3650,
+        "stage_number": 21,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.21B",
+          "status": "SF_119_JOINT_SCENARIOS_AND_BERLIN_35_ACCESS_CELLS_18_CONTRASTS_SOURCE_REPLAY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18aa_berlin_independent_graph_replay_audit.json",
+        "size_bytes": 1391,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18AA",
+          "status": "BERLIN_35_BFS_REACHABILITY_AND_4_HEAP_DISTANCE_CASES_INDEPENDENTLY_REPLAYED"
+        }
+      },
+      {
+        "path": "results/tables/stage18c_seattle_berlin_cohort_audit.json",
+        "size_bytes": 8634,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18C",
+          "status": "SEATTLE_CANDIDATE_COHORT_BERLIN_AGGREGATES_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18d_seattle_berlin_reference_audit.json",
+        "size_bytes": 1942,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18D",
+          "status": "STATION_REFERENCE_AND_BERLIN_BASELINE_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18w_berlin_source_preflight_audit.json",
+        "size_bytes": 21148,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18W",
+          "status": "BERLIN_REAL_SOURCE_SCHEMAS_AND_LONDON_LINEAGE_INVENTORIED"
+        }
+      },
+      {
+        "path": "results/tables/stage18x_berlin_fast_registry_site_loss_audit.json",
+        "size_bytes": 1566,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18X",
+          "status": "BERLIN_17_REGISTERED_FAST_SITE_LOSS_DIRECTED_ACCESS_SCENARIOS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18y_berlin_joint_road_registry_loss_pilot_audit.json",
+        "size_bytes": 1573,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18Y",
+          "status": "BERLIN_35_PAIRED_ROAD_ENDPOINT_AND_FAST_REGISTRY_SITE_MASKS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18z_berlin_joint_independent_audit.json",
+        "size_bytes": 1248,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18Z",
+          "status": "BERLIN_35_CSV_JOINT_CELLS_AND_18_INTERACTION_CONTRASTS_RECONCILED"
+        }
+      },
+      {
+        "path": "results/tables/berlin_source_audit.json",
+        "size_bytes": 726,
+        "stage_number": -1,
+        "priority_score": 8,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage18a_seattle_berlin_readiness_inventory.json",
+        "size_bytes": 15147,
+        "stage_number": 18,
+        "priority_score": 6,
+        "metadata": {
+          "stage": "0.18A",
+          "status": "SEATTLE_BERLIN_SOURCE_READINESS_INVENTORIED"
+        }
+      },
+      {
+        "path": "results/tables/berlin_monthly_audit.csv",
+        "size_bytes": 3598,
+        "stage_number": -1,
+        "priority_score": 6,
+        "metadata": {
+          "columns": [
+            "month",
+            "all_missions",
+            "ems",
+            "fire",
+            "technical_rescue",
+            "possible_incomplete_period"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18b_seattle_berlin_semantic_gate.json",
+        "size_bytes": 30852,
+        "stage_number": 18,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.18B",
+          "status": "SEATTLE_BERLIN_SEMANTIC_GATE_COMPLETED"
+        }
+      },
+      {
+        "path": "results/tables/stage10c_parts/berlin_build.json",
+        "size_bytes": 976,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {
+          "status": "BUILT"
+        }
+      },
+      {
+        "path": "results/tables/stage10c_parts/berlin_quality.json",
+        "size_bytes": 305,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {
+          "status": "COMPONENTS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage21c_berlin_interaction_signs.csv",
+        "size_bytes": 1000,
+        "stage_number": 21,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_loss_bp",
+            "road_rep",
+            "site_loss_percent",
+            "site_rep",
+            "road_only_loss",
+            "site_only_loss",
+            "joint_loss",
+            "excess_vs_additive_nodes",
+            "recorded_excess_sign",
+            "joint_minus_road_minus_site",
+            "stored_excess_matches_simple_difference"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18aa_berlin_independent_bfs_replay.csv",
+        "size_bytes": 1644,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "site_mask_id",
+            "independent_bfs_reachable",
+            "stored_18y_reachable",
+            "removed_directed_arcs",
+            "heap_distances_verified"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ac_berlin_interaction_by_severity.csv",
+        "size_bytes": 403,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_loss_basis_points",
+            "paired_road_site_masks",
+            "positive_contrasts",
+            "zero_contrasts",
+            "negative_contrasts",
+            "mean_extra_nodes",
+            "median_extra_nodes",
+            "minimum_extra_nodes",
+            "maximum_extra_nodes",
+            "independent_samples",
+            "operational_dc_service_claimed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18c_berlin_daily_monthly_reconciliation.csv",
+        "size_bytes": 15147,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "month",
+            "unique_daily_dates",
+            "expected_calendar_dates",
+            "daily_calendar_coverage_complete",
+            "official_monthly_row_available",
+            "sum_daily_mission_count_all",
+            "monthly_mission_count_all",
+            "difference_mission_count_all",
+            "sum_daily_mission_count_ems",
+            "monthly_mission_count_ems",
+            "difference_mission_count_ems",
+            "sum_daily_mission_count_ems_critical"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18d_berlin_2018_2025_monthly_baseline.csv",
+        "size_bytes": 11480,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "month",
+            "unique_daily_dates",
+            "expected_calendar_dates",
+            "daily_calendar_coverage_complete",
+            "official_monthly_row_available",
+            "sum_daily_mission_count_all",
+            "monthly_mission_count_all",
+            "difference_mission_count_all",
+            "sum_daily_mission_count_ems",
+            "monthly_mission_count_ems",
+            "difference_mission_count_ems",
+            "sum_daily_mission_count_ems_critical"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18d_berlin_2026_quality_exceptions.csv",
+        "size_bytes": 4303,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "month",
+            "unique_daily_dates",
+            "expected_calendar_dates",
+            "daily_calendar_coverage_complete",
+            "official_monthly_row_available",
+            "sum_daily_mission_count_all",
+            "monthly_mission_count_all",
+            "difference_mission_count_all",
+            "sum_daily_mission_count_ems",
+            "monthly_mission_count_ems",
+            "difference_mission_count_ems",
+            "sum_daily_mission_count_ems_critical"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18x_berlin_fast_registry_site_loss_access.csv",
+        "size_bytes": 2241,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "fast_registry_source_loss_percent",
+            "replicate",
+            "registered_fast_sources_validly_snapped",
+            "hypothetical_surviving_sites",
+            "unique_surviving_road_nodes",
+            "directed_road_edges",
+            "total_road_nodes",
+            "nodes_that_can_reach_fast_registry_proxy",
+            "nodes_without_directed_access",
+            "reachable_node_percent",
+            "nodes_within_5km_directed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18y_berlin_joint_road_registry_loss_pilot.csv",
+        "size_bytes": 4444,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_mask_id",
+            "road_endpoint_pair_loss_basis_points",
+            "road_mask_replicate",
+            "removed_endpoint_pair_proxies",
+            "removed_directed_arcs",
+            "site_mask_id",
+            "registry_fast_source_loss_percent",
+            "site_mask_replicate",
+            "surviving_registry_sources",
+            "unique_surviving_road_nodes",
+            "road_nodes",
+            "nodes_with_directional_path"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18z_berlin_interaction_18_pairs.csv",
+        "size_bytes": 602,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_loss_bp",
+            "road_rep",
+            "site_loss_percent",
+            "site_rep",
+            "road_only_loss",
+            "site_only_loss",
+            "joint_loss",
+            "excess_vs_additive_nodes"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage11b_berlin_tempelhof_daily_2025.csv",
+        "size_bytes": 11709,
+        "stage_number": 11,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "date",
+            "precipitation_mm",
+            "mean_temp_c",
+            "max_temp_c",
+            "min_temp_c",
+            "quality_level"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/berlin_charging_road_snap.csv",
+        "size_bytes": 670596,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "source_id",
+            "source_type",
+            "latitude",
+            "longitude",
+            "access_code",
+            "source_status",
+            "analysis_access_candidate",
+            "ac_ports",
+            "dc_ports",
+            "power_kw",
+            "commission_date",
+            "nearest_osm_node_id"
+          ]
+        }
+      }
+    ],
+    "SHARED_ENERGY": [
+      {
+        "path": "results/tables/stage18p_measured_charging_readiness_audit.json",
+        "size_bytes": 1515,
+        "stage_number": 18,
+        "priority_score": 12,
+        "metadata": {
+          "stage": "0.18P",
+          "status": "CHARGING_MEASUREMENT_ARTIFACT_PROVENANCE_GATE_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage19b_epfl_cohort_reconciliation_audit.json",
+        "size_bytes": 17430,
+        "stage_number": 19,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.19B",
+          "status": "LONDON_SEATTLE_EPFL_WINDOW_AND_ID_NAMESPACE_PREFLIGHT_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage19c_epfl_distribution_lineage_audit.json",
+        "size_bytes": 55107,
+        "stage_number": 19,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.19C",
+          "status": "EPFL_COHORT_DISTRIBUTIONS_CAP_SATURATION_AND_PROVENANCE_EXAMINED"
+        }
+      },
+      {
+        "path": "results/tables/stage19d_epfl_session_join_audit.json",
+        "size_bytes": 2420,
+        "stage_number": 19,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.19D",
+          "status": "EPFL_COMPOSITE_SESSION_KEYS_CROSSWALK_AND_UNALIGNED_METHODS_RECONCILED"
+        }
+      },
+      {
+        "path": "results/tables/stage19e_epfl_timestamp_preflight_audit.json",
+        "size_bytes": 28596,
+        "stage_number": 19,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.19E",
+          "status": "EPFL_447_COMMON_SESSIONS_TIMESTAMP_SOURCE_READINESS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18q_epfl_measured_15min_coverage_audit.json",
+        "size_bytes": 2827,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18Q",
+          "status": "EPFL_VERIFIED_SESSION_15MIN_MEASURED_AC_WINDOW_COVERAGE_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17r2_sf_epfl_coverage_correction_audit.json",
+        "size_bytes": 2239,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17R2",
+          "status": "SF_EPFL_EXPLICIT_COVERAGE_CORRECTED_COMPARISON_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17r_sf_epfl_15min_envelope_audit.json",
+        "size_bytes": 2792,
+        "stage_number": 17,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.17R",
+          "status": "SF_EPFL_COVERAGE_GATE_UNRESOLVED_NO_CAPACITY_COMPARISON"
+        }
+      },
+      {
+        "path": "results/audits/stage20a/stage20a2_epfl_session_summary.json",
+        "size_bytes": 969,
+        "stage_number": 20,
+        "priority_score": 7,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage19a_epfl_cohort_source_preflight.json",
+        "size_bytes": 9537,
+        "stage_number": 19,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.19A",
+          "status": "EPFL_TWO_COHORT_SOURCE_AND_DECISION_PROTOCOL_PREFLIGHT_COMPLETE"
+        }
+      },
+      {
+        "path": "results/tables/stage09d_hf_epfl_diagnostic.json",
+        "size_bytes": 2325,
+        "stage_number": 9,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.9D"
+        }
+      },
+      {
+        "path": "results/audits/stage20a/stage20a2_epfl_session_ledger_1878.csv",
+        "size_bytes": 174067,
+        "stage_number": 20,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "connector",
+            "observed_session_id",
+            "official_session_id",
+            "included_in_final_447",
+            "coverage_decision_original",
+            "raw_power_points",
+            "accepted_power_points",
+            "invalid_power_points",
+            "negative_power_points",
+            "over_50kw_points_excluded",
+            "duplicated_timestamps",
+            "conflicting_timestamps"
+          ]
+        }
+      },
+      {
+        "path": "results/reports/stage19b_epfl_cohort_findings.md",
+        "size_bytes": 639,
+        "stage_number": 19,
+        "priority_score": 0,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage19d_epfl_common_session_energy_pairs.csv",
+        "size_bytes": 56084,
+        "stage_number": 19,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "connector",
+            "observed_session_id",
+            "official_session_id",
+            "crosswalk_linkage_method",
+            "seattle_coverage_decision",
+            "london_first_15min_cap50_ac_kwh",
+            "london_first_15min_cap11_ac_kwh",
+            "seattle_session_median_15min_ac_kwh",
+            "seattle_accepted_windows",
+            "london_minus_seattle_method_delta_kwh",
+            "same_15min_timestamp_window_verified",
+            "difference_is_charger_or_city_effect"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ai_eta080_epfl_session_median_15min_energy.csv",
+        "size_bytes": 17034,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "connector",
+            "observed_session_id",
+            "official_session_id",
+            "accepted_15min_windows",
+            "session_median_ac_input_kwh",
+            "session_median_modelled_battery_kwh_eta80",
+            "source_is_measured_ccs_not_seattle_ev"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ai_eta090_epfl_session_median_15min_energy.csv",
+        "size_bytes": 17067,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "connector",
+            "observed_session_id",
+            "official_session_id",
+            "accepted_15min_windows",
+            "session_median_ac_input_kwh",
+            "session_median_modelled_battery_kwh_eta90",
+            "source_is_measured_ccs_not_seattle_ev"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ai_eta095_epfl_session_median_15min_energy.csv",
+        "size_bytes": 17098,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "connector",
+            "observed_session_id",
+            "official_session_id",
+            "accepted_15min_windows",
+            "session_median_ac_input_kwh",
+            "session_median_modelled_battery_kwh_eta95",
+            "source_is_measured_ccs_not_seattle_ev"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18p_measured_charging_source_inventory.csv",
+        "size_bytes": 8657,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "relative_path",
+            "role_candidate_not_verified",
+            "file_size_bytes",
+            "sha256_if_le_64mib",
+            "sha256_status",
+            "csv_header_preview",
+            "json_status_if_audit",
+            "json_key_preview",
+            "inspection_error"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18q_epfl_nonoverlap_15min_ac_input_windows.csv",
+        "size_bytes": 63072,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "connector",
+            "observed_session_id",
+            "official_session_id",
+            "window_number",
+            "start_excel_serial",
+            "end_excel_serial",
+            "duration_min",
+            "max_observation_gap_min",
+            "measured_ac_input_kwh_trapezoidal",
+            "positive_energy",
+            "power_50kw_gate_applied",
+            "battery_delivered_energy_verified"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18q_epfl_verified_session_sampling_coverage.csv",
+        "size_bytes": 166076,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "connector",
+            "observed_session_id",
+            "official_session_id",
+            "raw_power_points",
+            "accepted_power_points",
+            "invalid_power_points",
+            "negative_power_points",
+            "over_50kw_points_excluded",
+            "duplicated_timestamps",
+            "conflicting_timestamps",
+            "median_sample_gap_min",
+            "p90_sample_gap_min"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18r_epfl_session_median_15min_energy.csv",
+        "size_bytes": 17067,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "connector",
+            "observed_session_id",
+            "official_session_id",
+            "accepted_15min_windows",
+            "session_median_ac_input_kwh",
+            "session_median_modelled_battery_kwh_eta90",
+            "source_is_measured_ccs_not_seattle_ev"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17r2_sf_epfl_coverage_qc.csv",
+        "size_bytes": 181045,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "source",
+            "session_key",
+            "coverage_status",
+            "sample_resolution",
+            "observed_interval_min",
+            "observed_bins",
+            "observed_ac_kwh_cap_50kw",
+            "qc_decision",
+            "modelled_battery_kwh_eta90"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17r2_sf_epfl_reference_energy_comparison.csv",
+        "size_bytes": 1133,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "origin_station_number",
+            "selected_dc_proxy_source_id",
+            "battery_energy_required_kwh",
+            "ac_input_required_kwh_eta90",
+            "valid_epfl_15min_windows",
+            "valid_epfl_session_count",
+            "window_energy_meets_requirement",
+            "window_fraction",
+            "session_median_energy_meets_requirement",
+            "session_median_fraction",
+            "interpretation"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17r_sf_epfl_measured_window_qc.csv",
+        "size_bytes": 212613,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "source",
+            "session_key",
+            "sample_resolution",
+            "coverage_status",
+            "observed_interval_min",
+            "observed_bins",
+            "observed_ac_kwh_cap_50kw",
+            "qc_decision",
+            "battery_kwh_eta_0_90"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/epfl_ccs_session_linkage.csv",
+        "size_bytes": 145666,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "ccs",
+            "session",
+            "arrival_excel_serial",
+            "departure_excel_serial",
+            "reported_energy_wh",
+            "reported_pmax_w",
+            "observed_power_points",
+            "observed_positive_points",
+            "observed_peak_ac_w",
+            "observed_mean_ac_w"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/epfl_temporal_candidates.csv",
+        "size_bytes": 179197,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "connector",
+            "observed_id",
+            "observed_points",
+            "first_excel_serial",
+            "last_excel_serial",
+            "candidate_count",
+            "candidate_id",
+            "category",
+            "arrival_delta_min",
+            "departure_delta_min",
+            "candidate_overlap_fraction"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/epfl_verified_session_crosswalk.csv",
+        "size_bytes": 115365,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "connector",
+            "observed_session_id",
+            "official_session_id",
+            "start_delta_min",
+            "end_delta_min",
+            "temporal_overlap_fraction",
+            "linkage_method"
+          ]
+        }
+      }
+    ],
+    "CROSS_CITY": [
+      {
+        "path": "results/tables/stage18ac_four_city_mechanism_readiness_audit.json",
+        "size_bytes": 6038,
+        "stage_number": 18,
+        "priority_score": 12,
+        "metadata": {
+          "stage": "0.18AC",
+          "status": "FOUR_CITY_MECHANISM_SCHEMA_AND_LONDON_BERLIN_STRATA_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18u_four_city_and_manuscript_readiness_audit.json",
+        "size_bytes": 9162,
+        "stage_number": 18,
+        "priority_score": 12,
+        "metadata": {
+          "stage": "0.18U",
+          "status": "FOUR_CITY_EVIDENCE_AND_PRISM_TEX_LOCATION_INVENTORY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage17b_four_city_readiness_audit.json",
+        "size_bytes": 17267,
+        "stage_number": 17,
+        "priority_score": 12,
+        "metadata": {
+          "stage": "0.17B",
+          "status": "FOUR_CITY_READINESS_AUDITED_NOT_ALL_MODELS_VALIDATED"
+        }
+      },
+      {
+        "path": "results/tables/stage21c_four_city_separate_estimands_evidence_audit.json",
+        "size_bytes": 3014,
+        "stage_number": 21,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.21C",
+          "status": "FOUR_CITY_SEPARATE_ESTIMAND_MATRIX_AND_SF_BERLIN_MECHANISMS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18ab_four_city_comparability_audit.json",
+        "size_bytes": 9772,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18AB",
+          "status": "FOUR_CITY_SOURCE_VERIFIED_NONPOOLABLE_OUTCOME_MATRIX_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18ad_four_city_figures_audit.json",
+        "size_bytes": 4495,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18AD",
+          "status": "FOUR_CITY_SEPARATE_ESTIMAND_PUBLICATION_FIGURES_CREATED"
+        }
+      },
+      {
+        "path": "results/tables/stage10c_four_city_graph_audit.json",
+        "size_bytes": 5628,
+        "stage_number": 10,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.10C"
+        }
+      },
+      {
+        "path": "results/tables/stage18ar_four_city_evidence_release_gate.json",
+        "size_bytes": 4193,
+        "stage_number": 18,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.18AR",
+          "status": "FOUR_CITY_SCIENTIFIC_EVIDENCE_LOCKED_WITH_NONPOOLABLE_AND_HEURISTIC_LIMITATIONS"
+        }
+      },
+      {
+        "path": "results/tables/stage17a_multicity_inventory.json",
+        "size_bytes": 45550,
+        "stage_number": 17,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.17A"
+        }
+      },
+      {
+        "path": "results/tables/stage21c_four_city_evidence_matrix.csv",
+        "size_bytes": 1365,
+        "stage_number": 21,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "city",
+            "verified_stage",
+            "analysis_unit",
+            "primary_estimand",
+            "verified_numeric_anchor",
+            "observational_limit",
+            "pool_with_other_cities"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ab_four_city_comparability_matrix.csv",
+        "size_bytes": 1354,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "city",
+            "stage",
+            "unit",
+            "scenario_cells",
+            "verified_output_rows",
+            "outcome",
+            "charge_stage",
+            "road_mask_semantics",
+            "charger_mask_semantics",
+            "mission_level_proxy",
+            "cross_city_outcome_poolable"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18u_four_city_evidence_inventory.csv",
+        "size_bytes": 46807,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "city",
+            "source_group",
+            "relative_path",
+            "size_bytes",
+            "sha256_if_le_8mib",
+            "hash_status",
+            "scientific_role_verified_in_this_stage"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage17b_four_city_capability_matrix.csv",
+        "size_bytes": 824,
+        "stage_number": 17,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "city",
+            "analysis_readiness",
+            "observed_2025_rows_or_days",
+            "distinct_incident_ids",
+            "months_2025",
+            "valid_latlon_rows",
+            "dispatch_arrival_fields_present_rows",
+            "road_graph_file_exists",
+            "road_graph_sqlite_open",
+            "charger_snap_rows",
+            "station_linkage_proven",
+            "next_action"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage12c_four_city_evidence_matrix.csv",
+        "size_bytes": 578,
+        "stage_number": 12,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "city",
+            "annual_reliability_source",
+            "annual_saidi_min",
+            "annual_saifi",
+            "city_specific_psps_tract_in_postsr2b",
+            "observed_charger_outage_timeline",
+            "observed_disaster_road_closure_timeline"
+          ]
+        }
+      }
+    ],
+    "LONDON": [
+      {
+        "path": "results/tables/stage20f_london_train_selected_policy_holdout_audit.json",
+        "size_bytes": 8376,
+        "stage_number": 20,
+        "priority_score": 10,
+        "metadata": {
+          "stage": "0.20F",
+          "status": "LONDON_TRAIN_ONLY_MASK_POLICY_SELECTION_HOLDOUT_EVALUATED"
+        }
+      },
+      {
+        "path": "results/tables/stage20i_london_hybrid_policy_holdout_explanation_audit.json",
+        "size_bytes": 6259,
+        "stage_number": 20,
+        "priority_score": 10,
+        "metadata": {
+          "stage": "0.20I",
+          "status": "LONDON_FIVE_TRAIN_SELECTED_MASK_PROFILE_GROUPS_AND_HOLDOUT_EFFECT_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage20a_london_one_vs_two_port_pair_audit.json",
+        "size_bytes": 11046,
+        "stage_number": 20,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.20A",
+          "status": "LONDON_24192_PORT_PAIRS_AND_184_ADVERSE_CONTRASTS_DECOMPOSED"
+        }
+      },
+      {
+        "path": "results/tables/stage20b_london_assignment_switch_audit.json",
+        "size_bytes": 5852,
+        "stage_number": 20,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.20B",
+          "status": "LONDON_184_ADVERSE_PORT_CONTRASTS_STATION_MEMBERSHIP_AND_WAITS_AUDITED_SITE_UNRESOLVED"
+        }
+      },
+      {
+        "path": "results/tables/stage20c_london_site_identity_mechanism_audit.json",
+        "size_bytes": 37494,
+        "stage_number": 20,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.20C",
+          "status": "LONDON_84_MASK_357_SITE_POSITION_AND_184_ADVERSE_PAIRS_IDENTITY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage20e_london_protected_second_port_audit.json",
+        "size_bytes": 20958,
+        "stage_number": 20,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.20E",
+          "status": "LONDON_PROTECTED_SECOND_PORT_POLICY_AND_14C_EXACT_REPLAY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage20g_london_unit_corrected_protected_policy_audit.json",
+        "size_bytes": 18452,
+        "stage_number": 20,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.20G",
+          "status": "LONDON_KM_SERVICE_TIME_CORRECTED_PROTECTED_SECOND_PORT_AND_TRAIN_HOLDOUT_REPLAY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage20h_london_full_survivor_protected_audit.json",
+        "size_bytes": 3722,
+        "stage_number": 20,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.20H",
+          "status": "LONDON_FULL_14B_SURVIVOR_SITE_PROTECTED_POLICY_AND_TRAIN_HOLDOUT_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage19g_london_first_window_and_seattle_overlap_audit.json",
+        "size_bytes": 1780,
+        "stage_number": 19,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.19G",
+          "status": "STAGE13B_LONDON_1650_FIRST_WINDOWS_REPRODUCED_AND_18Q_TIME_OVERLAP_SCREENED"
+        }
+      },
+      {
+        "path": "results/tables/stage18ak_london_factor_inventory_audit.json",
+        "size_bytes": 17475,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18AK",
+          "status": "LONDON_13A_FACTOR_CONFOUNDING_AND_14C_ENGINE_CANDIDATES_INVENTORIED"
+        }
+      },
+      {
+        "path": "results/tables/stage18al_london14c_evidence_scope_audit.json",
+        "size_bytes": 3473,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18AL",
+          "status": "LONDON_14C_48384_SOURCE_ROWS_AND_PHYSICAL_FACTOR_IDENTIFIABILITY_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18am_london14c_matched_contrasts_audit.json",
+        "size_bytes": 2404,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18AM",
+          "status": "LONDON_14C_EXISTING_MATCHED_ENERGY_SOURCE_AND_CAPACITY_CONTRASTS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18ao_london_port_assignment_diagnostic_audit.json",
+        "size_bytes": 2037,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18AO",
+          "status": "LONDON_24192_PORT_CONTRASTS_AND_14B_ASSIGNMENT_ASSOCIATION_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18ap_london_port_mask_mechanism_audit.json",
+        "size_bytes": 1695,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18AP",
+          "status": "LONDON_84_PORT_MASKS_24192_PAIRED_RESULTS_AND_ASSIGNMENT_COVARIATION_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage18aq_london_port_station_diagnostic_audit.json",
+        "size_bytes": 1674,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18AQ",
+          "status": "LONDON_84_MASK_STATION_WEIGHTED_ROUTE_AND_QUEUE_ASSOCIATIONS_RECONCILED"
+        }
+      },
+      {
+        "path": "results/tables/stage18v2_london_actual_schema_reconciliation_audit.json",
+        "size_bytes": 2604,
+        "stage_number": 18,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.18V-R2",
+          "status": "LONDON_1056_REAL_SCHEMA_SCENARIOS_106656_STATIONS_RECONCILED"
+        }
+      },
+      {
+        "path": "results/tables/stage16c_london_edge_budget_source_preflight_audit.json",
+        "size_bytes": 30033,
+        "stage_number": 16,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.16C-A",
+          "status": "LONDON_EDGE_BUDGET_SOURCE_PREFLIGHT_VERIFIED"
+        }
+      },
+      {
+        "path": "results/tables/stage16cb_london_equal164_closure_audit.json",
+        "size_bytes": 1997,
+        "stage_number": 16,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.16C-B",
+          "status": "LONDON_EQUAL_164_DIRECTED_ARC_CLOSURE_MASKS_VERIFIED"
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_mission_route_audit.json",
+        "size_bytes": 1658,
+        "stage_number": 16,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.16C-C",
+          "status": "LONDON_EQUAL164_HOLDOUT_DIRECTED_ROUTES_AUDITED",
+          "holdout_pairs": 3096,
+          "station_count": 101
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_temporal_crosswalk_audit.json",
+        "size_bytes": 672,
+        "stage_number": 16,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.16C-C-TEMPORAL-CROSSWALK",
+          "status": "LONDON_HOLDOUT_COHORT_CROSSWALK_VERIFIED",
+          "holdout_pairs": 3096
+        }
+      },
+      {
+        "path": "results/tables/stage16d_london_equal164_charge_mission_audit.json",
+        "size_bytes": 1756,
+        "stage_number": 16,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.16C-D",
+          "status": "EQUAL164_CHARGING_MISSION_SENSITIVITY_COMPLETED"
+        }
+      },
+      {
+        "path": "results/tables/stage16e_london_station_cluster_audit.json",
+        "size_bytes": 1392,
+        "stage_number": 16,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.16C-E",
+          "status": "STATION_CLUSTER_PAIRED_SENSITIVITY_COMPLETED"
+        }
+      },
+      {
+        "path": "results/tables/stage16f_london_manuscript_ready_audit.json",
+        "size_bytes": 1669,
+        "stage_number": 16,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.16C-F",
+          "status": "BALANCED_FAMILY_AND_TOPOLOGY_REPORT_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage16g_london_manuscript_bridge_audit.json",
+        "size_bytes": 831,
+        "stage_number": 16,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.16C-G",
+          "status": "AUDITED_LATEX_FRAGMENT_PREPARED"
+        }
+      },
+      {
+        "path": "results/tables/stage15a_full_london_joint_audit.json",
+        "size_bytes": 3301,
+        "stage_number": 15,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.15A",
+          "status": "FULL_101_STATION_JOINT_COUNTERFACTUAL_STRESS_COMPLETED",
+          "holdout_pairs": 3096,
+          "station_count": 101
+        }
+      },
+      {
+        "path": "results/tables/stage14a_london_charger_network_audit.json",
+        "size_bytes": 4131,
+        "stage_number": 14,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.14A",
+          "status": "CROSS_YEAR_CHARGER_ACCESS_STRESS_COMPUTED"
+        }
+      },
+      {
+        "path": "results/tables/stage14b_london_capacity_audit.json",
+        "size_bytes": 2557,
+        "stage_number": 14,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.14B",
+          "status": "SIMULTANEOUS_SITE_CAPACITY_STRESS_COMPLETED"
+        }
+      },
+      {
+        "path": "results/tables/london_detailed_audit.json",
+        "size_bytes": 3985,
+        "stage_number": -1,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.3",
+          "city": "London"
+        }
+      },
+      {
+        "path": "results/tables/london_linkage_quality_audit.json",
+        "size_bytes": 3780,
+        "stage_number": -1,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.4"
+        }
+      },
+      {
+        "path": "results/tables/london_relational_audit.json",
+        "size_bytes": 1378,
+        "stage_number": -1,
+        "priority_score": 8,
+        "metadata": {
+          "stage": "0.5"
+        }
+      },
+      {
+        "path": "results/tables/london_source_audit.json",
+        "size_bytes": 2136,
+        "stage_number": -1,
+        "priority_score": 8,
+        "metadata": {
+          "city": "London"
+        }
+      },
+      {
+        "path": "results/tables/london_spatial_readiness.json",
+        "size_bytes": 7080,
+        "stage_number": -1,
+        "priority_score": 6,
+        "metadata": {
+          "stage": "0.6"
+        }
+      },
+      {
+        "path": "results/tables/stage20h_london_full_survivor_mask_summary.csv",
+        "size_bytes": 2854,
+        "stage_number": 20,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "surviving_sites_reproduced",
+            "restricted_candidate_sites",
+            "newly_assigned_restricted",
+            "newly_assigned_full",
+            "max_new_finish_full_min"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18al_london14c_grouped_outcome_summary.csv",
+        "size_bytes": 115211,
+        "stage_number": 18,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "outcome_field",
+            "grouping_fields",
+            "group_values",
+            "scenario_rows",
+            "mean",
+            "median",
+            "min",
+            "max",
+            "claim"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18v2_london_33_mask_actual_schema_summary.csv",
+        "size_bytes": 4402,
+        "stage_number": 18,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "directed_arcs_removed_per_mask",
+            "holdout_pairs_per_scenario",
+            "site_loss_masks",
+            "scenarios",
+            "newly_unreachable_holdout_pairs",
+            "refit_vs_frozen_positive_scenarios",
+            "refit_vs_frozen_zero_scenarios",
+            "refit_vs_frozen_negative_scenarios",
+            "refit_vs_frozen_mean_pp",
+            "refit_vs_frozen_median_pp"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cb_london_equal164_closure_summary.csv",
+        "size_bytes": 5036,
+        "stage_number": 16,
+        "priority_score": 5,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "seed",
+            "original_target_pairs",
+            "original_directed_arcs",
+            "kept_target_pairs",
+            "dropped_target_pairs",
+            "equal_directed_arc_budget",
+            "one_way_kept",
+            "two_way_kept",
+            "kept_endpoint_pairs_sha256"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage10g_london_temporal_holdout.json",
+        "size_bytes": 3300,
+        "stage_number": 10,
+        "priority_score": 4,
+        "metadata": {
+          "stage": "0.10G",
+          "status": "TEMPORAL_HOLDOUT_EVALUATED"
+        }
+      },
+      {
+        "path": "results/audits/stage20d/stage20d0_london_evidence_inventory.json",
+        "size_bytes": 28604,
+        "stage_number": 20,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.20D-0"
+        }
+      },
+      {
+        "path": "results/audits/stage20d/stage20d15_final_london_evidence_20261123T173945745988Z.json",
+        "size_bytes": 4131,
+        "stage_number": 20,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.20D-15",
+          "status": "PASS"
+        }
+      },
+      {
+        "path": "results/audits/stage20d/stage20d1_london_mechanism_preflight_20261123T145718105109Z.json",
+        "size_bytes": 11023,
+        "stage_number": 20,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.20D-1"
+        }
+      },
+      {
+        "path": "results/tables/stage20f_london_holdout_policy_comparison.csv",
+        "size_bytes": 1837207,
+        "stage_number": 20,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "vehicle_profile_assumed",
+            "initial_soc_assumed",
+            "reserve_policy",
+            "measured_charging_group",
+            "power_cap_kw",
+            "energy_quantile",
+            "train_event_pairs",
+            "holdout_event_pairs",
+            "train_protected_minus_reoptimized"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18am_london14c_matched_scenario_contrasts.csv",
+        "size_bytes": 7198,
+        "stage_number": 18,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "factor",
+            "low_level",
+            "high_level",
+            "cohort",
+            "vehicle_profile",
+            "matched_scenario_pairs",
+            "mean_service_feasibility_delta_pp",
+            "median_service_feasibility_delta_pp",
+            "min_delta_pp",
+            "max_delta_pp",
+            "positive_zero_negative",
+            "median_incremental_gain_delta_pp"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_holdout_identity_manifest.csv",
+        "size_bytes": 208681,
+        "stage_number": 16,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "station_name",
+            "dated_source_date",
+            "dated_source_split",
+            "crosswalk_method"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16d_london_equal164_charge_mission_scenarios.csv",
+        "size_bytes": 171896,
+        "stage_number": 16,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "site_loss_fraction",
+            "site_replicate",
+            "site_seed",
+            "ports_per_site",
+            "vehicle_profile",
+            "starting_soc",
+            "measured_source",
+            "reserve_policy",
+            "holdout_pairs",
+            "unreachable_pairs"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage13a_london_energy_feasibility_sensitivity.csv",
+        "size_bytes": 53858,
+        "stage_number": 13,
+        "priority_score": 2,
+        "metadata": {
+          "columns": [
+            "cohort",
+            "profile",
+            "battery_kwh_assumed",
+            "traction_kwh_per_km_assumed",
+            "scene_aux_kw_assumed",
+            "arrival_reserve_soc_fraction_assumed",
+            "starting_soc_fraction_assumed",
+            "scene_duration_min_assumed",
+            "completion_deadline_min_assumed",
+            "pre_event_charger_kw_assumed",
+            "pre_event_charge_min_assumed",
+            "assumed_charge_efficiency"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage13a_london_mission_energy_envelope.json",
+        "size_bytes": 2950,
+        "stage_number": 13,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.13A",
+          "status": "COUNTERFACTUAL_ENERGY_ENVELOPE_COMPUTED"
+        }
+      },
+      {
+        "path": "results/tables/stage10b_london_graph.json",
+        "size_bytes": 1804,
+        "stage_number": 10,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.10B",
+          "city": "London"
+        }
+      },
+      {
+        "path": "results/tables/stage10e_london_incident_pilot.json",
+        "size_bytes": 3563,
+        "stage_number": 10,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.10E",
+          "station_count": 101
+        }
+      },
+      {
+        "path": "results/tables/stage10f_london_temporal_validation.json",
+        "size_bytes": 2364,
+        "stage_number": 10,
+        "priority_score": 2,
+        "metadata": {
+          "stage": "0.10F",
+          "station_count": 101
+        }
+      },
+      {
+        "path": "results/tables/stage10c_parts/london_quality.json",
+        "size_bytes": 414,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {
+          "status": "COMPONENTS_AUDITED"
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep00.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep01.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep02.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep03.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep04.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep05.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep06.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep07.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep00.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep01.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep02.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep03.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep04.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep05.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep06.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep07.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50_repeat__equal164__rep00.json",
+        "size_bytes": 251,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep00.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep01.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep02.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep03.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep04.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep05.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep06.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep07.json",
+        "size_bytes": 244,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep00.json",
+        "size_bytes": 243,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep01.json",
+        "size_bytes": 243,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep02.json",
+        "size_bytes": 243,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep03.json",
+        "size_bytes": 243,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep04.json",
+        "size_bytes": 243,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep05.json",
+        "size_bytes": 243,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep06.json",
+        "size_bytes": 243,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep07.json",
+        "size_bytes": 243,
+        "stage_number": -1,
+        "priority_score": 2,
+        "metadata": {}
+      },
+      {
+        "path": "results/audits/stage20d/stage20d15_london_results_draft_20261123T173945745988Z.md",
+        "size_bytes": 660,
+        "stage_number": 20,
+        "priority_score": 0,
+        "metadata": {}
+      },
+      {
+        "path": "results/tables/stage20a_london_adverse_port_pairs.csv",
+        "size_bytes": 55422,
+        "stage_number": 20,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "cohort",
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "vehicle_profile_assumed",
+            "initial_soc_assumed",
+            "reserve_policy",
+            "measured_charging_group",
+            "measured_charging_sessions",
+            "power_cap_kw",
+            "energy_quantile",
+            "ac_energy_15min_kwh"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage20b_london_adverse_assignment_switches.csv",
+        "size_bytes": 36332,
+        "stage_number": 20,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "cohort",
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "vehicle_profile_assumed",
+            "initial_soc_assumed",
+            "reserve_policy",
+            "measured_charging_group",
+            "measured_charging_sessions",
+            "power_cap_kw",
+            "energy_quantile",
+            "ac_energy_15min_kwh"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage20c_london_adverse_site_switches.csv",
+        "size_bytes": 44958,
+        "stage_number": 20,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "cohort",
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "vehicle_profile_assumed",
+            "initial_soc_assumed",
+            "reserve_policy",
+            "measured_charging_group",
+            "measured_charging_sessions",
+            "power_cap_kw",
+            "energy_quantile",
+            "ac_energy_15min_kwh"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage20c_london_structural_mask_changes.csv",
+        "size_bytes": 7058,
+        "stage_number": 20,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "assigned_stations_port1",
+            "assigned_stations_port2",
+            "assignment_category",
+            "newly_assigned_stations",
+            "stations_losing_assignment",
+            "stations_changing_charger_site",
+            "stations_wait_increased",
+            "stations_wait_decreased",
+            "stations_service_finish_increased"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage20e_london_protected_second_port_counterfactual.csv",
+        "size_bytes": 4214628,
+        "stage_number": 20,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "cohort",
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "vehicle_profile_assumed",
+            "initial_soc_assumed",
+            "reserve_policy",
+            "measured_charging_group",
+            "power_cap_kw",
+            "energy_quantile",
+            "one_port_feasible_pairs",
+            "reoptimized_two_port_feasible_pairs"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage20f_london_mask_train_policy_selection.csv",
+        "size_bytes": 6640,
+        "stage_number": 20,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "train_configurations",
+            "train_policy_score_protected_minus_reoptimized",
+            "selected_policy_from_train_only",
+            "holdout_score_protected_minus_reoptimized",
+            "holdout_total_selected",
+            "holdout_total_reoptimized",
+            "holdout_total_protected",
+            "holdout_reoptimized_adverse_configuration_count",
+            "policy_selection_uses_holdout"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage20g_london_unit_corrected_protected_policy.csv",
+        "size_bytes": 4177143,
+        "stage_number": 20,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "cohort",
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "vehicle_profile_assumed",
+            "initial_soc_assumed",
+            "reserve_policy",
+            "measured_charging_group",
+            "power_cap_kw",
+            "energy_quantile",
+            "one_port_feasible_pairs",
+            "reoptimized_two_port_feasible_pairs"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage20h_london_full_survivor_protected_policy.csv",
+        "size_bytes": 2800336,
+        "stage_number": 20,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "cohort",
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "vehicle_profile_assumed",
+            "initial_soc_assumed",
+            "measured_charging_group",
+            "power_cap_kw",
+            "energy_quantile",
+            "reserve_policy",
+            "one_port_feasible",
+            "reoptimized_two_port_feasible"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage20i_london_five_selected_mask_profiles.csv",
+        "size_bytes": 896,
+        "stage_number": 20,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "vehicle_profile",
+            "training_configuration_count",
+            "holdout_configuration_count",
+            "jan_sep_train_protected_minus_reoptimized_sum",
+            "train_chosen_policy",
+            "holdout_protected_minus_reoptimized_sum",
+            "holdout_hybrid_minus_reoptimized_sum",
+            "holdout_reoptimized_adverse_configurations",
+            "holdout_hybrid_adverse_configurations"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage20i_london_mask_profile_policy_scores.csv",
+        "size_bytes": 21976,
+        "stage_number": 20,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "vehicle_profile",
+            "training_configuration_count",
+            "holdout_configuration_count",
+            "jan_sep_train_protected_minus_reoptimized_sum",
+            "train_chosen_policy",
+            "holdout_protected_minus_reoptimized_sum",
+            "holdout_hybrid_minus_reoptimized_sum",
+            "holdout_reoptimized_adverse_configurations",
+            "holdout_hybrid_adverse_configurations"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage19g_london_first_window_and_seattle_overlap.csv",
+        "size_bytes": 149190,
+        "stage_number": 19,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "connector",
+            "observed_session_id",
+            "in_seattle_447_cohort",
+            "13b_reported_cap11_kwh",
+            "13b_reported_cap50_kwh",
+            "first_minute_key",
+            "source_replay_cap50_kwh",
+            "source_replay_cap11_kwh",
+            "first_15_bins_above_50kw",
+            "first_15_bins_at_or_above_50kw",
+            "max_first_bin_timestamp_overlap_with_18q",
+            "replay_status"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ac_london_refit_mechanism_strata.csv",
+        "size_bytes": 2189,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "stratum_type",
+            "stratum_value",
+            "scenario_rows",
+            "distinct_road_masks",
+            "positive_scenarios",
+            "zero_scenarios",
+            "negative_scenarios",
+            "mean_pp",
+            "median_pp",
+            "min_pp",
+            "max_pp",
+            "statistical_independence_claimed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18al_london14c_column_factor_inventory.csv",
+        "size_bytes": 8551,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "column",
+            "distinct_count_or_lower_bound",
+            "empty_rows",
+            "levels_when_at_most_100",
+            "levels_by_profile_when_available",
+            "constant_within_each_profile",
+            "interpretation"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ao_london_two_port_negative_pairs.csv",
+        "size_bytes": 31037,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "cohort",
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "vehicle_profile_assumed",
+            "initial_soc_assumed",
+            "reserve_policy",
+            "measured_charging_group",
+            "power_cap_kw",
+            "energy_quantile",
+            "service_limit_minutes_assumed",
+            "scene_minutes_assumed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18ap_london_port_mask_mechanism.csv",
+        "size_bytes": 10688,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "paired_energy_cases",
+            "positive_cases",
+            "zero_cases",
+            "negative_cases",
+            "worst_delta_feasible_pairs",
+            "assignment_changed",
+            "stations_lost_assignment",
+            "stations_gained_assignment",
+            "stations_relocated"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18aq_london_port_station_changes.csv",
+        "size_bytes": 283288,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "negative_mask",
+            "station_name",
+            "change_class",
+            "historical_pair_weight",
+            "one_port_site",
+            "two_port_site",
+            "one_port_roundtrip_km",
+            "two_port_roundtrip_km",
+            "roundtrip_delta_km"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage18aq_london_port_weighted_routes.csv",
+        "size_bytes": 9747,
+        "stage_number": 18,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "loss_unit",
+            "loss_fraction",
+            "replicate",
+            "negative_cases",
+            "positive_cases",
+            "zero_cases",
+            "assignment_changed",
+            "station_changes_including_queue_or_route",
+            "relocated_stations",
+            "lost_assignment",
+            "gained_assignment",
+            "relocated_route_worsened_stations"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cb_london_equal164_closure_masks.csv",
+        "size_bytes": 237932,
+        "stage_number": 16,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "source_graph_node_index",
+            "target_graph_node_index",
+            "station_name",
+            "directed_arc_count_at_pair",
+            "observed_closure"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_mission_route_sensitivity.csv",
+        "size_bytes": 4888,
+        "stage_number": 16,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "retained_target_pairs",
+            "removed_directed_arcs",
+            "holdout_pairs",
+            "newly_unreachable",
+            "detoured_gt10m",
+            "median_extra_km_reachable",
+            "p95_extra_km_reachable",
+            "checkpoint_sha256"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16d_london_equal164_station_outcomes.csv",
+        "size_bytes": 7553413,
+        "stage_number": 16,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "site_loss_fraction",
+            "site_replicate",
+            "ports_per_site",
+            "vehicle_profile",
+            "station_name",
+            "holdout_pairs",
+            "old_feasible",
+            "frozen_feasible",
+            "refitted_feasible"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16e_london_station_cluster_contrasts.csv",
+        "size_bytes": 17707,
+        "stage_number": 16,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "level",
+            "road_variant",
+            "site_loss_fraction",
+            "ports_per_site",
+            "vehicle_profile",
+            "fixed_road_masks",
+            "fixed_scenario_cells",
+            "station_clusters",
+            "holdout_pairs_per_scenario",
+            "station_bootstrap_draws",
+            "bootstrap_seed",
+            "refit_minus_frozen_pp"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16f_london_manuscript_ready_comparisons.csv",
+        "size_bytes": 2588,
+        "stage_number": 16,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "level",
+            "road_variant",
+            "setting",
+            "road_masks",
+            "scenario_cells",
+            "refit_minus_frozen_mean_pp",
+            "refit_minus_frozen_median_pp",
+            "frozen_minus_old_mean_pp",
+            "refit_minus_old_mean_pp",
+            "positive_scenarios",
+            "zero_scenarios",
+            "negative_scenarios"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage15a_full_london_detours.csv",
+        "size_bytes": 2187,
+        "stage_number": 15,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_case",
+            "road_replicate",
+            "selected_anchor_arcs",
+            "directed_arcs_removed",
+            "site_loss_fraction",
+            "site_replicate",
+            "remaining_site_proxies",
+            "stations_newly_disconnected",
+            "stations_detour_over_10m",
+            "median_paired_detour_km",
+            "max_paired_detour_km"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage15a_full_london_joint_stress.csv",
+        "size_bytes": 110191,
+        "stage_number": 15,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "road_case",
+            "road_replicate",
+            "road_seed",
+            "target_road_arcs",
+            "directed_graph_arcs_removed",
+            "charger_site_loss",
+            "site_replicate",
+            "site_seed",
+            "surviving_site_proxies",
+            "ports_per_site_assumed",
+            "service_possible_stations",
+            "vehicle_profile"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage15a_full_london_targeted_arcs.csv",
+        "size_bytes": 5996,
+        "stage_number": 15,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "station_name",
+            "source_graph_node_index",
+            "target_graph_node_index",
+            "anchor_selection_method",
+            "duplicate_across_stations",
+            "real_observed_closure"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage14a_london_charger_loss_stress.csv",
+        "size_bytes": 2732,
+        "stage_number": 14,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "scenario",
+            "candidate_removal_fraction",
+            "replicate",
+            "seed",
+            "original_candidate_rows",
+            "removed_candidate_rows",
+            "remaining_candidate_rows",
+            "remaining_unique_road_nodes",
+            "station_reachable_fraction",
+            "station_within_2km_fraction",
+            "station_within_5km_fraction",
+            "station_within_10km_fraction"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage14a_london_incident_charger_access.csv",
+        "size_bytes": 763542,
+        "stage_number": 14,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "incident_date_2025",
+            "nearest_2026_candidate_source_id",
+            "incident_to_charger_km",
+            "charger_to_incident_km",
+            "both_directions_routable",
+            "operational_availability_verified"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage14a_london_station_charger_access.csv",
+        "size_bytes": 4149,
+        "stage_number": 14,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "station_name",
+            "nearest_2026_candidate_source_id",
+            "station_to_charger_km",
+            "charger_to_station_km",
+            "both_directions_routable",
+            "operational_availability_verified"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage13a_london_fire_roundtrip_geometry.csv",
+        "size_bytes": 1759395,
+        "stage_number": 13,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "station_name",
+            "date",
+            "split",
+            "dispatch_count",
+            "observed_outbound_travel_s",
+            "outbound_distance_m",
+            "return_distance_m",
+            "roundtrip_distance_m"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/ea_2025_london_text_candidates.csv",
+        "size_bytes": 30597,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "date_time",
+            "area",
+            "code",
+            "warning_area_name",
+            "warning_type"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/london_2025_fire_route_pilot.csv",
+        "size_bytes": 24156,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "station_name",
+            "observed_travel_seconds",
+            "directed_route_distance_m",
+            "station_to_incident_straight_m",
+            "implied_effective_speed_kmh",
+            "incident_snap_distance_m",
+            "note"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/london_2025_fire_routed_dispatches.csv",
+        "size_bytes": 1610691,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "source_csv_row",
+            "mobilisation_id",
+            "incident_number",
+            "station_name",
+            "date",
+            "observed_travel_s",
+            "directed_distance_m",
+            "incident_snap_m",
+            "implied_speed_kmh"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/london_2025_fire_station_incident_pairs.csv",
+        "size_bytes": 1130644,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "station_name",
+            "date",
+            "dispatch_count",
+            "observed_median_travel_s",
+            "observed_min_travel_s",
+            "observed_max_travel_s",
+            "directed_distance_m",
+            "split",
+            "predicted_distance_s",
+            "predicted_constant_s"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/london_2025_fire_station_incident_pairs_dated.csv",
+        "size_bytes": 1663592,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "station_name",
+            "date",
+            "month",
+            "dispatch_count",
+            "observed_median_travel_s",
+            "directed_distance_m",
+            "median_incident_snap_m",
+            "split",
+            "prediction_distance_s",
+            "prediction_global_s",
+            "prediction_station_median_s"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/london_2025_incident_road_snap.csv",
+        "size_bytes": 4458523,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "incident_number",
+            "cal_year",
+            "incident_group",
+            "latitude",
+            "longitude",
+            "strict_eligible",
+            "nearest_node_id",
+            "straight_line_snap_m",
+            "within_150m",
+            "within_500m",
+            "within_3000m",
+            "in_largest_scc"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/london_charging_road_snap.csv",
+        "size_bytes": 76449,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "source_id",
+            "source_type",
+            "latitude",
+            "longitude",
+            "access_code",
+            "source_status",
+            "analysis_access_candidate",
+            "ac_ports",
+            "dc_ports",
+            "power_kw",
+            "commission_date",
+            "nearest_osm_node_id"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/london_station_crosswalk.csv",
+        "size_bytes": 6774,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "deployed_station",
+            "mobilisation_rows",
+            "official_station",
+            "easting",
+            "northing",
+            "valid_grid",
+            "status"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/london_station_road_snap.csv",
+        "size_bytes": 10379,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "station_name",
+            "official_station",
+            "latitude_wgs84",
+            "longitude_wgs84",
+            "nearest_osm_node_id",
+            "nearest_node_distance_m",
+            "within_200m",
+            "source_crs",
+            "target_crs"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep00.csv",
+        "size_bytes": 425058,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep01.csv",
+        "size_bytes": 425490,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep02.csv",
+        "size_bytes": 425497,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep03.csv",
+        "size_bytes": 425698,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep04.csv",
+        "size_bytes": 425037,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep05.csv",
+        "size_bytes": 425096,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep06.csv",
+        "size_bytes": 424991,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q25__equal164__rep07.csv",
+        "size_bytes": 425029,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep00.csv",
+        "size_bytes": 426140,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep01.csv",
+        "size_bytes": 426127,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep02.csv",
+        "size_bytes": 426140,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep03.csv",
+        "size_bytes": 426129,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep04.csv",
+        "size_bytes": 426151,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep05.csv",
+        "size_bytes": 426140,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep06.csv",
+        "size_bytes": 426085,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50__equal164__rep07.csv",
+        "size_bytes": 426167,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q50_repeat__equal164__rep00.csv",
+        "size_bytes": 469538,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep00.csv",
+        "size_bytes": 425712,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep01.csv",
+        "size_bytes": 425655,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep02.csv",
+        "size_bytes": 425728,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep03.csv",
+        "size_bytes": 425714,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep04.csv",
+        "size_bytes": 425690,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep05.csv",
+        "size_bytes": 425675,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep06.csv",
+        "size_bytes": 425697,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/corridor_q75__equal164__rep07.csv",
+        "size_bytes": 425689,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep00.csv",
+        "size_bytes": 419464,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep01.csv",
+        "size_bytes": 419476,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep02.csv",
+        "size_bytes": 419490,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep03.csv",
+        "size_bytes": 419454,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep04.csv",
+        "size_bytes": 419476,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep05.csv",
+        "size_bytes": 419488,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep06.csv",
+        "size_bytes": 419482,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      },
+      {
+        "path": "results/tables/stage16cc_london_equal164_checkpoints/original101__equal164__rep07.csv",
+        "size_bytes": 419454,
+        "stage_number": -1,
+        "priority_score": 0,
+        "metadata": {
+          "columns": [
+            "mask_id",
+            "road_variant",
+            "replicate",
+            "incident_number",
+            "station_name",
+            "outbound_baseline_m",
+            "return_baseline_m",
+            "outbound_masked_m",
+            "return_masked_m",
+            "newly_unreachable",
+            "roundtrip_extra_m",
+            "real_road_outage_observed"
+          ]
+        }
+      }
+    ]
+  }
+}

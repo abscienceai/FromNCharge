@@ -1,0 +1,81 @@
+[LIVE] Exactly reproduced all 80 Stage16A paired road effects
+[LIVE] Loading London graph and SCC labels
+[LIVE] original_holdout routed 1/101 stations
+[LIVE] original_holdout routed 10/101 stations
+[LIVE] original_holdout routed 20/101 stations
+[LIVE] original_holdout routed 30/101 stations
+[LIVE] original_holdout routed 40/101 stations
+[LIVE] original_holdout routed 50/101 stations
+[LIVE] original_holdout routed 60/101 stations
+[LIVE] original_holdout routed 70/101 stations
+[LIVE] original_holdout routed 80/101 stations
+[LIVE] original_holdout routed 90/101 stations
+[LIVE] original_holdout routed 100/101 stations
+[LIVE] original_holdout routed 101/101 stations
+[LIVE] Road: intact | Charger route detours: 0 | Incident route detours: 0 | Newly unreachable incidents: 0
+[LIVE] original101_holdout routed 1/101 stations
+[LIVE] original101_holdout routed 10/101 stations
+[LIVE] original101_holdout routed 20/101 stations
+[LIVE] original101_holdout routed 30/101 stations
+[LIVE] original101_holdout routed 40/101 stations
+[LIVE] original101_holdout routed 50/101 stations
+[LIVE] original101_holdout routed 60/101 stations
+[LIVE] original101_holdout routed 70/101 stations
+[LIVE] original101_holdout routed 80/101 stations
+[LIVE] original101_holdout routed 90/101 stations
+[LIVE] original101_holdout routed 100/101 stations
+[LIVE] original101_holdout routed 101/101 stations
+[LIVE] Road: original101 | Charger route detours: 23060 | Incident route detours: 726 | Newly unreachable incidents: 21
+[LIVE] corridor_q25_holdout routed 1/101 stations
+[LIVE] corridor_q25_holdout routed 10/101 stations
+[LIVE] corridor_q25_holdout routed 20/101 stations
+[LIVE] corridor_q25_holdout routed 30/101 stations
+[LIVE] corridor_q25_holdout routed 40/101 stations
+[LIVE] corridor_q25_holdout routed 50/101 stations
+[LIVE] corridor_q25_holdout routed 60/101 stations
+[LIVE] corridor_q25_holdout routed 70/101 stations
+[LIVE] corridor_q25_holdout routed 80/101 stations
+[LIVE] corridor_q25_holdout routed 90/101 stations
+[LIVE] corridor_q25_holdout routed 100/101 stations
+[LIVE] corridor_q25_holdout routed 101/101 stations
+[LIVE] Road: corridor_q25 | Charger route detours: 24996 | Incident route detours: 1028 | Newly unreachable incidents: 75
+[LIVE] corridor_q50_holdout routed 1/101 stations
+[LIVE] corridor_q50_holdout routed 10/101 stations
+[LIVE] corridor_q50_holdout routed 20/101 stations
+[LIVE] corridor_q50_holdout routed 30/101 stations
+[LIVE] corridor_q50_holdout routed 40/101 stations
+[LIVE] corridor_q50_holdout routed 50/101 stations
+[LIVE] corridor_q50_holdout routed 60/101 stations
+[LIVE] corridor_q50_holdout routed 70/101 stations
+[LIVE] corridor_q50_holdout routed 80/101 stations
+[LIVE] corridor_q50_holdout routed 90/101 stations
+[LIVE] corridor_q50_holdout routed 100/101 stations
+[LIVE] corridor_q50_holdout routed 101/101 stations
+[LIVE] Road: corridor_q50 | Charger route detours: 24065 | Incident route detours: 706 | Newly unreachable incidents: 2
+[LIVE] corridor_q75_holdout routed 1/101 stations
+[LIVE] corridor_q75_holdout routed 10/101 stations
+[LIVE] corridor_q75_holdout routed 20/101 stations
+[LIVE] corridor_q75_holdout routed 30/101 stations
+[LIVE] corridor_q75_holdout routed 40/101 stations
+[LIVE] corridor_q75_holdout routed 50/101 stations
+[LIVE] corridor_q75_holdout routed 60/101 stations
+[LIVE] corridor_q75_holdout routed 70/101 stations
+[LIVE] corridor_q75_holdout routed 80/101 stations
+[LIVE] corridor_q75_holdout routed 90/101 stations
+[LIVE] corridor_q75_holdout routed 100/101 stations
+[LIVE] corridor_q75_holdout routed 101/101 stations
+[LIVE] Road: corridor_q75 | Charger route detours: 20035 | Incident route detours: 406 | Newly unreachable incidents: 0
+[LIVE] corridor_q50_repeat_holdout routed 1/101 stations
+[LIVE] corridor_q50_repeat_holdout routed 10/101 stations
+[LIVE] corridor_q50_repeat_holdout routed 20/101 stations
+[LIVE] corridor_q50_repeat_holdout routed 30/101 stations
+[LIVE] corridor_q50_repeat_holdout routed 40/101 stations
+[LIVE] corridor_q50_repeat_holdout routed 50/101 stations
+[LIVE] corridor_q50_repeat_holdout routed 60/101 stations
+[LIVE] corridor_q50_repeat_holdout routed 70/101 stations
+[LIVE] corridor_q50_repeat_holdout routed 80/101 stations
+[LIVE] corridor_q50_repeat_holdout routed 90/101 stations
+[LIVE] corridor_q50_repeat_holdout routed 100/101 stations
+[LIVE] corridor_q50_repeat_holdout routed 101/101 stations
+[LIVE] Road: corridor_q50_repeat | Charger route detours: 23886 | Incident route detours: 710 | Newly unreachable incidents: 0
+[LIVE] 0.16B completed: 6 topology rows and 80 paired mechanism groups

@@ -1,0 +1,22 @@
+
+========================================================================
+FROMNCHARGE PUBLIC RELEASE CREATED / RESEARCH ORIGINALS UNCHANGED
+ZIP: /home/msoylu/alper/FromNCharge/releases/FromNCharge_GitHub_Public_20261113_021512.zip
+UNPACKED: /home/msoylu/alper/FromNCharge/releases/github_public_20261113_021512
+ZIP bytes: 1615734
+  generated: 12
+  historical-config: 1
+  research-code: 157
+  scientific-audit: 118
+  scientific-figure: 8
+  selected-model-summary: 16
+All exported code modules parsed: YES
+All critical outputs included: YES
+Offline package integrity check: PASSED
+Project-root substitutions in staged source: 177
+Other local-home path redactions: 1
+Research reproductions executed: NO
+Manual pre-publication privacy/licensing review: REQUIRED
+WARNING: Local home path redacted in src/ingestion/stage09c_energy_linkage.py (1 reference(s)); check before attempting to run that stage
+Run locally: python3 /home/msoylu/alper/FromNCharge/releases/github_public_20261113_021512/tools/verify_release.py
+========================================================================

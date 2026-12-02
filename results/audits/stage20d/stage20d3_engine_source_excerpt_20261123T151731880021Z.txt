@@ -1,0 +1,127 @@
+ENGINE FUNCTIONS
+0079 def totals(gain, selected):
+0080     out = np.zeros(len(selected), dtype=int)
+0081     ok = np.flatnonzero(selected >= 0)
+0082     out[ok] = gain[ok, selected[ok]]
+0083     return out
+0086 def exact(valid, finish, slots, gain):
+0087     n, m = valid.shape
+0088     if m == 0:
+0089         return np.full(n, -1, int), np.full(n, -1, int)
+0090 
+0091     permitted = valid & (gain[:, slots] > 0)
+0092     objective = np.where(
+0093         permitted,
+0094         -10000. * gain[:, slots] + finish,
+0095         1e12
+0096     )
+0097     rr, cc = linear_sum_assignment(
+0098         np.hstack((objective, np.zeros((n, n))))
+0099     )
+0100     take = cc < m
+0101     r, c = rr[take], cc[take]
+0102 
+0103     if np.any(~permitted[r, c]):
+0104         raise ValueError('Invalid assignment')
+0105 
+0106     sel = np.full(n, -1, int)
+0107     sidx = np.full(n, -1, int)
+0108     sel[r] = slots[c]
+0109     sidx[r] = c
+0110 
+0111     chk, count, score, cost = strict_assignment(
+0112         valid, finish, slots, gain
+0113     )
+0114     if not (
+0115         np.array_equal(chk, sel)
+0116         and count == len(r)
+0117         and score == int(gain[r, sel[r]].sum())
+0118         and abs(cost - float(finish[r, c].sum())) < 1e-5
+0119     ):
+0120         raise ValueError('Stage15G solver mismatch')
+0121     return sel, sidx
+EVENT AND TRAIN TEST REFERENCES
+0191     )
+0192     tasks, ids = mission_tables(mission_file, set(names))
+0193     original = build_thresholds(a, names, tasks, profiles)
+0194 
+0195     pairs = {
+0196         (v['station_name'], v['incident_number']): v
+0197         for v in rows(mission_file)
+0204         for name in names
+0205         for incident, split in ids[name]
+0206         if split == 'holdout'
+0208     manifest = {
+0209         (v['station_name'], v['incident_number'])
+0210         for v in rows(
+0242 
+0243     route = R / d['checkpoint_dir'] / (mid + '.csv')
+0244     meta = route.with_suffix('.json')
+0245     if not route.is_file() or not meta.is_file():
+0246         raise ValueError('Route checkpoint missing')
+0247 
+0249     if (
+0250         sha(route) != summary['checkpoint_sha256']
+0251         or note['csv_sha256'] != sha(route)
+0254     ):
+0255         raise ValueError('Checkpoint hash mismatch')
+0256 
+0258     if len(croutes) != 3096:
+0259         raise ValueError('Checkpoint size')
+0260 
+0273     for v in croutes:
+0274         key = (v['station_name'], v['incident_number'])
+0275         if (
+0279         ):
+0280             raise ValueError('Checkpoint identity invalid')
+0281 
+0343 
+0344     new = disrupted_thresholds(
+0345         names, tasks, ids, alt, profiles
+0346     )
+0361     intact_thresholds = disrupted_thresholds(
+0362         names, tasks, ids, reference, profiles
+0363     )
+0364 
+0365     for cohort in ('train_jan_sep', 'holdout_oct_dec'):
+0366         for pname, soc in (
+0521                 old_train = gains_by_site(
+0522                     original[('train_jan_sep', pname, soc)],
+0523                     profiles[pname], soc, medians[source],
+0526                 old_test = gains_by_site(
+0527                     original[('holdout_oct_dec', pname, soc)],
+0528                     profiles[pname], soc, medians[source],
+0530                 )
+0531                 new_train = gains_by_site(
+0532                     new[('train_jan_sep', pname, soc)],
+0533                     profiles[pname], soc, medians[source],
+0535                 )
+0536                 new_test = gains_by_site(
+0537                     new[('holdout_oct_dec', pname, soc)],
+0538                     profiles[pname], soc, medians[source],
+0541 
+0542                 old_sel, slot_sel = exact(
+0543                     old_valid, old_finish,
+0545                 )
+0546                 ref_sel, _ = exact(
+0547                     valid, finish, slots, new_train
+0548                 )
+0549 
+0550                 old_gain = totals(old_test, old_sel)
+0551                 frozen = totals(new_test, old_sel)
+0552 
+0556 
+0557                 ref_gain = totals(new_test, ref_sel)
+0558 
+0559                 ob = original[
+0560                     ('holdout_oct_dec', pname, soc)
+0561                 ]['baseline']
+0562                 nb = new[
+0563                     ('holdout_oct_dec', pname, soc)
+0564                 ]['baseline']
+0620                             split == 'holdout'
+0621                             for _, split in ids[name]
+0622                         ),
+0643 
+0644     dest = T / 'stage16d_equal164_charging_checkpoints'
+0645     dest.mkdir(exist_ok=True)

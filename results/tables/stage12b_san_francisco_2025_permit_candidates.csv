@@ -1,0 +1,1 @@
+objectid,case_num,case_name,type,status,start_date,start_time,start_dt,end_date,end_time,end_dt,loc_desc,cnn,street,from_st,to_st,direction,veh_imp,info,start_utc,end_utc,shape,data_as_of,data_loaded_at,created_date,last_edited_date,qc_start_date,qc_end_date,qc_2025_overlap,qc_source_snapshot

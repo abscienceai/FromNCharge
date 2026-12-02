@@ -1,0 +1,291 @@
+
+========== FROMNCHARGE MULTI-CITY INVENTORY ==========
+STATUS: INVENTORY_COMPLETED_NOT_CITY_VALIDATION
+ROOT: /home/msoylu/alper/FromNCharge
+LEGACY_ROOT_PRESENT: False
+SCANNED_FILES: 239
+SCAN_TRUNCATED: False
+
+===== CITY: SAN_FRANCISCO =====
+MATCHING_FILES: 44
+FILE_KINDS: {'other': 9, 'data_or_results': 18, 'audit': 6, 'script': 10, 'document': 1}
+AUDITS_COUNT: 6
+  current:results/tables/stage08_charging_audit.json SIZE_MB: 0.004
+  current:results/tables/stage10a_osm_audit.json SIZE_MB: 0.003
+   FIELDS: {'source': 'Geofabrik OpenStreetMap extracts'}
+  current:results/tables/stage10c_four_city_graph_audit.json SIZE_MB: 0.006
+  current:results/tables/stage10d_charger_graph_audit.json SIZE_MB: 0.005
+  current:results/tables/stage11b_hazard_content_audit.json SIZE_MB: 0.009
+  current:results/tables/stage12c_psps_geography_audit.json SIZE_MB: 0.006
+DATA_COUNT: 18
+  current:data/processed/roads/san_francisco/san_francisco_roads.sqlite3 SIZE_MB: 387.613
+  current:data/raw/hazards/san_francisco/usgs_2025_m1plus.geojson SIZE_MB: 0.656
+  current:data/raw/infrastructure/san_francisco/sfmta_current_permitted_closures.csv SIZE_MB: 2.075
+  current:data/raw/san_francisco/calls_2025/san_francisco_2025-01.csv SIZE_MB: 17.769
+  current:data/raw/san_francisco/calls_2025/san_francisco_2025-02.csv SIZE_MB: 16.27
+  current:data/raw/san_francisco/calls_2025/san_francisco_2025-03.csv SIZE_MB: 16.436
+  current:data/raw/san_francisco/calls_2025/san_francisco_2025-04.csv SIZE_MB: 15.677
+  current:data/raw/san_francisco/calls_2025/san_francisco_2025-05.csv SIZE_MB: 16.366
+  current:data/raw/san_francisco/calls_2025/san_francisco_2025-06.csv SIZE_MB: 15.56
+  current:data/raw/san_francisco/calls_2025/san_francisco_2025-07.csv SIZE_MB: 15.843
+  current:data/raw/san_francisco/calls_2025/san_francisco_2025-08.csv SIZE_MB: 16.436
+  current:data/raw/san_francisco/calls_2025/san_francisco_2025-09.csv SIZE_MB: 16.27
+ ... 6 additional paths in JSON audit
+SCRIPTS_COUNT: 10
+  current:src/cities/stage10c_graphs.py SIZE_MB: 0.021
+  current:src/cities/stage10d_charger_snap.py SIZE_MB: 0.019
+  current:src/ingestion/stage07_acquire.py SIZE_MB: 0.017
+  current:src/ingestion/stage08_charging.py SIZE_MB: 0.015
+  current:src/ingestion/stage10a_osm_acquisition.py SIZE_MB: 0.011
+  current:src/ingestion/stage11a_hazard_acquire.py SIZE_MB: 0.019
+  current:src/ingestion/stage11b_hazard_audit.py SIZE_MB: 0.019
+  current:src/ingestion/stage12a_infrastructure.py SIZE_MB: 0.017
+  current:src/ingestion/stage12b_repair_and_reliability.py SIZE_MB: 0.018
+  current:src/ingestion/stage12c_psps_geography.py SIZE_MB: 0.018
+CSV_COLUMNS: current:data/raw/infrastructure/san_francisco/sfmta_current_permitted_closures.csv ['objectid', 'case_num', 'case_name', 'type', 'status', 'start_date', 'start_time', 'start_dt', 'end_date', 'end_time', 'end_dt', 'loc_desc', 'cnn', 'street', 'from_st']
+CSV_COLUMNS: current:data/raw/san_francisco/calls_2025/san_francisco_2025-01.csv ['call_number', 'unit_id', 'incident_number', 'call_type', 'call_date', 'watch_date', 'received_dttm', 'entry_dttm', 'dispatch_dttm', 'response_dttm', 'on_scene_dttm', 'transport_dttm', 'hospital_dttm', 'call_final_disposition', 'available_dttm']
+CSV_COLUMNS: current:data/raw/san_francisco/calls_2025/san_francisco_2025-02.csv ['call_number', 'unit_id', 'incident_number', 'call_type', 'call_date', 'watch_date', 'received_dttm', 'entry_dttm', 'dispatch_dttm', 'response_dttm', 'on_scene_dttm', 'transport_dttm', 'hospital_dttm', 'call_final_disposition', 'available_dttm']
+CSV_COLUMNS: current:data/raw/san_francisco/calls_2025/san_francisco_2025-03.csv ['call_number', 'unit_id', 'incident_number', 'call_type', 'call_date', 'watch_date', 'received_dttm', 'entry_dttm', 'dispatch_dttm', 'response_dttm', 'on_scene_dttm', 'transport_dttm', 'hospital_dttm', 'call_final_disposition', 'available_dttm']
+CSV_COLUMNS: current:data/raw/san_francisco/calls_2025/san_francisco_2025-04.csv ['call_number', 'unit_id', 'incident_number', 'call_type', 'call_date', 'watch_date', 'received_dttm', 'entry_dttm', 'dispatch_dttm', 'response_dttm', 'on_scene_dttm', 'transport_dttm', 'hospital_dttm', 'call_final_disposition', 'available_dttm']
+CITY_FULL_MODEL_VALIDATED: NOT_DETERMINED_BY_INVENTORY
+
+===== CITY: SEATTLE =====
+MATCHING_FILES: 47
+FILE_KINDS: {'other': 10, 'data_or_results': 19, 'audit': 6, 'script': 11, 'document': 1}
+AUDITS_COUNT: 6
+  current:results/tables/stage08_charging_audit.json SIZE_MB: 0.004
+  current:results/tables/stage10a_osm_audit.json SIZE_MB: 0.003
+   FIELDS: {'source': 'Geofabrik OpenStreetMap extracts'}
+  current:results/tables/stage10c_four_city_graph_audit.json SIZE_MB: 0.006
+  current:results/tables/stage10d_charger_graph_audit.json SIZE_MB: 0.005
+  current:results/tables/stage11b_hazard_content_audit.json SIZE_MB: 0.009
+  current:results/tables/stage12c_psps_geography_audit.json SIZE_MB: 0.006
+DATA_COUNT: 19
+  current:data/processed/roads/seattle/seattle_roads.sqlite3 SIZE_MB: 501.78
+  current:data/raw/hazards/seattle/usgs_2025_m1plus.geojson SIZE_MB: 0.223
+  current:data/raw/infrastructure/seattle/sdot_current_permitted_closures.csv SIZE_MB: 0.036
+  current:data/raw/seattle/calls_2025/seattle_2025-01.csv SIZE_MB: 1.444
+  current:data/raw/seattle/calls_2025/seattle_2025-02.csv SIZE_MB: 1.36
+  current:data/raw/seattle/calls_2025/seattle_2025-03.csv SIZE_MB: 1.46
+  current:data/raw/seattle/calls_2025/seattle_2025-04.csv SIZE_MB: 1.391
+  current:data/raw/seattle/calls_2025/seattle_2025-05.csv SIZE_MB: 1.425
+  current:data/raw/seattle/calls_2025/seattle_2025-06.csv SIZE_MB: 1.29
+  current:data/raw/seattle/calls_2025/seattle_2025-07.csv SIZE_MB: 1.383
+  current:data/raw/seattle/calls_2025/seattle_2025-08.csv SIZE_MB: 1.329
+  current:data/raw/seattle/calls_2025/seattle_2025-09.csv SIZE_MB: 1.242
+ ... 7 additional paths in JSON audit
+SCRIPTS_COUNT: 11
+  current:src/cities/stage10c_graphs.py SIZE_MB: 0.021
+  current:src/cities/stage10d_charger_snap.py SIZE_MB: 0.019
+  current:src/ingestion/stage07_acquire.py SIZE_MB: 0.017
+  current:src/ingestion/stage08_charging.py SIZE_MB: 0.015
+  current:src/ingestion/stage10a_osm_acquisition.py SIZE_MB: 0.011
+  current:src/ingestion/stage11a_hazard_acquire.py SIZE_MB: 0.019
+  current:src/ingestion/stage11b_hazard_audit.py SIZE_MB: 0.019
+  current:src/ingestion/stage11c_regional_hazards.py SIZE_MB: 0.014
+  current:src/ingestion/stage12a_infrastructure.py SIZE_MB: 0.017
+  current:src/ingestion/stage12b_repair_and_reliability.py SIZE_MB: 0.018
+  current:src/ingestion/stage12c_psps_geography.py SIZE_MB: 0.018
+CSV_COLUMNS: current:data/raw/infrastructure/seattle/sdot_current_permitted_closures.csv ['permit_number', 'permit_type', 'project_name', 'project_description', 'start_date', 'end_date', 'sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'street_on', 'street_from']
+CSV_COLUMNS: current:data/raw/seattle/calls_2025/seattle_2025-01.csv ['address', 'type', 'datetime', 'latitude', 'longitude', 'report_location', 'incident_number']
+CSV_COLUMNS: current:data/raw/seattle/calls_2025/seattle_2025-02.csv ['address', 'type', 'datetime', 'latitude', 'longitude', 'report_location', 'incident_number']
+CSV_COLUMNS: current:data/raw/seattle/calls_2025/seattle_2025-03.csv ['address', 'type', 'datetime', 'latitude', 'longitude', 'report_location', 'incident_number']
+CSV_COLUMNS: current:data/raw/seattle/calls_2025/seattle_2025-04.csv ['address', 'type', 'datetime', 'latitude', 'longitude', 'report_location', 'incident_number']
+CITY_FULL_MODEL_VALIDATED: NOT_DETERMINED_BY_INVENTORY
+
+===== CITY: BERLIN =====
+MATCHING_FILES: 33
+FILE_KINDS: {'other': 6, 'document': 2, 'data_or_results': 8, 'audit': 7, 'script': 10}
+AUDITS_COUNT: 7
+  current:results/tables/berlin_source_audit.json SIZE_MB: 0.001
+   FIELDS: {'dataset': 'Berlin Fire Brigade Monthly Mission Data', 'data_type': 'observed_monthly_aggregates', 'record_count': 107, 'source_url': 'https://raw.githubusercontent.com/Berliner-Feuerwehr/BF-Open-Data/main/Datasets/Daily_Data/BFw_mission_data_monthly.csv', 'first_month': '2018-01', 'last_month': '2
+  current:results/tables/stage08_charging_audit.json SIZE_MB: 0.004
+  current:results/tables/stage08b_09a_audit.json SIZE_MB: 0.004
+  current:results/tables/stage10a_osm_audit.json SIZE_MB: 0.003
+   FIELDS: {'source': 'Geofabrik OpenStreetMap extracts'}
+  current:results/tables/stage10c_four_city_graph_audit.json SIZE_MB: 0.006
+  current:results/tables/stage10d_charger_graph_audit.json SIZE_MB: 0.005
+  current:results/tables/stage11b_hazard_content_audit.json SIZE_MB: 0.009
+DATA_COUNT: 8
+  current:data/processed/roads/berlin/berlin_roads.sqlite3 SIZE_MB: 141.996
+  current:data/raw/berlin/BFw_mission_data_daily.csv SIZE_MB: 0.957
+  current:data/raw/berlin/BFw_mission_data_monthly.csv SIZE_MB: 0.035
+  current:data/raw/charging/berlin/bna_charging_snapshot.csv SIZE_MB: 55.559
+  current:data/raw/hazards/berlin/tageswerte_KL_00433_19480101_20251231_hist.zip SIZE_MB: 0.704
+  current:results/tables/berlin_charging_road_snap.csv SIZE_MB: 0.671
+  current:results/tables/berlin_monthly_audit.csv SIZE_MB: 0.004
+  current:results/tables/stage11b_berlin_tempelhof_daily_2025.csv SIZE_MB: 0.012
+SCRIPTS_COUNT: 10
+  current:src/01_berlin_monthly_audit.py SIZE_MB: 0.005
+  current:src/cities/stage10c_graphs.py SIZE_MB: 0.021
+  current:src/cities/stage10d_charger_snap.py SIZE_MB: 0.019
+  current:src/ingestion/stage07_acquire.py SIZE_MB: 0.017
+  current:src/ingestion/stage08_charging.py SIZE_MB: 0.015
+  current:src/ingestion/stage08b_09a.py SIZE_MB: 0.012
+  current:src/ingestion/stage10a_osm_acquisition.py SIZE_MB: 0.011
+  current:src/ingestion/stage11a_hazard_acquire.py SIZE_MB: 0.019
+  current:src/ingestion/stage11b_hazard_audit.py SIZE_MB: 0.019
+  current:src/ingestion/stage12c_psps_geography.py SIZE_MB: 0.018
+CSV_COLUMNS: current:data/raw/berlin/BFw_mission_data_daily.csv ['mission_created_date', 'mission_count_all', 'mission_count_ems', 'mission_count_ems_critical', 'mission_count_ems_critical_cpr', 'mission_count_fire', 'mission_count_technical_rescue', 'mission_count_rd1', 'mission_count_rd2', 'mission_count_rd3', 'mission_count_rd4', 'mission_count_rd5', 'response_time_ems_critical_mean', 'response_time_ems_critical_median', 'response_time_ems_critical_std']
+CSV_COLUMNS: current:data/raw/berlin/BFw_mission_data_monthly.csv ['mission_created_month', 'mission_count_all', 'mission_count_ems', 'mission_count_ems_critical', 'mission_count_ems_critical_cpr', 'mission_count_fire', 'mission_count_technical_rescue', 'mission_count_rd1', 'mission_count_rd2', 'mission_count_rd3', 'mission_count_rd4', 'mission_count_rd5', 'response_time_ems_critical_mean', 'response_time_ems_critical_median', 'response_time_ems_critical_std']
+CSV_COLUMNS: current:data/raw/charging/berlin/bna_charging_snapshot.csv ['Ladesäulenregister Bundesnetzagentur;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;']
+CSV_COLUMNS: current:results/tables/berlin_charging_road_snap.csv ['source_id', 'source_type', 'latitude', 'longitude', 'access_code', 'source_status', 'analysis_access_candidate', 'ac_ports', 'dc_ports', 'power_kw', 'commission_date', 'nearest_osm_node_id', 'straight_line_snap_m', 'snap_quality']
+CSV_COLUMNS: current:results/tables/berlin_monthly_audit.csv ['month', 'all_missions', 'ems', 'fire', 'technical_rescue', 'possible_incomplete_period']
+RAW_SHA: MATCH AUDIT: results/tables/berlin_source_audit.json
+CITY_FULL_MODEL_VALIDATED: NOT_DETERMINED_BY_INVENTORY
+
+===== CITY: LONDON =====
+MATCHING_FILES: 90
+FILE_KINDS: {'other': 13, 'data_or_results': 22, 'audit': 17, 'script': 37, 'document': 1}
+AUDITS_COUNT: 17
+  current:results/tables/london_detailed_audit.json SIZE_MB: 0.004
+   FIELDS: {'city': 'London'}
+  current:results/tables/london_linkage_quality_audit.json SIZE_MB: 0.004
+  current:results/tables/london_relational_audit.json SIZE_MB: 0.001
+  current:results/tables/london_source_audit.json SIZE_MB: 0.002
+   FIELDS: {'city': 'London'}
+  current:results/tables/stage08_charging_audit.json SIZE_MB: 0.004
+  current:results/tables/stage10a_osm_audit.json SIZE_MB: 0.003
+   FIELDS: {'source': 'Geofabrik OpenStreetMap extracts'}
+  current:results/tables/stage10c_four_city_graph_audit.json SIZE_MB: 0.006
+  current:results/tables/stage10d_charger_graph_audit.json SIZE_MB: 0.005
+  current:results/tables/stage10f_london_temporal_validation.json SIZE_MB: 0.002
+   FIELDS: {'station_count': 101}
+  current:results/tables/stage11b_hazard_content_audit.json SIZE_MB: 0.009
+  current:results/tables/stage14a_london_charger_network_audit.json SIZE_MB: 0.004
+   FIELDS: {'status': 'CROSS_YEAR_CHARGER_ACCESS_STRESS_COMPUTED'}
+  current:results/tables/stage14b_london_capacity_audit.json SIZE_MB: 0.003
+   FIELDS: {'status': 'SIMULTANEOUS_SITE_CAPACITY_STRESS_COMPLETED'}
+ ... 5 additional paths in JSON audit
+DATA_COUNT: 22
+  current:data/processed/london/london_linked.sqlite3 SIZE_MB: 108.519
+  current:data/processed/roads/london/london_roads.sqlite3 SIZE_MB: 278.581
+  current:data/raw/hazards/london/ea_historic_flood_warnings.zip SIZE_MB: 3.629
+  current:data/raw/london/LFB_incidents_2024_plus.xlsx SIZE_MB: 87.081
+  current:data/raw/london/LFB_mobilisations_2025_plus.csv SIZE_MB: 82.487
+  current:results/tables/ea_2025_london_text_candidates.csv SIZE_MB: 0.031
+  current:results/tables/london_2025_fire_route_pilot.csv SIZE_MB: 0.024
+  current:results/tables/london_2025_fire_routed_dispatches.csv SIZE_MB: 1.611
+  current:results/tables/london_2025_fire_station_incident_pairs.csv SIZE_MB: 1.131
+  current:results/tables/london_2025_fire_station_incident_pairs_dated.csv SIZE_MB: 1.664
+  current:results/tables/london_2025_incident_road_snap.csv SIZE_MB: 4.459
+  current:results/tables/london_charging_road_snap.csv SIZE_MB: 0.076
+ ... 10 additional paths in JSON audit
+SCRIPTS_COUNT: 37
+  current:src/02_london_source_audit.py SIZE_MB: 0.007
+  current:src/03_london_detailed_audit.py SIZE_MB: 0.01
+  current:src/04_london_linkage_quality_audit.py SIZE_MB: 0.013
+  current:src/05_london_relational_build.py SIZE_MB: 0.018
+  current:src/06_london_spatial_readiness.py SIZE_MB: 0.014
+  current:src/cities/stage10b_london_graph.py SIZE_MB: 0.015
+  current:src/cities/stage10c_graphs.py SIZE_MB: 0.021
+  current:src/cities/stage10d_charger_snap.py SIZE_MB: 0.019
+  current:src/cities/stage10e_london_incident_pilot.py SIZE_MB: 0.025
+  current:src/cities/stage10f_london_temporal_validation.py SIZE_MB: 0.019
+  current:src/cities/stage10g_date_repair.py SIZE_MB: 0.018
+  current:src/ingestion/stage07_acquire.py SIZE_MB: 0.017
+ ... 25 additional paths in JSON audit
+CSV_COLUMNS: current:data/raw/london/LFB_mobilisations_2025_plus.csv ['IncidentNumber', 'CalYear', 'BoroughName', 'WardName', 'HourOfCall', 'ResourceMobilisationId', 'Resource_Code', 'PerformanceReporting', 'DateAndTimeMobilised', 'DateAndTimeMobile', 'DateAndTimeArrived', 'TurnoutTimeSeconds', 'TravelTimeSeconds', 'AttendanceTimeSeconds', 'DateAndTimeLeft']
+CSV_COLUMNS: current:results/tables/ea_2025_london_text_candidates.csv ['date_time', 'area', 'code', 'warning_area_name', 'warning_type']
+CSV_COLUMNS: current:results/tables/london_2025_fire_route_pilot.csv ['incident_number', 'station_name', 'observed_travel_seconds', 'directed_route_distance_m', 'station_to_incident_straight_m', 'implied_effective_speed_kmh', 'incident_snap_distance_m', 'note']
+CSV_COLUMNS: current:results/tables/london_2025_fire_routed_dispatches.csv ['source_csv_row', 'mobilisation_id', 'incident_number', 'station_name', 'date', 'observed_travel_s', 'directed_distance_m', 'incident_snap_m', 'implied_speed_kmh']
+CSV_COLUMNS: current:results/tables/london_2025_fire_station_incident_pairs.csv ['incident_number', 'station_name', 'date', 'dispatch_count', 'observed_median_travel_s', 'observed_min_travel_s', 'observed_max_travel_s', 'directed_distance_m', 'split', 'predicted_distance_s', 'predicted_constant_s']
+CITY_FULL_MODEL_VALIDATED: NOT_DETERMINED_BY_INVENTORY
+
+===== PROJECT PLAN: README.md =====
+# FromNCharge
+
+From Charger Availability to Mission Completion:
+A Data-Grounded Multi-City Digital Twin for Electric
+Emergency Response Under Cascading Infrastructure Failures
+
+## Study Cities
+- San Francisco, California, USA
+- Seattle, Washington, USA
+- Berlin, Germany
+- London, United Kingdom
+
+## Mission Classes
+- Emergency medical services
+- Fire response
+- Technical rescue
+- Heavy emergency equipment (subject to data validation)
+
+## Research Principles
+1. Use observed real-world data wherever available.
+2. Do not present simulated results as observations.
+3. Document assumptions, data provenance and limitations.
+4. Preserve source dataset checksums.
+5. Separate operational validation from counterfactual tests.
+6. Make the published analysis reproducible.
+
+## Stage 0
+Environment initialization and official data auditing.
+
+## Manuscript
+Prepared separately in Prism LaTeX.
+
+## Reproducibility
+Analysis code and permitted artifacts will be released
+through GitHub after validation.
+
+===== PROJECT PLAN: docs/data_sources.md =====
+# Data Source Registry
+
+## San Francisco
+Official fire and emergency medical incident records:
+https://data.sfgov.org/d/nuek-vuh3
+
+## Seattle
+Official Fire 911 dispatch records:
+https://data.seattle.gov/
+Dataset identifier: kzjm-xkqj
+
+## Berlin
+Berlin Fire Brigade official repository:
+https://github.com/Berliner-Feuerwehr/BF-Open-Data
+
+Official monthly mission counts and response statistics:
+https://raw.githubusercontent.com/Berliner-Feuerwehr/BF-Open-Data/main/Datasets/Daily_Data/BFw_mission_data_monthly.csv
+
+Source attribution: Berliner Feuerwehr, CC BY 4.0.
+
+German official public charging infrastructure:
+https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/start.htm
+
+
+## London
+London Fire Brigade incident records:
+https://data.london.gov.uk/dataset/london-fire-brigade-incident-records-em8xy
+
+London Fire Brigade mobilisation records:
+https://data.london.gov.uk/dataset/london-fire-brigade-mobilisation-records-24r65
+
+NHS ambulance quality indicators:
+https://www.england.nhs.uk/statistics/statistical-work-areas/ambulance-quality-indicators/
+
+London flood risk:
+https://data.london.gov.uk/dataset/flood-risk-2w4wy
+
+Transport for London API:
+https://api.tfl.gov.uk/
+
+London incident and mobilisation datasets:
+Open Government Licence v2.
+Check individual resource terms before redistribution.
+
+## Data Quality Rules
+- Original source files must be preserved.
+- Record URLs, access dates and SHA-256 checksums.
+- Verify temporal and spatial granularity.
+- Identify potentially incomplete reporting periods.
+- Never invent incident coordinates or timestamps.
+- Distinguish observations from counterfactual scenarios.
+- Review individual data licences before redistribution.
+
+AUDIT_JSON: results/tables/stage17a_multicity_inventory.json
+AUDIT_SHA256: 1c3cc0fb6a1d5383075fd6befbfb598784a0c233ecfca64a58c99b96e5226742
+SOURCE_DATA_MODIFIED: NO
+PREVIOUS_RESULTS_MODIFIED: NO
+PRISM_MANUSCRIPT_MODIFIED: NO
+========== INVENTORY END ==========

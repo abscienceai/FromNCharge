@@ -1,0 +1,554 @@
+FUNCTION build_thresholds src/simulation/stage14e_joint_mission_capacity.py
+0376 def build_thresholds(a, names, missions, profiles):
+0377     result = {}
+0378 
+0379     for cohort in COHORTS:
+0380         for pname, soc in VEHICLES:
+0381             profile = profiles[pname]
+0382 
+0383             battery = float(
+0384                 profile['battery_kwh']
+0385             )
+0386 
+0387             reserve = (
+0388                 battery
+0389                 * float(
+0390                     profile['arrival_reserve_fraction']
+0391                 )
+0392             )
+0393 
+0394             consumption = float(
+0395                 profile['traction_kwh_per_km']
+0396             )
+0397 
+0398             auxiliary = float(
+0399                 profile['scene_aux_kw']
+0400             )
+0401 
+0402             initial = battery * soc
+0403 
+0404             by_station = []
+0405             denominators = []
+0406             baselines = []
+0407 
+0408             for name in names:
+0409                 required = []
+0410 
+0411                 for (
+0412                     split,
+0413                     km,
+0414                     return_km,
+0415                     observed_s
+0416                 ) in missions[name]:
+0417 
+0418                     if (
+0419                         cohort == 'train_jan_sep'
+0420                         and split != 'train'
+0421                     ):
+0422                         continue
+0423 
+0424                     if (
+0425                         cohort == 'holdout_oct_dec'
+0426                         and split != 'holdout'
+0427                     ):
+0428                         continue
+0429 
+0430                     duration = (
+0431                         observed_s
+0432                         + float(
+0433                             a['return_time_proxy_intercept_s']
+0434                         )
+0435                         + float(
+0436                             a['return_time_proxy_slope_s_per_km']
+0437                         ) * return_km
+0438                     ) / 60 + SCENE_MIN
+0439 
+0440                     denominators.append(1)
+0441 
+0442                     if duration <= MISSION_DEADLINE + EPS:
+0443                         required.append(
+0444                             km * consumption
+0445                             + auxiliary * SCENE_MIN / 60
+0446                             + reserve
+0447                         )
+0448 
+0449                 values = np.sort(
+0450                     np.asarray(
+0451                         required,
+0452                         dtype=float
+0453                     )
+0454                 )
+0455 
+0456                 by_station.append(values)
+0457 
+0458                 baselines.append(
+0459                     int(
+0460                         np.searchsorted(
+0461                             values,
+0462                             initial + EPS,
+0463                             side='right'
+0464                         )
+0465                     )
+0466                 )
+0467 
+0468             result[
+0469                 (cohort, pname, soc)
+0470             ] = {
+0471                 'thresholds': by_station,
+0472                 'baseline': np.asarray(
+0473                     baselines,
+0474                     dtype=np.int32
+0475                 ),
+0476                 'total_tasks': len(
+0477                     denominators
+0478                 )
+0479             }
+0480 
+0481     return result
+FUNCTION gains_by_site src/simulation/stage14e_joint_mission_capacity.py
+0718 def gains_by_site(
+0719     cohort_data,
+0720     profile,
+0721     soc,
+0722     measured_ac,
+0723     outbound,
+0724     returning,
+0725     policy
+0726 ):
+0727     n, m = outbound.shape
+0728 
+0729     battery = float(
+0730         profile['battery_kwh']
+0731     )
+0732 
+0733     traction = float(
+0734         profile['traction_kwh_per_km']
+0735     )
+0736 
+0737     reserve = (
+0738         battery
+0739         * float(
+0740             profile['arrival_reserve_fraction']
+0741         )
+0742     )
+0743 
+0744     initial = battery * soc
+0745 
+0746     at_charger = (
+0747         initial
+0748         - traction * outbound / 1000
+0749     )
+0750 
+0751     after_return = (
+0752         np.minimum(
+0753             battery,
+0754             at_charger + ETA * measured_ac
+0755         )
+0756         - traction * returning / 1000
+0757     )
+0758 
+0759     floor = (
+0760         0.0
+0761         if policy == 'physical_nonnegative'
+0762         else reserve
+0763     )
+0764 
+0765     eligible = (
+0766         np.isfinite(after_return)
+0767         & (at_charger >= floor - EPS)
+0768         & (after_return >= floor - EPS)
+0769     )
+0770 
+0771     gains = np.zeros(
+0772         (n, m),
+0773         dtype=np.int32
+0774     )
+0775 
+0776     for i in range(n):
+0777         completed = np.searchsorted(
+0778             cohort_data['thresholds'][i],
+0779             after_return[i],
+0780             side='right'
+0781         )
+0782 
+0783         gains[i] = np.where(
+0784             eligible[i],
+0785             np.maximum(
+0786                 completed
+0787                 - cohort_data['baseline'][i],
+0788                 0
+0789             ),
+0790             0
+0791         )
+0792 
+0793     return gains
+FUNCTION slot_matrix src/simulation/stage14e_joint_mission_capacity.py
+0627 def slot_matrix(outbound, returning, sites, ports):
+0628     sites = np.asarray(
+0629         sites,
+0630         dtype=np.int32
+0631     )
+0632 
+0633     n = outbound.shape[0]
+0634 
+0635     if not len(sites):
+0636         return (
+0637             np.empty((n, 0), dtype=bool),
+0638             np.empty((n, 0)),
+0639             np.asarray([], dtype=int)
+0640         )
+0641 
+0642     slot_sites = np.repeat(
+0643         sites,
+0644         ports * len(STARTS)
+0645     )
+0646 
+0647     slot_starts = np.tile(
+0648         np.repeat(
+0649             np.asarray(STARTS),
+0650             ports
+0651         ),
+0652         len(sites)
+0653     )
+0654 
+0655     arrival_min = (
+0656         outbound[:, slot_sites]
+0657         / 1000
+0658         / SPEED_KMH
+0659         * 60
+0660     )
+0661 
+0662     return_min = (
+0663         returning[:, slot_sites]
+0664         / 1000
+0665         / SPEED_KMH
+0666         * 60
+0667     )
+0668 
+0669     finish_min = (
+0670         slot_starts[None, :]
+0671         + CHARGE_MIN
+0672         + return_min
+0673     )
+0674 
+0675     valid = (
+0676         (arrival_min <= slot_starts[None, :] + EPS)
+0677         & (finish_min <= SERVICE_LIMIT + EPS)
+0678         & np.isfinite(arrival_min)
+0679         & np.isfinite(return_min)
+0680     )
+0681 
+0682     return valid, finish_min, slot_sites
+FUNCTION mission_tables src/simulation/stage15e_joint_dispatch_charge.py
+0135 def mission_tables(route_file, names):
+0136     tasks = defaultdict(list)
+0137     ids = defaultdict(list)
+0138     counts = Counter()
+0139     seen = set()
+0140 
+0141     for r in read(route_file):
+0142         name = r['station_name']
+0143         incident = r['incident_number']
+0144         split = r['split']
+0145 
+0146         if (
+0147             name not in names
+0148             or split not in ('train', 'holdout')
+0149         ):
+0150             raise ValueError(
+0151                 'Unknown mission station/split'
+0152             )
+0153 
+0154         k = (name, incident)
+0155 
+0156         if k in seen:
+0157             raise ValueError(
+0158                 'Repeated station-incident key'
+0159             )
+0160 
+0161         seen.add(k)
+0162 
+0163         tasks[name].append((
+0164             split,
+0165             float(r['roundtrip_distance_m']) / 1000,
+0166             float(r['return_distance_m']) / 1000,
+0167             float(r['observed_outbound_travel_s'])
+0168         ))
+0169 
+0170         ids[name].append((incident, split))
+0171         counts[split] += 1
+0172 
+0173     if (
+0174         len(seen) != 16480
+0175         or counts != Counter({
+0176             'train': 13384,
+0177             'holdout': 3096
+0178         })
+0179     ):
+0180         raise ValueError(
+0181             '2025 task cohort mismatch'
+0182         )
+0183 
+0184     return tasks, ids
+FUNCTION disrupted_thresholds src/simulation/stage15e_joint_dispatch_charge.py
+0289 def disrupted_thresholds(
+0290     names, mission_data, mission_ids,
+0291     detail, profiles
+0292 ):
+0293     result = {}
+0294 
+0295     for profile_name in (
+0296         'scenario_M', 'scenario_H'
+0297     ):
+0298         p = profiles[profile_name]
+0299 
+0300         battery = float(p['battery_kwh'])
+0301         traction = float(
+0302             p['traction_kwh_per_km']
+0303         )
+0304 
+0305         reserve = (
+0306             battery
+0307             * float(
+0308                 p['arrival_reserve_fraction']
+0309             )
+0310         )
+0311 
+0312         auxiliary = (
+0313             float(p['scene_aux_kw']) * 0.5
+0314         )
+0315 
+0316         for split, cohort in COHORTS:
+0317             thresholds = []
+0318             denominator = 0
+0319 
+0320             for name in names:
+0321                 values = []
+0322 
+0323                 for task, (
+0324                     incident,
+0325                     own_split
+0326                 ) in zip(
+0327                     mission_data[name],
+0328                     mission_ids[name]
+0329                 ):
+0330                     if task[0] != own_split:
+0331                         raise ValueError(
+0332                             'Mission alignment mismatch'
+0333                         )
+0334 
+0335                     if own_split != split:
+0336                         continue
+0337 
+0338                     denominator += 1
+0339 
+0340                     (
+0341                         _,
+0342                         active,
+0343                         new_time,
+0344                         extra_m
+0345                     ) = detail[name, incident]
+0346 
+0347                     if (
+0348                         active
+0349                         and new_time <= 7200 + EPS
+0350                     ):
+0351                         new_km = (
+0352                             task[1]
+0353                             + extra_m / 1000
+0354                         )
+0355 
+0356                         values.append(
+0357                             new_km * traction
+0358                             + auxiliary
+0359                             + reserve
+0360                         )
+0361 
+0362                 thresholds.append(
+0363                     np.sort(
+0364                         np.asarray(
+0365                             values,
+0366                             dtype=float
+0367                         )
+0368                     )
+0369                 )
+0370 
+0371             expected = (
+0372                 13384 if split == 'train'
+0373                 else 3096
+0374             )
+0375 
+0376             if denominator != expected:
+0377                 raise ValueError(
+0378                     'Disrupted cohort changed'
+0379                 )
+0380 
+0381             for pname, soc in CHECK_VEHICLES:
+0382                 if pname != profile_name:
+0383                     continue
+0384 
+0385                 initial = battery * soc
+0386 
+0387                 baseline = np.array([
+0388                     np.searchsorted(
+0389                         v,
+0390                         initial + EPS,
+0391                         side='right'
+0392                     )
+0393                     for v in thresholds
+0394                 ], dtype=np.int32)
+0395 
+0396                 result[
+0397                     (cohort, profile_name, soc)
+0398                 ] = {
+0399                     'thresholds': thresholds,
+0400                     'baseline': baseline,
+0401                     'total_tasks': denominator
+0402                 }
+0403 
+0404     return result
+0124 def main():
+0125     print('========== FROMNCHARGE 0.16C-D PILOT ==========', flush=True)
+0126 
+0127     a = metadata(
+0128         'stage13a_london_mission_energy_envelope.json',
+0129         'COUNTERFACTUAL_ENERGY_ENVELOPE_COMPUTED'
+0130     )
+0131     x = metadata(
+0132         'stage15a_full_london_joint_audit.json',
+0133         'FULL_101_STATION_JOINT_COUNTERFACTUAL_STRESS_COMPLETED'
+0134     )
+0135     c = metadata(
+0136         'stage14b_london_capacity_audit.json',
+0137         'SIMULTANEOUS_SITE_CAPACITY_STRESS_COMPLETED'
+0138     )
+0139     b = metadata(
+0140         'stage16cb_london_equal164_closure_audit.json',
+0141         'LONDON_EQUAL_164_DIRECTED_ARC_CLOSURE_MASKS_VERIFIED'
+0142     )
+0143     d = metadata(
+0144         'stage16cc_london_equal164_mission_route_audit.json',
+0145         'LONDON_EQUAL164_HOLDOUT_DIRECTED_ROUTES_AUDITED'
+0146     )
+0147 
+0148     helper = S / 'stage14e_joint_mission_capacity.py'
+0149     road = R / 'data/processed/roads/london/london_roads.sqlite3'
+0150 
+0151     if sha(helper) != x['source_stage14e_program_sha256']:
+0152         raise ValueError('Model source hash mismatch')
+0153     if (
+0154         sha(road) != b['road_sqlite_sha256']
+0155         or sha(road) != d['road_sqlite_sha256']
+0156     ):
+0157         raise ValueError('Road hash mismatch')
+0158     if sha(T / 'stage16cb_london_equal164_closure_audit.json') != d['mask_audit_sha256']:
+0159         raise ValueError('Closure audit chain mismatch')
+0160 
+0161     for audit, key, check in [
+0162         (a, 'roundtrip_csv', 'roundtrip_csv_sha256'),
+0163         (c, 'station_site_matrix_file', 'station_site_matrix_sha256'),
+0164         (b, 'mask_csv', 'mask_csv_sha256'),
+0165         (b, 'summary_csv', 'summary_sha256'),
+0390 
+0391     stations_by_name = {
+0392         v['name']: int(v['index'])
+0393         for v in mapped.values()
+0394     }
+0395     if not set(names).issubset(stations_by_name):
+0396         raise ValueError('Station graph indices incomplete')
+0397 
+0398     station_nodes = [
+0399         stations_by_name[name] for name in names
+0400     ]
+0401     site_nodes = [
+0402         int(node_index[osm]) for osm in site_osm
+0403     ]
+0404 
+0405     if any(
+0406         int(labels[i]) != int(largest)
+0407         for i in station_nodes + site_nodes
+0408     ):
+0409         raise ValueError('Graph component mismatch')
+0410 
+0411     out0, back0 = reroute(
+0412         graph, station_nodes, site_nodes
+0413     )
+0414     max_error = max(
+0415         float(np.max(np.abs(out0 - ref_out))),
+0635             '[LIVE] Completed site mask:',
+0636             loss, 'rep', rep,
+0637             '| scenarios:', len(pilot),
+0638             flush=True
+0639         )
+0640 
+0641     if len(pilot) != 32 or len(by_station) != 3232:
+0642         raise ValueError('Pilot output count mismatch')
+0643 
+0644     dest = T / 'stage16d_equal164_charging_checkpoints'
+0645     dest.mkdir(exist_ok=True)
+0646 
+0647     p = dest / (mid + '_scenarios.csv')
+0648     s = dest / (mid + '_stations.csv')
+0649     write(p, pilot)
+0650     write(s, by_station)
+0651 
+0652     report = dict(
+0653         stage='0.16C-D-PILOT',
+0654         status='EQUAL164_SINGLE_MASK_COMPUTED',
+0655         mask_id=mid,
+0656         directed_arcs_removed=removed,
+0657         scenarios=len(pilot),
+0658         station_rows=len(by_station),
+0659         holdout_pairs=len(holdout),
+0660         holdout_newly_unreachable=unreachable,
+0661         holdout_detoured_gt10m=detoured,
+0662         source_stage16cb_sha256=sha(
+0663             T / 'stage16cb_london_equal164_closure_audit.json'
+0664         ),
+0665         source_stage16cc_sha256=sha(
+0666             T / 'stage16cc_london_equal164_mission_route_audit.json'
+0667         ),
+0668         scenario_file=str(p.relative_to(R)),
+0669         scenario_sha256=sha(p),
+0670         station_file=str(s.relative_to(R)),
+0671         station_sha256=sha(s),
+0672         intact_charger_max_error_m=max_error,
+0673         training_incident_routes_recomputed=False,
+0674         observed_emergency_ev_outcomes=False,
+0675         raw_source_modified=False,
+0676         prior_results_modified=False,
+0677         manuscript_modified=False
+0678     )
+0679 
+0680     report['mask_engine_sha256'] = sha(Path(__file__))
+0681     q = dest / (mid + '_audit.json')
+0682     q.write_text(
+0683         json.dumps(report, indent=2) + '\n',
+0684         encoding='utf-8'
+0685     )
+0686 
+0687     print('\n========== FINAL 0.16C-D PILOT ==========', flush=True)
+0688     for k in (
+0689         'status', 'mask_id',
+0690         'directed_arcs_removed', 'scenarios',
+0691         'station_rows', 'holdout_pairs',
+0692         'holdout_newly_unreachable',
+0693         'holdout_detoured_gt10m',
+0694         'scenario_sha256', 'station_sha256'
+0695     ):
+0696         print(k.upper() + ':', report[k], flush=True)
+0697 
+0698     print(
+0699         'BEST_REFIT_MINUS_FROZEN_PP:',
+0700         max(v['refit_vs_frozen_pp'] for v in pilot)
+0701     )
+0702     print(
+0703         'WORST_REFIT_MINUS_FROZEN_PP:',
+0704         min(v['refit_vs_frozen_pp'] for v in pilot)
+0705     )
+0706     print('AUDIT_SHA256:', sha(q))
+0707     print('RAW_DATA_MODIFIED: NO')
+0708     print('PRIOR_RESULTS_MODIFIED: NO')
+0709     print('MANUSCRIPT_MODIFIED: NO')
+0710     print('FULL_33_MASKS_COMPLETED: NO')
+0711     print('========== REPORT END ==========', flush=True)

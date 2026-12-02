@@ -1,0 +1,7 @@
+road_variant,targeted_directed_edges,directed_graph_edges_removed,median_selected_corridor_position,median_edge_source_outdegree,median_edge_target_indegree,station_site_pairs,station_site_newly_inaccessible_pairs,station_site_pairs_roundtrip_detoured_over_10m,station_site_median_extra_km_reachable,station_site_p95_extra_km_reachable,stations_without_any_reachable_site,holdout_mission_pairs,holdout_newly_unreachable_pairs,holdout_detoured_over_10m_pairs,holdout_median_extra_km_reachable,holdout_p95_extra_km_reachable,observed_road_outages
+intact,0,0,,,,36057,0,0,0.0,0.0,0,3096,0,0,0.0,0.0,0
+original101,101,168,,2.0,2.0,36057,357,23060,0.139344,1.908369,1,3096,21,726,0.0,0.979813,0
+corridor_q25,101,175,0.25,2.0,2.0,36057,1071,24996,0.237334,1.796696,3,3096,75,1028,0.0,1.18481,0
+corridor_q50,101,167,0.496094,2.0,2.0,36057,0,24065,0.159185,1.597605,0,3096,2,706,0.0,0.721417,0
+corridor_q75,101,173,0.75,2.0,2.0,36057,505,20035,0.077721,1.409043,0,3096,0,406,0.0,0.585633,0
+corridor_q50_repeat,101,164,0.495,2.0,2.0,36057,0,23886,0.156727,1.563703,0,3096,0,710,0.0,0.725951,0

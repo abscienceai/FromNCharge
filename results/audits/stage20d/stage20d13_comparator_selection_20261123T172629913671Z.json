@@ -1,0 +1,53 @@
+{
+  "stage": "0.20D-13",
+  "status": "SELECTION_ONLY_PASS",
+  "source_sha256": "c9456ce596fb799199568b7a464e1877b7a30a4b5ed6028079181628b1962f60",
+  "primary_scenario_count": 1024,
+  "positive_with_local_loss_candidates": 175,
+  "zero_with_offsetting_changes_candidates": 16,
+  "selected": [
+    {
+      "selection_tier": "same_q75_mask_90pct",
+      "eligible_case_count": 3,
+      "selection_rule": "nearest median station loss; fixed tie-breaks",
+      "mask_id": "corridor_q75__equal164__rep00",
+      "road_variant": "corridor_q75",
+      "site_loss_fraction": 0.9,
+      "site_replicate": 3,
+      "ports_per_site": 2,
+      "vehicle_profile": "scenario_M",
+      "starting_soc": 0.15,
+      "sign": "POSITIVE",
+      "frozen_feasible": 2015,
+      "refitted_feasible": 2016,
+      "net_pairs": 1,
+      "station_level_gross_gain": 3,
+      "station_level_gross_loss": 2,
+      "event_level_replayed": false
+    },
+    {
+      "selection_tier": "same_q75_mask_90pct",
+      "eligible_case_count": 1,
+      "selection_rule": "nearest median station loss; fixed tie-breaks",
+      "mask_id": "corridor_q75__equal164__rep00",
+      "road_variant": "corridor_q75",
+      "site_loss_fraction": 0.9,
+      "site_replicate": 1,
+      "ports_per_site": 1,
+      "vehicle_profile": "scenario_H",
+      "starting_soc": 0.25,
+      "sign": "ZERO",
+      "frozen_feasible": 2620,
+      "refitted_feasible": 2620,
+      "net_pairs": 0,
+      "station_level_gross_gain": 2,
+      "station_level_gross_loss": 2,
+      "event_level_replayed": false
+    }
+  ],
+  "simulation_executed": false,
+  "limitations": [
+    "Deterministic illustrative selection, not random sampling",
+    "Event-level mechanism not yet verified for selected cases"
+  ]
+}

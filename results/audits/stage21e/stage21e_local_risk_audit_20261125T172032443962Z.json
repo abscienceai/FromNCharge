@@ -1,0 +1,172 @@
+{
+  "stage": "0.21E",
+  "status": "PASS",
+  "input_sha256": {
+    "scenarios": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+    "stations": "ea37b0965174fc867a3e01e2e1f74c41feea63feacb0c1f58de09a3b1605466c",
+    "prior": "6bf52d93dc686ac1161310fcaa6acf6acd5cbb50f3b391d080c7e4f06db74466"
+  },
+  "scenario_count": 1024,
+  "signs": {
+    "POSITIVE": 710,
+    "ZERO": 292,
+    "NEGATIVE": 22
+  },
+  "risk_by_site_loss": {
+    "0.0": {
+      "configurations": 128,
+      "mixed_station_outcomes": 9,
+      "configurations_with_loss_ge_5": 0,
+      "configurations_with_loss_ge_10": 0,
+      "configurations_with_20pct_local_loss_n20": 0,
+      "configurations_with_50pct_local_loss_n20": 0,
+      "max_station_loss_pairs": 2,
+      "mean_worst_station_loss_pairs": 0.132812,
+      "mean_gross_station_loss_pairs": 0.132812
+    },
+    "0.5": {
+      "configurations": 384,
+      "mixed_station_outcomes": 31,
+      "configurations_with_loss_ge_5": 0,
+      "configurations_with_loss_ge_10": 0,
+      "configurations_with_20pct_local_loss_n20": 0,
+      "configurations_with_50pct_local_loss_n20": 0,
+      "max_station_loss_pairs": 2,
+      "mean_worst_station_loss_pairs": 0.101562,
+      "mean_gross_station_loss_pairs": 0.101562
+    },
+    "0.9": {
+      "configurations": 384,
+      "mixed_station_outcomes": 166,
+      "configurations_with_loss_ge_5": 70,
+      "configurations_with_loss_ge_10": 24,
+      "configurations_with_20pct_local_loss_n20": 39,
+      "configurations_with_50pct_local_loss_n20": 16,
+      "max_station_loss_pairs": 22,
+      "mean_worst_station_loss_pairs": 2.429688,
+      "mean_gross_station_loss_pairs": 3.539062
+    },
+    "1.0": {
+      "configurations": 128,
+      "mixed_station_outcomes": 0,
+      "configurations_with_loss_ge_5": 0,
+      "configurations_with_loss_ge_10": 0,
+      "configurations_with_20pct_local_loss_n20": 0,
+      "configurations_with_50pct_local_loss_n20": 0,
+      "max_station_loss_pairs": 0,
+      "mean_worst_station_loss_pairs": 0,
+      "mean_gross_station_loss_pairs": 0
+    }
+  },
+  "paired_50_90_scenario_count": 384,
+  "paired_mixed_outcome_transitions": {
+    "neither": 211,
+    "only_50": 7,
+    "only_90": 142,
+    "both": 24
+  },
+  "paired_transitions_by_profile": {
+    "scenario_H": {
+      "0_to_1": 46,
+      "0_to_0": 146
+    },
+    "scenario_M": {
+      "0_to_0": 65,
+      "0_to_1": 96,
+      "1_to_1": 24,
+      "1_to_0": 7
+    }
+  },
+  "stations_most_frequently_showing_net_loss": [
+    [
+      "Clapham",
+      32
+    ],
+    [
+      "Whitechapel",
+      30
+    ],
+    [
+      "Tottenham",
+      21
+    ],
+    [
+      "Poplar",
+      16
+    ],
+    [
+      "Stratford",
+      15
+    ],
+    [
+      "Leyton",
+      15
+    ],
+    [
+      "Islington",
+      15
+    ],
+    [
+      "Purley",
+      14
+    ],
+    [
+      "West Hampstead",
+      9
+    ],
+    [
+      "Brixton",
+      9
+    ]
+  ],
+  "negative_c_station_losses": [
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "site_loss_fraction": 0.9,
+      "site_replicate": 3,
+      "ports_per_site": 1,
+      "vehicle_profile": "scenario_M",
+      "station_name": "Brixton",
+      "holdout_pairs": 49,
+      "frozen_feasible": 47,
+      "refitted_feasible": 35,
+      "station_net_loss_pairs": 12,
+      "net_loss_per_holdout_pair_pct": 24.489796,
+      "station_relative_count_reduction_pct": 25.531915,
+      "at_least_20_holdout_pairs": 1
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "site_loss_fraction": 0.9,
+      "site_replicate": 3,
+      "ports_per_site": 1,
+      "vehicle_profile": "scenario_M",
+      "station_name": "Dockhead",
+      "holdout_pairs": 23,
+      "frozen_feasible": 22,
+      "refitted_feasible": 0,
+      "station_net_loss_pairs": 22,
+      "net_loss_per_holdout_pair_pct": 95.652174,
+      "station_relative_count_reduction_pct": 100.0,
+      "at_least_20_holdout_pairs": 1
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "site_loss_fraction": 0.9,
+      "site_replicate": 3,
+      "ports_per_site": 1,
+      "vehicle_profile": "scenario_M",
+      "station_name": "Islington",
+      "holdout_pairs": 51,
+      "frozen_feasible": 51,
+      "refitted_feasible": 50,
+      "station_net_loss_pairs": 1,
+      "net_loss_per_holdout_pair_pct": 1.960784,
+      "station_relative_count_reduction_pct": 1.960784,
+      "at_least_20_holdout_pairs": 1
+    }
+  ],
+  "local_percent_denominator_threshold": 20,
+  "source_files_unchanged": true,
+  "interpretation": "Station net-count effects under repeated counterfactual configurations. The local percentage is normalized by each stations historical holdout pair count, and the secondary rate by its frozen feasible count."
+}

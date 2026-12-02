@@ -1,0 +1,2104 @@
+{
+  "direct_id_string_overlap_not_validated": 0,
+  "generator_evidence": [
+    {
+      "matching_lines": 20,
+      "path": "src/simulation/stage13b_measured_charge_windows.py",
+      "sha256": "20882ead36d23edff52d93df617b3551d746f2ed9bdfce040abadf647c8958a7",
+      "source_excerpts": [
+        {
+          "context": [
+            {
+              "code": "",
+              "line": 403
+            },
+            {
+              "code": "        results.append({",
+              "line": 404
+            },
+            {
+              "code": "            'source': 'EPFL_DC_AC_INPUT',",
+              "line": 405
+            },
+            {
+              "code": "            'session_key': plug + '|' + sid,",
+              "line": 406
+            },
+            {
+              "code": "            'sample_resolution': '1min',",
+              "line": 407
+            },
+            {
+              "code": "            'observed_bins': 15,",
+              "line": 408
+            },
+            {
+              "code": "            'observed_interval_min': 15,",
+              "line": 409
+            }
+          ],
+          "matching_line": 406
+        },
+        {
+          "context": [
+            {
+              "code": "        results.append({",
+              "line": 404
+            },
+            {
+              "code": "            'source': 'EPFL_DC_AC_INPUT',",
+              "line": 405
+            },
+            {
+              "code": "            'session_key': plug + '|' + sid,",
+              "line": 406
+            },
+            {
+              "code": "            'sample_resolution': '1min',",
+              "line": 407
+            },
+            {
+              "code": "            'observed_bins': 15,",
+              "line": 408
+            },
+            {
+              "code": "            'observed_interval_min': 15,",
+              "line": 409
+            },
+            {
+              "code": "            'observed_ac_kwh_uncapped':",
+              "line": 410
+            }
+          ],
+          "matching_line": 407
+        },
+        {
+          "context": [
+            {
+              "code": "            'session_key': plug + '|' + sid,",
+              "line": 406
+            },
+            {
+              "code": "            'sample_resolution': '1min',",
+              "line": 407
+            },
+            {
+              "code": "            'observed_bins': 15,",
+              "line": 408
+            },
+            {
+              "code": "            'observed_interval_min': 15,",
+              "line": 409
+            },
+            {
+              "code": "            'observed_ac_kwh_uncapped':",
+              "line": 410
+            },
+            {
+              "code": "                round(",
+              "line": 411
+            },
+            {
+              "code": "                    float(",
+              "line": 412
+            }
+          ],
+          "matching_line": 409
+        },
+        {
+          "context": [
+            {
+              "code": "                        watts.sum() / 60000",
+              "line": 413
+            },
+            {
+              "code": "                    ), 6",
+              "line": 414
+            },
+            {
+              "code": "                ),",
+              "line": 415
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_11kw':",
+              "line": 416
+            },
+            {
+              "code": "                round(",
+              "line": 417
+            },
+            {
+              "code": "                    float(",
+              "line": 418
+            },
+            {
+              "code": "                        np.minimum(",
+              "line": 419
+            }
+          ],
+          "matching_line": 416
+        },
+        {
+          "context": [
+            {
+              "code": "                        ).sum() / 60000",
+              "line": 421
+            },
+            {
+              "code": "                    ), 6",
+              "line": 422
+            },
+            {
+              "code": "                ),",
+              "line": 423
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_50kw':",
+              "line": 424
+            },
+            {
+              "code": "                round(",
+              "line": 425
+            },
+            {
+              "code": "                    float(",
+              "line": 426
+            },
+            {
+              "code": "                        np.minimum(",
+              "line": 427
+            }
+          ],
+          "matching_line": 424
+        },
+        {
+          "context": [
+            {
+              "code": "                        ).sum() / 60000",
+              "line": 429
+            },
+            {
+              "code": "                    ), 6",
+              "line": 430
+            },
+            {
+              "code": "                ),",
+              "line": 431
+            },
+            {
+              "code": "            'coverage_status':",
+              "line": 432
+            },
+            {
+              "code": "                'FIRST_COMPLETE_CONSECUTIVE_15MIN',",
+              "line": 433
+            },
+            {
+              "code": "            'peak_measured_kw':",
+              "line": 434
+            },
+            {
+              "code": "                round(",
+              "line": 435
+            }
+          ],
+          "matching_line": 432
+        },
+        {
+          "context": [
+            {
+              "code": "",
+              "line": 641
+            },
+            {
+              "code": "            results.append({",
+              "line": 642
+            },
+            {
+              "code": "                'source': 'KIT_LF_AC_PHASE_POWER',",
+              "line": 643
+            },
+            {
+              "code": "                'session_key': sid,",
+              "line": 644
+            },
+            {
+              "code": "                'sample_resolution':",
+              "line": 645
+            },
+            {
+              "code": "                    '1sec_means',",
+              "line": 646
+            },
+            {
+              "code": "                'observed_bins': 900,",
+              "line": 647
+            }
+          ],
+          "matching_line": 644
+        },
+        {
+          "context": [
+            {
+              "code": "            results.append({",
+              "line": 642
+            },
+            {
+              "code": "                'source': 'KIT_LF_AC_PHASE_POWER',",
+              "line": 643
+            },
+            {
+              "code": "                'session_key': sid,",
+              "line": 644
+            },
+            {
+              "code": "                'sample_resolution':",
+              "line": 645
+            },
+            {
+              "code": "                    '1sec_means',",
+              "line": 646
+            },
+            {
+              "code": "                'observed_bins': 900,",
+              "line": 647
+            },
+            {
+              "code": "                'observed_interval_min': 15,",
+              "line": 648
+            }
+          ],
+          "matching_line": 645
+        },
+        {
+          "context": [
+            {
+              "code": "                'sample_resolution':",
+              "line": 645
+            },
+            {
+              "code": "                    '1sec_means',",
+              "line": 646
+            },
+            {
+              "code": "                'observed_bins': 900,",
+              "line": 647
+            },
+            {
+              "code": "                'observed_interval_min': 15,",
+              "line": 648
+            },
+            {
+              "code": "                'observed_ac_kwh_uncapped':",
+              "line": 649
+            },
+            {
+              "code": "                    round(",
+              "line": 650
+            },
+            {
+              "code": "                        float(",
+              "line": 651
+            }
+          ],
+          "matching_line": 648
+        },
+        {
+          "context": [
+            {
+              "code": "                            kw.sum() / 3600",
+              "line": 652
+            },
+            {
+              "code": "                        ), 6",
+              "line": 653
+            },
+            {
+              "code": "                    ),",
+              "line": 654
+            },
+            {
+              "code": "                'observed_ac_kwh_cap_11kw':",
+              "line": 655
+            },
+            {
+              "code": "                    round(",
+              "line": 656
+            },
+            {
+              "code": "                        float(",
+              "line": 657
+            },
+            {
+              "code": "                            np.minimum(",
+              "line": 658
+            }
+          ],
+          "matching_line": 655
+        },
+        {
+          "context": [
+            {
+              "code": "                            ).sum() / 3600",
+              "line": 660
+            },
+            {
+              "code": "                        ), 6",
+              "line": 661
+            },
+            {
+              "code": "                    ),",
+              "line": 662
+            },
+            {
+              "code": "                'observed_ac_kwh_cap_50kw':",
+              "line": 663
+            },
+            {
+              "code": "                    round(",
+              "line": 664
+            },
+            {
+              "code": "                        float(",
+              "line": 665
+            },
+            {
+              "code": "                            np.minimum(",
+              "line": 666
+            }
+          ],
+          "matching_line": 663
+        },
+        {
+          "context": [
+            {
+              "code": "                            ).sum() / 3600",
+              "line": 668
+            },
+            {
+              "code": "                        ), 6",
+              "line": 669
+            },
+            {
+              "code": "                    ),",
+              "line": 670
+            },
+            {
+              "code": "                'coverage_status':",
+              "line": 671
+            },
+            {
+              "code": "                    'FIRST_900_CONSECUTIVE_'",
+              "line": 672
+            },
+            {
+              "code": "                    '1SEC_BINS_MIN_25_SAMPLES',",
+              "line": 673
+            },
+            {
+              "code": "                'peak_measured_kw':",
+              "line": 674
+            }
+          ],
+          "matching_line": 671
+        },
+        {
+          "context": [
+            {
+              "code": "",
+              "line": 759
+            },
+            {
+              "code": "    fields = (",
+              "line": 760
+            },
+            {
+              "code": "        'observed_ac_kwh_uncapped',",
+              "line": 761
+            },
+            {
+              "code": "        'observed_ac_kwh_cap_11kw',",
+              "line": 762
+            },
+            {
+              "code": "        'observed_ac_kwh_cap_50kw',",
+              "line": 763
+            },
+            {
+              "code": "    )",
+              "line": 764
+            },
+            {
+              "code": "",
+              "line": 765
+            }
+          ],
+          "matching_line": 762
+        },
+        {
+          "context": [
+            {
+              "code": "    fields = (",
+              "line": 760
+            },
+            {
+              "code": "        'observed_ac_kwh_uncapped',",
+              "line": 761
+            },
+            {
+              "code": "        'observed_ac_kwh_cap_11kw',",
+              "line": 762
+            },
+            {
+              "code": "        'observed_ac_kwh_cap_50kw',",
+              "line": 763
+            },
+            {
+              "code": "    )",
+              "line": 764
+            },
+            {
+              "code": "",
+              "line": 765
+            },
+            {
+              "code": "    for field in fields:",
+              "line": 766
+            }
+          ],
+          "matching_line": 763
+        },
+        {
+          "context": [
+            {
+              "code": "    if all_rows:",
+              "line": 866
+            },
+            {
+              "code": "        columns = [",
+              "line": 867
+            },
+            {
+              "code": "            'source',",
+              "line": 868
+            },
+            {
+              "code": "            'session_key',",
+              "line": 869
+            },
+            {
+              "code": "            'sample_resolution',",
+              "line": 870
+            },
+            {
+              "code": "            'observed_bins',",
+              "line": 871
+            },
+            {
+              "code": "            'observed_interval_min',",
+              "line": 872
+            }
+          ],
+          "matching_line": 869
+        },
+        {
+          "context": [
+            {
+              "code": "        columns = [",
+              "line": 867
+            },
+            {
+              "code": "            'source',",
+              "line": 868
+            },
+            {
+              "code": "            'session_key',",
+              "line": 869
+            },
+            {
+              "code": "            'sample_resolution',",
+              "line": 870
+            },
+            {
+              "code": "            'observed_bins',",
+              "line": 871
+            },
+            {
+              "code": "            'observed_interval_min',",
+              "line": 872
+            },
+            {
+              "code": "            'observed_ac_kwh_uncapped',",
+              "line": 873
+            }
+          ],
+          "matching_line": 870
+        },
+        {
+          "context": [
+            {
+              "code": "            'session_key',",
+              "line": 869
+            },
+            {
+              "code": "            'sample_resolution',",
+              "line": 870
+            },
+            {
+              "code": "            'observed_bins',",
+              "line": 871
+            },
+            {
+              "code": "            'observed_interval_min',",
+              "line": 872
+            },
+            {
+              "code": "            'observed_ac_kwh_uncapped',",
+              "line": 873
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_11kw',",
+              "line": 874
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_50kw',",
+              "line": 875
+            }
+          ],
+          "matching_line": 872
+        },
+        {
+          "context": [
+            {
+              "code": "            'observed_bins',",
+              "line": 871
+            },
+            {
+              "code": "            'observed_interval_min',",
+              "line": 872
+            },
+            {
+              "code": "            'observed_ac_kwh_uncapped',",
+              "line": 873
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_11kw',",
+              "line": 874
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_50kw',",
+              "line": 875
+            },
+            {
+              "code": "            'coverage_status',",
+              "line": 876
+            },
+            {
+              "code": "            'peak_measured_kw',",
+              "line": 877
+            }
+          ],
+          "matching_line": 874
+        },
+        {
+          "context": [
+            {
+              "code": "            'observed_interval_min',",
+              "line": 872
+            },
+            {
+              "code": "            'observed_ac_kwh_uncapped',",
+              "line": 873
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_11kw',",
+              "line": 874
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_50kw',",
+              "line": 875
+            },
+            {
+              "code": "            'coverage_status',",
+              "line": 876
+            },
+            {
+              "code": "            'peak_measured_kw',",
+              "line": 877
+            },
+            {
+              "code": "        ]",
+              "line": 878
+            }
+          ],
+          "matching_line": 875
+        },
+        {
+          "context": [
+            {
+              "code": "            'observed_ac_kwh_uncapped',",
+              "line": 873
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_11kw',",
+              "line": 874
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_50kw',",
+              "line": 875
+            },
+            {
+              "code": "            'coverage_status',",
+              "line": 876
+            },
+            {
+              "code": "            'peak_measured_kw',",
+              "line": 877
+            },
+            {
+              "code": "        ]",
+              "line": 878
+            },
+            {
+              "code": "",
+              "line": 879
+            }
+          ],
+          "matching_line": 876
+        }
+      ]
+    },
+    {
+      "matching_lines": 4,
+      "path": "src/simulation/stage13c_empirical_transfer.py",
+      "sha256": "565dfa5649fdb0518482471a0e2261ddeebc49e5ef5d156160793aa3c9173c6e",
+      "source_excerpts": [
+        {
+          "context": [
+            {
+              "code": "    ) as f:",
+              "line": 290
+            },
+            {
+              "code": "        for row in csv.DictReader(f):",
+              "line": 291
+            },
+            {
+              "code": "            source = row['source']",
+              "line": 292
+            },
+            {
+              "code": "            session = row['session_key']",
+              "line": 293
+            },
+            {
+              "code": "",
+              "line": 294
+            },
+            {
+              "code": "            key = (source, session)",
+              "line": 295
+            },
+            {
+              "code": "",
+              "line": 296
+            }
+          ],
+          "matching_line": 293
+        },
+        {
+          "context": [
+            {
+              "code": "                )",
+              "line": 307
+            },
+            {
+              "code": "",
+              "line": 308
+            },
+            {
+              "code": "            window_min = finite(",
+              "line": 309
+            },
+            {
+              "code": "                row['observed_interval_min'],",
+              "line": 310
+            },
+            {
+              "code": "                'measurement window'",
+              "line": 311
+            },
+            {
+              "code": "            )",
+              "line": 312
+            },
+            {
+              "code": "",
+              "line": 313
+            }
+          ],
+          "matching_line": 310
+        },
+        {
+          "context": [
+            {
+              "code": "            )",
+              "line": 322
+            },
+            {
+              "code": "",
+              "line": 323
+            },
+            {
+              "code": "            cap11 = finite(",
+              "line": 324
+            },
+            {
+              "code": "                row['observed_ac_kwh_cap_11kw'],",
+              "line": 325
+            },
+            {
+              "code": "                '11 kW AC envelope'",
+              "line": 326
+            },
+            {
+              "code": "            )",
+              "line": 327
+            },
+            {
+              "code": "",
+              "line": 328
+            }
+          ],
+          "matching_line": 325
+        },
+        {
+          "context": [
+            {
+              "code": "            )",
+              "line": 327
+            },
+            {
+              "code": "",
+              "line": 328
+            },
+            {
+              "code": "            cap50 = finite(",
+              "line": 329
+            },
+            {
+              "code": "                row['observed_ac_kwh_cap_50kw'],",
+              "line": 330
+            },
+            {
+              "code": "                '50 kW AC envelope'",
+              "line": 331
+            },
+            {
+              "code": "            )",
+              "line": 332
+            },
+            {
+              "code": "",
+              "line": 333
+            }
+          ],
+          "matching_line": 330
+        }
+      ]
+    },
+    {
+      "matching_lines": 3,
+      "path": "src/simulation/stage14c_energy_capacity.py",
+      "sha256": "0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359",
+      "source_excerpts": [
+        {
+          "context": [
+            {
+              "code": "",
+              "line": 270
+            },
+            {
+              "code": "    for row in read_csv(path):",
+              "line": 271
+            },
+            {
+              "code": "        source = row['source']",
+              "line": 272
+            },
+            {
+              "code": "        session = row['session_key']",
+              "line": 273
+            },
+            {
+              "code": "",
+              "line": 274
+            },
+            {
+              "code": "        key = (source, session)",
+              "line": 275
+            },
+            {
+              "code": "",
+              "line": 276
+            }
+          ],
+          "matching_line": 273
+        },
+        {
+          "context": [
+            {
+              "code": "        seen.add(key)",
+              "line": 280
+            },
+            {
+              "code": "",
+              "line": 281
+            },
+            {
+              "code": "        e11 = finite(",
+              "line": 282
+            },
+            {
+              "code": "            row['observed_ac_kwh_cap_11kw'], '11kW AC energy'",
+              "line": 283
+            },
+            {
+              "code": "        )",
+              "line": 284
+            },
+            {
+              "code": "        e50 = finite(",
+              "line": 285
+            },
+            {
+              "code": "            row['observed_ac_kwh_cap_50kw'], '50kW AC energy'",
+              "line": 286
+            }
+          ],
+          "matching_line": 283
+        },
+        {
+          "context": [
+            {
+              "code": "            row['observed_ac_kwh_cap_11kw'], '11kW AC energy'",
+              "line": 283
+            },
+            {
+              "code": "        )",
+              "line": 284
+            },
+            {
+              "code": "        e50 = finite(",
+              "line": 285
+            },
+            {
+              "code": "            row['observed_ac_kwh_cap_50kw'], '50kW AC energy'",
+              "line": 286
+            },
+            {
+              "code": "        )",
+              "line": 287
+            },
+            {
+              "code": "",
+              "line": 288
+            },
+            {
+              "code": "        if not (",
+              "line": 289
+            }
+          ],
+          "matching_line": 286
+        }
+      ]
+    },
+    {
+      "matching_lines": 3,
+      "path": "src/simulation/stage15c_soc_sensitivity.py",
+      "sha256": "9fccfe3c43fb5bdcaafb778912ee8c9325561abd00ded6cbb51a0e7ad4d97cf2",
+      "source_excerpts": [
+        {
+          "context": [
+            {
+              "code": "            )",
+              "line": 288
+            },
+            {
+              "code": "",
+              "line": 289
+            },
+            {
+              "code": "        session = (",
+              "line": 290
+            },
+            {
+              "code": "            source, row['session_key']",
+              "line": 291
+            },
+            {
+              "code": "        )",
+              "line": 292
+            },
+            {
+              "code": "",
+              "line": 293
+            },
+            {
+              "code": "        if session in seen_sessions:",
+              "line": 294
+            }
+          ],
+          "matching_line": 291
+        },
+        {
+          "context": [
+            {
+              "code": "        seen_sessions.add(session)",
+              "line": 299
+            },
+            {
+              "code": "",
+              "line": 300
+            },
+            {
+              "code": "        e11 = float(",
+              "line": 301
+            },
+            {
+              "code": "            row['observed_ac_kwh_cap_11kw']",
+              "line": 302
+            },
+            {
+              "code": "        )",
+              "line": 303
+            },
+            {
+              "code": "",
+              "line": 304
+            },
+            {
+              "code": "        e50 = float(",
+              "line": 305
+            }
+          ],
+          "matching_line": 302
+        },
+        {
+          "context": [
+            {
+              "code": "        )",
+              "line": 303
+            },
+            {
+              "code": "",
+              "line": 304
+            },
+            {
+              "code": "        e50 = float(",
+              "line": 305
+            },
+            {
+              "code": "            row['observed_ac_kwh_cap_50kw']",
+              "line": 306
+            },
+            {
+              "code": "        )",
+              "line": 307
+            },
+            {
+              "code": "",
+              "line": 308
+            },
+            {
+              "code": "        if not (",
+              "line": 309
+            }
+          ],
+          "matching_line": 306
+        }
+      ]
+    },
+    {
+      "matching_lines": 13,
+      "path": "src/validation/stage17r2_sf_epfl_coverage_reanalysis.py",
+      "sha256": "96fb1bde4842e951e27ecccff8085fe5e58b9ee54eb6c3a607606ddaa15988e7",
+      "source_excerpts": [
+        {
+          "context": [
+            {
+              "code": "        ).strip()",
+              "line": 200
+            },
+            {
+              "code": "",
+              "line": 201
+            },
+            {
+              "code": "        coverage = (",
+              "line": 202
+            },
+            {
+              "code": "            row.get('coverage_status') or ''",
+              "line": 203
+            },
+            {
+              "code": "        ).strip()",
+              "line": 204
+            },
+            {
+              "code": "",
+              "line": 205
+            },
+            {
+              "code": "        resolution = (",
+              "line": 206
+            }
+          ],
+          "matching_line": 203
+        },
+        {
+          "context": [
+            {
+              "code": "        ).strip()",
+              "line": 204
+            },
+            {
+              "code": "",
+              "line": 205
+            },
+            {
+              "code": "        resolution = (",
+              "line": 206
+            },
+            {
+              "code": "            row.get('sample_resolution') or ''",
+              "line": 207
+            },
+            {
+              "code": "        ).strip()",
+              "line": 208
+            },
+            {
+              "code": "",
+              "line": 209
+            },
+            {
+              "code": "        source_counts[source] += 1",
+              "line": 210
+            }
+          ],
+          "matching_line": 207
+        },
+        {
+          "context": [
+            {
+              "code": "        resolution_counts[resolution] += 1",
+              "line": 212
+            },
+            {
+              "code": "",
+              "line": 213
+            },
+            {
+              "code": "        interval = finite_float(",
+              "line": 214
+            },
+            {
+              "code": "            row.get('observed_interval_min')",
+              "line": 215
+            },
+            {
+              "code": "        )",
+              "line": 216
+            },
+            {
+              "code": "",
+              "line": 217
+            },
+            {
+              "code": "        bins = finite_float(",
+              "line": 218
+            }
+          ],
+          "matching_line": 215
+        },
+        {
+          "context": [
+            {
+              "code": "        )",
+              "line": 220
+            },
+            {
+              "code": "",
+              "line": 221
+            },
+            {
+              "code": "        energy_ac = finite_float(",
+              "line": 222
+            },
+            {
+              "code": "            row.get('observed_ac_kwh_cap_50kw')",
+              "line": 223
+            },
+            {
+              "code": "        )",
+              "line": 224
+            },
+            {
+              "code": "",
+              "line": 225
+            },
+            {
+              "code": "        energy_uncapped = finite_float(",
+              "line": 226
+            }
+          ],
+          "matching_line": 223
+        },
+        {
+          "context": [
+            {
+              "code": "        )",
+              "line": 228
+            },
+            {
+              "code": "",
+              "line": 229
+            },
+            {
+              "code": "        energy_11 = finite_float(",
+              "line": 230
+            },
+            {
+              "code": "            row.get('observed_ac_kwh_cap_11kw')",
+              "line": 231
+            },
+            {
+              "code": "        )",
+              "line": 232
+            },
+            {
+              "code": "",
+              "line": 233
+            },
+            {
+              "code": "        session = (",
+              "line": 234
+            }
+          ],
+          "matching_line": 231
+        },
+        {
+          "context": [
+            {
+              "code": "        )",
+              "line": 232
+            },
+            {
+              "code": "",
+              "line": 233
+            },
+            {
+              "code": "        session = (",
+              "line": 234
+            },
+            {
+              "code": "            row.get('session_key') or ''",
+              "line": 235
+            },
+            {
+              "code": "        ).strip()",
+              "line": 236
+            },
+            {
+              "code": "",
+              "line": 237
+            },
+            {
+              "code": "        if source != SOURCE:",
+              "line": 238
+            }
+          ],
+          "matching_line": 235
+        },
+        {
+          "context": [
+            {
+              "code": "",
+              "line": 296
+            },
+            {
+              "code": "        window_rows.append({",
+              "line": 297
+            },
+            {
+              "code": "            'source': source,",
+              "line": 298
+            },
+            {
+              "code": "            'session_key': session,",
+              "line": 299
+            },
+            {
+              "code": "            'coverage_status': coverage,",
+              "line": 300
+            },
+            {
+              "code": "            'sample_resolution': resolution,",
+              "line": 301
+            },
+            {
+              "code": "            'observed_interval_min':",
+              "line": 302
+            }
+          ],
+          "matching_line": 299
+        },
+        {
+          "context": [
+            {
+              "code": "        window_rows.append({",
+              "line": 297
+            },
+            {
+              "code": "            'source': source,",
+              "line": 298
+            },
+            {
+              "code": "            'session_key': session,",
+              "line": 299
+            },
+            {
+              "code": "            'coverage_status': coverage,",
+              "line": 300
+            },
+            {
+              "code": "            'sample_resolution': resolution,",
+              "line": 301
+            },
+            {
+              "code": "            'observed_interval_min':",
+              "line": 302
+            },
+            {
+              "code": "                row.get('observed_interval_min', ''),",
+              "line": 303
+            }
+          ],
+          "matching_line": 300
+        },
+        {
+          "context": [
+            {
+              "code": "            'source': source,",
+              "line": 298
+            },
+            {
+              "code": "            'session_key': session,",
+              "line": 299
+            },
+            {
+              "code": "            'coverage_status': coverage,",
+              "line": 300
+            },
+            {
+              "code": "            'sample_resolution': resolution,",
+              "line": 301
+            },
+            {
+              "code": "            'observed_interval_min':",
+              "line": 302
+            },
+            {
+              "code": "                row.get('observed_interval_min', ''),",
+              "line": 303
+            },
+            {
+              "code": "            'observed_bins':",
+              "line": 304
+            }
+          ],
+          "matching_line": 301
+        },
+        {
+          "context": [
+            {
+              "code": "            'session_key': session,",
+              "line": 299
+            },
+            {
+              "code": "            'coverage_status': coverage,",
+              "line": 300
+            },
+            {
+              "code": "            'sample_resolution': resolution,",
+              "line": 301
+            },
+            {
+              "code": "            'observed_interval_min':",
+              "line": 302
+            },
+            {
+              "code": "                row.get('observed_interval_min', ''),",
+              "line": 303
+            },
+            {
+              "code": "            'observed_bins':",
+              "line": 304
+            },
+            {
+              "code": "                row.get('observed_bins', ''),",
+              "line": 305
+            }
+          ],
+          "matching_line": 302
+        },
+        {
+          "context": [
+            {
+              "code": "            'coverage_status': coverage,",
+              "line": 300
+            },
+            {
+              "code": "            'sample_resolution': resolution,",
+              "line": 301
+            },
+            {
+              "code": "            'observed_interval_min':",
+              "line": 302
+            },
+            {
+              "code": "                row.get('observed_interval_min', ''),",
+              "line": 303
+            },
+            {
+              "code": "            'observed_bins':",
+              "line": 304
+            },
+            {
+              "code": "                row.get('observed_bins', ''),",
+              "line": 305
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_50kw':",
+              "line": 306
+            }
+          ],
+          "matching_line": 303
+        },
+        {
+          "context": [
+            {
+              "code": "                row.get('observed_interval_min', ''),",
+              "line": 303
+            },
+            {
+              "code": "            'observed_bins':",
+              "line": 304
+            },
+            {
+              "code": "                row.get('observed_bins', ''),",
+              "line": 305
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_50kw':",
+              "line": 306
+            },
+            {
+              "code": "                row.get('observed_ac_kwh_cap_50kw', ''),",
+              "line": 307
+            },
+            {
+              "code": "            'qc_decision': decision,",
+              "line": 308
+            },
+            {
+              "code": "            'modelled_battery_kwh_eta90':",
+              "line": 309
+            }
+          ],
+          "matching_line": 306
+        },
+        {
+          "context": [
+            {
+              "code": "            'observed_bins':",
+              "line": 304
+            },
+            {
+              "code": "                row.get('observed_bins', ''),",
+              "line": 305
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_50kw':",
+              "line": 306
+            },
+            {
+              "code": "                row.get('observed_ac_kwh_cap_50kw', ''),",
+              "line": 307
+            },
+            {
+              "code": "            'qc_decision': decision,",
+              "line": 308
+            },
+            {
+              "code": "            'modelled_battery_kwh_eta90':",
+              "line": 309
+            },
+            {
+              "code": "                f'{ETA * energy_ac:.6f}'",
+              "line": 310
+            }
+          ],
+          "matching_line": 307
+        }
+      ]
+    },
+    {
+      "matching_lines": 15,
+      "path": "src/validation/stage17r_sf_epfl_envelope.py",
+      "sha256": "fb65fb327ffe2268376ef43a02cace03fbcd6092c6e92be4f905a628eb122ef6",
+      "source_excerpts": [
+        {
+          "context": [
+            {
+              "code": "        source_counts[source] += 1",
+              "line": 205
+            },
+            {
+              "code": "",
+              "line": 206
+            },
+            {
+              "code": "        coverage = str(",
+              "line": 207
+            },
+            {
+              "code": "            r['coverage_status'] or ''",
+              "line": 208
+            },
+            {
+              "code": "        ).strip()",
+              "line": 209
+            },
+            {
+              "code": "",
+              "line": 210
+            },
+            {
+              "code": "        normalized = re.sub(",
+              "line": 211
+            }
+          ],
+          "matching_line": 208
+        },
+        {
+          "context": [
+            {
+              "code": "",
+              "line": 220
+            },
+            {
+              "code": "        resolution_counts[",
+              "line": 221
+            },
+            {
+              "code": "            str(",
+              "line": 222
+            },
+            {
+              "code": "                r['sample_resolution']",
+              "line": 223
+            },
+            {
+              "code": "                or '<EMPTY>'",
+              "line": 224
+            },
+            {
+              "code": "            )",
+              "line": 225
+            },
+            {
+              "code": "        ] += 1",
+              "line": 226
+            }
+          ],
+          "matching_line": 223
+        },
+        {
+          "context": [
+            {
+              "code": "        ] += 1",
+              "line": 226
+            },
+            {
+              "code": "",
+              "line": 227
+            },
+            {
+              "code": "        ac_kwh = value(",
+              "line": 228
+            },
+            {
+              "code": "            r['observed_ac_kwh_cap_50kw']",
+              "line": 229
+            },
+            {
+              "code": "        )",
+              "line": 230
+            },
+            {
+              "code": "",
+              "line": 231
+            },
+            {
+              "code": "        minutes = value(",
+              "line": 232
+            }
+          ],
+          "matching_line": 229
+        },
+        {
+          "context": [
+            {
+              "code": "        )",
+              "line": 230
+            },
+            {
+              "code": "",
+              "line": 231
+            },
+            {
+              "code": "        minutes = value(",
+              "line": 232
+            },
+            {
+              "code": "            r['observed_interval_min']",
+              "line": 233
+            },
+            {
+              "code": "        )",
+              "line": 234
+            },
+            {
+              "code": "",
+              "line": 235
+            },
+            {
+              "code": "        bins = value(",
+              "line": 236
+            }
+          ],
+          "matching_line": 233
+        },
+        {
+          "context": [
+            {
+              "code": "        )",
+              "line": 238
+            },
+            {
+              "code": "",
+              "line": 239
+            },
+            {
+              "code": "        session = str(",
+              "line": 240
+            },
+            {
+              "code": "            r['session_key'] or ''",
+              "line": 241
+            },
+            {
+              "code": "        ).strip()",
+              "line": 242
+            },
+            {
+              "code": "",
+              "line": 243
+            },
+            {
+              "code": "        if source != 'EPFL_DC_AC_INPUT':",
+              "line": 244
+            }
+          ],
+          "matching_line": 241
+        },
+        {
+          "context": [
+            {
+              "code": "",
+              "line": 290
+            },
+            {
+              "code": "        window_rows.append({",
+              "line": 291
+            },
+            {
+              "code": "            'source': source,",
+              "line": 292
+            },
+            {
+              "code": "            'session_key': session,",
+              "line": 293
+            },
+            {
+              "code": "            'sample_resolution':",
+              "line": 294
+            },
+            {
+              "code": "                r['sample_resolution'],",
+              "line": 295
+            },
+            {
+              "code": "            'coverage_status': coverage,",
+              "line": 296
+            }
+          ],
+          "matching_line": 293
+        },
+        {
+          "context": [
+            {
+              "code": "        window_rows.append({",
+              "line": 291
+            },
+            {
+              "code": "            'source': source,",
+              "line": 292
+            },
+            {
+              "code": "            'session_key': session,",
+              "line": 293
+            },
+            {
+              "code": "            'sample_resolution':",
+              "line": 294
+            },
+            {
+              "code": "                r['sample_resolution'],",
+              "line": 295
+            },
+            {
+              "code": "            'coverage_status': coverage,",
+              "line": 296
+            },
+            {
+              "code": "            'observed_interval_min':",
+              "line": 297
+            }
+          ],
+          "matching_line": 294
+        },
+        {
+          "context": [
+            {
+              "code": "            'source': source,",
+              "line": 292
+            },
+            {
+              "code": "            'session_key': session,",
+              "line": 293
+            },
+            {
+              "code": "            'sample_resolution':",
+              "line": 294
+            },
+            {
+              "code": "                r['sample_resolution'],",
+              "line": 295
+            },
+            {
+              "code": "            'coverage_status': coverage,",
+              "line": 296
+            },
+            {
+              "code": "            'observed_interval_min':",
+              "line": 297
+            },
+            {
+              "code": "                r['observed_interval_min'],",
+              "line": 298
+            }
+          ],
+          "matching_line": 295
+        },
+        {
+          "context": [
+            {
+              "code": "            'session_key': session,",
+              "line": 293
+            },
+            {
+              "code": "            'sample_resolution':",
+              "line": 294
+            },
+            {
+              "code": "                r['sample_resolution'],",
+              "line": 295
+            },
+            {
+              "code": "            'coverage_status': coverage,",
+              "line": 296
+            },
+            {
+              "code": "            'observed_interval_min':",
+              "line": 297
+            },
+            {
+              "code": "                r['observed_interval_min'],",
+              "line": 298
+            },
+            {
+              "code": "            'observed_bins':",
+              "line": 299
+            }
+          ],
+          "matching_line": 296
+        },
+        {
+          "context": [
+            {
+              "code": "            'sample_resolution':",
+              "line": 294
+            },
+            {
+              "code": "                r['sample_resolution'],",
+              "line": 295
+            },
+            {
+              "code": "            'coverage_status': coverage,",
+              "line": 296
+            },
+            {
+              "code": "            'observed_interval_min':",
+              "line": 297
+            },
+            {
+              "code": "                r['observed_interval_min'],",
+              "line": 298
+            },
+            {
+              "code": "            'observed_bins':",
+              "line": 299
+            },
+            {
+              "code": "                r['observed_bins'],",
+              "line": 300
+            }
+          ],
+          "matching_line": 297
+        },
+        {
+          "context": [
+            {
+              "code": "                r['sample_resolution'],",
+              "line": 295
+            },
+            {
+              "code": "            'coverage_status': coverage,",
+              "line": 296
+            },
+            {
+              "code": "            'observed_interval_min':",
+              "line": 297
+            },
+            {
+              "code": "                r['observed_interval_min'],",
+              "line": 298
+            },
+            {
+              "code": "            'observed_bins':",
+              "line": 299
+            },
+            {
+              "code": "                r['observed_bins'],",
+              "line": 300
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_50kw':",
+              "line": 301
+            }
+          ],
+          "matching_line": 298
+        },
+        {
+          "context": [
+            {
+              "code": "                r['observed_interval_min'],",
+              "line": 298
+            },
+            {
+              "code": "            'observed_bins':",
+              "line": 299
+            },
+            {
+              "code": "                r['observed_bins'],",
+              "line": 300
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_50kw':",
+              "line": 301
+            },
+            {
+              "code": "                r['observed_ac_kwh_cap_50kw'],",
+              "line": 302
+            },
+            {
+              "code": "            'qc_decision': decision,",
+              "line": 303
+            },
+            {
+              "code": "            'battery_kwh_eta_0_90':",
+              "line": 304
+            }
+          ],
+          "matching_line": 301
+        },
+        {
+          "context": [
+            {
+              "code": "            'observed_bins':",
+              "line": 299
+            },
+            {
+              "code": "                r['observed_bins'],",
+              "line": 300
+            },
+            {
+              "code": "            'observed_ac_kwh_cap_50kw':",
+              "line": 301
+            },
+            {
+              "code": "                r['observed_ac_kwh_cap_50kw'],",
+              "line": 302
+            },
+            {
+              "code": "            'qc_decision': decision,",
+              "line": 303
+            },
+            {
+              "code": "            'battery_kwh_eta_0_90':",
+              "line": 304
+            },
+            {
+              "code": "                f'{0.90 * ac_kwh:.6f}'",
+              "line": 305
+            }
+          ],
+          "matching_line": 302
+        },
+        {
+          "context": [
+            {
+              "code": "            str(measured_path.relative_to(ROOT)),",
+              "line": 438
+            },
+            {
+              "code": "        'source_counts':",
+              "line": 439
+            },
+            {
+              "code": "            dict(source_counts),",
+              "line": 440
+            },
+            {
+              "code": "        'coverage_status_counts':",
+              "line": 441
+            },
+            {
+              "code": "            dict(coverage_counts),",
+              "line": 442
+            },
+            {
+              "code": "        'sample_resolution_counts':",
+              "line": 443
+            },
+            {
+              "code": "            dict(resolution_counts),",
+              "line": 444
+            }
+          ],
+          "matching_line": 441
+        },
+        {
+          "context": [
+            {
+              "code": "            dict(source_counts),",
+              "line": 440
+            },
+            {
+              "code": "        'coverage_status_counts':",
+              "line": 441
+            },
+            {
+              "code": "            dict(coverage_counts),",
+              "line": 442
+            },
+            {
+              "code": "        'sample_resolution_counts':",
+              "line": 443
+            },
+            {
+              "code": "            dict(resolution_counts),",
+              "line": 444
+            },
+            {
+              "code": "        'explicit_coverage_label_whitelist':",
+              "line": 445
+            },
+            {
+              "code": "            sorted(COMPLETE_LABELS),",
+              "line": 446
+            }
+          ],
+          "matching_line": 443
+        }
+      ]
+    }
+  ],
+  "independent_source_reintegration_completed": false,
+  "london_quality_factors": {
+    "LONDON_EPFL": {
+      "coverage_status": {
+        "FIRST_COMPLETE_CONSECUTIVE_15MIN": 1650
+      },
+      "observed_bins": {
+        "15": 1650
+      },
+      "observed_interval_min": {
+        "15": 1650
+      },
+      "sample_resolution": {
+        "1min": 1650
+      }
+    },
+    "LONDON_KIT": {
+      "coverage_status": {
+        "FIRST_900_CONSECUTIVE_1SEC_BINS_MIN_25_SAMPLES": 18
+      },
+      "observed_bins": {
+        "900": 18
+      },
+      "observed_interval_min": {
+        "15": 18
+      },
+      "sample_resolution": {
+        "1sec_means": 18
+      }
+    }
+  },
+  "london_to_14c_metadata_sha_chain": [
+    "results/tables/stage14c_energy_capacity_coupling_audit.json",
+    "results/tables/stage13b_empirical_charging_envelopes.json"
+  ],
+  "manuscript_modified": false,
+  "measured_energy_distributions": {
+    "LONDON_EPFL|observed_ac_kwh_cap_11kw": {
+      "at_theoretical_cap": 1245,
+      "fraction_at_cap": 0.7545454545454545,
+      "maximum": 2.75,
+      "median": 2.75,
+      "minimum": 1.323117,
+      "n": 1650,
+      "p10": 2.566667,
+      "p25": 2.75,
+      "p75": 2.75,
+      "p90": 2.75,
+      "zero_or_negative": 0
+    },
+    "LONDON_EPFL|observed_ac_kwh_cap_50kw": {
+      "at_theoretical_cap": 852,
+      "fraction_at_cap": 0.5163636363636364,
+      "maximum": 12.5,
+      "median": 12.5,
+      "minimum": 2.0571,
+      "n": 1650,
+      "p10": 10.30585,
+      "p25": 11.666667,
+      "p75": 12.5,
+      "p90": 12.5,
+      "zero_or_negative": 0
+    },
+    "LONDON_KIT|observed_ac_kwh_cap_11kw": {
+      "at_theoretical_cap": 0,
+      "fraction_at_cap": 0.0,
+      "maximum": 2.545032,
+      "median": 1.449634,
+      "minimum": 0.471471,
+      "n": 18,
+      "p10": 0.6150763,
+      "p25": 1.0268837499999999,
+      "p75": 1.516114,
+      "p90": 1.5576371,
+      "zero_or_negative": 0
+    },
+    "LONDON_KIT|observed_ac_kwh_cap_50kw": {
+      "at_theoretical_cap": 0,
+      "fraction_at_cap": 0.0,
+      "maximum": 2.545032,
+      "median": 1.449634,
+      "minimum": 0.471471,
+      "n": 18,
+      "p10": 0.6150763,
+      "p25": 1.0268837499999999,
+      "p75": 1.516114,
+      "p90": 1.5593668,
+      "zero_or_negative": 0
+    },
+    "SEATTLE_447_SESSION_MEDIANS": {
+      "at_theoretical_cap": 0,
+      "fraction_at_cap": 0.0,
+      "maximum": 12.2736,
+      "median": 8.446575,
+      "minimum": 1.304625,
+      "n": 447,
+      "p10": 4.816835,
+      "p25": 6.431675,
+      "p75": 9.999425,
+      "p90": 10.941985,
+      "zero_or_negative": 0
+    },
+    "SEATTLE_751_WINDOWS": {
+      "at_theoretical_cap": 0,
+      "fraction_at_cap": 0.0,
+      "maximum": 12.4396,
+      "median": 7.89705,
+      "minimum": 0.217375,
+      "n": 751,
+      "p10": 3.4214,
+      "p25": 5.804175,
+      "p75": 9.9467875,
+      "p90": 10.8922,
+      "zero_or_negative": 0
+    }
+  },
+  "new_mission_simulations": false,
+  "original_sources_modified": false,
+  "previous_results_modified": false,
+  "seattle_composite_session_keys": 447,
+  "seattle_distinct_observed_id_strings": 414,
+  "seattle_observed_id_duplication_across_connectors": 33,
+  "shared_session_identity_proven": false,
+  "stage": "0.19C",
+  "stage09f_audit_sha256": "512d1af27a15c0e8b113a0801722538374d4b661d2f677e95e7e286f9b53ef9e",
+  "stage09f_crosswalk_columns": [
+    "connector",
+    "observed_session_id",
+    "official_session_id",
+    "start_delta_min",
+    "end_delta_min",
+    "temporal_overlap_fraction",
+    "linkage_method"
+  ],
+  "stage09f_crosswalk_rows": 1878,
+  "stage09f_crosswalk_sha256": "09662aa7dbb7a41d4c77687998a8d11cd1695f047e3c209b3b4f37311af4de25",
+  "stage09f_crosswalk_sha_referenced_in_audit": true,
+  "stage13b_audit_sha256": "438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e",
+  "stage13b_windows_sha256": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+  "stage18q_windows_sha256": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+  "stage18r_medians_sha256": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+  "stage19b_audit_sha256": "a2bc0c6176841f54c9c451ca58848c531d4a68f4d9d74416ad5f9359ce4fe9ee",
+  "status": "EPFL_COHORT_DISTRIBUTIONS_CAP_SATURATION_AND_PROVENANCE_EXAMINED"
+}

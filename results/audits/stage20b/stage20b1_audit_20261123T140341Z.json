@@ -1,0 +1,34 @@
+{
+  "stage": "0.20B-1",
+  "baseline_status": "PASS",
+  "selection_convention": "all",
+  "baseline_checks": {
+    "all": {
+      "sessions": 447,
+      "windows": 751,
+      "missing_original": 0,
+      "additional": 0,
+      "max_median_difference_kwh": 5.014758652777118e-07
+    },
+    "positive": {
+      "sessions": 447,
+      "windows": 751,
+      "missing_original": 0,
+      "additional": 0,
+      "max_median_difference_kwh": 5.014758652777118e-07
+    }
+  },
+  "matched_original_windows": 751,
+  "mismatch_examples": [],
+  "exclude_sessions": 447,
+  "clip_sessions": 1620,
+  "clip_added_sessions": 1173,
+  "source_sha256": {
+    "raw": "bcf7495ca581448b55d173172686f8345ea5412015c2e8a37dcadf3edf5aa74b",
+    "coverage": "e6201182ca7ecc3a31014e5bb9633544bc5d0a81fe8ff5fc50dc03963466d1c6",
+    "reference": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+    "windows": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+    "source": "52f9319c39d5442bba61ff4663a535ce6d22d42e00e988d4ee4131d1773d8e0a"
+  },
+  "warning": "Do not interpret sensitivity results as confirmed unless baseline_status is PASS."
+}

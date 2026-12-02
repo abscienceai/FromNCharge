@@ -1,0 +1,25 @@
+{
+  "stage": "0.13B-FIX",
+  "status": "PATCH_VERIFIED",
+  "source_file": "src/simulation/stage13b_measured_charge_windows.py",
+  "backup_file": "results/logs/stage13b_source_before_fix.py",
+  "sha256_before": "0fe06de2e68ec5372cc36076d58b6b62baa3d7bdb84baf8cd1f3f6ecbcd65db3",
+  "sha256_after": "20882ead36d23edff52d93df617b3551d746f2ed9bdfce040abadf647c8958a7",
+  "repairs": [
+    {
+      "repair": "EPFL recognizes P (W) normalized as pw",
+      "status": "APPLIED"
+    },
+    {
+      "repair": "EPFL selects actual power column",
+      "status": "APPLIED"
+    },
+    {
+      "repair": "KIT converts TIMESTAMP to Unix seconds",
+      "status": "APPLIED"
+    }
+  ],
+  "source_python_syntax_valid": true,
+  "raw_measurement_files_modified": false,
+  "road_graphs_modified": false
+}

@@ -1,0 +1,134 @@
+========== FROMNCHARGE STAGE 0.18AK ==========
+13A_SENSITIVITY_SHA256_VERIFIED: 01d40369ce3187a2ae9f13da81f2761f306683f847f4fdff1c209d37fa49aca9 ROWS: 432
+13A_GEOMETRY_SHA256_VERIFIED: 8c22d58169bcfbe3ac37fe2e4f49f276588ae0ba1857ca8b28d826a615d0144a ROWS: 16480
+LONDON_13A_FACTOR: battery_kwh_assumed ALL: [80.0, 140.0, 240.0] BY_PROFILE: {'scenario_H': [240.0], 'scenario_L': [80.0], 'scenario_M': [140.0]}
+LONDON_13A_FACTOR: traction_kwh_per_km_assumed ALL: [0.3, 0.65, 1.2] BY_PROFILE: {'scenario_H': [1.2], 'scenario_L': [0.3], 'scenario_M': [0.65]}
+LONDON_13A_FACTOR: scene_aux_kw_assumed ALL: [1.0, 2.5, 5.0] BY_PROFILE: {'scenario_H': [5.0], 'scenario_L': [1.0], 'scenario_M': [2.5]}
+LONDON_13A_FACTOR: arrival_reserve_soc_fraction_assumed ALL: [0.1, 0.15, 0.2] BY_PROFILE: {'scenario_H': [0.2], 'scenario_L': [0.1], 'scenario_M': [0.15]}
+LONDON_13A_FACTOR: starting_soc_fraction_assumed ALL: [0.1, 0.15, 0.25, 0.5] BY_PROFILE: {'scenario_H': [0.1, 0.15, 0.25, 0.5], 'scenario_L': [0.1, 0.15, 0.25, 0.5], 'scenario_M': [0.1, 0.15, 0.25, 0.5]}
+LONDON_13A_FACTOR: scene_duration_min_assumed ALL: [30.0, 90.0] BY_PROFILE: {'scenario_H': [30.0, 90.0], 'scenario_L': [30.0, 90.0], 'scenario_M': [30.0, 90.0]}
+LONDON_13A_FACTOR: completion_deadline_min_assumed ALL: [60.0, 120.0] BY_PROFILE: {'scenario_H': [60.0, 120.0], 'scenario_L': [60.0, 120.0], 'scenario_M': [60.0, 120.0]}
+LONDON_13A_FACTOR: pre_event_charger_kw_assumed ALL: [0.0, 11.0, 50.0] BY_PROFILE: {'scenario_H': [0.0, 11.0, 50.0], 'scenario_L': [0.0, 11.0, 50.0], 'scenario_M': [0.0, 11.0, 50.0]}
+LONDON_13A_FACTOR: pre_event_charge_min_assumed ALL: [15.0] BY_PROFILE: {'scenario_H': [15.0], 'scenario_L': [15.0], 'scenario_M': [15.0]}
+LONDON_13A_FACTOR: assumed_charge_efficiency ALL: [0.9] BY_PROFILE: {'scenario_H': [0.9], 'scenario_L': [0.9], 'scenario_M': [0.9]}
+14C_AUDIT_CANDIDATE: results/tables/stage14c_energy_capacity_coupling_audit.json STATUS: OPTIONAL_PRE_EVENT_ENERGY_CAPACITY_COUPLING_COMPLETED
+14C_FIELD: capacity_configurations_reused 168
+14C_FIELD: counterfactual_energy_sensitivity_rows 48384
+14C_FIELD: counterfactual_scenarios_generated True
+14C_FIELD: energy_quantiles ['p10', 'median', 'p90']
+14C_FIELD: holdout_2025_station_incident_pairs 3096
+14C_FIELD: measured_energy_quantiles {'EPFL_ALL': {'count': 1650, '11': {'p10': 2.566667, 'median': 2.75, 'p90': 2.75}, '50': {'p10': 10.30585, 'median': 12.5, 'p90': 12.5}}, 'KIT_AC': {'count': 18, '11': {'p10': 0.6150763, 'median': 1.449634, 'p90': 1.5576371}, '50': {'p10': 0.6150763, 'median': 1.449634, 'p90': 1.5593668}}}
+14C_FIELD: output_csv 'results/tables/stage14c_energy_capacity_coupling.csv'
+14C_FIELD: output_sha256 '1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd'
+14C_FIELD: raw_source_data_modified False
+14C_FIELD: stage13a_audit_sha256 'b5b61155c8f668a2a0ab64caa304f55383d84a4dc7c948fa938f70f5bbc2dffc'
+14C_FIELD: stage13b_audit_sha256 '438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e'
+14C_FIELD: stage13c_audit_sha256 'c1512265bfdfe2df8eab2461f9903fa6d4aafae13e5ad238fdbb89eac18ab5a0'
+14C_FIELD: stage14b_audit_sha256 'c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568'
+14C_FIELD: vehicle_profiles ['scenario_L', 'scenario_M', 'scenario_H']
+14C_FIELD: verified_2025_station_incident_pairs 16480
+ENGINE_CANDIDATE: src/simulation/stage13a_london_energy.py SHA256: bf5409714aa50b440e189c7a5c6004811e5f259cc4321244ade1d10293469235 MATCHES: ['stage13a_london_energy_feasibility_sensitivity.csv', 'stage13a_london_fire_roundtrip_geometry.csv']
+ENGINE_LINE 47: )
+ENGINE_LINE 48: 
+ENGINE_LINE 49: ROUNDTRIP = (
+ENGINE_LINE 50:     TABLES / "stage13a_london_fire_roundtrip_geometry.csv"
+ENGINE_LINE 51: )
+ENGINE_LINE 52: 
+ENGINE_LINE 53: SENSITIVITY = (
+ENGINE_LINE 54:     TABLES /
+ENGINE_LINE 55:     "stage13a_london_energy_feasibility_sensitivity.csv"
+ENGINE_LINE 56: )
+ENGINE_LINE 57: 
+ENGINE_LINE 58: REPORT = (
+ENGINE_CANDIDATE: src/simulation/stage14a_london_charger_access.py SHA256: 8c4ca218cb7f2e0ced2ff9ef579c55807406bffac3d75ac6daca851164ab6933 MATCHES: ['stage13a_london_fire_roundtrip_geometry.csv']
+ENGINE_LINE 26: T = ROOT / "results/tables"
+ENGINE_LINE 27: 
+ENGINE_LINE 28: META = T / "stage13a_london_mission_energy_envelope.json"
+ENGINE_LINE 29: ROUTES = T / "stage13a_london_fire_roundtrip_geometry.csv"
+ENGINE_LINE 30: INCIDENTS = T / "london_2025_incident_road_snap.csv"
+ENGINE_LINE 31: CHARGERS = T / "london_charging_road_snap.csv"
+ENGINE_LINE 32: 
+ENGINE_CANDIDATE: src/simulation/stage14b_london_capacity.py SHA256: 4ea1e1e643feb7dcfbf62c711ce1ff0e4e48e2a59593982bfd0f57334bbbaa5c MATCHES: ['stage13a_london_fire_roundtrip_geometry.csv']
+ENGINE_LINE 33: 
+ENGINE_LINE 34: CHARGERS = T / "london_charging_road_snap.csv"
+ENGINE_LINE 35: STATION_ACCESS = T / "stage14a_london_station_charger_access.csv"
+ENGINE_LINE 36: MISSIONS = T / "stage13a_london_fire_roundtrip_geometry.csv"
+ENGINE_LINE 37: 
+ENGINE_LINE 38: DIST = T / "stage14b_station_site_bidirectional_matrix.csv"
+ENGINE_LINE 39: STRESS = T / "stage14b_site_capacity_stress.csv"
+ENGINE_CANDIDATE: src/simulation/stage14c_energy_capacity.py SHA256: 0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359 MATCHES: ['stage14c']
+ENGINE_LINE 19: C13 = T / 'stage13c_empirical_transfer_audit.json'
+ENGINE_LINE 20: B14 = T / 'stage14b_london_capacity_audit.json'
+ENGINE_LINE 21: 
+ENGINE_LINE 22: OUT = T / 'stage14c_energy_capacity_coupling.csv'
+ENGINE_LINE 23: AUDIT = T / 'stage14c_energy_capacity_coupling_audit.json'
+ENGINE_LINE 24: 
+ENGINE_LINE 25: GROUPS = ('EPFL_ALL', 'KIT_AC')
+ENGINE_LINE 26: SOCS = (0.15, 0.25)
+ENGINE_CANDIDATE: src/simulation/stage14d_joint_road_site.py SHA256: 4d75af53bcc8a2fd35fb36d4983a8b713ebbe3e6895a0756ded5ed531d1bef23 MATCHES: ['stage14c']
+ENGINE_LINE 22:         'stage13b_empirical_charging_envelopes.json',
+ENGINE_LINE 23:         'stage14a_london_charger_network_audit.json',
+ENGINE_LINE 24:         'stage14b_london_capacity_audit.json',
+ENGINE_LINE 25:         'stage14c_energy_capacity_coupling_audit.json',
+ENGINE_LINE 26:     )
+ENGINE_LINE 27: }
+ENGINE_LINE 28: 
+ENGINE_LINE 1002:             sha(FILES[
+ENGINE_LINE 1003:                 'stage14b_london_capacity_audit.json'
+ENGINE_LINE 1004:             ]),
+ENGINE_LINE 1005:         'input_stage14c_sha256':
+ENGINE_LINE 1006:             sha(FILES[
+ENGINE_LINE 1007:                 'stage14c_energy_capacity_coupling_audit.json'
+ENGINE_LINE 1008:             ]),
+ENGINE_LINE 1009:         'graph_baseline_matrix_max_abs_error_m':
+ENGINE_LINE 1010:             max(delta_out, delta_back),
+ENGINE_CANDIDATE: src/validation/stage16d_model_contract.py SHA256: cabfcdfe0d67d2ffbd5ada1e264fc0768bb50254a11d2f2336e728fb711975d7 MATCHES: ['stage13a_london_fire_roundtrip_geometry.csv', 'stage14c']
+ENGINE_LINE 57: patterns = (
+ENGINE_LINE 58:     "stage13a*.py",
+ENGINE_LINE 59:     "stage14b*.py",
+ENGINE_LINE 60:     "stage14c*.py",
+ENGINE_LINE 61:     "stage14d*.py",
+ENGINE_LINE 62:     "stage15d*.py",
+ENGINE_LINE 63:     "stage15e*.py",
+ENGINE_LINE 116:     "stage16cc_london_holdout_identity_manifest.csv",
+ENGINE_LINE 117:     "stage14b_station_assignments.csv",
+ENGINE_LINE 118:     "stage14b_station_site_bidirectional_matrix.csv",
+ENGINE_LINE 119:     "stage13a_london_fire_roundtrip_geometry.csv",
+ENGINE_LINE 120:     "stage15h_station_level_coupled_outcomes.csv",
+ENGINE_LINE 121: ]
+ENGINE_LINE 122: 
+ENGINE_CANDIDATE: src/validation/stage18ak_london_factor_inventory.py SHA256: 2de48fb01950ebbe39a847ef8f6d63c1e7066f1b599c15d729c41a975ad97002 MATCHES: ['stage13a_london_energy_feasibility_sensitivity.csv', 'stage13a_london_fire_roundtrip_geometry.csv', 'stage14c', 'stage14C']
+ENGINE_LINE 201:     # The previously completed London capacity-coupling
+ENGINE_LINE 202:     # studies may already contain useful energy variation.
+ENGINE_LINE 203:     audit_candidates = sorted({
+ENGINE_LINE 204:         *T.glob('stage14c*json'),
+ENGINE_LINE 205:         *T.glob('stage14C*json'),
+ENGINE_LINE 206:     })
+ENGINE_LINE 207: 
+ENGINE_LINE 208:     stage14 = []
+ENGINE_LINE 252:     engine_candidates = []
+ENGINE_LINE 253: 
+ENGINE_LINE 254:     needles = (
+ENGINE_LINE 255:         'stage13a_london_energy_feasibility_sensitivity.csv',
+ENGINE_LINE 256:         'stage13a_london_fire_roundtrip_geometry.csv',
+ENGINE_LINE 257:         'stage14c',
+ENGINE_LINE 258:         'stage14C'
+ENGINE_LINE 259:     )
+ENGINE_LINE 260: 
+ENGINE_LINE 261:     for p in sorted(
+ENGINE_LINE 357:         'profiles': profiles,
+ENGINE_LINE 358:         'factors': factor_report,
+ENGINE_LINE 359:         'potentially_profile_aliased_factors': aliased,
+ENGINE_LINE 360:         'stage14c_audit_candidates': stage14,
+ENGINE_LINE 361:         'source_engine_candidates': engine_candidates,
+ENGINE_LINE 362:         'limitations': {
+POTENTIALLY_PROFILE_ALIASED_FACTORS: ['battery_kwh_assumed', 'traction_kwh_per_km_assumed', 'scene_aux_kw_assumed', 'arrival_reserve_soc_fraction_assumed']
+========== FINAL STAGE 0.18AK ==========
+STATUS: LONDON_13A_FACTOR_CONFOUNDING_AND_14C_ENGINE_CANDIDATES_INVENTORIED
+13A_SOURCE_ROWS: 432 GEOMETRY_ROWS: 16480
+14C_AUDIT_CANDIDATES: 1 SOURCE_ENGINE_CANDIDATES: 7
+AUDIT_STATUS: CREATED SHA256: 9d96e1f9329fb19d5ddc20cc6f397842c9e5ef0c9ee8a4af832eae6d3216d5c3
+NEW_SIMULATIONS: NO
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

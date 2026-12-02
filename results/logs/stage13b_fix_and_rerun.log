@@ -1,0 +1,34 @@
+PATCH_STATUS: PATCH_VERIFIED
+REPAIR: EPFL recognizes P (W) normalized as pw APPLIED
+REPAIR: EPFL selects actual power column APPLIED
+REPAIR: KIT converts TIMESTAMP to Unix seconds APPLIED
+PREFLIGHT: EPFL HEADERS OK
+PREFLIGHT: DUCKDB TIMESTAMP EPOCH OK
+[LIVE] EPFL CCS1: 200,000 rows examined
+[LIVE] EPFL CCS1: 400,000 rows examined
+[LIVE] EPFL CCS1: 600,000 rows examined
+[LIVE] EPFL CCS2: 200,000 rows examined
+[LIVE] EPFL CCS2: 400,000 rows examined
+[LIVE] EPFL CCS2: 600,000 rows examined
+[LIVE] epfl MEASURED_WINDOWS_EXTRACTED
+[LIVE] KIT: aggregating LF measured phase power into one-second bins
+[LIVE] KIT sessions: 1 valid windows: 1
+[LIVE] KIT sessions: 2 valid windows: 2
+[LIVE] KIT sessions: 3 valid windows: 3
+[LIVE] KIT sessions: 4 valid windows: 4
+[LIVE] KIT sessions: 5 valid windows: 5
+[LIVE] KIT sessions: 6 valid windows: 6
+[LIVE] KIT sessions: 7 valid windows: 7
+[LIVE] KIT sessions: 8 valid windows: 8
+[LIVE] KIT sessions: 9 valid windows: 9
+[LIVE] KIT sessions: 10 valid windows: 10
+[LIVE] KIT sessions: 11 valid windows: 11
+[LIVE] KIT sessions: 12 valid windows: 12
+[LIVE] KIT sessions: 13 valid windows: 13
+[LIVE] KIT sessions: 14 valid windows: 14
+[LIVE] KIT sessions: 15 valid windows: 15
+[LIVE] KIT sessions: 16 valid windows: 16
+[LIVE] KIT sessions: 17 valid windows: 17
+[LIVE] KIT sessions: 18 valid windows: 18
+[LIVE] kit MEASURED_WINDOWS_EXTRACTED
+SEMANTIC_VALIDATION: TWO SOURCES COMPLETED

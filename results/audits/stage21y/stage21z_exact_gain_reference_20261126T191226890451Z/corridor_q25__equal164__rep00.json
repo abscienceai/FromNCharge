@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "method": "Exact training-gain MILP; randomized training-cost objective; nonuniform alternative search; site-map exclusion",
+  "holdout_used_in_candidate_selection": false,
+  "input": "results/audits/stage21y/stage21z_primary_inputs_fixed_20261126T190218642436Z/corridor_q25__equal164__rep00_site1/input.npz",
+  "input_sha256": "bfe9b4df3f098ea6e702fb62c44f8019e4d7ad8e4f096b62e9877652147f024e",
+  "n_stations": 101,
+  "n_slots": 144,
+  "n_eligible_edges": 746,
+  "seed": 20261126,
+  "trials_requested": 6,
+  "trials_solved": 6,
+  "stop_reason": "TRIAL_LIMIT",
+  "reference_training_gain": 6518,
+  "reference_cost": 2778.533524,
+  "cost_cap": 2917.4602,
+  "frozen_holdout_total": 1544,
+  "baseline": {
+    "training_gain": 6518,
+    "holdout_total": 1550,
+    "holdout_net_gain": 6,
+    "gross_loss": 0,
+    "worst_loss": 0,
+    "mixed": false,
+    "stations_with_loss": 0,
+    "site_map_digest": "3a89ef52b4c69db1b4862a13a0d0784c06d219447d79ea856f2f8fd85f9373e0",
+    "outcome_digest": "6ab67aea2a3a110ac784d5071b98c63d8514000c259fc5d2628fe904650ac0d4",
+    "worst_stations": []
+  },
+  "alternative_maps": 6,
+  "different_station_effect_patterns": 4,
+  "mixed_alternatives": 5,
+  "alternatives": [
+    {
+      "training_gain": 6518,
+      "holdout_total": 1550,
+      "holdout_net_gain": 6,
+      "gross_loss": 7,
+      "worst_loss": 7,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "1c9a7841f6d4886e5d46809a7b7111b7810a877cb51a230865eeb0f6cd9bad77",
+      "outcome_digest": "96e5185729985e46a52cb198093ba244f4de345f7d8da84642a4b04e9282395b",
+      "worst_stations": [
+        "Lambeth"
+      ],
+      "training_cost": 2781.788664
+    },
+    {
+      "training_gain": 6518,
+      "holdout_total": 1550,
+      "holdout_net_gain": 6,
+      "gross_loss": 7,
+      "worst_loss": 7,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "96e0e26c6fa7bbd37f440d30421c07cd770e633689f542073c9bb523d9535944",
+      "outcome_digest": "96e5185729985e46a52cb198093ba244f4de345f7d8da84642a4b04e9282395b",
+      "worst_stations": [
+        "Lambeth"
+      ],
+      "training_cost": 2781.788664
+    },
+    {
+      "training_gain": 6518,
+      "holdout_total": 1550,
+      "holdout_net_gain": 6,
+      "gross_loss": 0,
+      "worst_loss": 0,
+      "mixed": false,
+      "stations_with_loss": 0,
+      "site_map_digest": "36bf88859aff9a833b196a56dbd6e9945f73173ea325a07252887b9423a4f08d",
+      "outcome_digest": "6ab67aea2a3a110ac784d5071b98c63d8514000c259fc5d2628fe904650ac0d4",
+      "worst_stations": [],
+      "training_cost": 2781.007309
+    },
+    {
+      "training_gain": 6518,
+      "holdout_total": 1549,
+      "holdout_net_gain": 5,
+      "gross_loss": 1,
+      "worst_loss": 1,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "e4f742bc1a88745aad2a13f7fd1e735f6034ceaba7445adaa5900db392e5836f",
+      "outcome_digest": "8d2b4142b4c56ab3767ea190cb79b8b06e029e7c7d09d15a6d08b2c63e52f870",
+      "worst_stations": [
+        "Hornchurch"
+      ],
+      "training_cost": 2778.533524
+    },
+    {
+      "training_gain": 6518,
+      "holdout_total": 1549,
+      "holdout_net_gain": 5,
+      "gross_loss": 8,
+      "worst_loss": 7,
+      "mixed": true,
+      "stations_with_loss": 2,
+      "site_map_digest": "7057d7d15aeca8be3cf703f28ee1030c40c7185b33e96f78523487a5c971b6b3",
+      "outcome_digest": "b2d4d7bc74263e810b9cb38f367233ec2824a90e6a0d9bd43d44d805cd0180f5",
+      "worst_stations": [
+        "Lambeth"
+      ],
+      "training_cost": 2781.788664
+    },
+    {
+      "training_gain": 6518,
+      "holdout_total": 1550,
+      "holdout_net_gain": 6,
+      "gross_loss": 7,
+      "worst_loss": 7,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "96276f5815041f953f8b1086801b71da8958ebae9531a09e21220b1b8c5f7c58",
+      "outcome_digest": "96e5185729985e46a52cb198093ba244f4de345f7d8da84642a4b04e9282395b",
+      "worst_stations": [
+        "Lambeth"
+      ],
+      "training_cost": 2779.314879
+    }
+  ],
+  "mask": "corridor_q25__equal164__rep00"
+}

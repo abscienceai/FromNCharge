@@ -1,0 +1,488 @@
+========== FROMNCHARGE STAGE 0.19C ==========
+LONDON_UNIQUE_SOURCE_SESSION_KEYS: 1650
+SEATTLE_UNIQUE_COMPOSITE_SESSION_KEYS: 447
+SEATTLE_DISTINCT_OBSERVED_ID_STRINGS: 414
+SEATTLE_OBSERVED_ID_DUPLICATION_ACROSS_CONNECTORS: 33
+SOURCE_HASHES: 19B a2bc0c6176841f54c9c451ca58848c531d4a68f4d9d74416ad5f9359ce4fe9ee LONDON e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b SEATTLE d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b
+09F_CROSSWALK_ROWS: 1878 COLUMNS: ["connector", "observed_session_id", "official_session_id", "start_delta_min", "end_delta_min", "temporal_overlap_fraction", "linkage_method"]
+09F_CROSSWALK_SHA_REFERENCED: True
+LONDON_TO_14C_METADATA_SHA_CHAIN: ["results/tables/stage14c_energy_capacity_coupling_audit.json", "results/tables/stage13b_empirical_charging_envelopes.json"]
+ENERGY_DISTRIBUTION: LONDON_EPFL|observed_ac_kwh_cap_11kw {"at_theoretical_cap": 1245, "fraction_at_cap": 0.7545454545454545, "maximum": 2.75, "median": 2.75, "minimum": 1.323117, "n": 1650, "p10": 2.566667, "p25": 2.75, "p75": 2.75, "p90": 2.75, "zero_or_negative": 0}
+ENERGY_DISTRIBUTION: LONDON_EPFL|observed_ac_kwh_cap_50kw {"at_theoretical_cap": 852, "fraction_at_cap": 0.5163636363636364, "maximum": 12.5, "median": 12.5, "minimum": 2.0571, "n": 1650, "p10": 10.30585, "p25": 11.666667, "p75": 12.5, "p90": 12.5, "zero_or_negative": 0}
+ENERGY_DISTRIBUTION: LONDON_KIT|observed_ac_kwh_cap_11kw {"at_theoretical_cap": 0, "fraction_at_cap": 0.0, "maximum": 2.545032, "median": 1.449634, "minimum": 0.471471, "n": 18, "p10": 0.6150763, "p25": 1.0268837499999999, "p75": 1.516114, "p90": 1.5576371, "zero_or_negative": 0}
+ENERGY_DISTRIBUTION: LONDON_KIT|observed_ac_kwh_cap_50kw {"at_theoretical_cap": 0, "fraction_at_cap": 0.0, "maximum": 2.545032, "median": 1.449634, "minimum": 0.471471, "n": 18, "p10": 0.6150763, "p25": 1.0268837499999999, "p75": 1.516114, "p90": 1.5593668, "zero_or_negative": 0}
+ENERGY_DISTRIBUTION: SEATTLE_447_SESSION_MEDIANS {"at_theoretical_cap": 0, "fraction_at_cap": 0.0, "maximum": 12.2736, "median": 8.446575, "minimum": 1.304625, "n": 447, "p10": 4.816835, "p25": 6.431675, "p75": 9.999425, "p90": 10.941985, "zero_or_negative": 0}
+ENERGY_DISTRIBUTION: SEATTLE_751_WINDOWS {"at_theoretical_cap": 0, "fraction_at_cap": 0.0, "maximum": 12.4396, "median": 7.89705, "minimum": 0.217375, "n": 751, "p10": 3.4214, "p25": 5.804175, "p75": 9.9467875, "p90": 10.8922, "zero_or_negative": 0}
+LONDON_COHORT_QUALITY: LONDON_EPFL sample_resolution {"1min": 1650}
+LONDON_COHORT_QUALITY: LONDON_EPFL coverage_status {"FIRST_COMPLETE_CONSECUTIVE_15MIN": 1650}
+LONDON_COHORT_QUALITY: LONDON_EPFL observed_bins {"15": 1650}
+LONDON_COHORT_QUALITY: LONDON_EPFL observed_interval_min {"15": 1650}
+LONDON_COHORT_QUALITY: LONDON_KIT sample_resolution {"1sec_means": 18}
+LONDON_COHORT_QUALITY: LONDON_KIT coverage_status {"FIRST_900_CONSECUTIVE_1SEC_BINS_MIN_25_SAMPLES": 18}
+LONDON_COHORT_QUALITY: LONDON_KIT observed_bins {"900": 18}
+LONDON_COHORT_QUALITY: LONDON_KIT observed_interval_min {"15": 18}
+DIRECT_ID_OVERLAP_NOT_VALIDATED: 0
+LONDON_ID_EXAMPLES: ["ccs1|10", "ccs1|1000", "ccs1|1001", "ccs1|1002", "ccs1|1003"]
+SEATTLE_ID_EXAMPLES: ["10", "1001", "1003", "1004", "1007"]
+SOURCE_GENERATOR: src/simulation/stage13b_measured_charge_windows.py SHA256: 20882ead36d23edff52d93df617b3551d746f2ed9bdfce040abadf647c8958a7
+GENERATOR_MATCH_LINE: 406
+  0403: 
+  0404:         results.append({
+  0405:             'source': 'EPFL_DC_AC_INPUT',
+  0406:             'session_key': plug + '|' + sid,
+  0407:             'sample_resolution': '1min',
+  0408:             'observed_bins': 15,
+  0409:             'observed_interval_min': 15,
+GENERATOR_MATCH_LINE: 407
+  0404:         results.append({
+  0405:             'source': 'EPFL_DC_AC_INPUT',
+  0406:             'session_key': plug + '|' + sid,
+  0407:             'sample_resolution': '1min',
+  0408:             'observed_bins': 15,
+  0409:             'observed_interval_min': 15,
+  0410:             'observed_ac_kwh_uncapped':
+GENERATOR_MATCH_LINE: 409
+  0406:             'session_key': plug + '|' + sid,
+  0407:             'sample_resolution': '1min',
+  0408:             'observed_bins': 15,
+  0409:             'observed_interval_min': 15,
+  0410:             'observed_ac_kwh_uncapped':
+  0411:                 round(
+  0412:                     float(
+GENERATOR_MATCH_LINE: 416
+  0413:                         watts.sum() / 60000
+  0414:                     ), 6
+  0415:                 ),
+  0416:             'observed_ac_kwh_cap_11kw':
+  0417:                 round(
+  0418:                     float(
+  0419:                         np.minimum(
+GENERATOR_MATCH_LINE: 424
+  0421:                         ).sum() / 60000
+  0422:                     ), 6
+  0423:                 ),
+  0424:             'observed_ac_kwh_cap_50kw':
+  0425:                 round(
+  0426:                     float(
+  0427:                         np.minimum(
+GENERATOR_MATCH_LINE: 432
+  0429:                         ).sum() / 60000
+  0430:                     ), 6
+  0431:                 ),
+  0432:             'coverage_status':
+  0433:                 'FIRST_COMPLETE_CONSECUTIVE_15MIN',
+  0434:             'peak_measured_kw':
+  0435:                 round(
+GENERATOR_MATCH_LINE: 644
+  0641: 
+  0642:             results.append({
+  0643:                 'source': 'KIT_LF_AC_PHASE_POWER',
+  0644:                 'session_key': sid,
+  0645:                 'sample_resolution':
+  0646:                     '1sec_means',
+  0647:                 'observed_bins': 900,
+GENERATOR_MATCH_LINE: 645
+  0642:             results.append({
+  0643:                 'source': 'KIT_LF_AC_PHASE_POWER',
+  0644:                 'session_key': sid,
+  0645:                 'sample_resolution':
+  0646:                     '1sec_means',
+  0647:                 'observed_bins': 900,
+  0648:                 'observed_interval_min': 15,
+GENERATOR_MATCH_LINE: 648
+  0645:                 'sample_resolution':
+  0646:                     '1sec_means',
+  0647:                 'observed_bins': 900,
+  0648:                 'observed_interval_min': 15,
+  0649:                 'observed_ac_kwh_uncapped':
+  0650:                     round(
+  0651:                         float(
+GENERATOR_MATCH_LINE: 655
+  0652:                             kw.sum() / 3600
+  0653:                         ), 6
+  0654:                     ),
+  0655:                 'observed_ac_kwh_cap_11kw':
+  0656:                     round(
+  0657:                         float(
+  0658:                             np.minimum(
+GENERATOR_MATCH_LINE: 663
+  0660:                             ).sum() / 3600
+  0661:                         ), 6
+  0662:                     ),
+  0663:                 'observed_ac_kwh_cap_50kw':
+  0664:                     round(
+  0665:                         float(
+  0666:                             np.minimum(
+GENERATOR_MATCH_LINE: 671
+  0668:                             ).sum() / 3600
+  0669:                         ), 6
+  0670:                     ),
+  0671:                 'coverage_status':
+  0672:                     'FIRST_900_CONSECUTIVE_'
+  0673:                     '1SEC_BINS_MIN_25_SAMPLES',
+  0674:                 'peak_measured_kw':
+GENERATOR_MATCH_LINE: 762
+  0759: 
+  0760:     fields = (
+  0761:         'observed_ac_kwh_uncapped',
+  0762:         'observed_ac_kwh_cap_11kw',
+  0763:         'observed_ac_kwh_cap_50kw',
+  0764:     )
+  0765: 
+GENERATOR_MATCH_LINE: 763
+  0760:     fields = (
+  0761:         'observed_ac_kwh_uncapped',
+  0762:         'observed_ac_kwh_cap_11kw',
+  0763:         'observed_ac_kwh_cap_50kw',
+  0764:     )
+  0765: 
+  0766:     for field in fields:
+GENERATOR_MATCH_LINE: 869
+  0866:     if all_rows:
+  0867:         columns = [
+  0868:             'source',
+  0869:             'session_key',
+  0870:             'sample_resolution',
+  0871:             'observed_bins',
+  0872:             'observed_interval_min',
+GENERATOR_MATCH_LINE: 870
+  0867:         columns = [
+  0868:             'source',
+  0869:             'session_key',
+  0870:             'sample_resolution',
+  0871:             'observed_bins',
+  0872:             'observed_interval_min',
+  0873:             'observed_ac_kwh_uncapped',
+GENERATOR_MATCH_LINE: 872
+  0869:             'session_key',
+  0870:             'sample_resolution',
+  0871:             'observed_bins',
+  0872:             'observed_interval_min',
+  0873:             'observed_ac_kwh_uncapped',
+  0874:             'observed_ac_kwh_cap_11kw',
+  0875:             'observed_ac_kwh_cap_50kw',
+GENERATOR_MATCH_LINE: 874
+  0871:             'observed_bins',
+  0872:             'observed_interval_min',
+  0873:             'observed_ac_kwh_uncapped',
+  0874:             'observed_ac_kwh_cap_11kw',
+  0875:             'observed_ac_kwh_cap_50kw',
+  0876:             'coverage_status',
+  0877:             'peak_measured_kw',
+SOURCE_GENERATOR: src/simulation/stage13c_empirical_transfer.py SHA256: 565dfa5649fdb0518482471a0e2261ddeebc49e5ef5d156160793aa3c9173c6e
+GENERATOR_MATCH_LINE: 293
+  0290:     ) as f:
+  0291:         for row in csv.DictReader(f):
+  0292:             source = row['source']
+  0293:             session = row['session_key']
+  0294: 
+  0295:             key = (source, session)
+  0296: 
+GENERATOR_MATCH_LINE: 310
+  0307:                 )
+  0308: 
+  0309:             window_min = finite(
+  0310:                 row['observed_interval_min'],
+  0311:                 'measurement window'
+  0312:             )
+  0313: 
+GENERATOR_MATCH_LINE: 325
+  0322:             )
+  0323: 
+  0324:             cap11 = finite(
+  0325:                 row['observed_ac_kwh_cap_11kw'],
+  0326:                 '11 kW AC envelope'
+  0327:             )
+  0328: 
+GENERATOR_MATCH_LINE: 330
+  0327:             )
+  0328: 
+  0329:             cap50 = finite(
+  0330:                 row['observed_ac_kwh_cap_50kw'],
+  0331:                 '50 kW AC envelope'
+  0332:             )
+  0333: 
+SOURCE_GENERATOR: src/simulation/stage14c_energy_capacity.py SHA256: 0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359
+GENERATOR_MATCH_LINE: 273
+  0270: 
+  0271:     for row in read_csv(path):
+  0272:         source = row['source']
+  0273:         session = row['session_key']
+  0274: 
+  0275:         key = (source, session)
+  0276: 
+GENERATOR_MATCH_LINE: 283
+  0280:         seen.add(key)
+  0281: 
+  0282:         e11 = finite(
+  0283:             row['observed_ac_kwh_cap_11kw'], '11kW AC energy'
+  0284:         )
+  0285:         e50 = finite(
+  0286:             row['observed_ac_kwh_cap_50kw'], '50kW AC energy'
+GENERATOR_MATCH_LINE: 286
+  0283:             row['observed_ac_kwh_cap_11kw'], '11kW AC energy'
+  0284:         )
+  0285:         e50 = finite(
+  0286:             row['observed_ac_kwh_cap_50kw'], '50kW AC energy'
+  0287:         )
+  0288: 
+  0289:         if not (
+SOURCE_GENERATOR: src/simulation/stage15c_soc_sensitivity.py SHA256: 9fccfe3c43fb5bdcaafb778912ee8c9325561abd00ded6cbb51a0e7ad4d97cf2
+GENERATOR_MATCH_LINE: 291
+  0288:             )
+  0289: 
+  0290:         session = (
+  0291:             source, row['session_key']
+  0292:         )
+  0293: 
+  0294:         if session in seen_sessions:
+GENERATOR_MATCH_LINE: 302
+  0299:         seen_sessions.add(session)
+  0300: 
+  0301:         e11 = float(
+  0302:             row['observed_ac_kwh_cap_11kw']
+  0303:         )
+  0304: 
+  0305:         e50 = float(
+GENERATOR_MATCH_LINE: 306
+  0303:         )
+  0304: 
+  0305:         e50 = float(
+  0306:             row['observed_ac_kwh_cap_50kw']
+  0307:         )
+  0308: 
+  0309:         if not (
+SOURCE_GENERATOR: src/validation/stage17r2_sf_epfl_coverage_reanalysis.py SHA256: 96fb1bde4842e951e27ecccff8085fe5e58b9ee54eb6c3a607606ddaa15988e7
+GENERATOR_MATCH_LINE: 203
+  0200:         ).strip()
+  0201: 
+  0202:         coverage = (
+  0203:             row.get('coverage_status') or ''
+  0204:         ).strip()
+  0205: 
+  0206:         resolution = (
+GENERATOR_MATCH_LINE: 207
+  0204:         ).strip()
+  0205: 
+  0206:         resolution = (
+  0207:             row.get('sample_resolution') or ''
+  0208:         ).strip()
+  0209: 
+  0210:         source_counts[source] += 1
+GENERATOR_MATCH_LINE: 215
+  0212:         resolution_counts[resolution] += 1
+  0213: 
+  0214:         interval = finite_float(
+  0215:             row.get('observed_interval_min')
+  0216:         )
+  0217: 
+  0218:         bins = finite_float(
+GENERATOR_MATCH_LINE: 223
+  0220:         )
+  0221: 
+  0222:         energy_ac = finite_float(
+  0223:             row.get('observed_ac_kwh_cap_50kw')
+  0224:         )
+  0225: 
+  0226:         energy_uncapped = finite_float(
+GENERATOR_MATCH_LINE: 231
+  0228:         )
+  0229: 
+  0230:         energy_11 = finite_float(
+  0231:             row.get('observed_ac_kwh_cap_11kw')
+  0232:         )
+  0233: 
+  0234:         session = (
+GENERATOR_MATCH_LINE: 235
+  0232:         )
+  0233: 
+  0234:         session = (
+  0235:             row.get('session_key') or ''
+  0236:         ).strip()
+  0237: 
+  0238:         if source != SOURCE:
+GENERATOR_MATCH_LINE: 299
+  0296: 
+  0297:         window_rows.append({
+  0298:             'source': source,
+  0299:             'session_key': session,
+  0300:             'coverage_status': coverage,
+  0301:             'sample_resolution': resolution,
+  0302:             'observed_interval_min':
+GENERATOR_MATCH_LINE: 300
+  0297:         window_rows.append({
+  0298:             'source': source,
+  0299:             'session_key': session,
+  0300:             'coverage_status': coverage,
+  0301:             'sample_resolution': resolution,
+  0302:             'observed_interval_min':
+  0303:                 row.get('observed_interval_min', ''),
+GENERATOR_MATCH_LINE: 301
+  0298:             'source': source,
+  0299:             'session_key': session,
+  0300:             'coverage_status': coverage,
+  0301:             'sample_resolution': resolution,
+  0302:             'observed_interval_min':
+  0303:                 row.get('observed_interval_min', ''),
+  0304:             'observed_bins':
+GENERATOR_MATCH_LINE: 302
+  0299:             'session_key': session,
+  0300:             'coverage_status': coverage,
+  0301:             'sample_resolution': resolution,
+  0302:             'observed_interval_min':
+  0303:                 row.get('observed_interval_min', ''),
+  0304:             'observed_bins':
+  0305:                 row.get('observed_bins', ''),
+GENERATOR_MATCH_LINE: 303
+  0300:             'coverage_status': coverage,
+  0301:             'sample_resolution': resolution,
+  0302:             'observed_interval_min':
+  0303:                 row.get('observed_interval_min', ''),
+  0304:             'observed_bins':
+  0305:                 row.get('observed_bins', ''),
+  0306:             'observed_ac_kwh_cap_50kw':
+GENERATOR_MATCH_LINE: 306
+  0303:                 row.get('observed_interval_min', ''),
+  0304:             'observed_bins':
+  0305:                 row.get('observed_bins', ''),
+  0306:             'observed_ac_kwh_cap_50kw':
+  0307:                 row.get('observed_ac_kwh_cap_50kw', ''),
+  0308:             'qc_decision': decision,
+  0309:             'modelled_battery_kwh_eta90':
+GENERATOR_MATCH_LINE: 307
+  0304:             'observed_bins':
+  0305:                 row.get('observed_bins', ''),
+  0306:             'observed_ac_kwh_cap_50kw':
+  0307:                 row.get('observed_ac_kwh_cap_50kw', ''),
+  0308:             'qc_decision': decision,
+  0309:             'modelled_battery_kwh_eta90':
+  0310:                 f'{ETA * energy_ac:.6f}'
+SOURCE_GENERATOR: src/validation/stage17r_sf_epfl_envelope.py SHA256: fb65fb327ffe2268376ef43a02cace03fbcd6092c6e92be4f905a628eb122ef6
+GENERATOR_MATCH_LINE: 208
+  0205:         source_counts[source] += 1
+  0206: 
+  0207:         coverage = str(
+  0208:             r['coverage_status'] or ''
+  0209:         ).strip()
+  0210: 
+  0211:         normalized = re.sub(
+GENERATOR_MATCH_LINE: 223
+  0220: 
+  0221:         resolution_counts[
+  0222:             str(
+  0223:                 r['sample_resolution']
+  0224:                 or '<EMPTY>'
+  0225:             )
+  0226:         ] += 1
+GENERATOR_MATCH_LINE: 229
+  0226:         ] += 1
+  0227: 
+  0228:         ac_kwh = value(
+  0229:             r['observed_ac_kwh_cap_50kw']
+  0230:         )
+  0231: 
+  0232:         minutes = value(
+GENERATOR_MATCH_LINE: 233
+  0230:         )
+  0231: 
+  0232:         minutes = value(
+  0233:             r['observed_interval_min']
+  0234:         )
+  0235: 
+  0236:         bins = value(
+GENERATOR_MATCH_LINE: 241
+  0238:         )
+  0239: 
+  0240:         session = str(
+  0241:             r['session_key'] or ''
+  0242:         ).strip()
+  0243: 
+  0244:         if source != 'EPFL_DC_AC_INPUT':
+GENERATOR_MATCH_LINE: 293
+  0290: 
+  0291:         window_rows.append({
+  0292:             'source': source,
+  0293:             'session_key': session,
+  0294:             'sample_resolution':
+  0295:                 r['sample_resolution'],
+  0296:             'coverage_status': coverage,
+GENERATOR_MATCH_LINE: 294
+  0291:         window_rows.append({
+  0292:             'source': source,
+  0293:             'session_key': session,
+  0294:             'sample_resolution':
+  0295:                 r['sample_resolution'],
+  0296:             'coverage_status': coverage,
+  0297:             'observed_interval_min':
+GENERATOR_MATCH_LINE: 295
+  0292:             'source': source,
+  0293:             'session_key': session,
+  0294:             'sample_resolution':
+  0295:                 r['sample_resolution'],
+  0296:             'coverage_status': coverage,
+  0297:             'observed_interval_min':
+  0298:                 r['observed_interval_min'],
+GENERATOR_MATCH_LINE: 296
+  0293:             'session_key': session,
+  0294:             'sample_resolution':
+  0295:                 r['sample_resolution'],
+  0296:             'coverage_status': coverage,
+  0297:             'observed_interval_min':
+  0298:                 r['observed_interval_min'],
+  0299:             'observed_bins':
+GENERATOR_MATCH_LINE: 297
+  0294:             'sample_resolution':
+  0295:                 r['sample_resolution'],
+  0296:             'coverage_status': coverage,
+  0297:             'observed_interval_min':
+  0298:                 r['observed_interval_min'],
+  0299:             'observed_bins':
+  0300:                 r['observed_bins'],
+GENERATOR_MATCH_LINE: 298
+  0295:                 r['sample_resolution'],
+  0296:             'coverage_status': coverage,
+  0297:             'observed_interval_min':
+  0298:                 r['observed_interval_min'],
+  0299:             'observed_bins':
+  0300:                 r['observed_bins'],
+  0301:             'observed_ac_kwh_cap_50kw':
+GENERATOR_MATCH_LINE: 301
+  0298:                 r['observed_interval_min'],
+  0299:             'observed_bins':
+  0300:                 r['observed_bins'],
+  0301:             'observed_ac_kwh_cap_50kw':
+  0302:                 r['observed_ac_kwh_cap_50kw'],
+  0303:             'qc_decision': decision,
+  0304:             'battery_kwh_eta_0_90':
+GENERATOR_MATCH_LINE: 302
+  0299:             'observed_bins':
+  0300:                 r['observed_bins'],
+  0301:             'observed_ac_kwh_cap_50kw':
+  0302:                 r['observed_ac_kwh_cap_50kw'],
+  0303:             'qc_decision': decision,
+  0304:             'battery_kwh_eta_0_90':
+  0305:                 f'{0.90 * ac_kwh:.6f}'
+GENERATOR_MATCH_LINE: 441
+  0438:             str(measured_path.relative_to(ROOT)),
+  0439:         'source_counts':
+  0440:             dict(source_counts),
+  0441:         'coverage_status_counts':
+  0442:             dict(coverage_counts),
+  0443:         'sample_resolution_counts':
+  0444:             dict(resolution_counts),
+GENERATOR_MATCH_LINE: 443
+  0440:             dict(source_counts),
+  0441:         'coverage_status_counts':
+  0442:             dict(coverage_counts),
+  0443:         'sample_resolution_counts':
+  0444:             dict(resolution_counts),
+  0445:         'explicit_coverage_label_whitelist':
+  0446:             sorted(COMPLETE_LABELS),
+========== FINAL STAGE 0.19C ==========
+STATUS: EPFL_COHORT_DISTRIBUTIONS_CAP_SATURATION_AND_PROVENANCE_EXAMINED
+AUDIT: CREATED SHA256: 2fb9171afc6c4ef3ada2e8b20dff88115b02e2595d4cfc700818311d6f233309
+SHARED_SESSION_IDENTITY_PROVEN: NO
+NEW_MISSION_SIMULATIONS: NO
+SOURCE_DATA_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

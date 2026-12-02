@@ -1,0 +1,20 @@
+{
+  "classification": "UNAVOIDABLE_UNDER_MATCHED_CONSTRAINTS",
+  "baseline_mixed": true,
+  "baseline_worst": 9,
+  "reference_training_gain": 6561,
+  "reference_training_cost": 2741.101526543014,
+  "cost_cap": 2878.156602870165,
+  "tests": {
+    "NO_LOSS": {
+      "status": "PROVEN_INFEASIBLE",
+      "solver_status": 2
+    },
+    "NO_GAIN": {
+      "status": "PROVEN_INFEASIBLE",
+      "solver_status": 2
+    }
+  },
+  "mask": "corridor_q25__equal164__rep06",
+  "input_sha256": "278da078e8329adf0092072d527c5b4fb1351073a262eb2ceabcdf13076c0dc0"
+}

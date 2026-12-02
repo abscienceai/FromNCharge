@@ -1,0 +1,59 @@
+{
+  "stage": "0.17R2",
+  "status": "SF_EPFL_EXPLICIT_COVERAGE_CORRECTED_COMPARISON_AUDITED",
+  "project_root": ".",
+  "created_utc": "2026-11-08T20:45:56.603394+00:00",
+  "source_stage17q_sha256": "fbae69223baea343fcaf3f9b98d6d3e0b0aaee95fc25d3aa228da13726adb850",
+  "source_stage17r_sha256": "e41fbba0ed65e93d53ded4289e179953bec4ef2baa89126bee459f84fe992571",
+  "source_stage13b_sha256": "438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e",
+  "source_windows_sha256": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+  "source_window_path": "results/tables/stage13b_measured_ac_15min_windows.csv",
+  "explicit_accepted_coverage_label": "FIRST_COMPLETE_CONSECUTIVE_15MIN",
+  "source_counts": {
+    "EPFL_DC_AC_INPUT": 1650,
+    "KIT_LF_AC_PHASE_POWER": 18
+  },
+  "coverage_counts": {
+    "FIRST_COMPLETE_CONSECUTIVE_15MIN": 1650,
+    "FIRST_900_CONSECUTIVE_1SEC_BINS_MIN_25_SAMPLES": 18
+  },
+  "resolution_counts": {
+    "1min": 1650,
+    "1sec_means": 18
+  },
+  "qc_counts": {
+    "ACCEPTED_EPFL_15MIN": 1650,
+    "EXCLUDED_NOT_EPFL_DC": 18
+  },
+  "accepted_windows": 1650,
+  "accepted_distinct_sessions": 1650,
+  "measured_battery_kwh_eta90_stats": {
+    "n": 1650,
+    "minimum": 1.85139,
+    "median": 11.25,
+    "p90": 11.25,
+    "maximum": 11.25
+  },
+  "session_median_battery_kwh_eta90_stats": {
+    "n": 1650,
+    "minimum": 1.85139,
+    "median": 11.25,
+    "p90": 11.25,
+    "maximum": 11.25
+  },
+  "reserve_safe_cases": 5,
+  "precharge_reserve_breached_cases_excluded": 96,
+  "case_csv": "results/tables/stage17r2_sf_epfl_reference_energy_comparison.csv",
+  "case_csv_sha256": "2a9f6b6907ec0490e4a3c611a178cd8a0e6f947a8e86e321fdb74911b42aea38",
+  "window_qc_csv": "results/tables/stage17r2_sf_epfl_coverage_qc.csv",
+  "window_qc_sha256": "485860b1e3f2136d2438b2688e841218e402f95c45bad4a5b2583aac84ab5a2b",
+  "charging_efficiency_assumed": 0.9,
+  "ac_power_cap_kw_assumed": 50,
+  "case_comparison_is_observed_sf_charging_success": false,
+  "charger_availability_verified": false,
+  "charger_compatibility_verified": false,
+  "observed_ev_missions": false,
+  "previous_stage_outputs_modified": false,
+  "original_sources_modified": false,
+  "prism_modified": false
+}

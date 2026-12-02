@@ -1,0 +1,43 @@
+{
+  "stage": "0.9C",
+  "generated_utc": "2026-11-07T21:24:40.545430+00:00",
+  "synthetic_data_generated": false,
+  "epfl": {
+    "status": "AUDITED",
+    "registered_sessions": 1878,
+    "duplicate_session_keys": 0,
+    "observed_distinct_session_keys": 1878,
+    "registered_keys_with_observations": 1129,
+    "observed_keys_without_session_record": 749,
+    "published_one_minute_measurements": 64277,
+    "connector_metrics": {
+      "CCS1": {
+        "time_grid_rows": 646680,
+        "rows_with_session_id": 36184,
+        "rows_with_finite_power": 36184,
+        "usable_observed_points": 36184,
+        "positive_power_points": 35914
+      },
+      "CCS2": {
+        "time_grid_rows": 646680,
+        "rows_with_session_id": 25632,
+        "rows_with_finite_power": 25632,
+        "usable_observed_points": 25632,
+        "positive_power_points": 25435,
+        "unmatched_measurement_points": 25632
+      }
+    },
+    "points_file": "data/processed/energy/epfl_observed_ccs_power.csv",
+    "points_sha256": "bcf7495ca581448b55d173172686f8345ea5412015c2e8a37dcadf3edf5aa74b",
+    "session_summary_file": "results/tables/epfl_ccs_session_linkage.csv",
+    "numerical_power_unit": "W, measured charger-side AC power",
+    "integration_performed": false
+  },
+  "kit_lf": {
+    "status": "DOWNLOADED_VERIFIED",
+    "reference_path": "/home/msoylu/alper/FromNCharge/data/raw/energy/kit/ev-charging_lf.parquet",
+    "size_bytes": 422470722,
+    "verified_checksum": "md5:0327dae2664c79ecde0bd07166bf6b1d",
+    "downloaded_again": true
+  }
+}

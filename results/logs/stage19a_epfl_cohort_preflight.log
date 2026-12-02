@@ -1,0 +1,91 @@
+========== FROMNCHARGE STAGE 0.19A ==========
+ENGINE_SOURCE_LOCKED: london 0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359
+ENGINE_SOURCE_LOCKED: seattle fdd4ef1b8a661f5b0cf900f11a81d836e80fa5d7707198c1e9f41d6dae9b0021
+STAGE14C_ROWS_SHA_VERIFIED: 48384 1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd
+LONDON_EPFL_ACCEPTED_SESSIONS: 1650
+LONDON_KIT_ACCEPTED_SESSIONS: 18
+SEATTLE_EPFL_ACCEPTED_UNIQUE_SESSION_MEDIANS_FROM_18AJ: 447
+SOURCE_RELATED_FILE_CANDIDATES: 23
+SOURCE_CANDIDATE: data/processed/energy/epfl_observed_ccs_power.csv BYTES: 3589137
+SOURCE_CANDIDATE: data/raw/energy/epfl_dc/Measurement_data.xlsx BYTES: 23558382
+SOURCE_CANDIDATE: data/raw/energy/epfl_dc/Session_data.xlsx BYTES: 204514
+SOURCE_CANDIDATE: results/tables/epfl_ccs_session_linkage.csv BYTES: 145666
+SOURCE_CANDIDATE: results/tables/epfl_temporal_candidates.csv BYTES: 179197
+SOURCE_CANDIDATE: results/tables/epfl_verified_session_crosswalk.csv BYTES: 115365
+SOURCE_CANDIDATE: results/tables/stage09b_energy_audit.json BYTES: 11315
+SOURCE_CANDIDATE: results/tables/stage09c_energy_linkage.json BYTES: 1542
+SOURCE_CANDIDATE: results/tables/stage09d_hf_epfl_diagnostic.json BYTES: 2325
+SOURCE_CANDIDATE: results/tables/stage09e_temporal_alignment.json BYTES: 9091
+SOURCE_CANDIDATE: results/tables/stage09f_verified_energy.json BYTES: 4444
+SOURCE_CANDIDATE: results/tables/stage17r2_sf_epfl_coverage_correction_audit.json BYTES: 2239
+SOURCE_CANDIDATE: results/tables/stage17r2_sf_epfl_coverage_qc.csv BYTES: 181045
+SOURCE_CANDIDATE: results/tables/stage17r2_sf_epfl_reference_energy_comparison.csv BYTES: 1133
+SOURCE_CANDIDATE: results/tables/stage17r_sf_epfl_15min_envelope_audit.json BYTES: 2792
+SOURCE_CANDIDATE: results/tables/stage17r_sf_epfl_measured_window_qc.csv BYTES: 212613
+SOURCE_CANDIDATE: results/tables/stage18ai_eta080_epfl_session_median_15min_energy.csv BYTES: 17034
+SOURCE_CANDIDATE: results/tables/stage18ai_eta090_epfl_session_median_15min_energy.csv BYTES: 17067
+SOURCE_CANDIDATE: results/tables/stage18ai_eta095_epfl_session_median_15min_energy.csv BYTES: 17098
+SOURCE_CANDIDATE: results/tables/stage18q_epfl_measured_15min_coverage_audit.json BYTES: 2827
+SOURCE_CANDIDATE: results/tables/stage18q_epfl_nonoverlap_15min_ac_input_windows.csv BYTES: 63072
+SOURCE_CANDIDATE: results/tables/stage18q_epfl_verified_session_sampling_coverage.csv BYTES: 166076
+SOURCE_CANDIDATE: results/tables/stage18r_epfl_session_median_15min_energy.csv BYTES: 17067
+ENGINE_RELEVANT_LINES: london COUNT: 28
+  london L25: GROUPS = ('EPFL_ALL', 'KIT_AC')
+  london L28: QUANTILES = (('p10', 0.1), ('median', 0.5), ('p90', 0.9))
+  london L85: if c['input_stage13b_windows_sha256'] != b['windows_csv_sha256']:
+  london L96: measured = check_csv(b, 'windows_csv', 'windows_csv_sha256')
+  london L273: session = row['session_key']
+  london L275: key = (source, session)
+  london L278: raise ValueError('Duplicate measured session')
+  london L296: if source == 'EPFL_DC_AC_INPUT':
+  london L297: groups['EPFL_ALL'].append((e11, e50))
+  london L300: groups['KIT_AC'].append((e11, e50))
+  london L306: ('EPFL_ALL', 'epfl'),
+  london L307: ('KIT_AC', 'kit')
+  london L310: 'sessions_with_15min_window'
+  london L326: quant = np.quantile(
+  london L328: [q[1] for q in QUANTILES]
+  london L332: QUANTILES[i][0]: float(quant[i])
+  london L333: for i in range(len(QUANTILES))
+  london L550: for quantile, _ in QUANTILES:
+  london L551: ac = energy[source][str(power)][quantile]
+  london L606: source, power, quantile, policy
+  london L698: source, power, quantile, policy
+  london L757: 'measured_charging_sessions':
+  london L760: 'energy_quantile': quantile,
+  london L761: 'ac_energy_15min_kwh': round(ac, 6),
+  london L853: 'measured_energy_quantiles': energy,
+ENGINE_RELEVANT_LINES: seattle COUNT: 95
+  seattle L4: Counterfactual completion under measured EPFL session-median AC inputs,
+  seattle L24: R2 = T / 'stage17r2_sf_epfl_coverage_correction_audit.json'
+  seattle L35: Q = T / 'stage18q_epfl_measured_15min_coverage_audit.json'
+  seattle L37: SESS = T / 'stage18r_epfl_session_median_15min_energy.csv'
+  seattle L39: SUMMARY = T / 'stage18r_seattle_measured_window_completion_summary.csv'
+  seattle L40: AUDIT = T / 'stage18r_seattle_measured_window_completion_audit.json'
+  seattle L118: 'EPFL_VERIFIED_SESSION_15MIN_MEASURED_AC_WINDOW_COVERAGE_AUDITED'
+  seattle L122: 'SF_EPFL_EXPLICIT_COVERAGE_CORRECTED_COMPARISON_AUDITED'
+  seattle L150: q['verified_crosswalk_sessions'] != 1878
+  seattle L151: or q['complete_15min_windows'] != 751
+  seattle L153: raise RuntimeError('EPFL Q population changed')
+  seattle L168: # Each verified charging session is one reference unit.
+  seattle L169: session_path = checked(
+  seattle L170: ROOT / q['session_csv'], q['session_sha256']
+  seattle L172: window_path = checked(
+  seattle L173: ROOT / q['window_csv'], q['window_sha256']
+  seattle L177: for row in csv_lines(session_path):
+  seattle L180: row['observed_session_id']
+  seattle L183: raise RuntimeError('Duplicate measured session')
+  seattle L186: windows = defaultdict(list)
+  seattle L187: n_windows = 0
+  seattle L189: for row in csv_lines(window_path):
+  seattle L192: row['observed_session_id']
+  seattle L197: or row['official_session_id']
+  seattle L198: != coverage[key]['official_session_id']
+========== FINAL STAGE 0.19A ==========
+STATUS: EPFL_TWO_COHORT_SOURCE_AND_DECISION_PROTOCOL_PREFLIGHT_COMPLETE
+PROTOCOL: CREATED SHA256: d07916f22ef455059c78159d8a136001f95de70813fabeacc473f3906ead631d
+AUDIT: CREATED SHA256: 12105254646df3f81bc93aad6e07d24ca23525f94b874f5f9ef4688d9d2003ba
+SIMULATIONS_RERUN: NO
+SOURCE_DATA_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END ==========

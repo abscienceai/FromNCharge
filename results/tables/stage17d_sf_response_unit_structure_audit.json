@@ -1,0 +1,120 @@
+{
+  "stage": "0.17D",
+  "status": "SF_RESPONSE_UNIT_AND_INCIDENT_STRUCTURE_VERIFIED",
+  "generated_utc": "2026-11-08T18:12:08.271137+00:00",
+  "project_root": "/home/msoylu/alper/FromNCharge",
+  "source_17b_audit_sha256": "98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a",
+  "source_17c_audit_sha256": "9cfab55d9be0b981c9a203f8dd31df72740d21fc4fb289462855797b1fc51038",
+  "source_files_sha256_checked": 12,
+  "row_controls": {
+    "response_rows": 369089,
+    "valid_geo_rows": 369075,
+    "present_both_times": 287886,
+    "valid_time_rows": 287854,
+    "valid_geo_time_rows": 287843
+  },
+  "incident_summary": {
+    "events": 183325,
+    "events_multi_response_rows": 107143,
+    "events_multiple_unique_units": 107143,
+    "events_multiple_station_areas": 0,
+    "events_multiple_call_numbers": 0,
+    "events_crossing_split_boundary": 0,
+    "events_with_any_geo_valid_dispatch_scene": 172835,
+    "events_with_multiple_geo_valid_responses": 82597,
+    "events_with_any_valid_dispatch_scene": 172845,
+    "events_train": 136782,
+    "events_holdout": 46543
+  },
+  "missing_incident_id_rows": 0,
+  "max_response_rows_per_incident": 59,
+  "distinct_unit_ids_in_source": 307,
+  "unit_ids_with_nonempty_incident_area": 305,
+  "incident_areas_from_17c": 45,
+  "top_unit_types": [
+    [
+      "ENGINE",
+      112949
+    ],
+    [
+      "MEDIC",
+      100320
+    ],
+    [
+      "TRUCK",
+      37731
+    ],
+    [
+      "PRIVATE",
+      32189
+    ],
+    [
+      "CHIEF",
+      27914
+    ],
+    [
+      "CP",
+      23251
+    ],
+    [
+      "RESCUE CAPTAIN",
+      12261
+    ],
+    [
+      "BLS",
+      9795
+    ],
+    [
+      "SUPPORT",
+      7751
+    ],
+    [
+      "RESCUE SQUAD",
+      4694
+    ],
+    [
+      "INVESTIGATION",
+      219
+    ],
+    [
+      "AIRPORT",
+      15
+    ]
+  ],
+  "top_call_type_groups": [
+    [
+      "Potentially Life-Threatening",
+      179969
+    ],
+    [
+      "Alarm",
+      90815
+    ],
+    [
+      "Non Life-threatening",
+      72989
+    ],
+    [
+      "Fire",
+      16087
+    ]
+  ],
+  "unit_incident_area_table": "results/tables/stage17d_sf_unit_area_summary.csv",
+  "unit_incident_area_sha256": "c3da2813bb470a5a7723ca195d7f6983b7fe857a0b5669f2121d1c1390eb8cc7",
+  "station_area_official_meaning": "Fire Station First Response Area associated with incident address",
+  "station_area_proves_dispatch_origin": false,
+  "unit_area_mode_proves_dispatch_origin": false,
+  "official_station_coordinates_loaded": false,
+  "observed_electric_emergency_vehicle_missions": false,
+  "limitations": [
+    "Source rows represent deployments, not independent incidents.",
+    "Station area is associated with incident location, not vehicle origin.",
+    "A unit most frequent incident area does not prove its home station.",
+    "Dispatch-to-scene may include non-driving time.",
+    "Smallest individual dispatch-to-scene interval does not prove first arrival.",
+    "Split incidents, not individual response rows, between training and testing."
+  ],
+  "source_files_modified": false,
+  "existing_results_modified": false,
+  "prism_modified": false
+}

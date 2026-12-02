@@ -1,0 +1,74 @@
+{
+  "stage": "0.10F",
+  "created_utc": "2026-11-07T23:41:14.772349+00:00",
+  "study_population": "London 2025 Fire strict spatial dispatches",
+  "graph": {
+    "road_nodes": 1035917,
+    "original_directed_edges": 1977740,
+    "unique_directed_node_pairs": 1977740,
+    "largest_strong_component_nodes": 1009373,
+    "largest_strong_component_fraction": 0.974376
+  },
+  "station_count": 101,
+  "incident_snap_cohort": {
+    "snap_rows": 51105,
+    "fire_snap_rows": 14366,
+    "excluded_snap_or_strict": 930
+  },
+  "dispatch_screening": {
+    "strict_2025_fire_dispatch_rows": 18703,
+    "unparsed_or_wrong_year_date": 17652,
+    "routable_dispatch_candidates": 17652,
+    "incident_outside_analysis_cohort": 903,
+    "unmatched_or_outside_scc_station": 135,
+    "invalid_travel_seconds": 13
+  },
+  "unparsed_date_examples": [
+    "45658",
+    "45659",
+    "45660",
+    "45661",
+    "45662",
+    "45663",
+    "45664",
+    "45665"
+  ],
+  "routing": {
+    "implied_speed_over_150_kmh": 271,
+    "implied_speed_under_3_kmh": 32,
+    "zero_length_route": 7,
+    "stations_routed": 101,
+    "dispatch_rows_routed": 17652
+  },
+  "station_incident_pairs": 16480,
+  "pairs_with_multiple_dispatches": 1162,
+  "median_pair_route_distance_m": 2459.649,
+  "holdout": {
+    "status": "SKIPPED_INSUFFICIENT_TEMPORAL_DATA",
+    "split": "TRAIN Jan-Sep 2025 / HOLDOUT Oct-Dec 2025",
+    "evaluation_unit": "unique station-incident pair",
+    "target": "median observed travel time per pair",
+    "train_pairs": 0,
+    "test_pairs": 0,
+    "train_unique_incidents": 0,
+    "test_unique_incidents": 0,
+    "unparsed_date_pairs": 16480
+  },
+  "artifacts": {
+    "routed_dispatches": "results/tables/london_2025_fire_routed_dispatches.csv",
+    "station_incident_pairs": "results/tables/london_2025_fire_station_incident_pairs.csv"
+  },
+  "limitations": [
+    "2025 events linked to near-2026 OSM roads",
+    "Nearest OSM nodes rather than road access points",
+    "Turn restrictions not applied",
+    "Historical traffic not reconstructed",
+    "Emergency access and vehicle clearance not modeled",
+    "Incident coordinate availability is selective",
+    "Shortest route is not observed vehicle trajectory",
+    "Travel-time calibration is not mission validation"
+  ],
+  "raw_data_modified": false,
+  "road_graph_modified": false,
+  "synthetic_empirical_records_generated": false
+}

@@ -1,0 +1,21 @@
+{
+  "count_reconciliation": "PASS",
+  "coverage_rows": 1878,
+  "coverage_unique_sessions": 1878,
+  "accepted_sessions": 447,
+  "excluded_sessions": 1431,
+  "measured_windows": 751,
+  "excluded_coverage_decisions": {
+    "INSUFFICIENT_CONTIGUOUS_COVERAGE": 1431
+  },
+  "uninformative_decision_count": 0,
+  "missing_accepted_session_keys": [],
+  "source_sha256": {
+    "coverage": "e6201182ca7ecc3a31014e5bb9633544bc5d0a81fe8ff5fc50dc03963466d1c6",
+    "accepted": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+    "windows": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+    "source": "52f9319c39d5442bba61ff4663a535ce6d22d42e00e988d4ee4131d1773d8e0a",
+    "rules": "16fcdfd133c66b9bd99b930f678e2e748247669b7bd4b4de95c37579ce929763"
+  },
+  "interpretation": "Recorded coverage decisions and diagnostic counts are not automatically exclusive causal exclusion reasons. Confirm their meaning against the Stage18Q source code."
+}

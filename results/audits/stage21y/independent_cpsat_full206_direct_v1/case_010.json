@@ -1,0 +1,33 @@
+{
+  "identity": [
+    "corridor_q25__equal164__rep01",
+    0.9,
+    1,
+    2,
+    "scenario_H",
+    0.25
+  ],
+  "input_sha256": "f5459ce7ef079aec8e5e52d7b55a0d6b3f1ab03c34b4445009986dd4224bfae8",
+  "primary_certificate_sha256": "7478718717ec0b1aa2cf83b1595afba9f40714e46efdbb5a344c1a2b37a993c2",
+  "primary_index_sha256": "98d4b978bdcb968ba0b027cafa9729feb2ca63ace7a47ca28bf4a80e356d930e",
+  "auditor_script_sha256": "52106bd81cb48cc03c84ea39ddaf25f758a45243694fe37966ceba1c3ad6ca29",
+  "primary_classification": "AVOIDABLE_ALL_VALID_EDGES",
+  "tests": {
+    "NO_LOSS": {
+      "backend": "OR-Tools CP-SAT",
+      "solver_status": "OPTIMAL",
+      "cost_test": "relaxed integer cost, scale 1e6",
+      "actual_unrounded_cost": 2085.47398179627,
+      "original_cost_cap": 2099.840514432395,
+      "selected_edge_count": 54,
+      "verdict": "WITNESS"
+    },
+    "NO_GAIN": {
+      "backend": "OR-Tools CP-SAT",
+      "solver_status": "INFEASIBLE",
+      "cost_test": "relaxed integer cost, scale 1e6",
+      "verdict": "INFEASIBLE_PROVED"
+    }
+  },
+  "status": "CONFIRMED"
+}

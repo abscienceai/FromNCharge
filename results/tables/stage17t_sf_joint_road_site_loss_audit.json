@@ -1,0 +1,360 @@
+{
+  "stage": "0.17T",
+  "status": "SF_PAIRED_RANDOM_ROAD_SEGMENT_AND_DC_SITE_LOSS_AUDITED",
+  "generated_utc": "2026-11-08T21:27:32.982298+00:00",
+  "project_root": "/home/msoylu/alper/FromNCharge",
+  "upstream_audit_sha256": {
+    "s": "668e3834e30793b15c75aefbe857f35aead89431052764015033b7b6f13c1b5a",
+    "p": "12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088",
+    "r": "e990815e4ff7041f1226dcd75b863ecf919aba34117f157caf2b1e8c1d50a7bc",
+    "l": "378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784",
+    "m": "b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50",
+    "i": "233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3"
+  },
+  "charger_snapshot_sha256": "34b7216a14ec8e1f623be8e401d1906336a5df7edb1d13cbb3eaed61cb7b385e",
+  "road_graph_sqlite_sha256": "3e770e969712ee7e0819402894e36d53937c2c5bdaed4a5ca77e3dfc1beb3bba",
+  "incident_count": 101,
+  "station_origins_fixed": 4,
+  "dc_proxy_rows": 274,
+  "dc_unique_source_ids": 274,
+  "road_unique_undirected_endpoint_pair_proxies": 1558956,
+  "road_mask_inventory": [
+    {
+      "road_mask_id": "ROAD_0000BP_R00",
+      "loss_fraction_of_unique_endpoint_pairs": 0.0,
+      "road_rep": 0,
+      "seed": 20261109,
+      "physical_endpoint_pair_total": 1558956,
+      "physical_endpoint_pairs_removed": 0,
+      "directed_arcs_removed": 0,
+      "removed_pair_keys_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "road_mask_id": "ROAD_0010BP_R00",
+      "loss_fraction_of_unique_endpoint_pairs": 0.001,
+      "road_rep": 0,
+      "seed": 20262109,
+      "physical_endpoint_pair_total": 1558956,
+      "physical_endpoint_pairs_removed": 1558,
+      "directed_arcs_removed": 2767,
+      "removed_pair_keys_sha256": "5de517b7a8031c7079bc081a0aad68657ea15c7e8b1a456136f8c71e130e4256"
+    },
+    {
+      "road_mask_id": "ROAD_0010BP_R01",
+      "loss_fraction_of_unique_endpoint_pairs": 0.001,
+      "road_rep": 1,
+      "seed": 20262110,
+      "physical_endpoint_pair_total": 1558956,
+      "physical_endpoint_pairs_removed": 1558,
+      "directed_arcs_removed": 2777,
+      "removed_pair_keys_sha256": "73e5f99c7b8b2b10267b280315a49389f63631855ce8bdf138b43a0f8437d7e1"
+    },
+    {
+      "road_mask_id": "ROAD_0010BP_R02",
+      "loss_fraction_of_unique_endpoint_pairs": 0.001,
+      "road_rep": 2,
+      "seed": 20262111,
+      "physical_endpoint_pair_total": 1558956,
+      "physical_endpoint_pairs_removed": 1558,
+      "directed_arcs_removed": 2761,
+      "removed_pair_keys_sha256": "1904060ce77112e76da5d34156ad6826e93a5f26e38fdadf393ebc397e7ddfe1"
+    },
+    {
+      "road_mask_id": "ROAD_0050BP_R00",
+      "loss_fraction_of_unique_endpoint_pairs": 0.005,
+      "road_rep": 0,
+      "seed": 20263109,
+      "physical_endpoint_pair_total": 1558956,
+      "physical_endpoint_pairs_removed": 7794,
+      "directed_arcs_removed": 13725,
+      "removed_pair_keys_sha256": "071ec4d3afa7ea0c9676dc7b9cee7efa49b94b3ef6e4041ff7262f54b4562528"
+    },
+    {
+      "road_mask_id": "ROAD_0050BP_R01",
+      "loss_fraction_of_unique_endpoint_pairs": 0.005,
+      "road_rep": 1,
+      "seed": 20263110,
+      "physical_endpoint_pair_total": 1558956,
+      "physical_endpoint_pairs_removed": 7794,
+      "directed_arcs_removed": 13769,
+      "removed_pair_keys_sha256": "d6e1c845fc830a3b7bab2bc3d2b6899e4a5caf66f69715d12f72db675a2a739f"
+    },
+    {
+      "road_mask_id": "ROAD_0050BP_R02",
+      "loss_fraction_of_unique_endpoint_pairs": 0.005,
+      "road_rep": 2,
+      "seed": 20263111,
+      "physical_endpoint_pair_total": 1558956,
+      "physical_endpoint_pairs_removed": 7794,
+      "directed_arcs_removed": 13766,
+      "removed_pair_keys_sha256": "706850e4888d2cf3fb81806553f2bc07f0ada4ac93cc7ac46c8a8a0c89825d2a"
+    }
+  ],
+  "site_mask_inventory": [
+    {
+      "name": "L000_R00",
+      "fraction": 0.0,
+      "replicate": 0,
+      "seed": 20261108,
+      "removed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "L010_R00",
+      "fraction": 0.1,
+      "replicate": 0,
+      "seed": 20262108,
+      "removed_sha256": "921765f3b639a8230713cf0f9535eaf6a9f4efbd70f6b2741dfce887da2742b7"
+    },
+    {
+      "name": "L010_R01",
+      "fraction": 0.1,
+      "replicate": 1,
+      "seed": 20262109,
+      "removed_sha256": "2a9a188138663053371912a8b52d241ba6e421ff61820e7811c5fde118d4e3c7"
+    },
+    {
+      "name": "L010_R02",
+      "fraction": 0.1,
+      "replicate": 2,
+      "seed": 20262110,
+      "removed_sha256": "5effa3e6e62ecce0e6127ef12e7a5f781e7b7b27ed3f73e0257162dd49154d75"
+    },
+    {
+      "name": "L025_R00",
+      "fraction": 0.25,
+      "replicate": 0,
+      "seed": 20263108,
+      "removed_sha256": "4494aa8db4dcfeaed01fb47827066e2b3cbc7c4acfe20e0226407ee1f162384b"
+    },
+    {
+      "name": "L025_R01",
+      "fraction": 0.25,
+      "replicate": 1,
+      "seed": 20263109,
+      "removed_sha256": "595533a32d3d478c4eb21282c5d943a83a8bcafcfbaa626462805ac292b5dea2"
+    },
+    {
+      "name": "L025_R02",
+      "fraction": 0.25,
+      "replicate": 2,
+      "seed": 20263110,
+      "removed_sha256": "6abac3a2e41419243584347700f65e24a77e5a920bfb3e36b8e10c4da1ee34ce"
+    },
+    {
+      "name": "L050_R00",
+      "fraction": 0.5,
+      "replicate": 0,
+      "seed": 20264108,
+      "removed_sha256": "4aff19fb7b457984ff32743e07952acd96906b0e7e7ca6b23b1f832486d06143"
+    },
+    {
+      "name": "L050_R01",
+      "fraction": 0.5,
+      "replicate": 1,
+      "seed": 20264109,
+      "removed_sha256": "1dbb0ddc623cc1730078f8e33b55cae6cd33336cbc68a08b055efc306e64ba62"
+    },
+    {
+      "name": "L050_R02",
+      "fraction": 0.5,
+      "replicate": 2,
+      "seed": 20264110,
+      "removed_sha256": "41317024b8411663d15a3086173bed1d52eca49975d290f62e248c8f32bcfb98"
+    },
+    {
+      "name": "L075_R00",
+      "fraction": 0.75,
+      "replicate": 0,
+      "seed": 20265108,
+      "removed_sha256": "aea53f4e2718541ac3820a2df589e14333673c0a507eb8bf2a566ba848477997"
+    },
+    {
+      "name": "L075_R01",
+      "fraction": 0.75,
+      "replicate": 1,
+      "seed": 20265109,
+      "removed_sha256": "d802c335500bc7f052eeb452724fabff280ae128c018785ceae85001244d7989"
+    },
+    {
+      "name": "L075_R02",
+      "fraction": 0.75,
+      "replicate": 2,
+      "seed": 20265110,
+      "removed_sha256": "264dbdddff8560a563565029a339895d87bd76e7da4880e1e7178780cd17b8c7"
+    },
+    {
+      "name": "L090_R00",
+      "fraction": 0.9,
+      "replicate": 0,
+      "seed": 20266108,
+      "removed_sha256": "f2e85d038dfc1ee3d8b14f96fb5118dfb92a871525f55cf6c467ba7d258821ec"
+    },
+    {
+      "name": "L090_R01",
+      "fraction": 0.9,
+      "replicate": 1,
+      "seed": 20266109,
+      "removed_sha256": "8a1d860a6757aa1cc111a21fa98f2cff051fcff85a18a54e5327fcc016c4f8df"
+    },
+    {
+      "name": "L090_R02",
+      "fraction": 0.9,
+      "replicate": 2,
+      "seed": 20266110,
+      "removed_sha256": "e082cdc34f1c4a52b2d267a3543d2d83d5fda8a102588033f915917af46c2094"
+    },
+    {
+      "name": "L100_R00",
+      "fraction": 1.0,
+      "replicate": 0,
+      "seed": 20267108,
+      "removed_sha256": "e4d451fafea51c778deecd7e936ec7ae8cf9152d1cb1a9eae8a81d9fbf3d2919"
+    }
+  ],
+  "road_mask_count": 7,
+  "site_mask_count": 17,
+  "joint_scenario_count": 119,
+  "event_scenario_rows": 12019,
+  "stage17s_replayed_event_scenarios_exact": 1717,
+  "by_road_site": {
+    "road=0.0000,site=0.00": {
+      "n": 1,
+      "reserve_safe_mean": 5.0,
+      "reserve_safe_min": 5,
+      "reserve_safe_max": 5
+    },
+    "road=0.0000,site=0.10": {
+      "n": 3,
+      "reserve_safe_mean": 5.0,
+      "reserve_safe_min": 5,
+      "reserve_safe_max": 5
+    },
+    "road=0.0000,site=0.25": {
+      "n": 3,
+      "reserve_safe_mean": 5.0,
+      "reserve_safe_min": 5,
+      "reserve_safe_max": 5
+    },
+    "road=0.0000,site=0.50": {
+      "n": 3,
+      "reserve_safe_mean": 4.3333,
+      "reserve_safe_min": 3,
+      "reserve_safe_max": 5
+    },
+    "road=0.0000,site=0.75": {
+      "n": 3,
+      "reserve_safe_mean": 1.6667,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 5
+    },
+    "road=0.0000,site=0.90": {
+      "n": 3,
+      "reserve_safe_mean": 0.0,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 0
+    },
+    "road=0.0000,site=1.00": {
+      "n": 1,
+      "reserve_safe_mean": 0.0,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 0
+    },
+    "road=0.0010,site=0.00": {
+      "n": 3,
+      "reserve_safe_mean": 3.6667,
+      "reserve_safe_min": 3,
+      "reserve_safe_max": 5
+    },
+    "road=0.0010,site=0.10": {
+      "n": 9,
+      "reserve_safe_mean": 3.6667,
+      "reserve_safe_min": 3,
+      "reserve_safe_max": 5
+    },
+    "road=0.0010,site=0.25": {
+      "n": 9,
+      "reserve_safe_mean": 3.6667,
+      "reserve_safe_min": 3,
+      "reserve_safe_max": 5
+    },
+    "road=0.0010,site=0.50": {
+      "n": 9,
+      "reserve_safe_mean": 2.7778,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 5
+    },
+    "road=0.0010,site=0.75": {
+      "n": 9,
+      "reserve_safe_mean": 1.2222,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 5
+    },
+    "road=0.0010,site=0.90": {
+      "n": 9,
+      "reserve_safe_mean": 0.0,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 0
+    },
+    "road=0.0010,site=1.00": {
+      "n": 3,
+      "reserve_safe_mean": 0.0,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 0
+    },
+    "road=0.0050,site=0.00": {
+      "n": 3,
+      "reserve_safe_mean": 2.6667,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 5
+    },
+    "road=0.0050,site=0.10": {
+      "n": 9,
+      "reserve_safe_mean": 2.6667,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 5
+    },
+    "road=0.0050,site=0.25": {
+      "n": 9,
+      "reserve_safe_mean": 2.6667,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 5
+    },
+    "road=0.0050,site=0.50": {
+      "n": 9,
+      "reserve_safe_mean": 1.7778,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 5
+    },
+    "road=0.0050,site=0.75": {
+      "n": 9,
+      "reserve_safe_mean": 0.8889,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 5
+    },
+    "road=0.0050,site=0.90": {
+      "n": 9,
+      "reserve_safe_mean": 0.0,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 0
+    },
+    "road=0.0050,site=1.00": {
+      "n": 3,
+      "reserve_safe_mean": 0.0,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 0
+    }
+  },
+  "event_csv": "results/tables/stage17t_sf_joint_road_site_event_outcomes.csv",
+  "event_sha256": "1dee2df827ff6b9d0d585800c1d3f67fa6f2d5ddb82dbd2f9f374849583dad2f",
+  "summary_csv": "results/tables/stage17t_sf_joint_road_site_scenarios.csv",
+  "summary_sha256": "882975f2b0cfaf1dd4a06720441ee85605ae7d8058adfd8ec9183a4e7063c9d4",
+  "road_failure_model": "Random unordered graph endpoint-pair segment proxies; remove all directed arcs for each selected pair.",
+  "site_failure_model": "Independent random unique source_id masks; Stage0.17S seeds paired across all road masks.",
+  "road_site_failures_correlated_or_cascading_observed": false,
+  "observed_electric_missions": false,
+  "charger_current_availability_verified": false,
+  "vehicle_connector_compatibility_verified": false,
+  "previous_results_modified": false,
+  "source_data_modified": false,
+  "prism_modified": false
+}

@@ -1,0 +1,96 @@
+========== FROMNCHARGE STAGE 0.18AQ ==========
+14B_14C_18AP_SHA256: VERIFIED
+14C_RESULT_SHA256: 1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd
+MASK_GROUP: negative_mask N: 16 MEDIAN_WEIGHTED_ROUTE_INCREASE_PAIR_KM: 1455.630 MEDIAN_WEIGHTED_ROUTE_DECREASE_PAIR_KM: 9041.488
+MASK_GROUP: nonnegative_mask N: 68 MEDIAN_WEIGHTED_ROUTE_INCREASE_PAIR_KM: 4.948 MEDIAN_WEIGHTED_ROUTE_DECREASE_PAIR_KM: 5885.537
+NEGATIVE_MASK_DETAILS: record 0.9 REP: 3 NEG_CASES: 40 WORSENED_STATION_PAIR_WEIGHT: 889 IMPROVED_STATION_PAIR_WEIGHT: 2357 WEIGHTED_UP_DOWN: 1065.468220 5252.493250
+NEGATIVE_MASK_DETAILS: road_node_proxy 0.9 REP: 7 NEG_CASES: 28 WORSENED_STATION_PAIR_WEIGHT: 1173 IMPROVED_STATION_PAIR_WEIGHT: 3105 WEIGHTED_UP_DOWN: 2767.278710 14795.411440
+NEGATIVE_MASK_DETAILS: road_node_proxy 0.9 REP: 4 NEG_CASES: 24 WORSENED_STATION_PAIR_WEIGHT: 1204 IMPROVED_STATION_PAIR_WEIGHT: 3384 WEIGHTED_UP_DOWN: 1980.351160 8901.331960
+NEGATIVE_MASK_DETAILS: road_node_proxy 0.9 REP: 5 NEG_CASES: 24 WORSENED_STATION_PAIR_WEIGHT: 1511 IMPROVED_STATION_PAIR_WEIGHT: 3254 WEIGHTED_UP_DOWN: 3139.450120 15199.513560
+NEGATIVE_MASK_DETAILS: record 0.9 REP: 10 NEG_CASES: 8 WORSENED_STATION_PAIR_WEIGHT: 218 IMPROVED_STATION_PAIR_WEIGHT: 2136 WEIGHTED_UP_DOWN: 300.443240 9181.644010
+TOP_WEIGHTED_ROUTE_CHANGE: East Greenwich WEIGHT: 178 DELTA_KM: 2.595770 DELTA_QUEUE_MIN: -15.000000
+TOP_WEIGHTED_ROUTE_CHANGE: Lewisham WEIGHT: 106 DELTA_KM: 3.217890 DELTA_QUEUE_MIN: -15.000000
+TOP_WEIGHTED_ROUTE_CHANGE: Bethnal Green WEIGHT: 186 DELTA_KM: 1.011520 DELTA_QUEUE_MIN: -15.000000
+TOP_WEIGHTED_ROUTE_CHANGE: Heathrow WEIGHT: 102 DELTA_KM: 0.494050 DELTA_QUEUE_MIN: 0.000000
+TOP_WEIGHTED_ROUTE_CHANGE: Deptford WEIGHT: 70 DELTA_KM: 0.213630 DELTA_QUEUE_MIN: -15.000000
+TOP_WEIGHTED_ROUTE_CHANGE: Forest Hill WEIGHT: 101 DELTA_KM: 0.055600 DELTA_QUEUE_MIN: 0.000000
+TOP_WEIGHTED_ROUTE_CHANGE: Ealing WEIGHT: 146 DELTA_KM: 0.022050 DELTA_QUEUE_MIN: 0.000000
+TOP_WEIGHTED_ROUTE_CHANGE: Acton WEIGHT: 160 DELTA_KM: -8.820850 DELTA_QUEUE_MIN: 0.000000
+ENGINE_RELEVANT_LINES: src/simulation/stage14b_london_capacity.py SHA256: 4ea1e1e643feb7dcfbf62c711ce1ff0e4e48e2a59593982bfd0f57334bbbaa5c LINE_NUMBERS: [350, 449, 450, 451, 461, 553, 554, 555, 586, 587, 589, 609, 840, 842]
+CODE: src/simulation/stage14b_london_capacity.py 0349:                     round(float(d_in), 6),
+CODE: src/simulation/stage14b_london_capacity.py 0350:                 "same_site_roundtrip_km":
+CODE: src/simulation/stage14b_london_capacity.py 0351:                     round(float(d_out + d_in), 6),
+CODE: src/simulation/stage14b_london_capacity.py 0448:                 "assigned": 0,
+CODE: src/simulation/stage14b_london_capacity.py 0449:                 "site_position": "",
+CODE: src/simulation/stage14b_london_capacity.py 0450:                 "roundtrip_km": "",
+CODE: src/simulation/stage14b_london_capacity.py 0449:                 "site_position": "",
+CODE: src/simulation/stage14b_london_capacity.py 0450:                 "roundtrip_km": "",
+CODE: src/simulation/stage14b_london_capacity.py 0451:                 "queue_wait_min": "",
+CODE: src/simulation/stage14b_london_capacity.py 0450:                 "roundtrip_km": "",
+CODE: src/simulation/stage14b_london_capacity.py 0451:                 "queue_wait_min": "",
+CODE: src/simulation/stage14b_london_capacity.py 0452:                 "service_finish_min": "",
+CODE: src/simulation/stage14b_london_capacity.py 0460:             "stations_with_wait": 0,
+CODE: src/simulation/stage14b_london_capacity.py 0461:             "median_roundtrip_km": None,
+CODE: src/simulation/stage14b_london_capacity.py 0462:             "median_service_finish_min": None,
+CODE: src/simulation/stage14b_london_capacity.py 0552:                 "assigned": 0,
+CODE: src/simulation/stage14b_london_capacity.py 0553:                 "site_position": "",
+CODE: src/simulation/stage14b_london_capacity.py 0554:                 "roundtrip_km": "",
+CODE: src/simulation/stage14b_london_capacity.py 0553:                 "site_position": "",
+CODE: src/simulation/stage14b_london_capacity.py 0554:                 "roundtrip_km": "",
+CODE: src/simulation/stage14b_london_capacity.py 0555:                 "queue_wait_min": "",
+CODE: src/simulation/stage14b_london_capacity.py 0554:                 "roundtrip_km": "",
+CODE: src/simulation/stage14b_london_capacity.py 0555:                 "queue_wait_min": "",
+CODE: src/simulation/stage14b_london_capacity.py 0556:                 "service_finish_min": "",
+CODE: src/simulation/stage14b_london_capacity.py 0585:             "assigned": 1,
+CODE: src/simulation/stage14b_london_capacity.py 0586:             "site_position": site,
+CODE: src/simulation/stage14b_london_capacity.py 0587:             "roundtrip_km":
+CODE: src/simulation/stage14b_london_capacity.py 0586:             "site_position": site,
+CODE: src/simulation/stage14b_london_capacity.py 0587:             "roundtrip_km":
+CODE: src/simulation/stage14b_london_capacity.py 0588:                 round(km, 5),
+CODE: src/simulation/stage14b_london_capacity.py 0588:                 round(km, 5),
+CODE: src/simulation/stage14b_london_capacity.py 0589:             "queue_wait_min": wait,
+CODE: src/simulation/stage14b_london_capacity.py 0590:             "service_finish_min":
+CODE: src/simulation/stage14b_london_capacity.py 0608:             sum(x > 0 for x in queue_values),
+CODE: src/simulation/stage14b_london_capacity.py 0609:         "median_roundtrip_km":
+CODE: src/simulation/stage14b_london_capacity.py 0610:             round(float(
+ENGINE_RELEVANT_LINES: src/simulation/stage14c_energy_capacity.py SHA256: 0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359 LINE_NUMBERS: [29, 99, 211, 218, 221, 747, 749, 773, 777, 869]
+CODE: src/simulation/stage14c_energy_capacity.py 0028: QUANTILES = (('p10', 0.1), ('median', 0.5), ('p90', 0.9))
+CODE: src/simulation/stage14c_energy_capacity.py 0029: POLICIES = ('physical_nonnegative', 'reserve_at_every_leg')
+CODE: src/simulation/stage14c_energy_capacity.py 0030: 
+CODE: src/simulation/stage14c_energy_capacity.py 0098:     assignments = check_csv(
+CODE: src/simulation/stage14c_energy_capacity.py 0099:         d, 'assignment_csv', 'assignment_csv_sha256'
+CODE: src/simulation/stage14c_energy_capacity.py 0100:     )
+CODE: src/simulation/stage14c_energy_capacity.py 0210: 
+CODE: src/simulation/stage14c_energy_capacity.py 0211:         j = int(row['site_position'])
+CODE: src/simulation/stage14c_energy_capacity.py 0212: 
+CODE: src/simulation/stage14c_energy_capacity.py 0217: 
+CODE: src/simulation/stage14c_energy_capacity.py 0218:         if abs(float(row['roundtrip_km']) - expected_km) > 0.0001:
+CODE: src/simulation/stage14c_energy_capacity.py 0219:             raise ValueError('Assigned site distance mismatch')
+CODE: src/simulation/stage14c_energy_capacity.py 0220: 
+CODE: src/simulation/stage14c_energy_capacity.py 0221:         wait = float(row['queue_wait_min'])
+CODE: src/simulation/stage14c_energy_capacity.py 0222:         finish = float(row['service_finish_min'])
+CODE: src/simulation/stage14c_energy_capacity.py 0746:                 'ports_per_proxy_assumed': scenario[3],
+CODE: src/simulation/stage14c_energy_capacity.py 0747:                 'assigned_stations_from_14b':
+CODE: src/simulation/stage14c_energy_capacity.py 0748:                     int(assigned.sum()),
+CODE: src/simulation/stage14c_energy_capacity.py 0748:                     int(assigned.sum()),
+CODE: src/simulation/stage14c_energy_capacity.py 0749:                 'energy_reachable_assigned_stations':
+CODE: src/simulation/stage14c_energy_capacity.py 0750:                     int(energy_reachable.sum()),
+CODE: src/simulation/stage14c_energy_capacity.py 0772:                     baseline,
+CODE: src/simulation/stage14c_energy_capacity.py 0773:                 'service_constrained_feasible_pairs':
+CODE: src/simulation/stage14c_energy_capacity.py 0774:                     total,
+CODE: src/simulation/stage14c_energy_capacity.py 0776:                     round(baseline / denominator, 6),
+CODE: src/simulation/stage14c_energy_capacity.py 0777:                 'service_constrained_feasible_fraction':
+CODE: src/simulation/stage14c_energy_capacity.py 0778:                     round(total / denominator, 6),
+CODE: src/simulation/stage14c_energy_capacity.py 0868:                 'Mission completion must retain its reserve.',
+CODE: src/simulation/stage14c_energy_capacity.py 0869:             'reserve_at_every_leg':
+CODE: src/simulation/stage14c_energy_capacity.py 0870:                 'Battery must retain the minimum reserve at '
+========== FINAL STAGE 0.18AQ ==========
+STATUS: LONDON_84_MASK_STATION_WEIGHTED_ROUTE_AND_QUEUE_ASSOCIATIONS_RECONCILED
+STATION_CHANGE_ROWS: 2576
+MASK_CSV: CREATED SHA256: b01abfce8dd6246b4ac9605e37ee61dff4f886fc887a33cfdf79e09668807337
+STATION_CSV: CREATED SHA256: 28cd03f5d6082a67b75234635bca81cb7d63b0603c637d25aced3ee2da5f00d7
+AUDIT: CREATED SHA256: f0b3f2abfb2c534b338c71099eb4f9b7f500c35eff158a43e61061b2b8662ffe
+NEW_SIMULATIONS: NO
+SOURCE_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

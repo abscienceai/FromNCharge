@@ -1,0 +1,16 @@
+{
+  "baseline_mixed": false,
+  "baseline_worst_loss": 0,
+  "baseline_training_gain": 6516,
+  "baseline_holdout_total": 1573,
+  "baseline_cost": 2803.5246696888084,
+  "cost_cap": 2943.7009031732487,
+  "valid_edges": 787,
+  "zero_training_edges_included": 16,
+  "zero_train_positive_holdout_edges": 2,
+  "holdout_used_for_ex_post_existence_test": true,
+  "tests": {},
+  "classification": "ALREADY_NONMIXED",
+  "mask": "original101__equal164__rep01",
+  "input_sha256": "9e9eead2c41b3984353bd1dfc290ae0168acf209bbf730c8db86a8348a030708"
+}

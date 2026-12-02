@@ -1,0 +1,59 @@
+{
+  "contrast_csv": "results/tables/stage18ai_seattle_eta_holdout_contrasts.csv",
+  "contrast_csv_sha256": "9079feb942e75c5c68526b4a5b09b4cc50fbb4a36f18d5020bd2b5b677521ebd",
+  "counts": {
+    "eta80_below90": 13,
+    "eta95_above90": 1,
+    "holdout_cells": 2856
+  },
+  "historical_summary_sha256": "00e2b015ba74295e13a5231951ca579fec606499795fcf79c8575a1079614d42",
+  "holdout_cells": 2856,
+  "limitations": {
+    "charging_dwell_auxiliary_load_modelled": false,
+    "manuscript_modified": false,
+    "mask_conditions_independent_observations": false,
+    "operational_charger_efficiency_observed": false,
+    "original_engine_modified": false,
+    "original_engine_replayed_with_separate_outputs": true,
+    "previous_results_modified": false
+  },
+  "median_delta_80_minus90": 0.0,
+  "median_delta_95_minus90": 0.0,
+  "original_18r_engine_sha256": "fdd4ef1b8a661f5b0cf900f11a81d836e80fa5d7707198c1e9f41d6dae9b0021",
+  "per_efficiency_engine_replays": {
+    "80": {
+      "engine_status": "SEATTLE_EPFL_SESSION_WEIGHTED_15MIN_STOP_AND_DIRECTED_RETURN_AUDITED",
+      "files_sha256": {
+        "AUDIT": "a37a873d1eebd3a009021ff2d7ef35a0462db47ebc0a5495111bf8800a630be3",
+        "GEO": "a81737ee52bd8497dbd889cd7a2a2daf6ed34802b33e51a0b3e429d14adc36cf",
+        "SESS": "1c6d8249ddb00e5f973dc75ff074e92acf03e37dbdb607faae9558a31d0a87a4",
+        "SUMMARY": "7fceb416ad683e80f877caacc79db5b16ff5d626d1d7cd99aa3e6493f5710e09"
+      },
+      "script_sha256": "d11a8c6de66af6406723214933e97a90e57e50f972a479f482fd154521885c2f"
+    },
+    "90": {
+      "engine_status": "SEATTLE_EPFL_SESSION_WEIGHTED_15MIN_STOP_AND_DIRECTED_RETURN_AUDITED",
+      "files_sha256": {
+        "AUDIT": "b6110f9198fbf515f5e44c138cff76f60e8bb245f81043e1bedfe9588d29014b",
+        "GEO": "a81737ee52bd8497dbd889cd7a2a2daf6ed34802b33e51a0b3e429d14adc36cf",
+        "SESS": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+        "SUMMARY": "00e2b015ba74295e13a5231951ca579fec606499795fcf79c8575a1079614d42"
+      },
+      "script_sha256": "000a5b18ab7b786cc2ce5bb1c86b1eef666b17707aadcd90ae470331448bd996"
+    },
+    "95": {
+      "engine_status": "SEATTLE_EPFL_SESSION_WEIGHTED_15MIN_STOP_AND_DIRECTED_RETURN_AUDITED",
+      "files_sha256": {
+        "AUDIT": "5ac86dc1f0dfe10d9b9de6c7868873f5bc7bdce796bc36771663aa951773940e",
+        "GEO": "a81737ee52bd8497dbd889cd7a2a2daf6ed34802b33e51a0b3e429d14adc36cf",
+        "SESS": "f5fb9458cab53c1e1b74843b12e54667cc08767cfb86c0c8547feb399980103b",
+        "SUMMARY": "7444ea46aa8dc1ec0255382c425eca391ef11391d6e9272d53bdca1a6cb48dde"
+      },
+      "script_sha256": "3b8cd01344c1560a2a13f20c78a03765b50bf27ef2692ccdc12f199a56d5ceff"
+    }
+  },
+  "source_18ab_audit_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+  "source_18ah_audit_sha256": "95491e40f9506c5768e82af23cc7c17d4d334210faa918a11c01e638360e7d52",
+  "stage": "0.18AI",
+  "status": "SEATTLE_ETA80_90_95_EXACT_REFERENCE_REPLAY_AND_2856_HOLDOUT_CONTRASTS_AUDITED"
+}

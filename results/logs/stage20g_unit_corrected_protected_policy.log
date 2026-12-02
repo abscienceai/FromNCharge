@@ -1,0 +1,25 @@
+========== FROMNCHARGE STAGE 0.20G ==========
+ORIGINAL_14B_ASSIGNED_SERVICE_FINISH_REPLAY: 16371 MAX_FINISH_ERROR_MIN: 5.0000000008765255e-05 MAX_ROUNDTRIP_ERROR_KM: 5.000000001587068e-06
+ORIGINAL_14C_EXACT_REPLAY_ROWS: 48384 MISMATCHES: 0
+VALID_NEW_ASSIGNMENT_COUNTS_BY_MASK: [{"mask": ["record", 0.9, 8], "newly_assigned": 1, "candidate_sites": 53, "max_new_service_finish_min": 58.076012}, {"mask": ["record", 0.9, 9], "newly_assigned": 1, "candidate_sites": 54, "max_new_service_finish_min": 47.946454}, {"mask": ["record", 0.9, 10], "newly_assigned": 2, "candidate_sites": 56, "max_new_service_finish_min": 53.144189999999995}, {"mask": ["road_node_proxy", 0.75, 8], "newly_assigned": 1, "candidate_sites": 81, "max_new_service_finish_min": 52.130696}, {"mask": ["road_node_proxy", 0.75, 10], "newly_assigned": 1, "candidate_sites": 81, "max_new_service_finish_min": 52.130696}, {"mask": ["road_node_proxy", 0.9, 1], "newly_assigned": 2, "candidate_sites": 36, "max_new_service_finish_min": 59.155036}, {"mask": ["road_node_proxy", 0.9, 2], "newly_assigned": 4, "candidate_sites": 36, "max_new_service_finish_min": 59.163504}, {"mask": ["road_node_proxy", 0.9, 3], "newly_assigned": 3, "candidate_sites": 36, "max_new_service_finish_min": 59.088614}, {"mask": ["road_node_proxy", 0.9, 5], "newly_assigned": 1, "candidate_sites": 36, "max_new_service_finish_min": 44.398552}, {"mask": ["road_node_proxy", 0.9, 6], "newly_assigned": 5, "candidate_sites": 36, "max_new_service_finish_min": 56.43265}, {"mask": ["road_node_proxy", 0.9, 7], "newly_assigned": 3, "candidate_sites": 36, "max_new_service_finish_min": 58.666888}, {"mask": ["road_node_proxy", 0.9, 8], "newly_assigned": 4, "candidate_sites": 36, "max_new_service_finish_min": 56.507408}, {"mask": ["road_node_proxy", 0.9, 10], "newly_assigned": 1, "candidate_sites": 36, "max_new_service_finish_min": 49.88067}]
+ORIGINAL_VS_UNIT_CORRECTED_20E: {"corrected_adverse_vs_one": 0, "corrected_beats_reoptimized": 184, "corrected_differs_old_20e": 335, "corrected_equals_reoptimized": 19059, "corrected_worse_reoptimized": 4949, "old_20e_overstates_corrected": 327, "old_20e_understates_corrected": 8, "original_adverse_vs_one": 184, "pairs": 24192}
+RECOMPUTED_TRAIN_MASK_POLICY_COUNTS: {'reoptimized': 84}
+RECOMPUTED_TRAIN_MASK_PROFILE_POLICY_COUNTS: {'reoptimized': 247, 'protected': 5}
+UNIT_CORRECTED_HOLDOUT_POLICY_COMPARISON: {"configs": 12096, "corrected_protected_adverse": 0, "corrected_protected_total": 24262619, "reoptimized_adverse": 70, "reoptimized_total": 24295259, "train_mask_profile_selected_adverse": 32, "train_mask_profile_selected_total": 24295289, "train_mask_selected_adverse": 70, "train_mask_selected_total": 24295259}
+UNIT_CORRECTED_COHORT_STATS: {"all_2025": {"corrected_adverse_vs_one": 0, "corrected_beats_reoptimized": 114, "corrected_differs_old_20e": 175, "corrected_worse_reoptimized": 2955, "original_adverse_vs_one": 114, "pairs": 12096}, "holdout_oct_dec": {"corrected_adverse_vs_one": 0, "corrected_beats_reoptimized": 70, "corrected_differs_old_20e": 160, "corrected_worse_reoptimized": 1994, "original_adverse_vs_one": 70, "pairs": 12096}}
+========== FINAL STAGE 0.20G ==========
+STATUS: LONDON_KM_SERVICE_TIME_CORRECTED_PROTECTED_SECOND_PORT_AND_TRAIN_HOLDOUT_REPLAY_AUDITED
+ORIGINAL_14C_REPLAY_ROWS: 48384 MISMATCHES: 0
+ORIGINAL_14B_SERVICE_FINISH_RECORDS: 16371
+UNIT_CORRECTED_TOTAL_PAIRS: 24192
+UNIT_CORRECTED_ADVERSE: 0
+UNIT_CORRECTED_NEW_ASSIGNMENTS_TOTAL_OVER_MASKS: 29
+CORRECTED_OUTCOME_DIFFERENCES_FROM_20E: 335
+HOLDOUT: {"configs": 12096, "corrected_protected_adverse": 0, "corrected_protected_total": 24262619, "reoptimized_adverse": 70, "reoptimized_total": 24295259, "train_mask_profile_selected_adverse": 32, "train_mask_profile_selected_total": 24295289, "train_mask_selected_adverse": 70, "train_mask_selected_total": 24295259}
+CSV: CREATED SHA256: 8b3a20ec3d635b0ab10aa5a1984f0f6cfd3433e9409eee69e4807d8eb6bdf228
+AUDIT: CREATED SHA256: 1d4d364689328c8dd6fb5460efb875609c906351f30632aedcc5c5145b864b5f
+FULL_SURVIVOR_POLICY_TESTED: NO
+OBSERVED_FIELD_EFFECT: NOT_ESTIMATED
+ORIGINAL_DATA_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END ==========

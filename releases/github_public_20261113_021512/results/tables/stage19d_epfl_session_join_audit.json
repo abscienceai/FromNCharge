@@ -1,0 +1,66 @@
+{
+  "common_composite_session_keys": 447,
+  "crosswalk09f_sha256": "09662aa7dbb7a41d4c77687998a8d11cd1695f047e3c209b3b4f37311af4de25",
+  "crosswalk_linkage_methods": {
+    "unique_reciprocal_time_window_5min": 1878
+  },
+  "distribution_comparisons": {
+    "london_all_1650_cap50": {
+      "maximum": 12.5,
+      "median": 12.5,
+      "minimum": 2.0571,
+      "n": 1650,
+      "p10": 10.30585,
+      "p90": 12.5
+    },
+    "london_common_keys_cap50": {
+      "maximum": 12.5,
+      "median": 11.666667,
+      "minimum": 2.0571,
+      "n": 447,
+      "p10": 6.32855,
+      "p90": 12.5
+    },
+    "paired_method_delta_london_minus_seattle": {
+      "maximum": 9.882200000000001,
+      "median": 2.169167,
+      "minimum": -1.3725120000000004,
+      "n": 447,
+      "p10": -0.17147500000000057,
+      "p90": 5.8621702
+    },
+    "seattle_common_keys_session_median": {
+      "maximum": 12.2736,
+      "median": 8.446575,
+      "minimum": 1.304625,
+      "n": 447,
+      "p10": 4.816835,
+      "p90": 10.941985
+    }
+  },
+  "identity_match_basis": "NORMALIZED_CONNECTOR_AND_OBSERVED_ID_WITH_09F_OFFICIAL_ID",
+  "london13b_sha256": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+  "london_epfl_sessions": 1650,
+  "london_keys_absent_from_crosswalk": 0,
+  "manuscript_modified": false,
+  "method_differences_have_causal_attribution": false,
+  "new_mission_simulations": false,
+  "paired_csv_path": "results/tables/stage19d_epfl_common_session_energy_pairs.csv",
+  "paired_csv_sha256": "d82b73d9827c41cc881f87dbd401fd2296743fb07afeda89f6edc9262b8d0458",
+  "paired_difference_signs": {
+    "equal_within_1e5": 0,
+    "london_higher": 369,
+    "seattle_higher": 78
+  },
+  "previous_results_modified": false,
+  "raw_data_modified": false,
+  "same_15min_timestamps_verified": false,
+  "seattle18q_coverage_sha256": "e6201182ca7ecc3a31014e5bb9633544bc5d0a81fe8ff5fc50dc03963466d1c6",
+  "seattle18q_windows_sha256": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+  "seattle18r_medians_sha256": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+  "seattle_eligible_session_medians": 447,
+  "source19b_sha256": "a2bc0c6176841f54c9c451ca58848c531d4a68f4d9d74416ad5f9359ce4fe9ee",
+  "source19c_sha256": "2fb9171afc6c4ef3ada2e8b20dff88115b02e2595d4cfc700818311d6f233309",
+  "stage": "0.19D",
+  "status": "EPFL_COMPOSITE_SESSION_KEYS_CROSSWALK_AND_UNALIGNED_METHODS_RECONCILED"
+}

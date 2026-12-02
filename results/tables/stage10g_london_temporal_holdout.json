@@ -1,0 +1,116 @@
+{
+  "stage": "0.10G",
+  "created_utc": "2026-11-07T23:46:01.534025+00:00",
+  "status": "TEMPORAL_HOLDOUT_EVALUATED",
+  "date_origin": "Excel 1900 system, 1899-12-30",
+  "new_route_calculation": false,
+  "raw_sources_modified": false,
+  "road_graphs_modified": false,
+  "synthetic_empirical_records_generated": false,
+  "routed_dispatches_sha256": "71ae24ef10e5fd3c37ba67b7fd2bdd430d0a0c7e19a8b679ea8c5b0e23fc9a5d",
+  "original_pairs_sha256": "d45de1dbf986e2caec11b47987269212ab2036d3b15c28565e79fcef7663bd12",
+  "date_formats": {
+    "excel_1900_serial": 137981
+  },
+  "date_issue_examples": [],
+  "excel_45658_converted": "2025-01-01",
+  "dispatch_validation": {
+    "input_dispatches": 17652,
+    "unique_pairs": 16480,
+    "multiple_dispatch_pairs": 1162
+  },
+  "missing_date_examples": [],
+  "original_pairs_verified": 16480,
+  "holdout": {
+    "status": "TEMPORAL_HOLDOUT_EVALUATED",
+    "split": "Jan-Sep 2025 training; Oct-Dec 2025 holdout",
+    "evaluation_unit": "median travel time per station-incident pair",
+    "train_pairs": 13384,
+    "holdout_pairs": 3096,
+    "train_unique_incidents": 10888,
+    "holdout_unique_incidents": 2440,
+    "train_test_incident_overlap": 0,
+    "month_pair_counts": {
+      "01": 1013,
+      "02": 784,
+      "03": 1266,
+      "04": 1726,
+      "05": 1828,
+      "06": 1870,
+      "07": 1864,
+      "08": 1801,
+      "09": 1232,
+      "10": 1220,
+      "11": 981,
+      "12": 895
+    },
+    "fitted_intercept_s": 100.81394,
+    "fitted_slope_s_per_km": 67.02065,
+    "global_train_median_s": 273.0,
+    "stations_with_train_data": 101,
+    "holdout_station_fallback_pairs": 0,
+    "train_distance_model": {
+      "n": 13384,
+      "mae_s": 78.588,
+      "rmse_s": 122.692,
+      "median_ae_s": 50.951,
+      "p90_ae_s": 173.978,
+      "bias_s": -14.254,
+      "within_60s": 0.56919,
+      "within_120s": 0.8227
+    },
+    "holdout_global_median": {
+      "n": 3096,
+      "mae_s": 119.436,
+      "rmse_s": 165.247,
+      "median_ae_s": 89.0,
+      "p90_ae_s": 258.0,
+      "bias_s": -32.032,
+      "within_60s": 0.35304,
+      "within_120s": 0.63178
+    },
+    "holdout_station_median": {
+      "n": 3096,
+      "mae_s": 117.333,
+      "rmse_s": 163.309,
+      "median_ae_s": 87.0,
+      "p90_ae_s": 250.5,
+      "bias_s": -31.339,
+      "within_60s": 0.3637,
+      "within_120s": 0.64083
+    },
+    "holdout_distance_model": {
+      "n": 3096,
+      "mae_s": 79.33,
+      "rmse_s": 123.214,
+      "median_ae_s": 49.973,
+      "p90_ae_s": 177.754,
+      "bias_s": -18.627,
+      "within_60s": 0.57074,
+      "within_120s": 0.81266
+    },
+    "model_minus_global": {
+      "delta_mae_s": -40.1061,
+      "cluster_bootstrap_95ci_s": [
+        -43.5699,
+        -37.0207
+      ],
+      "bootstrap_incident_clusters": 2440,
+      "bootstrap_repetitions": 800,
+      "seed": 20261108
+    },
+    "model_minus_station": {
+      "delta_mae_s": -38.003,
+      "cluster_bootstrap_95ci_s": [
+        -41.4284,
+        -34.9417
+      ],
+      "bootstrap_incident_clusters": 2440,
+      "bootstrap_repetitions": 800,
+      "seed": 20261108
+    },
+    "test_data_used_to_fit": false
+  },
+  "dated_pair_file": "results/tables/london_2025_fire_station_incident_pairs_dated.csv",
+  "dated_pair_sha256": "cfac0eb81eaaa51d1ff3a2a168d2682acdc76ee998892a70e76fc89984453d49"
+}

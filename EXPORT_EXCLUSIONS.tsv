@@ -1,0 +1,48 @@
+path	scope	reason
+.git/	BOTH	raw data, environment, cache or symlink
+.venv/	BOTH	raw data, environment, cache or symlink
+.venv-stage21z-cpsat/	BOTH	raw data, environment, cache or symlink
+__pycache__/	BOTH	raw data, environment, cache or symlink
+.gitignore	SEPARATE	README separate; gitignore regenerated
+README.md	SEPARATE	README separate; gitignore regenerated
+data/raw/	BOTH	raw data, environment, cache or symlink
+data/processed/energy/epfl_observed_ccs_power.csv	GITHUB_ONLY	processed data: full backup only
+data/processed/london/london_linked.sqlite3	GITHUB_ONLY	processed data: full backup only
+data/processed/roads/berlin/berlin_roads.sqlite3	GITHUB_ONLY	processed data: full backup only
+data/processed/roads/london/london_roads.sqlite3	GITHUB_ONLY	processed data: full backup only
+data/processed/roads/san_francisco/san_francisco_roads.sqlite3	GITHUB_ONLY	processed data: full backup only
+data/processed/roads/seattle/seattle_roads.sqlite3	GITHUB_ONLY	processed data: full backup only
+releases/__pycache__/	BOTH	raw data, environment, cache or symlink
+releases/FromNCharge_GitHub_Public_20261113_021512.zip	GITHUB_ONLY	nested release archive
+results/audits/stage20b/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage20c/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage20d/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21a/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21d/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21e/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21f/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21g/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21h/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21k/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21l/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21m/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21n/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21o/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21p/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21q/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21s/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21t/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21u/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21v/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21w/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/audits/stage21x/__pycache__/	BOTH	raw data, environment, cache or symlink
+results/tables/stage17e_sf_measured_unit_responses.csv	GITHUB_ONLY	large file: full backup only
+results/tables/stage17n_sf_reference_event_energy.csv	GITHUB_ONLY	large file: full backup only
+src/__pycache__/	BOTH	raw data, environment, cache or symlink
+src/audits/__pycache__/	BOTH	raw data, environment, cache or symlink
+src/cities/__pycache__/	BOTH	raw data, environment, cache or symlink
+src/figures/__pycache__/	BOTH	raw data, environment, cache or symlink
+src/ingestion/__pycache__/	BOTH	raw data, environment, cache or symlink
+src/simulation/__pycache__/	BOTH	raw data, environment, cache or symlink
+src/validation/__pycache__/	BOTH	raw data, environment, cache or symlink
+tools/__pycache__/	BOTH	raw data, environment, cache or symlink

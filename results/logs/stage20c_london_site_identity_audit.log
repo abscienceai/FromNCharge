@@ -1,0 +1,213 @@
+========== FROMNCHARGE STAGE 0.20C ==========
+SITE_IDENTITY_SOURCE_FIELD: site_position
+SOURCE_ASSIGNMENT_ROWS: 16968
+STRUCTURAL_MASKS: 84
+REPLAYED_14C_PORT_PAIRS: 24192
+REPLAYED_SIGN_COUNTS: {"equal": 18961, "improve": 5047, "worsen": 184}
+SITE_IDENTITY_CATEGORIES_ALL_PAIRS: {"charger_site_switched_same_membership": 19872, "same_sites_service_timing_unchanged": 576, "station_membership_changed": 3744}
+OUTCOME_BY_VERIFIED_SITE_CATEGORY: {"charger_site_switched_same_membership": {"equal": 15551, "improve": 4237, "worsen": 84}, "same_sites_service_timing_unchanged": {"equal": 576}, "station_membership_changed": {"equal": 2834, "improve": 810, "worsen": 100}}
+ADVERSE_184_CHANGE_PRESENCE: {"finish_down": 184, "finish_up": 180, "gained": 100, "lost": 0, "switched": 184, "wait_down": 184, "wait_up": 176}
+ADVERSE_DISTINCT_STRUCTURAL_MASKS: 16
+ADVERSE_TWO_MINUS_ONE_RANGE: -58 -1
+ADVERSE_VERIFIED_SITE_CASE: {"ac_energy_15min_kwh": "1.557637", "assignment_change_category": "charger_site_switched_same_membership", "assumed_battery_energy_eta_090_kwh": "1.401873", "cohort": "all_2025", "delta_service_completed_two_minus_one": -1, "energy_quantile": "p90", "example_newly_assigned_stations": "", "example_site_switched_stations": "Barking|Battersea|Chingford|Croydon|Dowgate", "frozen_assignment_outcome_computed": "NO", "initial_soc_assumed": "0.25", "loss_fraction": "0.75", "loss_unit": "record", "measured_charging_group": "KIT_AC", "measured_charging_sessions": "18", "mission_deadline_minutes_assumed": "120", "newly_assigned_station_count": 0, "power_cap_kw": "11", "queue_wait_decrease_station_count": 11, "queue_wait_increase_station_count": 0, "replicate": "8", "reserve_policy": "physical_nonnegative", "same_station_new_site_count": 24, "scene_minutes_assumed": "30", "service_completed_pairs_port1": "13146", "service_completed_pairs_port2": "13145", "service_finish_decrease_station_count": 32, "service_finish_increase_station_count": 0, "service_limit_minutes_assumed": "60.0", "stations_losing_assignment_count": 0, "vehicle_profile_assumed": "scenario_H"}
+ADVERSE_VERIFIED_SITE_CASE: {"ac_energy_15min_kwh": "1.559367", "assignment_change_category": "charger_site_switched_same_membership", "assumed_battery_energy_eta_090_kwh": "1.40343", "cohort": "all_2025", "delta_service_completed_two_minus_one": -1, "energy_quantile": "p90", "example_newly_assigned_stations": "", "example_site_switched_stations": "Barking|Battersea|Chingford|Croydon|Dowgate", "frozen_assignment_outcome_computed": "NO", "initial_soc_assumed": "0.25", "loss_fraction": "0.75", "loss_unit": "record", "measured_charging_group": "KIT_AC", "measured_charging_sessions": "18", "mission_deadline_minutes_assumed": "120", "newly_assigned_station_count": 0, "power_cap_kw": "50", "queue_wait_decrease_station_count": 11, "queue_wait_increase_station_count": 0, "replicate": "8", "reserve_policy": "physical_nonnegative", "same_station_new_site_count": 24, "scene_minutes_assumed": "30", "service_completed_pairs_port1": "13146", "service_completed_pairs_port2": "13145", "service_finish_decrease_station_count": 32, "service_finish_increase_station_count": 0, "service_limit_minutes_assumed": "60.0", "stations_losing_assignment_count": 0, "vehicle_profile_assumed": "scenario_H"}
+ADVERSE_VERIFIED_SITE_CASE: {"ac_energy_15min_kwh": "1.557637", "assignment_change_category": "charger_site_switched_same_membership", "assumed_battery_energy_eta_090_kwh": "1.401873", "cohort": "all_2025", "delta_service_completed_two_minus_one": -1, "energy_quantile": "p90", "example_newly_assigned_stations": "", "example_site_switched_stations": "Barking|Battersea|Chingford|Croydon|Dowgate", "frozen_assignment_outcome_computed": "NO", "initial_soc_assumed": "0.25", "loss_fraction": "0.75", "loss_unit": "record", "measured_charging_group": "KIT_AC", "measured_charging_sessions": "18", "mission_deadline_minutes_assumed": "120", "newly_assigned_station_count": 0, "power_cap_kw": "11", "queue_wait_decrease_station_count": 11, "queue_wait_increase_station_count": 0, "replicate": "8", "reserve_policy": "reserve_at_every_leg", "same_station_new_site_count": 24, "scene_minutes_assumed": "30", "service_completed_pairs_port1": "13146", "service_completed_pairs_port2": "13145", "service_finish_decrease_station_count": 32, "service_finish_increase_station_count": 0, "service_limit_minutes_assumed": "60.0", "stations_losing_assignment_count": 0, "vehicle_profile_assumed": "scenario_H"}
+ADVERSE_VERIFIED_SITE_CASE: {"ac_energy_15min_kwh": "1.559367", "assignment_change_category": "charger_site_switched_same_membership", "assumed_battery_energy_eta_090_kwh": "1.40343", "cohort": "all_2025", "delta_service_completed_two_minus_one": -1, "energy_quantile": "p90", "example_newly_assigned_stations": "", "example_site_switched_stations": "Barking|Battersea|Chingford|Croydon|Dowgate", "frozen_assignment_outcome_computed": "NO", "initial_soc_assumed": "0.25", "loss_fraction": "0.75", "loss_unit": "record", "measured_charging_group": "KIT_AC", "measured_charging_sessions": "18", "mission_deadline_minutes_assumed": "120", "newly_assigned_station_count": 0, "power_cap_kw": "50", "queue_wait_decrease_station_count": 11, "queue_wait_increase_station_count": 0, "replicate": "8", "reserve_policy": "reserve_at_every_leg", "same_station_new_site_count": 24, "scene_minutes_assumed": "30", "service_completed_pairs_port1": "13146", "service_completed_pairs_port2": "13145", "service_finish_decrease_station_count": 32, "service_finish_increase_station_count": 0, "service_limit_minutes_assumed": "60.0", "stations_losing_assignment_count": 0, "vehicle_profile_assumed": "scenario_H"}
+ADVERSE_VERIFIED_SITE_CASE: {"ac_energy_15min_kwh": "2.75", "assignment_change_category": "station_membership_changed", "assumed_battery_energy_eta_090_kwh": "2.475", "cohort": "all_2025", "delta_service_completed_two_minus_one": -2, "energy_quantile": "median", "example_newly_assigned_stations": "Dagenham|Hayes", "example_site_switched_stations": "Ealing|East Ham|Holloway|Hornsey|Kensington", "frozen_assignment_outcome_computed": "NO", "initial_soc_assumed": "0.25", "loss_fraction": "0.9", "loss_unit": "record", "measured_charging_group": "EPFL_ALL", "measured_charging_sessions": "1650", "mission_deadline_minutes_assumed": "120", "newly_assigned_station_count": 2, "power_cap_kw": "11", "queue_wait_decrease_station_count": 36, "queue_wait_increase_station_count": 2, "replicate": "10", "reserve_policy": "physical_nonnegative", "same_station_new_site_count": 11, "scene_minutes_assumed": "30", "service_completed_pairs_port1": "13147", "service_completed_pairs_port2": "13145", "service_finish_decrease_station_count": 45, "service_finish_increase_station_count": 2, "service_limit_minutes_assumed": "60.0", "stations_losing_assignment_count": 0, "vehicle_profile_assumed": "scenario_H"}
+ADVERSE_VERIFIED_SITE_CASE: {"ac_energy_15min_kwh": "2.75", "assignment_change_category": "station_membership_changed", "assumed_battery_energy_eta_090_kwh": "2.475", "cohort": "all_2025", "delta_service_completed_two_minus_one": -2, "energy_quantile": "p90", "example_newly_assigned_stations": "Dagenham|Hayes", "example_site_switched_stations": "Ealing|East Ham|Holloway|Hornsey|Kensington", "frozen_assignment_outcome_computed": "NO", "initial_soc_assumed": "0.25", "loss_fraction": "0.9", "loss_unit": "record", "measured_charging_group": "EPFL_ALL", "measured_charging_sessions": "1650", "mission_deadline_minutes_assumed": "120", "newly_assigned_station_count": 2, "power_cap_kw": "11", "queue_wait_decrease_station_count": 36, "queue_wait_increase_station_count": 2, "replicate": "10", "reserve_policy": "physical_nonnegative", "same_station_new_site_count": 11, "scene_minutes_assumed": "30", "service_completed_pairs_port1": "13147", "service_completed_pairs_port2": "13145", "service_finish_decrease_station_count": 45, "service_finish_increase_station_count": 2, "service_limit_minutes_assumed": "60.0", "stations_losing_assignment_count": 0, "vehicle_profile_assumed": "scenario_H"}
+ADVERSE_VERIFIED_SITE_CASE: {"ac_energy_15min_kwh": "2.75", "assignment_change_category": "station_membership_changed", "assumed_battery_energy_eta_090_kwh": "2.475", "cohort": "all_2025", "delta_service_completed_two_minus_one": -2, "energy_quantile": "median", "example_newly_assigned_stations": "Dagenham|Hayes", "example_site_switched_stations": "Ealing|East Ham|Holloway|Hornsey|Kensington", "frozen_assignment_outcome_computed": "NO", "initial_soc_assumed": "0.25", "loss_fraction": "0.9", "loss_unit": "record", "measured_charging_group": "EPFL_ALL", "measured_charging_sessions": "1650", "mission_deadline_minutes_assumed": "120", "newly_assigned_station_count": 2, "power_cap_kw": "11", "queue_wait_decrease_station_count": 36, "queue_wait_increase_station_count": 2, "replicate": "10", "reserve_policy": "reserve_at_every_leg", "same_station_new_site_count": 11, "scene_minutes_assumed": "30", "service_completed_pairs_port1": "13147", "service_completed_pairs_port2": "13145", "service_finish_decrease_station_count": 45, "service_finish_increase_station_count": 2, "service_limit_minutes_assumed": "60.0", "stations_losing_assignment_count": 0, "vehicle_profile_assumed": "scenario_H"}
+ADVERSE_VERIFIED_SITE_CASE: {"ac_energy_15min_kwh": "2.75", "assignment_change_category": "station_membership_changed", "assumed_battery_energy_eta_090_kwh": "2.475", "cohort": "all_2025", "delta_service_completed_two_minus_one": -2, "energy_quantile": "p90", "example_newly_assigned_stations": "Dagenham|Hayes", "example_site_switched_stations": "Ealing|East Ham|Holloway|Hornsey|Kensington", "frozen_assignment_outcome_computed": "NO", "initial_soc_assumed": "0.25", "loss_fraction": "0.9", "loss_unit": "record", "measured_charging_group": "EPFL_ALL", "measured_charging_sessions": "1650", "mission_deadline_minutes_assumed": "120", "newly_assigned_station_count": 2, "power_cap_kw": "11", "queue_wait_decrease_station_count": 36, "queue_wait_increase_station_count": 2, "replicate": "10", "reserve_policy": "reserve_at_every_leg", "same_station_new_site_count": 11, "scene_minutes_assumed": "30", "service_completed_pairs_port1": "13147", "service_completed_pairs_port2": "13145", "service_finish_decrease_station_count": 45, "service_finish_increase_station_count": 2, "service_limit_minutes_assumed": "60.0", "stations_losing_assignment_count": 0, "vehicle_profile_assumed": "scenario_H"}
+ORIGINAL_14C_PHYSICS_EXCERPT_LINES: 467
+ORIGINAL_14C_L0196:         i = station_index[row['station_name']]
+ORIGINAL_14C_L0197: 
+ORIGINAL_14C_L0198:         if item['seen'][i]:
+ORIGINAL_14C_L0199:             raise ValueError('Duplicate station assignment')
+ORIGINAL_14C_L0200: 
+ORIGINAL_14C_L0201:         item['seen'][i] = True
+ORIGINAL_14C_L0202: 
+ORIGINAL_14C_L0203:         assigned = int(row['assigned'])
+ORIGINAL_14C_L0204: 
+ORIGINAL_14C_L0205:         if assigned not in (0, 1):
+ORIGINAL_14C_L0206:             raise ValueError('Invalid assigned flag')
+ORIGINAL_14C_L0207: 
+ORIGINAL_14C_L0208:         if not assigned:
+ORIGINAL_14C_L0209:             continue
+ORIGINAL_14C_L0210: 
+ORIGINAL_14C_L0211:         j = int(row['site_position'])
+ORIGINAL_14C_L0212: 
+ORIGINAL_14C_L0213:         if not 0 <= j < 357:
+ORIGINAL_14C_L0214:             raise ValueError('Invalid site position')
+ORIGINAL_14C_L0215: 
+ORIGINAL_14C_L0216:         expected_km = outbound[i, j] + returning[i, j]
+ORIGINAL_14C_L0217: 
+ORIGINAL_14C_L0218:         if abs(float(row['roundtrip_km']) - expected_km) > 0.0001:
+ORIGINAL_14C_L0219:             raise ValueError('Assigned site distance mismatch')
+ORIGINAL_14C_L0220: 
+ORIGINAL_14C_L0221:         wait = float(row['queue_wait_min'])
+ORIGINAL_14C_L0222:         finish = float(row['service_finish_min'])
+ORIGINAL_14C_L0223: 
+ORIGINAL_14C_L0224:         if (
+ORIGINAL_14C_L0225:             wait not in (0, 15, 30, 45)
+ORIGINAL_14C_L0226:             or finish > 60.0002
+ORIGINAL_14C_L0227:             or finish < 15
+ORIGINAL_14C_L0228:         ):
+ORIGINAL_14C_L0229:             raise ValueError('Invalid service-time assignment')
+ORIGINAL_14C_L0230: 
+ORIGINAL_14C_L0231:         item['site'][i] = j
+ORIGINAL_14C_L0232: 
+ORIGINAL_14C_L0233:     for key, item in scenarios.items():
+ORIGINAL_14C_L0234:         if not item['seen'].all():
+ORIGINAL_14C_L0235:             raise ValueError(f'Incomplete assignments: {key}')
+ORIGINAL_14C_L0420:         key = (
+ORIGINAL_14C_L0421:             cohort,
+ORIGINAL_14C_L0422:             row['profile'],
+ORIGINAL_14C_L0423:             round(soc, 4)
+ORIGINAL_14C_L0424:         )
+ORIGINAL_14C_L0425: 
+ORIGINAL_14C_L0426:         if key in original:
+ORIGINAL_14C_L0427:             raise ValueError('Duplicate original baseline')
+ORIGINAL_14C_L0428: 
+ORIGINAL_14C_L0429:         original[key] = int(
+ORIGINAL_14C_L0430:             row['joint_feasible_pairs']
+ORIGINAL_14C_L0431:         )
+ORIGINAL_14C_L0432: 
+ORIGINAL_14C_L0433:     if len(original) != 12:
+ORIGINAL_14C_L0434:         raise ValueError('Expected 12 original baseline cases')
+ORIGINAL_14C_L0435: 
+ORIGINAL_14C_L0436:     return original
+ORIGINAL_14C_L0437: 
+ORIGINAL_14C_L0438: 
+ORIGINAL_14C_L0439: def build_mission_thresholds(missions, names, metadata, original):
+ORIGINAL_14C_L0440:     n = len(names)
+ORIGINAL_14C_L0441: 
+ORIGINAL_14C_L0442:     station = np.asarray(
+ORIGINAL_14C_L0443:         [r[0] for r in missions], dtype=np.int32
+ORIGINAL_14C_L0444:     )
+ORIGINAL_14C_L0445:     split = np.asarray([r[1] for r in missions])
+ORIGINAL_14C_L0446:     km = np.asarray([r[2] for r in missions])
+ORIGINAL_14C_L0447:     returning = np.asarray([r[3] for r in missions])
+ORIGINAL_14C_L0448:     observed = np.asarray([r[4] for r in missions])
+ORIGINAL_14C_L0449: 
+ORIGINAL_14C_L0450:     return_seconds = (
+ORIGINAL_14C_L0451:         float(metadata['return_time_proxy_intercept_s'])
+ORIGINAL_14C_L0452:         + float(metadata['return_time_proxy_slope_s_per_km'])
+ORIGINAL_14C_L0453:         * returning
+ORIGINAL_14C_L0454:     )
+ORIGINAL_14C_L0455: 
+ORIGINAL_14C_L0456:     time_ok = (
+ORIGINAL_14C_L0457:         (observed + return_seconds) / 60 + SCENE_MIN
+ORIGINAL_14C_L0458:         <= DEADLINE_MIN
+ORIGINAL_14C_L0459:     )
+ORIGINAL_14C_L0460: 
+ORIGINAL_14C_L0461:     cohort_masks = {
+ORIGINAL_14C_L0462:         'all_2025': np.ones(len(missions), dtype=bool),
+ORIGINAL_14C_L0463:         'holdout_oct_dec': split == 'holdout'
+ORIGINAL_14C_L0464:     }
+ORIGINAL_14C_L0465: 
+ORIGINAL_14C_L0510:                     raise ValueError(
+ORIGINAL_14C_L0511:                         f'Stage 13A baseline mismatch: '
+ORIGINAL_14C_L0512:                         f'{cohort}, {name}, {soc}: '
+ORIGINAL_14C_L0513:                         f'{int(baseline.sum())} vs {previous}'
+ORIGINAL_14C_L0514:                     )
+ORIGINAL_14C_L0515: 
+ORIGINAL_14C_L0516:                 data[(cohort, name, soc)] = {
+ORIGINAL_14C_L0517:                     'battery': battery,
+ORIGINAL_14C_L0518:                     'traction': traction,
+ORIGINAL_14C_L0519:                     'reserve': reserve,
+ORIGINAL_14C_L0520:                     'initial': initial,
+ORIGINAL_14C_L0521:                     'thresholds': thresholds,
+ORIGINAL_14C_L0522:                     'baseline': baseline,
+ORIGINAL_14C_L0523:                     'denominator': int(mask.sum())
+ORIGINAL_14C_L0524:                 }
+ORIGINAL_14C_L0525: 
+ORIGINAL_14C_L0526:     return data
+ORIGINAL_14C_L0527: 
+ORIGINAL_14C_L0528: 
+ORIGINAL_14C_L0529: def precompute_feasibility(data, outbound, returning, energy):
+ORIGINAL_14C_L0530:     n, m = outbound.shape
+ORIGINAL_14C_L0531:     output = {}
+ORIGINAL_14C_L0532: 
+ORIGINAL_14C_L0533:     for key, cfg in data.items():
+ORIGINAL_14C_L0534:         cohort, profile, soc = key
+ORIGINAL_14C_L0535: 
+ORIGINAL_14C_L0536:         initial = cfg['initial']
+ORIGINAL_14C_L0537:         battery = cfg['battery']
+ORIGINAL_14C_L0538:         traction = cfg['traction']
+ORIGINAL_14C_L0539:         reserve = cfg['reserve']
+ORIGINAL_14C_L0540: 
+ORIGINAL_14C_L0541:         # Energy after driving from station to charger.
+ORIGINAL_14C_L0542:         at_charger = (
+ORIGINAL_14C_L0543:             initial - traction * outbound
+ORIGINAL_14C_L0544:         )
+ORIGINAL_14C_L0545: 
+ORIGINAL_14C_L0546:         baseline = cfg['baseline']
+ORIGINAL_14C_L0547: 
+ORIGINAL_14C_L0548:         for source in GROUPS:
+ORIGINAL_14C_L0549:             for power in CAPS:
+ORIGINAL_14C_L0550:                 for quantile, _ in QUANTILES:
+ORIGINAL_14C_L0590:                         counts = np.where(
+ORIGINAL_14C_L0591:                             eligible,
+ORIGINAL_14C_L0592:                             np.maximum(
+ORIGINAL_14C_L0593:                                 counts,
+ORIGINAL_14C_L0594:                                 baseline[:, None]
+ORIGINAL_14C_L0595:                             ),
+ORIGINAL_14C_L0596:                             baseline[:, None]
+ORIGINAL_14C_L0597:                         )
+ORIGINAL_14C_L0598: 
+ORIGINAL_14C_L0599:                         net_positive = (
+ORIGINAL_14C_L0600:                             eligible
+ORIGINAL_14C_L0601:                             & (after_return > initial + EPS)
+ORIGINAL_14C_L0602:                         )
+ORIGINAL_14C_L0603: 
+ORIGINAL_14C_L0604:                         result_key = (
+ORIGINAL_14C_L0605:                             cohort, profile, soc,
+ORIGINAL_14C_L0606:                             source, power, quantile, policy
+ORIGINAL_14C_L0607:                         )
+ORIGINAL_14C_L0608: 
+ORIGINAL_14C_L0609:                         output[result_key] = (
+ORIGINAL_14C_L0610:                             counts,
+ORIGINAL_14C_L0611:                             eligible,
+ORIGINAL_14C_L0612:                             net_positive,
+ORIGINAL_14C_L0613:                             ac
+ORIGINAL_14C_L0614:                         )
+ORIGINAL_14C_L0615: 
+ORIGINAL_14C_L0616:     return output
+ORIGINAL_14C_L0617: 
+ORIGINAL_14C_L0618: 
+ORIGINAL_14C_L0619: def main():
+ORIGINAL_14C_L0620:     (
+ORIGINAL_14C_L0621:         a, b, c, d, routes, original,
+ORIGINAL_14C_L0622:         measured, assignments_file,
+ORIGINAL_14C_L0623:         stress_file, distance_file
+ORIGINAL_14C_L0624:     ) = validated_inputs()
+ORIGINAL_14C_L0625: 
+ORIGINAL_14C_L0626:     names, outbound, returning = load_site_matrix(
+ORIGINAL_14C_L0627:         distance_file
+ORIGINAL_14C_L0628:     )
+ORIGINAL_14C_L0629: 
+ORIGINAL_14C_L0630:     scenarios = load_assignments(
+ORIGINAL_14C_L0631:         assignments_file,
+ORIGINAL_14C_L0632:         stress_file,
+ORIGINAL_14C_L0633:         names,
+ORIGINAL_14C_L0634:         outbound,
+ORIGINAL_14C_L0635:         returning,
+ORIGINAL_14C_L0636:         int(d['stress_configurations'])
+ORIGINAL_14C_L0637:     )
+ORIGINAL_14C_L0638: 
+ORIGINAL_14C_L0639:     energy = load_measured_energy(measured, b)
+ORIGINAL_14C_L0640: 
+ORIGINAL_14C_L0641:     missions, split_counts = load_missions(
+ORIGINAL_14C_L0642:         routes, names, a
+ORIGINAL_14C_L0643:     )
+ORIGINAL_14C_L0644: 
+ORIGINAL_14C_L0645:     thresholds = build_mission_thresholds(
+========== FINAL STAGE 0.20C ==========
+STATUS: LONDON_84_MASK_357_SITE_POSITION_AND_184_ADVERSE_PAIRS_IDENTITY_AUDITED
+SITE_CHANGE_CSV: CREATED SHA256: e1cacd2de1882109da0823f41bd6562a9475ee1b6fadd98326544f6d755565df
+MASK_CHANGE_CSV: CREATED SHA256: d63b8483c2b1b3d505172f8f3c4026451e249cd76c8f0a23b5fefe012f4d07c8
+AUDIT: CREATED SHA256: 558314f786670595a7985ef7616f8d54f059aa65faeac7286d2eca9f0a8e8829
+FROZEN_ASSIGNMENT_COUNTERFACTUAL_COMPLETE: NO
+RAW_DATA_MODIFIED: NO
+PREVIOUS_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END ==========

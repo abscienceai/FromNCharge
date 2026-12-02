@@ -1,0 +1,38 @@
+{
+  "analysis_access_candidate_flag_counts": {
+    "0": 694
+  },
+  "baseline_nodes_with_directed_site_path": 518842,
+  "fast_sites_excluded": {
+    "snap_distance_gt150m": 1
+  },
+  "input_sha256": {
+    "berlin_charging_road_snap": "7f512ae7fec51b214362ffeee1ca8a0c87c7644bf5aa826e52d7341eb1d90eb9",
+    "berlin_roads": "11fe6b67a095eaa4aa3a3611a0af92db6bf93130d46b1d54d473fa756b2c329d"
+  },
+  "processed_registry_rows": 4953,
+  "registered_fast_rows": 694,
+  "results_csv": "results/tables/stage18x_berlin_fast_registry_site_loss_access.csv",
+  "results_sha256": "12eca0e2dec0b7387c7643b16ad471197b76b3539c5e7a3df67030dff1e7ad4a",
+  "road_nodes": 529618,
+  "scientific_limits": {
+    "analysis_access_candidate_field_not_overridden_or_used_as_operational_evidence": true,
+    "manuscript_not_modified": true,
+    "no_actual_mission_routes_or_vehicle_battery_results": true,
+    "no_observed_site_outages": true,
+    "no_original_sources_modified": true,
+    "no_previous_results_modified": true,
+    "no_road_closure_counterfactuals_in_this_stage": true,
+    "node_fractions_not_population_or_emergency_response_coverage": true,
+    "registry_fast_proxy_not_verified_usable_DC_power": true
+  },
+  "site_loss_scenarios": 17,
+  "source_status_counts": {
+    "not_live_verified": 694
+  },
+  "stage": "0.18X",
+  "status": "BERLIN_17_REGISTERED_FAST_SITE_LOSS_DIRECTED_ACCESS_SCENARIOS_AUDITED",
+  "unique_directed_road_edges": 1011176,
+  "upstream_18w_sha256": "51e6f38ee52b4e62be4166e3e46aa05a0e9ae539758b232349d43681d22a280c",
+  "valid_150m_fast_site_proxies": 693
+}

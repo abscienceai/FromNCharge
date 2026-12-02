@@ -1,0 +1,64 @@
+{
+  "afdc_raw_snapshot_sha256": "7b0e4a47282927f2f21b362c50d876ae86bad2adb64e2f96fa1ec5f0724eea20",
+  "dc_mask_json": "results/tables/stage18j_seattle_dc_site_masks.json",
+  "dc_mask_json_sha256": "cf565f50c8b7bae6a8aad770017ce29daece02906f4762c4ed17b764bd0f4cbb",
+  "dc_site_loss_mask_count": 17,
+  "eligible_dc_proxy_sites": 147,
+  "eligible_dc_site_csv": "results/tables/stage18j_seattle_dc_proxy_candidates.csv",
+  "eligible_dc_site_csv_sha256": "fad9d40965d92499598b5e038dd6c83f55579037c6a2f19ec0e53cc0b447eb88",
+  "energy_profiles_from_18h": [
+    "scenario_H",
+    "scenario_M"
+  ],
+  "modelled_pilot_incidents": 1024,
+  "planned_joint_scenario_cells": 119,
+  "road_mask_levels_and_replicates": [
+    {
+      "loss_fraction": 0.0,
+      "replicates": 1
+    },
+    {
+      "loss_fraction": 0.001,
+      "replicates": 3
+    },
+    {
+      "loss_fraction": 0.005,
+      "replicates": 3
+    }
+  ],
+  "road_mask_planned_count": 7,
+  "road_masks_generated_here": false,
+  "scientific_constraints": {
+    "charger_detour_simulation_completed": false,
+    "manuscript_modified": false,
+    "mask_replications_not_independent_incidents": true,
+    "observed_2025_departure_origins": false,
+    "observed_live_availability": false,
+    "prior_results_modified": false,
+    "proxy_status": "Public AFDC metadata with positive DC ports, snapshot E status and <=150m graph snap",
+    "raw_data_modified": false,
+    "road_closure_simulation_completed": false,
+    "road_masks_fixed_before_experiment": false,
+    "road_masks_must_remove_both_directions_of_same_physical_segment": true,
+    "site_loss_units_are_sites_not_ports": true,
+    "site_masks_fixed_before_experiment": true,
+    "vehicle_charger_compatibility_verified": false
+  },
+  "seattle_charging_snap_sha256": "3b998d15e2ed065b7ebc380c2c94dfc1a657623feddda4924c32ba411aea7c70",
+  "seattle_road_graph_sha256": "bc2c228e58c9ef002417cbfb0cc9c31a5a6a30684bdba366d94f2cde0302ca39",
+  "sf_17t_comparator_sha256": "0bcd8df28721fc2ee9e1154d884b882d6561fa0075aa4ca251fe4cbac7027911",
+  "source_charger_rows": 1814,
+  "source_rejection_diagnostics": {
+    "NOT_ANALYSIS_ACCESS_CANDIDATE": 109,
+    "NOT_PUBLIC_IN_SNAPSHOT": 84,
+    "NOT_SNAPSHOT_E_STATUS": 25,
+    "NO_POSITIVE_DC_PORT": 1635,
+    "OUTSIDE_DIAGNOSTIC_REGION": 130,
+    "SNAP_OVER_150M_OR_INVALID": 6,
+    "SNAP_QUALITY_NOT_LE150M": 6
+  },
+  "stage": "0.18J",
+  "status": "SEATTLE_DC_PROXY_AND_PAIRED_DISRUPTION_DESIGN_AUDITED",
+  "upstream_18b_sha256": "f593f5a717901525f9b92efcaa29f2c616357d2a017030500b4eb1cdc6d0d391",
+  "upstream_18i_sha256": "4261129e73c8527807a93eb94065d313cb137a14f1f3015b3b506ea48523c892"
+}

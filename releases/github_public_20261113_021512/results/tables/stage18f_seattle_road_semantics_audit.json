@@ -1,0 +1,247 @@
+{
+  "directed_stored_edge_rows": 3605778,
+  "graph_builder_orientation_code_lines": [
+    {
+      "line": 95,
+      "text": "CREATE TABLE road_edges("
+    },
+    {
+      "line": 103,
+      "text": "oneway_tag TEXT,"
+    },
+    {
+      "line": 161,
+      "text": "\"SELECT COUNT(*) FROM road_edges\""
+    },
+    {
+      "line": 212,
+      "text": "self.directions = Counter()"
+    },
+    {
+      "line": 226,
+      "text": "INSERT INTO road_edges("
+    },
+    {
+      "line": 229,
+      "text": "highway,oneway_tag,maxspeed_tag,"
+    },
+    {
+      "line": 270,
+      "text": "oneway = way.tags.get(\"oneway\", \"\")"
+    },
+    {
+      "line": 272,
+      "text": "if oneway == \"-1\":"
+    },
+    {
+      "line": 273,
+      "text": "direction = \"reverse\""
+    },
+    {
+      "line": 274,
+      "text": "elif oneway.lower() in (\"yes\", \"1\", \"true\"):"
+    },
+    {
+      "line": 275,
+      "text": "direction = \"forward\""
+    },
+    {
+      "line": 276,
+      "text": "elif oneway.lower() in (\"no\", \"0\", \"false\"):"
+    },
+    {
+      "line": 277,
+      "text": "direction = \"both\""
+    },
+    {
+      "line": 283,
+      "text": "direction = \"forward\""
+    },
+    {
+      "line": 285,
+      "text": "direction = \"both\""
+    },
+    {
+      "line": 326,
+      "text": "length, highway, oneway,"
+    },
+    {
+      "line": 330,
+      "text": "if direction in ("
+    },
+    {
+      "line": 339,
+      "text": "if direction in ("
+    },
+    {
+      "line": 340,
+      "text": "\"reverse\", \"both\""
+    },
+    {
+      "line": 359,
+      "text": "self.directions[direction] += 1"
+    },
+    {
+      "line": 390,
+      "text": "ON road_edges(from_node);"
+    },
+    {
+      "line": 393,
+      "text": "ON road_edges(to_node);"
+    },
+    {
+      "line": 396,
+      "text": "ON road_edges(osm_way_id);"
+    },
+    {
+      "line": 415,
+      "text": "\"SELECT COUNT(*) FROM road_edges\""
+    },
+    {
+      "line": 447,
+      "text": "\"direction_counts\": dict("
+    }
+  ],
+  "highway_type_top_40": [
+    [
+      "service",
+      1690165
+    ],
+    [
+      "residential",
+      1306870
+    ],
+    [
+      "tertiary",
+      253868
+    ],
+    [
+      "secondary",
+      158843
+    ],
+    [
+      "unclassified",
+      88112
+    ],
+    [
+      "primary",
+      48121
+    ],
+    [
+      "motorway_link",
+      21501
+    ],
+    [
+      "motorway",
+      12550
+    ],
+    [
+      "trunk",
+      9691
+    ],
+    [
+      "living_street",
+      6562
+    ],
+    [
+      "secondary_link",
+      3008
+    ],
+    [
+      "primary_link",
+      2942
+    ],
+    [
+      "tertiary_link",
+      1757
+    ],
+    [
+      "trunk_link",
+      1648
+    ],
+    [
+      "road",
+      140
+    ]
+  ],
+  "interpretation": {
+    "actual_dispatch_origins_known": false,
+    "motor_highway_type_does_not_prove_vehicle_access": true,
+    "no_synthetic_events_created": true,
+    "route_computation_completed": false,
+    "stored_reverse_arc_absence_does_not_prove_oneway": true,
+    "tag_blank_direction_unresolved_until_graph_policy_specified": true
+  },
+  "invalid_edge_rows": 0,
+  "manuscript_modified": false,
+  "motor_candidate_speed_missing": {
+    "MOTOR_EDGE_ROWS_WITHOUT_MAXSPEED": 2666390
+  },
+  "motor_candidate_tag_classes": {
+    "EXPLICIT_ONEWAY_FORWARD": 209167,
+    "EXPLICIT_ONEWAY_REVERSE": 91,
+    "EXPLICIT_TWOWAY": 72268,
+    "UNRECOGNIZED_TAG": 381,
+    "UNSPECIFIED": 3323871
+  },
+  "motor_highway_candidate_edge_rows": 3605778,
+  "oneway_tag_classes": {
+    "EXPLICIT_ONEWAY_FORWARD": 209167,
+    "EXPLICIT_ONEWAY_REVERSE": 91,
+    "EXPLICIT_TWOWAY": 72268,
+    "UNRECOGNIZED_TAG": 381,
+    "UNSPECIFIED": 3323871
+  },
+  "previous_results_modified": false,
+  "raw_data_modified": false,
+  "raw_oneway_tags": {
+    "-1": 91,
+    "<EMPTY>": 3323871,
+    "alternating": 42,
+    "no": 72268,
+    "reversible": 339,
+    "yes": 209167
+  },
+  "reverse_pair_presence_sample_counts": [
+    {
+      "count": 233,
+      "oneway_semantics": "EXPLICIT_ONEWAY_FORWARD",
+      "reverse_stored_arc_present": "NO"
+    },
+    {
+      "count": 58,
+      "oneway_semantics": "EXPLICIT_TWOWAY",
+      "reverse_stored_arc_present": "YES"
+    },
+    {
+      "count": 2,
+      "oneway_semantics": "UNSPECIFIED",
+      "reverse_stored_arc_present": "NO"
+    },
+    {
+      "count": 3323,
+      "oneway_semantics": "UNSPECIFIED",
+      "reverse_stored_arc_present": "YES"
+    }
+  ],
+  "sample_csv": "results/tables/stage18f_seattle_reverse_arc_sample.csv",
+  "sample_csv_sha256": "565238d06571c3b6762ef7919c0467373c5def43c4853d03c549da3d4008d5cf",
+  "sample_modulus": 997,
+  "sample_row_count": 3616,
+  "self_loops": 0,
+  "source_incident_pilot_sha256": "00dd469f412dbe5df0823eb6d02b2addfb71d9768b6b41e2b5920879ca48059e",
+  "source_road_db": "data/processed/roads/seattle/seattle_roads.sqlite3",
+  "source_road_db_sha256": "bc2c228e58c9ef002417cbfb0cc9c31a5a6a30684bdba366d94f2cde0302ca39",
+  "source_road_db_size_bytes": 501780480,
+  "source_station_gate_sha256": "47f50f33a76457b835bd57a88d9886a38d9f47fd9fc2fb7b38bfe7e1fd6cbd0e",
+  "stage": "0.18F",
+  "station_csv": "results/tables/stage18f_seattle_station_motor_incidence.csv",
+  "station_csv_sha256": "a40599ad39469463309ea11d23cd04c25858c96dad20ac0fb6601c57bc292b5e",
+  "station_motor_candidate_incidence_counts": {
+    "YES": 33
+  },
+  "status": "SEATTLE_DIRECTED_ROAD_SEMANTICS_PREFLIGHT_AUDITED",
+  "upstream_18c_sha256": "593d50335515e3e5f43567546633e2cd0eb0251cfb3e6a0b3195ad9349a89fbe",
+  "upstream_18d_sha256": "b5707684ec3011ee7a7bd9cdb6784b2990287e4397800e9e3c2d5edae2baeed6",
+  "upstream_18e_sha256": "a0e3d3a4baf01b50969988c55d31778973dfdd8e9707272216c3383cf57e094d"
+}

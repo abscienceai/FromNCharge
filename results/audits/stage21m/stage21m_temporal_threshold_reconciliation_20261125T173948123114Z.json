@@ -1,0 +1,72 @@
+{
+  "stage": "0.21M",
+  "status": "PASS",
+  "canonical_sha256": "8c22d58169bcfbe3ac37fe2e4f49f276588ae0ba1857ca8b28d826a615d0144a",
+  "manifest_sha256": "69e63a26375ca8416d64dccb4ef5bdb5a5ea364a44da5e539470a6805a6b9fde",
+  "source_model_sha256": "b10dc33281a784665615f6d1a9c4aa177bcf561aab490844b67134ae2cfa97eb",
+  "phase_pair_counts": {
+    "train_jan_jun": 8487,
+    "validation_jul_sep": 4897,
+    "assessment_oct_dec": 3096
+  },
+  "model_profile_results": [
+    {
+      "profile": "scenario_M",
+      "initial_soc": 0.15,
+      "phase": "train_jan_jun",
+      "pairs": 8487,
+      "baseline_feasible_pairs": 0,
+      "mission_energy_threshold_values": 8487,
+      "stations_with_zero_baseline_feasible_pairs": 101
+    },
+    {
+      "profile": "scenario_M",
+      "initial_soc": 0.15,
+      "phase": "validation_jul_sep",
+      "pairs": 4897,
+      "baseline_feasible_pairs": 0,
+      "mission_energy_threshold_values": 4897,
+      "stations_with_zero_baseline_feasible_pairs": 101
+    },
+    {
+      "profile": "scenario_M",
+      "initial_soc": 0.15,
+      "phase": "assessment_oct_dec",
+      "pairs": 3096,
+      "baseline_feasible_pairs": 0,
+      "mission_energy_threshold_values": 3096,
+      "stations_with_zero_baseline_feasible_pairs": 101
+    },
+    {
+      "profile": "scenario_H",
+      "initial_soc": 0.25,
+      "phase": "train_jan_jun",
+      "pairs": 8487,
+      "baseline_feasible_pairs": 6842,
+      "mission_energy_threshold_values": 8487,
+      "stations_with_zero_baseline_feasible_pairs": 0
+    },
+    {
+      "profile": "scenario_H",
+      "initial_soc": 0.25,
+      "phase": "validation_jul_sep",
+      "pairs": 4897,
+      "baseline_feasible_pairs": 3801,
+      "mission_energy_threshold_values": 4897,
+      "stations_with_zero_baseline_feasible_pairs": 0
+    },
+    {
+      "profile": "scenario_H",
+      "initial_soc": 0.25,
+      "phase": "assessment_oct_dec",
+      "pairs": 3096,
+      "baseline_feasible_pairs": 2467,
+      "mission_energy_threshold_values": 3096,
+      "stations_with_zero_baseline_feasible_pairs": 0
+    }
+  ],
+  "stationwise_threshold_reconstruction": "EXACT",
+  "stationwise_baseline_reconstruction": "EXACT",
+  "reoptimized_assignments_computed": false,
+  "original_sources_modified": false
+}

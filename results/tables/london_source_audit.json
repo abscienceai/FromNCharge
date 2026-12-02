@@ -1,0 +1,64 @@
+{
+  "project": "FromNCharge",
+  "city": "London",
+  "audit_timestamp_utc": "2026-11-07T20:00:53.719806+00:00",
+  "sources": [
+    {
+      "source_id": "lfb_mobilisations_2025_plus",
+      "source_url": "https://data.london.gov.uk/download/24r65/7d5b4e2f-3ddb-48b9-8a4d-bf86bdf6a4ef/LFB%20Mobilisation%20data%20from%202025.csv",
+      "local_file": "data/raw/london/LFB_mobilisations_2025_plus.csv",
+      "snapshot_status": "downloaded",
+      "size_bytes": 82486834,
+      "sha256": "e27b79dcc942ceabc8abf9cf47faed69f0b57cbbfe0ecf7573640d0c31bfdfff",
+      "inspection": {
+        "format": "csv",
+        "record_count": 375977,
+        "column_count": 24,
+        "columns": [
+          "IncidentNumber",
+          "CalYear",
+          "BoroughName",
+          "WardName",
+          "HourOfCall",
+          "ResourceMobilisationId",
+          "Resource_Code",
+          "PerformanceReporting",
+          "DateAndTimeMobilised",
+          "DateAndTimeMobile",
+          "DateAndTimeArrived",
+          "TurnoutTimeSeconds",
+          "TravelTimeSeconds",
+          "AttendanceTimeSeconds",
+          "DateAndTimeLeft",
+          "DateAndTimeReturned",
+          "DeployedFromStation_Code",
+          "DeployedFromStation_Name",
+          "DeployedFromLocation",
+          "PumpOrder",
+          "PlusCode_Code",
+          "PlusCode_Description",
+          "DelayCodeId",
+          "DelayCode_Description"
+        ]
+      },
+      "audit_status": "success"
+    },
+    {
+      "source_id": "lfb_incidents_2024_plus",
+      "source_url": "https://data.london.gov.uk/download/em8xy/58m/LFB%20Incident%20data%20from%202024%20onwards.xlsx",
+      "local_file": "data/raw/london/LFB_incidents_2024_plus.xlsx",
+      "snapshot_status": "downloaded",
+      "size_bytes": 87080876,
+      "sha256": "68cfe6d784b77580d71a21d239533411d3c66cce6c202b96a2b8994aab5e5495",
+      "inspection": {
+        "format": "xlsx",
+        "worksheets": [
+          "Sheet1"
+        ],
+        "note": "Worksheet names verified. Record counts and schema not yet audited."
+      },
+      "audit_status": "success"
+    }
+  ],
+  "synthetic_data_generated": false
+}

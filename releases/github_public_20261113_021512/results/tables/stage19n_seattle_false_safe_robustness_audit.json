@@ -1,0 +1,1073 @@
+{
+  "deterministic_p50_margin_sensitivity": {
+    "+0.000": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 2,
+      "false_safe_cells": 2,
+      "fraction_in_selected_repeated_cells": 0.0006226650062266501,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1,
+        "scenario_M": 1
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R02"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        },
+        {
+          "cells": 1,
+          "dwell_min": 90,
+          "profile": "scenario_M",
+          "soc": "0.250000"
+        }
+      ]
+    },
+    "+0.010": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 2,
+      "false_safe_cells": 2,
+      "fraction_in_selected_repeated_cells": 0.0006226650062266501,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1,
+        "scenario_M": 1
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R02"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        },
+        {
+          "cells": 1,
+          "dwell_min": 90,
+          "profile": "scenario_M",
+          "soc": "0.250000"
+        }
+      ]
+    },
+    "+0.020": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 1,
+      "false_safe_cells": 1,
+      "fraction_in_selected_repeated_cells": 0.00031133250311332503,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        }
+      ]
+    },
+    "+0.050": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 1,
+      "false_safe_cells": 1,
+      "fraction_in_selected_repeated_cells": 0.00031133250311332503,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        }
+      ]
+    },
+    "+0.100": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 1,
+      "false_safe_cells": 1,
+      "fraction_in_selected_repeated_cells": 0.00031133250311332503,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        }
+      ]
+    },
+    "+0.250": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 1,
+      "false_safe_cells": 1,
+      "fraction_in_selected_repeated_cells": 0.00031133250311332503,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        }
+      ]
+    },
+    "-0.010": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 2,
+      "false_safe_cells": 2,
+      "fraction_in_selected_repeated_cells": 0.0006226650062266501,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1,
+        "scenario_M": 1
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R02"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        },
+        {
+          "cells": 1,
+          "dwell_min": 90,
+          "profile": "scenario_M",
+          "soc": "0.250000"
+        }
+      ]
+    },
+    "-0.020": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 2,
+      "false_safe_cells": 2,
+      "fraction_in_selected_repeated_cells": 0.0006226650062266501,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1,
+        "scenario_M": 1
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R02"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        },
+        {
+          "cells": 1,
+          "dwell_min": 90,
+          "profile": "scenario_M",
+          "soc": "0.250000"
+        }
+      ]
+    },
+    "-0.050": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 2,
+      "false_safe_cells": 2,
+      "fraction_in_selected_repeated_cells": 0.0006226650062266501,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1,
+        "scenario_M": 1
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R02"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        },
+        {
+          "cells": 1,
+          "dwell_min": 90,
+          "profile": "scenario_M",
+          "soc": "0.250000"
+        }
+      ]
+    },
+    "-0.100": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 3,
+      "false_safe_cells": 3,
+      "fraction_in_selected_repeated_cells": 0.0009339975093399751,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1,
+        "scenario_M": 2
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R02"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 2,
+          "dwell_min": 90,
+          "profile": "scenario_M",
+          "soc": "0.250000"
+        },
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        }
+      ]
+    },
+    "-0.250": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 5,
+      "false_safe_cells": 5,
+      "fraction_in_selected_repeated_cells": 0.001556662515566625,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1,
+        "scenario_M": 4
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L090_R02"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R02"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 4,
+          "dwell_min": 90,
+          "profile": "scenario_M",
+          "soc": "0.250000"
+        },
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        }
+      ]
+    }
+  },
+  "deterministic_shifts_are_estimated_measurement_error": false,
+  "distinct_holdout_incident_ids": 512,
+  "eta90_reference_battery_quantiles_kwh": {
+    "p10": 4.3351516,
+    "p50": 7.601917,
+    "p90": 9.847786800000002
+  },
+  "eta_grid": [
+    0.8,
+    0.9,
+    0.95
+  ],
+  "eta_quantile_sensitivity": {
+    "eta_0.80_p10": {
+      "charge_essential_nominal_feasible_cells": 3211,
+      "distinct_incident_ids": 6,
+      "distinct_road_site_masks": 101,
+      "false_safe_cells": 140,
+      "fraction_in_selected_repeated_cells": 0.04360012457178449,
+      "incident_ids": [
+        "F250138641",
+        "F250148413",
+        "F250148630",
+        "F250162485",
+        "F250162886",
+        "F250171007"
+      ],
+      "profile_counts": {
+        "scenario_H": 106,
+        "scenario_M": 34
+      },
+      "top_masks": [
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0010BP_R01",
+          "site_mask_id": "L000_R00"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0010BP_R01",
+          "site_mask_id": "L010_R00"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0010BP_R01",
+          "site_mask_id": "L010_R01"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0010BP_R01",
+          "site_mask_id": "L010_R02"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0010BP_R01",
+          "site_mask_id": "L025_R00"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0010BP_R01",
+          "site_mask_id": "L025_R01"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0010BP_R01",
+          "site_mask_id": "L025_R02"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0010BP_R01",
+          "site_mask_id": "L050_R00"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0010BP_R01",
+          "site_mask_id": "L050_R01"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L000_R00"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L010_R00"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L010_R01"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L010_R02"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L025_R01"
+        },
+        {
+          "cells": 3,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L025_R02"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 84,
+          "dwell_min": 90,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        },
+        {
+          "cells": 20,
+          "dwell_min": 30,
+          "profile": "scenario_M",
+          "soc": "0.200000"
+        },
+        {
+          "cells": 14,
+          "dwell_min": 90,
+          "profile": "scenario_M",
+          "soc": "0.250000"
+        },
+        {
+          "cells": 12,
+          "dwell_min": 90,
+          "profile": "scenario_H",
+          "soc": "0.250000"
+        },
+        {
+          "cells": 10,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.250000"
+        }
+      ]
+    },
+    "eta_0.80_p50": {
+      "charge_essential_nominal_feasible_cells": 3211,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 14,
+      "false_safe_cells": 14,
+      "fraction_in_selected_repeated_cells": 0.004360012457178449,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_M": 14
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0000BP_R00",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0000BP_R00",
+          "site_mask_id": "L090_R02"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0010BP_R00",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0010BP_R00",
+          "site_mask_id": "L090_R02"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0010BP_R01",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0010BP_R01",
+          "site_mask_id": "L090_R02"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0010BP_R02",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0010BP_R02",
+          "site_mask_id": "L090_R02"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R00",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R00",
+          "site_mask_id": "L090_R02"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L090_R02"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R02"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 14,
+          "dwell_min": 90,
+          "profile": "scenario_M",
+          "soc": "0.250000"
+        }
+      ]
+    },
+    "eta_0.80_p90": {
+      "charge_essential_nominal_feasible_cells": 3211,
+      "distinct_incident_ids": 0,
+      "distinct_road_site_masks": 0,
+      "false_safe_cells": 0,
+      "fraction_in_selected_repeated_cells": 0.0,
+      "incident_ids": [],
+      "profile_counts": {},
+      "top_masks": [],
+      "top_strata": []
+    },
+    "eta_0.90_p10": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 2,
+      "distinct_road_site_masks": 99,
+      "false_safe_cells": 109,
+      "fraction_in_selected_repeated_cells": 0.033935242839352425,
+      "incident_ids": [
+        "F250148413",
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 95,
+        "scenario_M": 14
+      },
+      "top_masks": [
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L000_R00"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L010_R00"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L010_R01"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L010_R02"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L025_R01"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L025_R02"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L050_R01"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L050_R02"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L075_R02"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L090_R02"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0000BP_R00",
+          "site_mask_id": "L000_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0000BP_R00",
+          "site_mask_id": "L010_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0000BP_R00",
+          "site_mask_id": "L010_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0000BP_R00",
+          "site_mask_id": "L010_R02"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0000BP_R00",
+          "site_mask_id": "L025_R00"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 84,
+          "dwell_min": 90,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        },
+        {
+          "cells": 14,
+          "dwell_min": 90,
+          "profile": "scenario_M",
+          "soc": "0.250000"
+        },
+        {
+          "cells": 10,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.250000"
+        },
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        }
+      ]
+    },
+    "eta_0.90_p50": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 2,
+      "false_safe_cells": 2,
+      "fraction_in_selected_repeated_cells": 0.0006226650062266501,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1,
+        "scenario_M": 1
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R02"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        },
+        {
+          "cells": 1,
+          "dwell_min": 90,
+          "profile": "scenario_M",
+          "soc": "0.250000"
+        }
+      ]
+    },
+    "eta_0.90_p90": {
+      "charge_essential_nominal_feasible_cells": 3212,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 1,
+      "false_safe_cells": 1,
+      "fraction_in_selected_repeated_cells": 0.00031133250311332503,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 1
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 1,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        }
+      ]
+    },
+    "eta_0.95_p10": {
+      "charge_essential_nominal_feasible_cells": 3214,
+      "distinct_incident_ids": 2,
+      "distinct_road_site_masks": 99,
+      "false_safe_cells": 111,
+      "fraction_in_selected_repeated_cells": 0.034536403235843185,
+      "incident_ids": [
+        "F250148413",
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 97,
+        "scenario_M": 14
+      },
+      "top_masks": [
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L000_R00"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L010_R00"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L010_R01"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L010_R02"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L025_R01"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L025_R02"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L050_R01"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L050_R02"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L075_R02"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R01",
+          "site_mask_id": "L090_R02"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 2,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R02"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0000BP_R00",
+          "site_mask_id": "L000_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0000BP_R00",
+          "site_mask_id": "L010_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0000BP_R00",
+          "site_mask_id": "L010_R01"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 84,
+          "dwell_min": 90,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        },
+        {
+          "cells": 14,
+          "dwell_min": 90,
+          "profile": "scenario_M",
+          "soc": "0.250000"
+        },
+        {
+          "cells": 10,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.250000"
+        },
+        {
+          "cells": 3,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        }
+      ]
+    },
+    "eta_0.95_p50": {
+      "charge_essential_nominal_feasible_cells": 3214,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 3,
+      "false_safe_cells": 3,
+      "fraction_in_selected_repeated_cells": 0.0009334163036714375,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 3
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L075_R00"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R02"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 3,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        }
+      ]
+    },
+    "eta_0.95_p90": {
+      "charge_essential_nominal_feasible_cells": 3214,
+      "distinct_incident_ids": 1,
+      "distinct_road_site_masks": 2,
+      "false_safe_cells": 2,
+      "fraction_in_selected_repeated_cells": 0.0006222775357809583,
+      "incident_ids": [
+        "F250162485"
+      ],
+      "profile_counts": {
+        "scenario_H": 2
+      },
+      "top_masks": [
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R01"
+        },
+        {
+          "cells": 1,
+          "road_mask_id": "ROAD_0050BP_R02",
+          "site_mask_id": "L090_R02"
+        }
+      ],
+      "top_strata": [
+        {
+          "cells": 2,
+          "dwell_min": 30,
+          "profile": "scenario_H",
+          "soc": "0.300000"
+        }
+      ]
+    }
+  },
+  "fixed_event_routes_and_assignment": true,
+  "holdout_repeated_scenario_event_cells": 1462272,
+  "manuscript_modified": false,
+  "new_routing_or_optimization": false,
+  "observed_seattle_emergency_ev_outcomes": false,
+  "previous_results_modified": false,
+  "primary_p50_case_keys": [
+    {
+      "dwell_min": 30,
+      "incident_number": "F250162485",
+      "profile": "scenario_H",
+      "road_mask_id": "ROAD_0050BP_R02",
+      "site_mask_id": "L075_R00",
+      "soc": "0.300000"
+    },
+    {
+      "dwell_min": 90,
+      "incident_number": "F250162485",
+      "profile": "scenario_M",
+      "road_mask_id": "ROAD_0050BP_R02",
+      "site_mask_id": "L090_R02",
+      "soc": "0.250000"
+    }
+  ],
+  "primary_p50_distinct_case_count": 2,
+  "reference_sessions_sha256": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+  "repeated_masks_are_independent_missions": false,
+  "road_site_masks": 119,
+  "sensitivity_csv": "results/tables/stage19n_eta_quantile_margin_sensitivity.csv",
+  "sensitivity_csv_sha256": "4d9fcc2f575e8f392cdbf672af09bcf0cb9ce0c24722ceb8a9d4012690cba237",
+  "source19l_sha256": "01cbfd9959fa9084ad6782dff276f45e23b6c61fda742f23149bc3e6f48eb696",
+  "source19m_sha256": "4500c4dd097b1780ef8f4d9fd50fd0379cf1bcedf25f3c709978f9cb931a15cb",
+  "source_data_modified": false,
+  "source_event_gzip_sha256": "87fae369a41e1262fb5ce39d2f4fdea5d808384fc2a1964a3a0268dddfc476c1",
+  "stage": "0.19N",
+  "status": "SEATTLE_FALSE_SAFE_ETA_ENERGY_MARGIN_AND_INCIDENT_CLUSTER_ROBUSTNESS_AUDITED"
+}

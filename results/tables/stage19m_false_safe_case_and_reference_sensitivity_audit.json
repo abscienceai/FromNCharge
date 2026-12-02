@@ -1,0 +1,50 @@
+{
+  "cases_csv": "results/tables/stage19m_p50_false_safe_cases.csv",
+  "cases_csv_sha256": "432d20dc4e2066fc094ac917659db0e8344ece26719ab03b6d52b5f001ca7784",
+  "charge_essential_nominal_feasible": 3212,
+  "charge_essential_required_energy_kwh": {
+    "maximum": 10.094719287,
+    "median": 1.203201776,
+    "minimum": 0.085588248,
+    "n": 3212,
+    "p10": 0.386893418,
+    "p90": 3.677616383
+  },
+  "distinct_selected_holdout_incident_ids": 512,
+  "false_safe_by_reference": {
+    "p10": 109,
+    "p50": 2,
+    "p90": 1
+  },
+  "false_safe_p50_distinct_incident_ids": 1,
+  "false_safe_p50_distinct_masks": 2,
+  "interpretation": "Repeated counterfactual scenario-event cells, not independent observed missions",
+  "manuscript_modified": false,
+  "old_19l_scenario_rows_reproduced": 2856,
+  "previous_results_modified": false,
+  "reference_battery_kwh": {
+    "p10": 4.3351516,
+    "p50": 7.601917,
+    "p90": 9.847786800000002
+  },
+  "reference_session_false_safe_cell_distribution": {
+    "maximum": 1646,
+    "mean": 47.604026845637584,
+    "median": 2.0,
+    "minimum": 0,
+    "n": 447,
+    "p10": 1.0,
+    "p90": 109.0
+  },
+  "reference_sessions_sha256": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+  "repeated_holdout_cells": 1462272,
+  "scenario_mismatches": 0,
+  "source19l_audit_sha256": "01cbfd9959fa9084ad6782dff276f45e23b6c61fda742f23149bc3e6f48eb696",
+  "source19l_event_gzip_sha256": "87fae369a41e1262fb5ce39d2f4fdea5d808384fc2a1964a3a0268dddfc476c1",
+  "source19l_scenario_csv_sha256": "07038cd112f74fc212a725d76ff501601b91187583e113e78edc5e58730977b3",
+  "source_data_modified": false,
+  "stage": "0.19M",
+  "status": "SEATTLE_HOLDOUT_FALSE_SAFE_TWO_CASES_AND_REFERENCE_SENSITIVITY_AUDITED",
+  "strata_csv": "results/tables/stage19m_profile_soc_dwell_holdout_strata.csv",
+  "strata_csv_sha256": "9ca00e3aa0a6ff613f139cea9d620f61c8a385c4cfdbb6f266e25191a90d540f"
+}

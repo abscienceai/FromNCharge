@@ -1,0 +1,50 @@
+{
+  "stage": "0.21L",
+  "status": "PASS",
+  "canonical_source": "results/tables/stage13a_london_fire_roundtrip_geometry.csv",
+  "canonical_sha256": "8c22d58169bcfbe3ac37fe2e4f49f276588ae0ba1857ca8b28d826a615d0144a",
+  "records": 16480,
+  "distinct_incidents": 13328,
+  "stations": 101,
+  "phase_pair_counts": {
+    "train_jan_jun": 8487,
+    "validation_jul_sep": 4897,
+    "assessment_oct_dec": 3096
+  },
+  "phase_distinct_incident_counts": {
+    "train_jan_jun": 6916,
+    "validation_jul_sep": 3972,
+    "assessment_oct_dec": 2440
+  },
+  "monthly_pair_counts": {
+    "2025-01": 1013,
+    "2025-02": 784,
+    "2025-03": 1266,
+    "2025-04": 1726,
+    "2025-05": 1828,
+    "2025-06": 1870,
+    "2025-07": 1864,
+    "2025-08": 1801,
+    "2025-09": 1232,
+    "2025-10": 1220,
+    "2025-11": 981,
+    "2025-12": 895
+  },
+  "station_count_min_by_phase": {
+    "train_jan_jun": 21,
+    "validation_jul_sep": 7,
+    "assessment_oct_dec": 1
+  },
+  "stations_without_phase_records": {
+    "train_jan_jun": 0,
+    "validation_jul_sep": 0,
+    "assessment_oct_dec": 0
+  },
+  "incident_cross_phase_count": 0,
+  "manifest": "results/audits/stage21l/stage21l_temporal_manifest_20261125T173649717280Z.csv",
+  "manifest_sha256": "69e63a26375ca8416d64dccb4ef5bdb5a5ea364a44da5e539470a6805a6b9fde",
+  "station_counts_file": "results/audits/stage21l/stage21l_station_phase_counts_20261125T173649717280Z.csv",
+  "new_optimization_executed": false,
+  "original_source_modified": false,
+  "assessment_status": "Exploratory: prior Oct-Dec holdout results inspected"
+}

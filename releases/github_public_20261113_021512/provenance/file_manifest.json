@@ -1,0 +1,2983 @@
+{
+  "project": "FromNCharge",
+  "repository": "https://github.com/abscienceai/FromNCharge",
+  "release_created_utc": "2026-11-13T02:15:13.534223+00:00",
+  "scope": "public source, selected aggregate results, audits and figures; no raw datasets",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "8d7117a03a6aff619e48b526c67cc32153b6d2568a8073abe3e52bf1d844925e",
+      "size_bytes": 339,
+      "role": "generated"
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "c87e883857cdf10926ca267a98285359c3c1de88e1ada98dc344986c8ab1329d",
+      "size_bytes": 334,
+      "role": "generated"
+    },
+    {
+      "path": "README.md",
+      "sha256": "487402501bfc871c80b017308e2d4f56bd7f8ca3f54bc109239c42f7acdf38be",
+      "size_bytes": 6487,
+      "role": "generated"
+    },
+    {
+      "path": "configs/study_cities.json",
+      "sha256": "a4622627e35b015bf2b29bf04c44853e5629a894beaf8ce86dc544f66c758850",
+      "size_bytes": 641,
+      "role": "historical-config",
+      "source_path": "configs/study_cities.json",
+      "source_sha256": "a4622627e35b015bf2b29bf04c44853e5629a894beaf8ce86dc544f66c758850",
+      "modified_for_portability": false
+    },
+    {
+      "path": "docs/CODE_INDEX.md",
+      "sha256": "2d14fa61dd5c4c3caf1d17c6885d26965c7846bb0b0d5119565fd795ff57e371",
+      "size_bytes": 8303,
+      "role": "generated"
+    },
+    {
+      "path": "docs/DATA_ACCESS.md",
+      "sha256": "7a1faddfa8cac7b152aeed28aca15f06eed67a6b1d3e0e1555d813b42d58b174",
+      "size_bytes": 2675,
+      "role": "generated"
+    },
+    {
+      "path": "docs/LOCAL_PATH_REDACTIONS.md",
+      "sha256": "8c6991c1ab3014190c78501825fcc5ec9edb1c75d17e15fc064a30ef579581db",
+      "size_bytes": 703,
+      "role": "generated"
+    },
+    {
+      "path": "docs/MANUSCRIPT_EVIDENCE.md",
+      "sha256": "7248b70a3277de22412d6bdb240310321cb46d699044059ca629598c3209240c",
+      "size_bytes": 3817,
+      "role": "generated"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "sha256": "c2120267543826d144078e115b958012e6e5328c455907b7fc9afb9158b55552",
+      "size_bytes": 4463,
+      "role": "generated"
+    },
+    {
+      "path": "docs/RESULTS_INDEX.md",
+      "sha256": "0a18e71316a75f27473b50b2a52efc07e0ef88b5065cbdf242a32d5e93e5e139",
+      "size_bytes": 13619,
+      "role": "generated"
+    },
+    {
+      "path": "environment/research_server_packages.json",
+      "sha256": "17291f6d89171f298eb6593ea387e98c3c7074aef7065b0c8ed5ec969e627ba0",
+      "size_bytes": 281,
+      "role": "generated"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "69026847065ff46da6142fd9356b96366e0b6de7506ed90ad5af62378fd9e9c4",
+      "size_bytes": 260,
+      "role": "generated"
+    },
+    {
+      "path": "results/figures/fig01_study_workflow.pdf",
+      "sha256": "6f550772e8bb8c5c145cbbe6d4a8ddd76668f032811b5cdea7f9c2f77f3b98cb",
+      "size_bytes": 34665,
+      "role": "scientific-figure",
+      "source_path": "results/figures/fig01_study_workflow.pdf",
+      "source_sha256": "6f550772e8bb8c5c145cbbe6d4a8ddd76668f032811b5cdea7f9c2f77f3b98cb",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/figures/fig02_measured_charge_profiles.pdf",
+      "sha256": "3d45d64f2c2a25910bf4d2b6ce0ebb5c1abaaa641a92b998b3a431046ad699f2",
+      "size_bytes": 21934,
+      "role": "scientific-figure",
+      "source_path": "results/figures/fig02_measured_charge_profiles.pdf",
+      "source_sha256": "3d45d64f2c2a25910bf4d2b6ce0ebb5c1abaaa641a92b998b3a431046ad699f2",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/figures/fig21_audited_sensitivity_overview.pdf",
+      "sha256": "153d9fcaf28729c8f5d81527d3496a08b41201927b80f0475c53fc808792e219",
+      "size_bytes": 19957,
+      "role": "scientific-figure",
+      "source_path": "results/figures/fig21_audited_sensitivity_overview.pdf",
+      "source_sha256": "153d9fcaf28729c8f5d81527d3496a08b41201927b80f0475c53fc808792e219",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/figures/stage18ad_berlin_excess_access_loss.pdf",
+      "sha256": "452e613d00e2be43612a99b9c856143c9544d9acb04f268cbc54365ac25b387d",
+      "size_bytes": 14535,
+      "role": "scientific-figure",
+      "source_path": "results/figures/stage18ad_berlin_excess_access_loss.pdf",
+      "source_sha256": "452e613d00e2be43612a99b9c856143c9544d9acb04f268cbc54365ac25b387d",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/figures/stage18ad_four_city_overview.pdf",
+      "sha256": "97af5df00e6e6d620dc630c4c0cf65e882fad32ee3f00a01e39feaa53180efeb",
+      "size_bytes": 27515,
+      "role": "scientific-figure",
+      "source_path": "results/figures/stage18ad_four_city_overview.pdf",
+      "source_sha256": "97af5df00e6e6d620dc630c4c0cf65e882fad32ee3f00a01e39feaa53180efeb",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/figures/stage18ad_london_refit_effect.pdf",
+      "sha256": "d55cd6b3c11ec2072d38aa309629b4cd2275bd7341a57a6c13c26366f10eac06",
+      "size_bytes": 19553,
+      "role": "scientific-figure",
+      "source_path": "results/figures/stage18ad_london_refit_effect.pdf",
+      "source_sha256": "d55cd6b3c11ec2072d38aa309629b4cd2275bd7341a57a6c13c26366f10eac06",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/figures/stage18ad_seattle_charge_essential.pdf",
+      "sha256": "2ab102212d02d32e35f42cefade8caea535a87412148b57b5e3f0353099a5bba",
+      "size_bytes": 14476,
+      "role": "scientific-figure",
+      "source_path": "results/figures/stage18ad_seattle_charge_essential.pdf",
+      "source_sha256": "2ab102212d02d32e35f42cefade8caea535a87412148b57b5e3f0353099a5bba",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/figures/stage18ad_sf_reserve_safe.pdf",
+      "sha256": "226f2e23f4f147b0d72fc7478a77e0ac88e3bc319b713fec4dd034cf9d90829b",
+      "size_bytes": 18493,
+      "role": "scientific-figure",
+      "source_path": "results/figures/stage18ad_sf_reserve_safe.pdf",
+      "source_sha256": "226f2e23f4f147b0d72fc7478a77e0ac88e3bc319b713fec4dd034cf9d90829b",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage14a_london_charger_network_audit.json",
+      "sha256": "3664f1ad123270c2683f95047791f5c1a6f1f44037df2aebadf42ca9990c9f2b",
+      "size_bytes": 4131,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage14a_london_charger_network_audit.json",
+      "source_sha256": "3664f1ad123270c2683f95047791f5c1a6f1f44037df2aebadf42ca9990c9f2b",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage14b_london_capacity_audit.json",
+      "sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+      "size_bytes": 2557,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage14b_london_capacity_audit.json",
+      "source_sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage14c_energy_capacity_coupling_audit.json",
+      "sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+      "size_bytes": 3577,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage14c_energy_capacity_coupling_audit.json",
+      "source_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage14d_joint_road_site_audit.json",
+      "sha256": "d1043d07b6f2bbd618fee07e336a5ba9ce0107ac41a443e88dbaa58e3d1acb0f",
+      "size_bytes": 2613,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage14d_joint_road_site_audit.json",
+      "source_sha256": "d1043d07b6f2bbd618fee07e336a5ba9ce0107ac41a443e88dbaa58e3d1acb0f",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage14e_joint_mission_capacity_audit.json",
+      "sha256": "ab474c5b7e31463953947b1a46e1438e0a55415b4a52a6423668c6aa5a2f7fcc",
+      "size_bytes": 3176,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage14e_joint_mission_capacity_audit.json",
+      "source_sha256": "ab474c5b7e31463953947b1a46e1438e0a55415b4a52a6423668c6aa5a2f7fcc",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage15a_full_london_joint_audit.json",
+      "sha256": "ea2651a0433cc63daec4d693984cb3731ce6242301583d3dbc07d72100a178aa",
+      "size_bytes": 3301,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage15a_full_london_joint_audit.json",
+      "source_sha256": "ea2651a0433cc63daec4d693984cb3731ce6242301583d3dbc07d72100a178aa",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage15b_factorial_audit.json",
+      "sha256": "8f64aebf4ec5a33f82d5f8bac8d8f3593d577aee84cb12a6ab36949ee8934c1d",
+      "size_bytes": 2215,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage15b_factorial_audit.json",
+      "source_sha256": "8f64aebf4ec5a33f82d5f8bac8d8f3593d577aee84cb12a6ab36949ee8934c1d",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage15c_soc_sensitivity_audit.json",
+      "sha256": "75717bdf0442829590739bb785168936de5916beee35fc6766c0aaec062e4b8d",
+      "size_bytes": 2065,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage15c_soc_sensitivity_audit.json",
+      "source_sha256": "75717bdf0442829590739bb785168936de5916beee35fc6766c0aaec062e4b8d",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage15d_dispatch_routes_audit.json",
+      "sha256": "89617788b19730017ca6f2d5719e6a791050fb3fc21ca5c74b2c19a0a60aa3db",
+      "size_bytes": 1762,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage15d_dispatch_routes_audit.json",
+      "source_sha256": "89617788b19730017ca6f2d5719e6a791050fb3fc21ca5c74b2c19a0a60aa3db",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage15e_dispatch_charging_coupled_audit.json",
+      "sha256": "0829696bf7b0e7aea68fe669fb0d0cdcdd5bee6c0bb8fdb35dd46bddd168576f",
+      "size_bytes": 1591,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage15e_dispatch_charging_coupled_audit.json",
+      "source_sha256": "0829696bf7b0e7aea68fe669fb0d0cdcdd5bee6c0bb8fdb35dd46bddd168576f",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage15f_decomposition_audit.json",
+      "sha256": "cca078532e54148b51bbaa25df465b8c715aa9295aa82571cf03e5fc0e6a9fa2",
+      "size_bytes": 1790,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage15f_decomposition_audit.json",
+      "source_sha256": "cca078532e54148b51bbaa25df465b8c715aa9295aa82571cf03e5fc0e6a9fa2",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage15g_assignment_optimality_audit.json",
+      "sha256": "68f27f21acc5b54cd0e59a9d3c258f60c4003442cd440d2fe1d3398a131ef125",
+      "size_bytes": 1615,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage15g_assignment_optimality_audit.json",
+      "source_sha256": "68f27f21acc5b54cd0e59a9d3c258f60c4003442cd440d2fe1d3398a131ef125",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage15h_station_cluster_audit.json",
+      "sha256": "0d87f4eaff4b217b582fd4d2ba54bd6861b29f80448ed2e970f22fb0d2301ea3",
+      "size_bytes": 2118,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage15h_station_cluster_audit.json",
+      "source_sha256": "0d87f4eaff4b217b582fd4d2ba54bd6861b29f80448ed2e970f22fb0d2301ea3",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage15i_incident_dependence_audit.json",
+      "sha256": "7b12945154be4e897892b3568bebf539ec287f8c7619129929ae5c6f56b89582",
+      "size_bytes": 1624,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage15i_incident_dependence_audit.json",
+      "source_sha256": "7b12945154be4e897892b3568bebf539ec287f8c7619129929ae5c6f56b89582",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage16a_anchor_mask_audit.json",
+      "sha256": "bbedd98b2011d3ea7898ebaef0e03c1adbe36649117e9d6ed08f1acc26034b07",
+      "size_bytes": 2419,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16a_anchor_mask_audit.json",
+      "source_sha256": "bbedd98b2011d3ea7898ebaef0e03c1adbe36649117e9d6ed08f1acc26034b07",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage16b_topology_mechanism_audit.json",
+      "sha256": "2c43469d06ba50a08af57b44361b8ea9783ff8ab2342b7732c578ac5cb9dfed0",
+      "size_bytes": 1471,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16b_topology_mechanism_audit.json",
+      "source_sha256": "2c43469d06ba50a08af57b44361b8ea9783ff8ab2342b7732c578ac5cb9dfed0",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage16c_london_edge_budget_source_preflight_audit.json",
+      "sha256": "c7f4d51ed3511fd0a2e2fb51dfa585a459322bc7623ba5a8f93e22b53b5da9f6",
+      "size_bytes": 30004,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16c_london_edge_budget_source_preflight_audit.json",
+      "source_sha256": "ece19abe0b8cdbdfbd28abade8ff70c2a9cba17df1add32cfcfb7e2e54ea7673",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage16cb_london_equal164_closure_audit.json",
+      "sha256": "774df9989d70414815d964be39f82eb5977f433cd617d47633244a91d6575cc3",
+      "size_bytes": 1968,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16cb_london_equal164_closure_audit.json",
+      "source_sha256": "4430003bc6018d4d458662670022b3b237c35c377dca7f6581ec54d33581aef9",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage16cc_london_equal164_mission_route_audit.json",
+      "sha256": "e36bf377ca7e3e813489562932829f7afa3015f93f6ee4b556766f6886e744c1",
+      "size_bytes": 1629,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16cc_london_equal164_mission_route_audit.json",
+      "source_sha256": "b082f348f39124c0e3b20a4cadeaa7df4be676873059a94a5c4da29e45a6df2b",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage16cc_london_temporal_crosswalk_audit.json",
+      "sha256": "ca10a02cc84a30a77b5bd7edfa54ffb75da373bf53cbde14635355e4429a7e91",
+      "size_bytes": 672,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16cc_london_temporal_crosswalk_audit.json",
+      "source_sha256": "ca10a02cc84a30a77b5bd7edfa54ffb75da373bf53cbde14635355e4429a7e91",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage16d_equal164_pilot_audit.json",
+      "sha256": "d7934e9416719ca69c170b3eadda22ffde133dc25cfce1bc8bc89f867d046748",
+      "size_bytes": 1138,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16d_equal164_pilot_audit.json",
+      "source_sha256": "d7934e9416719ca69c170b3eadda22ffde133dc25cfce1bc8bc89f867d046748",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage16d_input_preflight.json",
+      "sha256": "009be1c07775e110bae15d4e45bbfa3d822028c97c0d2e7a9b4d4aa2c65bb9ff",
+      "size_bytes": 23266,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16d_input_preflight.json",
+      "source_sha256": "593a190354176948214a07bbe366c180322e0c1bba9ab96a6ea93e3ae503779c",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage16d_london_equal164_charge_mission_audit.json",
+      "sha256": "7509f0f5cfcfdd00109d8cccfa83c09a246514dfd8d86e6a1b3883cc72dfd93b",
+      "size_bytes": 1756,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16d_london_equal164_charge_mission_audit.json",
+      "source_sha256": "7509f0f5cfcfdd00109d8cccfa83c09a246514dfd8d86e6a1b3883cc72dfd93b",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage16d_model_contract.json",
+      "sha256": "0d4590bae495f2f4ec0fb43d89b90d8fdcd5726a7e7431d8539833cad303dff5",
+      "size_bytes": 43859,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16d_model_contract.json",
+      "source_sha256": "dabafb92f61cb3ea44f270c910b716ffb4e667cc94f92e1a3d8095c2c709c3b1",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage16d_pilot_gate_audit.json",
+      "sha256": "0a5782576e129ae884a67ff456135605b402dad0d8ebf88976563d8c74922ced",
+      "size_bytes": 659,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16d_pilot_gate_audit.json",
+      "source_sha256": "0a5782576e129ae884a67ff456135605b402dad0d8ebf88976563d8c74922ced",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage16e_london_station_cluster_audit.json",
+      "sha256": "c55296379e0deac8cb0dec54f772c864b969bf460edef5fea5a98ed2f73bce6d",
+      "size_bytes": 1392,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16e_london_station_cluster_audit.json",
+      "source_sha256": "c55296379e0deac8cb0dec54f772c864b969bf460edef5fea5a98ed2f73bce6d",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage16f_london_manuscript_ready_audit.json",
+      "sha256": "8cd73f5b102bdef54159e2e3d4864d303ef05a7619f294c4cfc8b3d798c01466",
+      "size_bytes": 1669,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16f_london_manuscript_ready_audit.json",
+      "source_sha256": "8cd73f5b102bdef54159e2e3d4864d303ef05a7619f294c4cfc8b3d798c01466",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage16g_london_manuscript_bridge_audit.json",
+      "sha256": "5a55724466ea7eb8b3b765fb7485d163fb0d80bfb51aa6e9d77ccf13790d5041",
+      "size_bytes": 831,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage16g_london_manuscript_bridge_audit.json",
+      "source_sha256": "5a55724466ea7eb8b3b765fb7485d163fb0d80bfb51aa6e9d77ccf13790d5041",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage17b_four_city_readiness_audit.json",
+      "sha256": "ca4c95b6123af321c0d32e22547e9fc1588ef1f440c802ed9bc48f13c7259158",
+      "size_bytes": 17238,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17b_four_city_readiness_audit.json",
+      "source_sha256": "98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17c_sf_geometry_dispatch_audit.json",
+      "sha256": "323985f7dfbe8ba7ca8f24dbdb4d3c98a3dd56df18f21f1ab1b2da788a94400f",
+      "size_bytes": 2456,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17c_sf_geometry_dispatch_audit.json",
+      "source_sha256": "9cfab55d9be0b981c9a203f8dd31df72740d21fc4fb289462855797b1fc51038",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17d_sf_response_unit_structure_audit.json",
+      "sha256": "f070ad6b00c1eedb460623e8df953fae009b234ed7b0756c9de1930a67c17d51",
+      "size_bytes": 3057,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17d_sf_response_unit_structure_audit.json",
+      "source_sha256": "9a099ded5afa3d70af3fd2c8ae00ea2050b631c0b8fd65e3cdcf2ea1275620fb",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17e_sf_canonical_cohorts_audit.json",
+      "sha256": "49f0facc87d8ef666a984e208dfcc8bf6712092185e16ed06035241d2b14c394",
+      "size_bytes": 2765,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17e_sf_canonical_cohorts_audit.json",
+      "source_sha256": "4226bf0e3a7432622a17bdc232962f294b0853dc71d1919bec8f03d9ae7b217e",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17f_sf_timing_unit_area_audit.json",
+      "sha256": "8ea3fcba42e8b2f2d994d67a5784b39bef51ef729124802af8b2f98566c29f1a",
+      "size_bytes": 1980,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17f_sf_timing_unit_area_audit.json",
+      "source_sha256": "3164e5ee11d8d2849f7eff106e42b72ebf5c5bb8f9a71e45be96e5b3b8db1cc7",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17g_sf_station_origin_evidence_audit.json",
+      "sha256": "dae8f11c18e424225fbaf50ef0eac32b510ffb8028392d00776b0f0ad17afd9d",
+      "size_bytes": 1936,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17g_sf_station_origin_evidence_audit.json",
+      "source_sha256": "551eb89a0a863afc14fe67748890f6aa82537df37752d85f66314e4aa8c2f36f",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17h_sf_station_geocoding_audit.json",
+      "sha256": "e3818fd163a24b95c3fd62f4fccc354d99b63581efe46e29ac60d497b4ea215c",
+      "size_bytes": 2225,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17h_sf_station_geocoding_audit.json",
+      "source_sha256": "dd3c712845e092d0e627424b8a0ca1c04b4e9f1ee68409786444d1f34ee81652",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17i_sf_station_road_snap_audit.json",
+      "sha256": "222a84e5f64d41c5a34eb1fe080d3c05d869567862fe9f09daf5567ef0c1b765",
+      "size_bytes": 1711,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17i_sf_station_road_snap_audit.json",
+      "source_sha256": "233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17j_sf_directed_graph_preflight_audit.json",
+      "sha256": "3cc1dca6a1ae2345415b2551ea849c298dc09fccc218a85d39aecd46e67d215d",
+      "size_bytes": 2860,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17j_sf_directed_graph_preflight_audit.json",
+      "source_sha256": "66f8e04062f31b2a3d0f6047e0287ba6fc74cd5bcf2a912543a2bb0c3d20630c",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17k_sf_road_orientation_audit.json",
+      "sha256": "53e143427af720d79dd7fde3961658937096cc6cbbb1279fc4ed6bdcedb75083",
+      "size_bytes": 8829,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17k_sf_road_orientation_audit.json",
+      "source_sha256": "d690ee2edd3d7f4ff228785e4668baa5ade638df4cee12c47cbc0e642c9111dd",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17l_sf_directed_incident_accessibility_audit.json",
+      "sha256": "e41d35510f2c3c5811879483888e74c6942c343b04005c1a01ec5d3f95b15136",
+      "size_bytes": 3321,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17l_sf_directed_incident_accessibility_audit.json",
+      "source_sha256": "378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17m_sf_directed_roundtrip_geometry_audit.json",
+      "sha256": "1a6d2b75877f64bc1b1994f0c67906f9d226a96d88dc508161291229e1bd7503",
+      "size_bytes": 7430,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17m_sf_directed_roundtrip_geometry_audit.json",
+      "source_sha256": "b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17n_sf_precharge_energy_feasibility_audit.json",
+      "sha256": "3c94c9e8c562482e8609a01f9cfeca1ab240f8d219ca4dc389cb426d59860c48",
+      "size_bytes": 2653,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17n_sf_precharge_energy_feasibility_audit.json",
+      "source_sha256": "adae126196d391d4be0bbdc1c2482778a841b96fc956d47956747d17fdfa0f09",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17o_sf_energy_tail_charging_source_audit.json",
+      "sha256": "7c6ed7d1dccdd75038bbd0176e664f5a5b8829a2358646acbf994b2e31734347",
+      "size_bytes": 2168,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17o_sf_energy_tail_charging_source_audit.json",
+      "source_sha256": "6811f981ed8c1225556640609afff4a3037c226ad6324d73dafcedcd9b2af969",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17p_sf_charger_detour_audit.json",
+      "sha256": "6eb4a49153ced85c8b9fe40cb9d5ef1ec1f76a1b1af4de9af88bb4fd214951ba",
+      "size_bytes": 2727,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17p_sf_charger_detour_audit.json",
+      "source_sha256": "12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17q_sf_charge_requirement_empirical_preflight_audit.json",
+      "sha256": "73c7a0b6e1e4872fbdbbea43c0740bf1cdee4a853479cfd55589d04845c60ff0",
+      "size_bytes": 4567,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17q_sf_charge_requirement_empirical_preflight_audit.json",
+      "source_sha256": "fbae69223baea343fcaf3f9b98d6d3e0b0aaee95fc25d3aa228da13726adb850",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17r2_sf_epfl_coverage_correction_audit.json",
+      "sha256": "9d744411bf962092ff0d59df28cfd42c961b48952e1f32fedc2de230088b65d6",
+      "size_bytes": 2210,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17r2_sf_epfl_coverage_correction_audit.json",
+      "source_sha256": "e990815e4ff7041f1226dcd75b863ecf919aba34117f157caf2b1e8c1d50a7bc",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17r_sf_epfl_15min_envelope_audit.json",
+      "sha256": "018c4509464d865748d409fe03ab887eb595f063d207d4a45b18faba06c0b887",
+      "size_bytes": 2763,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17r_sf_epfl_15min_envelope_audit.json",
+      "source_sha256": "e41fbba0ed65e93d53ded4289e179953bec4ef2baa89126bee459f84fe992571",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17s_sf_dc_site_loss_sensitivity_audit.json",
+      "sha256": "b2b9836f64b639f2b1c658f9437f186046d708f3a60d2d1324ab1b048a452b71",
+      "size_bytes": 3394,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17s_sf_dc_site_loss_sensitivity_audit.json",
+      "source_sha256": "668e3834e30793b15c75aefbe857f35aead89431052764015033b7b6f13c1b5a",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage17t_sf_joint_road_site_loss_audit.json",
+      "sha256": "a88be2b49170eb2e744c72388245403c24ada2f597c57e633e91aad07d89b95f",
+      "size_bytes": 11244,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage17t_sf_joint_road_site_loss_audit.json",
+      "source_sha256": "0bcd8df28721fc2ee9e1154d884b882d6561fa0075aa4ca251fe4cbac7027911",
+      "modified_for_portability": true
+    },
+    {
+      "path": "results/tables/stage18aa_berlin_independent_graph_replay_audit.json",
+      "sha256": "b9e5d9c0cc31705435c8c68fcd580fb711f1c4d6f5edb84cf1b3a50137151c67",
+      "size_bytes": 1391,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18aa_berlin_independent_graph_replay_audit.json",
+      "source_sha256": "b9e5d9c0cc31705435c8c68fcd580fb711f1c4d6f5edb84cf1b3a50137151c67",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ab_four_city_comparability_audit.json",
+      "sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+      "size_bytes": 9772,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ab_four_city_comparability_audit.json",
+      "source_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ac_four_city_mechanism_readiness_audit.json",
+      "sha256": "5d4c4ac5630dcc6968b6a4f240243f267b77af112129656a683beac9f9d162b5",
+      "size_bytes": 6038,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ac_four_city_mechanism_readiness_audit.json",
+      "source_sha256": "5d4c4ac5630dcc6968b6a4f240243f267b77af112129656a683beac9f9d162b5",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ad_four_city_figures_audit.json",
+      "sha256": "6b2f40dabda7c741244c9c74ce2d4df0dacc4d2e48414733a9e44b9c1ce1b6f8",
+      "size_bytes": 4495,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ad_four_city_figures_audit.json",
+      "source_sha256": "6b2f40dabda7c741244c9c74ce2d4df0dacc4d2e48414733a9e44b9c1ce1b6f8",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ae_figure_quality_audit.json",
+      "sha256": "a2c8f9db224045da6ca2c2f3019e140363b26d53c639ccb3f184b39fc53255cb",
+      "size_bytes": 1174,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ae_figure_quality_audit.json",
+      "source_sha256": "a2c8f9db224045da6ca2c2f3019e140363b26d53c639ccb3f184b39fc53255cb",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18af_existing_sensitivity_evidence_audit.json",
+      "sha256": "273013460915d558798426a497a1355ebe557f9a299f4ed11c4510867685bdbb",
+      "size_bytes": 2022,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18af_existing_sensitivity_evidence_audit.json",
+      "source_sha256": "273013460915d558798426a497a1355ebe557f9a299f4ed11c4510867685bdbb",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ag_seattle_soc_dwell_robustness_audit.json",
+      "sha256": "7c9ca038bd1a0837ca2b466ac09efa77ebfb33ef057a2d2e44dca7900da846bf",
+      "size_bytes": 2262,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ag_seattle_soc_dwell_robustness_audit.json",
+      "source_sha256": "7c9ca038bd1a0837ca2b466ac09efa77ebfb33ef057a2d2e44dca7900da846bf",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ah_efficiency_engine_preflight.json",
+      "sha256": "95491e40f9506c5768e82af23cc7c17d4d334210faa918a11c01e638360e7d52",
+      "size_bytes": 4342,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ah_efficiency_engine_preflight.json",
+      "source_sha256": "95491e40f9506c5768e82af23cc7c17d4d334210faa918a11c01e638360e7d52",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ai_eta080_engine_audit.json",
+      "sha256": "a37a873d1eebd3a009021ff2d7ef35a0462db47ebc0a5495111bf8800a630be3",
+      "size_bytes": 3813,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ai_eta080_engine_audit.json",
+      "source_sha256": "a37a873d1eebd3a009021ff2d7ef35a0462db47ebc0a5495111bf8800a630be3",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ai_eta090_engine_audit.json",
+      "sha256": "b6110f9198fbf515f5e44c138cff76f60e8bb245f81043e1bedfe9588d29014b",
+      "size_bytes": 3824,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ai_eta090_engine_audit.json",
+      "source_sha256": "b6110f9198fbf515f5e44c138cff76f60e8bb245f81043e1bedfe9588d29014b",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ai_eta095_engine_audit.json",
+      "sha256": "5ac86dc1f0dfe10d9b9de6c7868873f5bc7bdce796bc36771663aa951773940e",
+      "size_bytes": 3826,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ai_eta095_engine_audit.json",
+      "source_sha256": "5ac86dc1f0dfe10d9b9de6c7868873f5bc7bdce796bc36771663aa951773940e",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ai_seattle_eta_sensitivity_audit.json",
+      "sha256": "dae7520bdc32755ddce5892027756b5b09f8136c48d3dd06f71d47f33ef14f65",
+      "size_bytes": 2996,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ai_seattle_eta_sensitivity_audit.json",
+      "source_sha256": "dae7520bdc32755ddce5892027756b5b09f8136c48d3dd06f71d47f33ef14f65",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18aj_eta_robustness_independent_audit.json",
+      "sha256": "d9d66764a14fef9333e4bd8c224f80a060c112e85f75074ad0ebfdb3f4d2f0bc",
+      "size_bytes": 1988,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18aj_eta_robustness_independent_audit.json",
+      "source_sha256": "d9d66764a14fef9333e4bd8c224f80a060c112e85f75074ad0ebfdb3f4d2f0bc",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ak_london_factor_inventory_audit.json",
+      "sha256": "9d96e1f9329fb19d5ddc20cc6f397842c9e5ef0c9ee8a4af832eae6d3216d5c3",
+      "size_bytes": 17475,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ak_london_factor_inventory_audit.json",
+      "source_sha256": "9d96e1f9329fb19d5ddc20cc6f397842c9e5ef0c9ee8a4af832eae6d3216d5c3",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18al_london14c_evidence_scope_audit.json",
+      "sha256": "389521cd43f997a5b0c22c5772182d70c3be7cddb50c609b5b71566652667c72",
+      "size_bytes": 3473,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18al_london14c_evidence_scope_audit.json",
+      "source_sha256": "389521cd43f997a5b0c22c5772182d70c3be7cddb50c609b5b71566652667c72",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18am_london14c_matched_contrasts_audit.json",
+      "sha256": "9d77d60656a24401a3b0405c7265a2fed90655b5a55cd3b0570cdb408a3c6e8d",
+      "size_bytes": 2404,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18am_london14c_matched_contrasts_audit.json",
+      "source_sha256": "9d77d60656a24401a3b0405c7265a2fed90655b5a55cd3b0570cdb408a3c6e8d",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ao_london_port_assignment_diagnostic_audit.json",
+      "sha256": "c5aee2ef4e89f3fcda2619a157a3830a84adf10a3d24aa6e69431137fb6a9523",
+      "size_bytes": 2037,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ao_london_port_assignment_diagnostic_audit.json",
+      "source_sha256": "c5aee2ef4e89f3fcda2619a157a3830a84adf10a3d24aa6e69431137fb6a9523",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ap_london_port_mask_mechanism_audit.json",
+      "sha256": "dd8427606dc73034d3a19b204133d788534766ce3179179909c90e2d3049e600",
+      "size_bytes": 1695,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ap_london_port_mask_mechanism_audit.json",
+      "source_sha256": "dd8427606dc73034d3a19b204133d788534766ce3179179909c90e2d3049e600",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18aq_london_port_station_diagnostic_audit.json",
+      "sha256": "f0b3f2abfb2c534b338c71099eb4f9b7f500c35eff158a43e61061b2b8662ffe",
+      "size_bytes": 1674,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18aq_london_port_station_diagnostic_audit.json",
+      "source_sha256": "f0b3f2abfb2c534b338c71099eb4f9b7f500c35eff158a43e61061b2b8662ffe",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18ar_four_city_evidence_release_gate.json",
+      "sha256": "79705e0ca817d29d5a0cc1bf0f5794a99f93621666c6f9d1a41659448fc943a2",
+      "size_bytes": 4193,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18ar_four_city_evidence_release_gate.json",
+      "source_sha256": "79705e0ca817d29d5a0cc1bf0f5794a99f93621666c6f9d1a41659448fc943a2",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18b_seattle_berlin_semantic_gate.json",
+      "sha256": "f593f5a717901525f9b92efcaa29f2c616357d2a017030500b4eb1cdc6d0d391",
+      "size_bytes": 30852,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18b_seattle_berlin_semantic_gate.json",
+      "source_sha256": "f593f5a717901525f9b92efcaa29f2c616357d2a017030500b4eb1cdc6d0d391",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18c_seattle_berlin_cohort_audit.json",
+      "sha256": "593d50335515e3e5f43567546633e2cd0eb0251cfb3e6a0b3195ad9349a89fbe",
+      "size_bytes": 8634,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18c_seattle_berlin_cohort_audit.json",
+      "source_sha256": "593d50335515e3e5f43567546633e2cd0eb0251cfb3e6a0b3195ad9349a89fbe",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18d_seattle_berlin_reference_audit.json",
+      "sha256": "b5707684ec3011ee7a7bd9cdb6784b2990287e4397800e9e3c2d5edae2baeed6",
+      "size_bytes": 1942,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18d_seattle_berlin_reference_audit.json",
+      "source_sha256": "b5707684ec3011ee7a7bd9cdb6784b2990287e4397800e9e3c2d5edae2baeed6",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18e_seattle_spatial_gate_audit.json",
+      "sha256": "a0e3d3a4baf01b50969988c55d31778973dfdd8e9707272216c3383cf57e094d",
+      "size_bytes": 1826,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18e_seattle_spatial_gate_audit.json",
+      "source_sha256": "a0e3d3a4baf01b50969988c55d31778973dfdd8e9707272216c3383cf57e094d",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18f_seattle_road_semantics_audit.json",
+      "sha256": "018e00484d5c43798b83fdd8d6d8f2a16dafc43ad3e4117ae47dfa16d1c3d530",
+      "size_bytes": 5614,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18f_seattle_road_semantics_audit.json",
+      "source_sha256": "018e00484d5c43798b83fdd8d6d8f2a16dafc43ad3e4117ae47dfa16d1c3d530",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18g_seattle_directed_roundtrip_audit.json",
+      "sha256": "a8620fe8b10485bf1e00a1bada6f103e183d199e755184681730675a3635079a",
+      "size_bytes": 2747,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18g_seattle_directed_roundtrip_audit.json",
+      "source_sha256": "a8620fe8b10485bf1e00a1bada6f103e183d199e755184681730675a3635079a",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18h_seattle_energy_envelope_audit.json",
+      "sha256": "48680caacb825fce0484434b0945788126fe563eac318c8d9ff16101e8717fb5",
+      "size_bytes": 2670,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18h_seattle_energy_envelope_audit.json",
+      "source_sha256": "48680caacb825fce0484434b0945788126fe563eac318c8d9ff16101e8717fb5",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18i_seattle_paired_mechanism_audit.json",
+      "sha256": "4261129e73c8527807a93eb94065d313cb137a14f1f3015b3b506ea48523c892",
+      "size_bytes": 2886,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18i_seattle_paired_mechanism_audit.json",
+      "source_sha256": "4261129e73c8527807a93eb94065d313cb137a14f1f3015b3b506ea48523c892",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18j_seattle_disruption_design_audit.json",
+      "sha256": "79b848eb6dbc0581c7f28038f74bed99d3c906f86816ac02fbc1a3493fdb187e",
+      "size_bytes": 2630,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18j_seattle_disruption_design_audit.json",
+      "source_sha256": "79b848eb6dbc0581c7f28038f74bed99d3c906f86816ac02fbc1a3493fdb187e",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18k_seattle_physical_road_mask_audit.json",
+      "sha256": "0df567162084e88abc28b14755431824b94fb2cc16d231bbf3b140241a4198c6",
+      "size_bytes": 1696,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18k_seattle_physical_road_mask_audit.json",
+      "source_sha256": "0df567162084e88abc28b14755431824b94fb2cc16d231bbf3b140241a4198c6",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18l_seattle_road_disruption_audit.json",
+      "sha256": "9e26076385276d8abf3830ee071e8d0348d21a20c82bbe19e4b26da6ad673e84",
+      "size_bytes": 8675,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18l_seattle_road_disruption_audit.json",
+      "source_sha256": "9e26076385276d8abf3830ee071e8d0348d21a20c82bbe19e4b26da6ad673e84",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18m_seattle_joint_topology_audit.json",
+      "sha256": "6523f1ca427192b6573102f55a3a3064611806d040fa14ed695aa30a09942c96",
+      "size_bytes": 2311,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18m_seattle_joint_topology_audit.json",
+      "source_sha256": "6523f1ca427192b6573102f55a3a3064611806d040fa14ed695aa30a09942c96",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18n_seattle_joint_energy_independent_audit.json",
+      "sha256": "8ec6d9d0e5bdde22df38101937688a4ac66ab44f7c7947b7baba4ba4e2a003ed",
+      "size_bytes": 1680,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18n_seattle_joint_energy_independent_audit.json",
+      "source_sha256": "8ec6d9d0e5bdde22df38101937688a4ac66ab44f7c7947b7baba4ba4e2a003ed",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18o_seattle_joint_mechanism_milestone_audit.json",
+      "sha256": "2df72e6bb1757928ea07e97c587b97d9ebebfe5c328b31ac288e7f50842605af",
+      "size_bytes": 1366,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18o_seattle_joint_mechanism_milestone_audit.json",
+      "source_sha256": "2df72e6bb1757928ea07e97c587b97d9ebebfe5c328b31ac288e7f50842605af",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18p_measured_charging_readiness_audit.json",
+      "sha256": "8894dd81ce73efff5ff832f7ec119acfeb99f8f8e28f18fcc725d6006cc4f0c0",
+      "size_bytes": 1515,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18p_measured_charging_readiness_audit.json",
+      "source_sha256": "8894dd81ce73efff5ff832f7ec119acfeb99f8f8e28f18fcc725d6006cc4f0c0",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18q_epfl_measured_15min_coverage_audit.json",
+      "sha256": "ec927e9627b9c4d9af2fd3867c673cd64717cbe579637ac58892e7691173c5b1",
+      "size_bytes": 2827,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18q_epfl_measured_15min_coverage_audit.json",
+      "source_sha256": "ec927e9627b9c4d9af2fd3867c673cd64717cbe579637ac58892e7691173c5b1",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18r_seattle_measured_window_completion_audit.json",
+      "sha256": "056c65e21b49ef1919660aeef375db2418f95ed4d9b406ecba6ce26c182b088c",
+      "size_bytes": 3800,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18r_seattle_measured_window_completion_audit.json",
+      "source_sha256": "056c65e21b49ef1919660aeef375db2418f95ed4d9b406ecba6ce26c182b088c",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18s_seattle_measured_completion_independent_audit.json",
+      "sha256": "578ace98cdcc8dc75b53334bb6281649d5a7078455ea51aa275e9d8305efd06c",
+      "size_bytes": 1484,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18s_seattle_measured_completion_independent_audit.json",
+      "source_sha256": "578ace98cdcc8dc75b53334bb6281649d5a7078455ea51aa275e9d8305efd06c",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18t_seattle_manuscript_version_gate_audit.json",
+      "sha256": "081ae6a423743c88b414d14c07507dffa32beafcbe17b7bd61f1175467105162",
+      "size_bytes": 1832,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18t_seattle_manuscript_version_gate_audit.json",
+      "source_sha256": "081ae6a423743c88b414d14c07507dffa32beafcbe17b7bd61f1175467105162",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18u_four_city_and_manuscript_readiness_audit.json",
+      "sha256": "fbddf1e25118304b9136f8a6a74bc027eb23c97ea9caeec43102494e08d800fc",
+      "size_bytes": 9162,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18u_four_city_and_manuscript_readiness_audit.json",
+      "source_sha256": "fbddf1e25118304b9136f8a6a74bc027eb23c97ea9caeec43102494e08d800fc",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18v2_london_actual_schema_reconciliation_audit.json",
+      "sha256": "ceec9b483b1dcd5633e750a4fcd0c158faec5e4c8d66a24c4726bc915ed2e7e3",
+      "size_bytes": 2604,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18v2_london_actual_schema_reconciliation_audit.json",
+      "source_sha256": "ceec9b483b1dcd5633e750a4fcd0c158faec5e4c8d66a24c4726bc915ed2e7e3",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18w_berlin_source_preflight_audit.json",
+      "sha256": "51e6f38ee52b4e62be4166e3e46aa05a0e9ae539758b232349d43681d22a280c",
+      "size_bytes": 21148,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18w_berlin_source_preflight_audit.json",
+      "source_sha256": "51e6f38ee52b4e62be4166e3e46aa05a0e9ae539758b232349d43681d22a280c",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18x_berlin_fast_registry_site_loss_audit.json",
+      "sha256": "9074300a401aa370a112f9dcca4c459bd4853c04203f8fc59579dcb632325cd6",
+      "size_bytes": 1566,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18x_berlin_fast_registry_site_loss_audit.json",
+      "source_sha256": "9074300a401aa370a112f9dcca4c459bd4853c04203f8fc59579dcb632325cd6",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18y_berlin_joint_road_registry_loss_pilot_audit.json",
+      "sha256": "2fdbc2c81cde47f4a7898f02e99f9932d81f85df86fecfa9b4babd07c4b86f41",
+      "size_bytes": 1573,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18y_berlin_joint_road_registry_loss_pilot_audit.json",
+      "source_sha256": "2fdbc2c81cde47f4a7898f02e99f9932d81f85df86fecfa9b4babd07c4b86f41",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage18z_berlin_joint_independent_audit.json",
+      "sha256": "3fbd9fd56bea950af8ab284e0a4db9569ff75cf90f4d439901b34c9982ad9b93",
+      "size_bytes": 1248,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage18z_berlin_joint_independent_audit.json",
+      "source_sha256": "3fbd9fd56bea950af8ab284e0a4db9569ff75cf90f4d439901b34c9982ad9b93",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19a_epfl_cohort_source_preflight.json",
+      "sha256": "12105254646df3f81bc93aad6e07d24ca23525f94b874f5f9ef4688d9d2003ba",
+      "size_bytes": 9537,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19a_epfl_cohort_source_preflight.json",
+      "source_sha256": "12105254646df3f81bc93aad6e07d24ca23525f94b874f5f9ef4688d9d2003ba",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19b_epfl_cohort_reconciliation_audit.json",
+      "sha256": "a2bc0c6176841f54c9c451ca58848c531d4a68f4d9d74416ad5f9359ce4fe9ee",
+      "size_bytes": 17430,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19b_epfl_cohort_reconciliation_audit.json",
+      "source_sha256": "a2bc0c6176841f54c9c451ca58848c531d4a68f4d9d74416ad5f9359ce4fe9ee",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19c_epfl_distribution_lineage_audit.json",
+      "sha256": "2fb9171afc6c4ef3ada2e8b20dff88115b02e2595d4cfc700818311d6f233309",
+      "size_bytes": 55107,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19c_epfl_distribution_lineage_audit.json",
+      "source_sha256": "2fb9171afc6c4ef3ada2e8b20dff88115b02e2595d4cfc700818311d6f233309",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19d_epfl_session_join_audit.json",
+      "sha256": "89fb4c15269f089b9c80a07fa4a0c563e859463f9ce3efece108c02a9b606275",
+      "size_bytes": 2420,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19d_epfl_session_join_audit.json",
+      "source_sha256": "89fb4c15269f089b9c80a07fa4a0c563e859463f9ce3efece108c02a9b606275",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19e_epfl_timestamp_preflight_audit.json",
+      "sha256": "193cedda28da7d111384e24e947c36095dcd9c4bd0a57dae1cadf905b7508194",
+      "size_bytes": 28596,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19e_epfl_timestamp_preflight_audit.json",
+      "source_sha256": "193cedda28da7d111384e24e947c36095dcd9c4bd0a57dae1cadf905b7508194",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19f_same_window_replay_audit.json",
+      "sha256": "e95dc94d715e9fc6503aefada564f916744d8c39258116f22b3cd81bf4777cb3",
+      "size_bytes": 2263,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19f_same_window_replay_audit.json",
+      "source_sha256": "e95dc94d715e9fc6503aefada564f916744d8c39258116f22b3cd81bf4777cb3",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19g_london_first_window_and_seattle_overlap_audit.json",
+      "sha256": "c984eeb929450ff7e95eb1eba8d5b6532ea0adc66410b0d2a816019bb44c172a",
+      "size_bytes": 1780,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19g_london_first_window_and_seattle_overlap_audit.json",
+      "source_sha256": "c984eeb929450ff7e95eb1eba8d5b6532ea0adc66410b0d2a816019bb44c172a",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19h_first_window_gate_decomposition_audit.json",
+      "sha256": "0ad8764874d2d336d13db8bd4618bb287551067c9bba4e51005bb49e6a2bf454",
+      "size_bytes": 2532,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19h_first_window_gate_decomposition_audit.json",
+      "source_sha256": "0ad8764874d2d336d13db8bd4618bb287551067c9bba4e51005bb49e6a2bf454",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19i_energy_threshold_screen.csv",
+      "sha256": "38645cd473f91bea125709e3bb958d9080740162ae5d5384684f545332bec3fb",
+      "size_bytes": 3388,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage19i_energy_threshold_screen.csv",
+      "source_sha256": "38645cd473f91bea125709e3bb958d9080740162ae5d5384684f545332bec3fb",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19i_energy_threshold_screen_audit.json",
+      "sha256": "e8c1885aaeade5d5ac6dafddd9854d9c6208857342f33a35485f17f3ed60b7eb",
+      "size_bytes": 7373,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19i_energy_threshold_screen_audit.json",
+      "source_sha256": "e8c1885aaeade5d5ac6dafddd9854d9c6208857342f33a35485f17f3ed60b7eb",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19j_real_mission_replay_contract.json",
+      "sha256": "dc628c104d2a74d3597516232868a57f3fc9ed1522ebdba26aea89f752ca83bb",
+      "size_bytes": 25734,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19j_real_mission_replay_contract.json",
+      "source_sha256": "dc628c104d2a74d3597516232868a57f3fc9ed1522ebdba26aea89f752ca83bb",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19k_event_level_physics_contract.json",
+      "sha256": "6f9d9ca0dc4e0dc932b1b6fefc444f4e214cd2ca4a11a50365acf0d6ae2f06ac",
+      "size_bytes": 38166,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19k_event_level_physics_contract.json",
+      "source_sha256": "6f9d9ca0dc4e0dc932b1b6fefc444f4e214cd2ca4a11a50365acf0d6ae2f06ac",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19l_seattle_holdout_paired_scenario_summary.csv",
+      "sha256": "07038cd112f74fc212a725d76ff501601b91187583e113e78edc5e58730977b3",
+      "size_bytes": 311724,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage19l_seattle_holdout_paired_scenario_summary.csv",
+      "source_sha256": "07038cd112f74fc212a725d76ff501601b91187583e113e78edc5e58730977b3",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19l_seattle_paired_mission_replay_audit.json",
+      "sha256": "01cbfd9959fa9084ad6782dff276f45e23b6c61fda742f23149bc3e6f48eb696",
+      "size_bytes": 5521,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19l_seattle_paired_mission_replay_audit.json",
+      "source_sha256": "01cbfd9959fa9084ad6782dff276f45e23b6c61fda742f23149bc3e6f48eb696",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19m_false_safe_case_and_reference_sensitivity_audit.json",
+      "sha256": "4500c4dd097b1780ef8f4d9fd50fd0379cf1bcedf25f3c709978f9cb931a15cb",
+      "size_bytes": 1904,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19m_false_safe_case_and_reference_sensitivity_audit.json",
+      "source_sha256": "4500c4dd097b1780ef8f4d9fd50fd0379cf1bcedf25f3c709978f9cb931a15cb",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19m_profile_soc_dwell_holdout_strata.csv",
+      "sha256": "9ca00e3aa0a6ff613f139cea9d620f61c8a385c4cfdbb6f266e25191a90d540f",
+      "size_bytes": 1552,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage19m_profile_soc_dwell_holdout_strata.csv",
+      "source_sha256": "9ca00e3aa0a6ff613f139cea9d620f61c8a385c4cfdbb6f266e25191a90d540f",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19n_eta_quantile_margin_sensitivity.csv",
+      "sha256": "4d9fcc2f575e8f392cdbf672af09bcf0cb9ce0c24722ceb8a9d4012690cba237",
+      "size_bytes": 2376,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage19n_eta_quantile_margin_sensitivity.csv",
+      "source_sha256": "4d9fcc2f575e8f392cdbf672af09bcf0cb9ce0c24722ceb8a9d4012690cba237",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage19n_seattle_false_safe_robustness_audit.json",
+      "sha256": "48645a081cb4b4a901e28ba9b13748a867691f976aced181e32706dc7399f19b",
+      "size_bytes": 26694,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage19n_seattle_false_safe_robustness_audit.json",
+      "source_sha256": "48645a081cb4b4a901e28ba9b13748a867691f976aced181e32706dc7399f19b",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20a_london_one_vs_two_port_pair_audit.json",
+      "sha256": "938bed912353724f7b07f70b022839c735fa669615f646c6b9e4e03e5592fe46",
+      "size_bytes": 11046,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage20a_london_one_vs_two_port_pair_audit.json",
+      "source_sha256": "938bed912353724f7b07f70b022839c735fa669615f646c6b9e4e03e5592fe46",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20b_london_assignment_switch_audit.json",
+      "sha256": "7bfebfac10fe4c6ddba0728415e4f14d97c7f8a1fc37cd25aea4a4e6272d94df",
+      "size_bytes": 5852,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage20b_london_assignment_switch_audit.json",
+      "source_sha256": "7bfebfac10fe4c6ddba0728415e4f14d97c7f8a1fc37cd25aea4a4e6272d94df",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20c_london_site_identity_mechanism_audit.json",
+      "sha256": "558314f786670595a7985ef7616f8d54f059aa65faeac7286d2eca9f0a8e8829",
+      "size_bytes": 37494,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage20c_london_site_identity_mechanism_audit.json",
+      "source_sha256": "558314f786670595a7985ef7616f8d54f059aa65faeac7286d2eca9f0a8e8829",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20e_london_protected_second_port_audit.json",
+      "sha256": "9bc7b7d903e521d4788bce081148c78079dcd9899273b54cb066f999de4e072d",
+      "size_bytes": 20958,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage20e_london_protected_second_port_audit.json",
+      "source_sha256": "9bc7b7d903e521d4788bce081148c78079dcd9899273b54cb066f999de4e072d",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20f_london_holdout_policy_comparison.csv",
+      "sha256": "fcb57364da3c7443a2c97a451030ae8575d2f865a4a76e3854b5d5cf74495406",
+      "size_bytes": 1837207,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage20f_london_holdout_policy_comparison.csv",
+      "source_sha256": "fcb57364da3c7443a2c97a451030ae8575d2f865a4a76e3854b5d5cf74495406",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20f_london_mask_train_policy_selection.csv",
+      "sha256": "ddf931881afb6c0d783e0179058b317cddfb38fbe92ebe7a9c7872223aa5bbd1",
+      "size_bytes": 6640,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage20f_london_mask_train_policy_selection.csv",
+      "source_sha256": "ddf931881afb6c0d783e0179058b317cddfb38fbe92ebe7a9c7872223aa5bbd1",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20f_london_train_selected_policy_holdout_audit.json",
+      "sha256": "00cd543cbe7bdd7875f340399a76dcaf23a22d7914f39f4761768b9893df9a8f",
+      "size_bytes": 8376,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage20f_london_train_selected_policy_holdout_audit.json",
+      "source_sha256": "00cd543cbe7bdd7875f340399a76dcaf23a22d7914f39f4761768b9893df9a8f",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20g_london_unit_corrected_protected_policy.csv",
+      "sha256": "8b3a20ec3d635b0ab10aa5a1984f0f6cfd3433e9409eee69e4807d8eb6bdf228",
+      "size_bytes": 4177143,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage20g_london_unit_corrected_protected_policy.csv",
+      "source_sha256": "8b3a20ec3d635b0ab10aa5a1984f0f6cfd3433e9409eee69e4807d8eb6bdf228",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20g_london_unit_corrected_protected_policy_audit.json",
+      "sha256": "1d4d364689328c8dd6fb5460efb875609c906351f30632aedcc5c5145b864b5f",
+      "size_bytes": 18452,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage20g_london_unit_corrected_protected_policy_audit.json",
+      "source_sha256": "1d4d364689328c8dd6fb5460efb875609c906351f30632aedcc5c5145b864b5f",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20h_london_full_survivor_mask_summary.csv",
+      "sha256": "68e9c2d1f91e01bc44cc0c1947fbb0fc40ec106186fa001245cf12d4b5437d03",
+      "size_bytes": 2854,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage20h_london_full_survivor_mask_summary.csv",
+      "source_sha256": "68e9c2d1f91e01bc44cc0c1947fbb0fc40ec106186fa001245cf12d4b5437d03",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20h_london_full_survivor_protected_audit.json",
+      "sha256": "fa0f4d661ea644f5719b0aaae91045a4cbfbf4f12d6173025ce1d328c358c9fc",
+      "size_bytes": 3722,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage20h_london_full_survivor_protected_audit.json",
+      "source_sha256": "fa0f4d661ea644f5719b0aaae91045a4cbfbf4f12d6173025ce1d328c358c9fc",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20h_london_full_survivor_protected_policy.csv",
+      "sha256": "8ee66893a229c712f846a1cb0a985ed7ac700d27e7fa1b51b78299d8c62ed8fc",
+      "size_bytes": 2800336,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage20h_london_full_survivor_protected_policy.csv",
+      "source_sha256": "8ee66893a229c712f846a1cb0a985ed7ac700d27e7fa1b51b78299d8c62ed8fc",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20i_london_five_selected_mask_profiles.csv",
+      "sha256": "f355a2e14da54caa10198773037272894ae6e43a6fbec3d81f8dc10fdf80f0d8",
+      "size_bytes": 896,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage20i_london_five_selected_mask_profiles.csv",
+      "source_sha256": "f355a2e14da54caa10198773037272894ae6e43a6fbec3d81f8dc10fdf80f0d8",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20i_london_hybrid_policy_holdout_explanation_audit.json",
+      "sha256": "b42a30931f0ff3a9275e16a0fbf209641b0da6347b87604c56f198b4ba869f81",
+      "size_bytes": 6259,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage20i_london_hybrid_policy_holdout_explanation_audit.json",
+      "source_sha256": "b42a30931f0ff3a9275e16a0fbf209641b0da6347b87604c56f198b4ba869f81",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage20i_london_mask_profile_policy_scores.csv",
+      "sha256": "e97ac1f3efd509f412a70c4b4cc912ea9dc6d215db2e9396eec98b4fe4e11cf7",
+      "size_bytes": 21976,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage20i_london_mask_profile_policy_scores.csv",
+      "source_sha256": "e97ac1f3efd509f412a70c4b4cc912ea9dc6d215db2e9396eec98b4fe4e11cf7",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage21a_sf_berlin_evidence_inventory_audit.json",
+      "sha256": "1ff8624a48c2a94f8df8014429d9a8b9002d9cfb718a2d7a0b08b9208a007bb2",
+      "size_bytes": 135754,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage21a_sf_berlin_evidence_inventory_audit.json",
+      "source_sha256": "1ff8624a48c2a94f8df8014429d9a8b9002d9cfb718a2d7a0b08b9208a007bb2",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage21b_berlin_joint_scenario_endpoint_audit.csv",
+      "sha256": "3ff6d00afbf0a90fc61ce7e8c0ff4b28bb77846b4be30f362167232efb720b65",
+      "size_bytes": 4444,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage21b_berlin_joint_scenario_endpoint_audit.csv",
+      "source_sha256": "3ff6d00afbf0a90fc61ce7e8c0ff4b28bb77846b4be30f362167232efb720b65",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage21b_sf_berlin_existing_experiment_validation_audit.json",
+      "sha256": "a591379940b333ef97357b02e92d164243af1a8d30f6a0d1eb92aad9368e4d03",
+      "size_bytes": 3650,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage21b_sf_berlin_existing_experiment_validation_audit.json",
+      "source_sha256": "a591379940b333ef97357b02e92d164243af1a8d30f6a0d1eb92aad9368e4d03",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage21b_sf_joint_scenario_endpoint_audit.csv",
+      "sha256": "ab0f54f5914b6930110fc6dcb1429ee79ca292d7c957feb824e239fc839da516",
+      "size_bytes": 23308,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage21b_sf_joint_scenario_endpoint_audit.csv",
+      "source_sha256": "ab0f54f5914b6930110fc6dcb1429ee79ca292d7c957feb824e239fc839da516",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage21c_berlin_interaction_signs.csv",
+      "sha256": "258f7811c62acd86b284f4a82c2cdeba63adaa5ca8bb97131cb271d156fe7f50",
+      "size_bytes": 1000,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage21c_berlin_interaction_signs.csv",
+      "source_sha256": "258f7811c62acd86b284f4a82c2cdeba63adaa5ca8bb97131cb271d156fe7f50",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage21c_four_city_evidence_matrix.csv",
+      "sha256": "834d36030ebd7cf31b016e5d5f731cffd8d3fd5dced17a53b830b72285ef3a0f",
+      "size_bytes": 1365,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage21c_four_city_evidence_matrix.csv",
+      "source_sha256": "834d36030ebd7cf31b016e5d5f731cffd8d3fd5dced17a53b830b72285ef3a0f",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage21c_four_city_separate_estimands_evidence_audit.json",
+      "sha256": "f1bb46c8d0d89fec3102b6fd261016bc433de65278a433d7d4d27ef203539146",
+      "size_bytes": 3014,
+      "role": "scientific-audit",
+      "source_path": "results/tables/stage21c_four_city_separate_estimands_evidence_audit.json",
+      "source_sha256": "f1bb46c8d0d89fec3102b6fd261016bc433de65278a433d7d4d27ef203539146",
+      "modified_for_portability": false
+    },
+    {
+      "path": "results/tables/stage21c_sf_joint_scenario_class_counts.csv",
+      "sha256": "e9527890f6cc801977694492626a9b62affadef1631de77d76df354c8f2a4aa3",
+      "size_bytes": 397,
+      "role": "selected-model-summary",
+      "source_path": "results/tables/stage21c_sf_joint_scenario_class_counts.csv",
+      "source_sha256": "e9527890f6cc801977694492626a9b62affadef1631de77d76df354c8f2a4aa3",
+      "modified_for_portability": false
+    },
+    {
+      "path": "src/01_berlin_monthly_audit.py",
+      "sha256": "499a84b4b68bb317488e2c0f646b8d673ed898770f7534f37415c187d922eab3",
+      "size_bytes": 5369,
+      "role": "research-code",
+      "source_path": "src/01_berlin_monthly_audit.py",
+      "source_sha256": "499a84b4b68bb317488e2c0f646b8d673ed898770f7534f37415c187d922eab3",
+      "modified_for_portability": false
+    },
+    {
+      "path": "src/02_london_source_audit.py",
+      "sha256": "4e3ad6b18412c23f5d0ffff17803c0c82926f781d1db9201b3b322e38965e4aa",
+      "size_bytes": 7382,
+      "role": "research-code",
+      "source_path": "src/02_london_source_audit.py",
+      "source_sha256": "4e3ad6b18412c23f5d0ffff17803c0c82926f781d1db9201b3b322e38965e4aa",
+      "modified_for_portability": false
+    },
+    {
+      "path": "src/03_london_detailed_audit.py",
+      "sha256": "5a40b9404205893922d027420436ee360b1cc4ae46c510e14e943d34b5dced3f",
+      "size_bytes": 9536,
+      "role": "research-code",
+      "source_path": "src/03_london_detailed_audit.py",
+      "source_sha256": "0f458457314fcf4d3a4dde466aa5170fcc734f9939be89e72e91183f9bd5e366",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/04_london_linkage_quality_audit.py",
+      "sha256": "22dbffb629eaa9adbfeae4a45c8dba433f6b1656b02cd81825268daf3d85680f",
+      "size_bytes": 13123,
+      "role": "research-code",
+      "source_path": "src/04_london_linkage_quality_audit.py",
+      "source_sha256": "f721381b6e576f88cb7ae082db29ffed6835a2fcbc5d34885ca5749069106efb",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/05_london_relational_build.py",
+      "sha256": "ffca790670c9232634960a7f9b5c200588da040456af4189715389bf37071365",
+      "size_bytes": 18095,
+      "role": "research-code",
+      "source_path": "src/05_london_relational_build.py",
+      "source_sha256": "e7c08895ce8a251a81e12afd978261c4eec214d415414456f923c384e18306a7",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/06_london_spatial_readiness.py",
+      "sha256": "c51015e4bfdc3f2f7e8892eafc08cfbb8022a8a9f024178aba2184fcb60eadb9",
+      "size_bytes": 13753,
+      "role": "research-code",
+      "source_path": "src/06_london_spatial_readiness.py",
+      "source_sha256": "744809a3f4f703a05104964ffd50c9f190ce189efbd26da151c084a9a67f2973",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/cities/stage10b_london_graph.py",
+      "sha256": "346dc5e41ecff0bf83eb55ded24de5f0df321a39a98279f8947a0a18be5b72b3",
+      "size_bytes": 15323,
+      "role": "research-code",
+      "source_path": "src/cities/stage10b_london_graph.py",
+      "source_sha256": "5da24924b7c2b2832cdf8333dba3c8404eb88536a80fec99b9f9549680d57962",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/cities/stage10c_graphs.py",
+      "sha256": "9f8267da42468180a2311a9b4b7e650ac18d7a4a0a476b7c77796c179c55e75d",
+      "size_bytes": 21215,
+      "role": "research-code",
+      "source_path": "src/cities/stage10c_graphs.py",
+      "source_sha256": "a06fdca5b0fe8757c0fc9ff6f8dd2670ec2448ecfb7b4d6acb2bed4e564843c1",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/cities/stage10d_charger_snap.py",
+      "sha256": "4bb4672e16f53f5509090eb366b14bb5f15fda1a9069bc075b43092797aa525f",
+      "size_bytes": 18815,
+      "role": "research-code",
+      "source_path": "src/cities/stage10d_charger_snap.py",
+      "source_sha256": "936355ce6b97488657a28babf505ff8fcc270997b731614f85eae9db4d69b24a",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/cities/stage10e_london_incident_pilot.py",
+      "sha256": "adeb4a6756761d715cc047dd982d1b0c241b3f0c219a41c393f63a6e278962fc",
+      "size_bytes": 25256,
+      "role": "research-code",
+      "source_path": "src/cities/stage10e_london_incident_pilot.py",
+      "source_sha256": "c8fb413fd67d81d5b7dba01955caddff60ef5b94a80daefc9930dda80efc3331",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/cities/stage10f_london_temporal_validation.py",
+      "sha256": "430ded1d0bfe2a6445e51d770849fa3870d4f54cf2f4d1db39fa63d2dd3f6339",
+      "size_bytes": 18914,
+      "role": "research-code",
+      "source_path": "src/cities/stage10f_london_temporal_validation.py",
+      "source_sha256": "51170002c4dd1fe37a79c11a593990bba7213a030bf681ae6b7bdcab9129ed61",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/cities/stage10g_date_repair.py",
+      "sha256": "2b5cc7ad33fbbe7fdcec1d137573f59ba6c29545b781b6f890ea41d03049633b",
+      "size_bytes": 18322,
+      "role": "research-code",
+      "source_path": "src/cities/stage10g_date_repair.py",
+      "source_sha256": "e80d6f95d5301a473e1102c0c1bb32077b497175a327b211a9a3ce40bccb8a2e",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/figures/stage18au_english_essential_figures.py",
+      "sha256": "92c70a7e93b586caeffa7520c8556289ab083a04db1806040d3d13e25943c31b",
+      "size_bytes": 12379,
+      "role": "research-code",
+      "source_path": "src/figures/stage18au_english_essential_figures.py",
+      "source_sha256": "755d26b1b2cc9a72820e0876fcdc1db9982d35d518679f3887a1905d6466b9e7",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/figures/stage_fig14_15_sf.py",
+      "sha256": "e531335a6e62319877f2d8e16bd57b3eea4966bf9b30fb9958a6ec71d9ab5c11",
+      "size_bytes": 14785,
+      "role": "research-code",
+      "source_path": "src/figures/stage_fig14_15_sf.py",
+      "source_sha256": "e53c6401b8e1ad0b6b709b62d498efc00e15eb217515b9ef7faa2842d0f163fc",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/figures/stage_fig16_17_and_sf_inventory.py",
+      "sha256": "dd41ef4fff9745b411ac68274ebf4aecfe6315eedfb6904f6dffb6ee903893f3",
+      "size_bytes": 14153,
+      "role": "research-code",
+      "source_path": "src/figures/stage_fig16_17_and_sf_inventory.py",
+      "source_sha256": "74a1961bba6a952880a948129a4a50d6793d0acd42cb1a393083857ae5e0da2d",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage07_acquire.py",
+      "sha256": "cbfb47cf3bcb7ec18cf337aa720ff3cd03487958082671adc56b56806577edf9",
+      "size_bytes": 16531,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage07_acquire.py",
+      "source_sha256": "cbfb47cf3bcb7ec18cf337aa720ff3cd03487958082671adc56b56806577edf9",
+      "modified_for_portability": false
+    },
+    {
+      "path": "src/ingestion/stage08_charging.py",
+      "sha256": "aced13a538adb056d570e0c2375b50a468721e74ecb3e0ed909aeb35a0e89cf9",
+      "size_bytes": 14654,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage08_charging.py",
+      "source_sha256": "d0e801d12ac915c6f1e275de397d90b51eb38e65079db0872e84a7220e19f51d",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage08b_09a.py",
+      "sha256": "59939662678473a8be34abe20d154924caf27c0a2cef8ce7342d795f4947b227",
+      "size_bytes": 11863,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage08b_09a.py",
+      "source_sha256": "22ede4c88d3d940e51ce13597160a5f96911db7cdb51100e932db3603ad9836a",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage09b_energy_audit.py",
+      "sha256": "1b07ed7071f17f8d6f6b86c092c4de9e71c0f45d1d5d086c0eaa75c1d49e5140",
+      "size_bytes": 11021,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage09b_energy_audit.py",
+      "source_sha256": "4c51bc0e14905e0b51471d5f178601ca72c0c6a164f1ac998bf224e711f99177",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage09c_energy_linkage.py",
+      "sha256": "c16cfb93bd9b15a22541577e6c5ef1d6a9e0b29a6fce72ba672121bd8ff2339f",
+      "size_bytes": 18606,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage09c_energy_linkage.py",
+      "source_sha256": "cffe3ee63dfd2393d22f7a1ca203b94846243412681a35e4dfa87b5a50422dfb",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage09d_hf_epfl_diagnostic.py",
+      "sha256": "d5525ae9b4c93b224a335847b7556e8ff2c0307a37b40d29468baa1c926b28bd",
+      "size_bytes": 12139,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage09d_hf_epfl_diagnostic.py",
+      "source_sha256": "485d38cc9fdcbf06bf5bdf9d0e3d77c8099f56443538968979947822d3659937",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage09e_temporal_alignment.py",
+      "sha256": "54bfdc058c516a3ad45a4a61a19158023b517c635f9400603eae952f529af120",
+      "size_bytes": 12502,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage09e_temporal_alignment.py",
+      "source_sha256": "c4d9694eb1773d8388f5ab926d5cf96a56d8df703ae208571c17561c535bf13b",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage10a_osm_acquisition.py",
+      "sha256": "0988cc72da2221e50cea313cc2e5e5f7c85c6748464b0a6d8000ac0c126e3e51",
+      "size_bytes": 10526,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage10a_osm_acquisition.py",
+      "source_sha256": "6e29ec727c269697fca6a6c1ff814d8578b89b6a5ba9e2d8bd376afd19b0faad",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage11a_hazard_acquire.py",
+      "sha256": "c277a012880a08aded10a2b754ac4d0f89834224cb1f8d07f388b54dd66022ec",
+      "size_bytes": 19088,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage11a_hazard_acquire.py",
+      "source_sha256": "d2f72316fcd8a767162000f904d0944f524f97acd047120fe4f9bc0c056f29b1",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage11b_hazard_audit.py",
+      "sha256": "7b1b314c5ea461fe60b4eb3674a7add1365fc3cca3c0034f18209e6d21cfd35e",
+      "size_bytes": 19106,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage11b_hazard_audit.py",
+      "source_sha256": "c371cab6277e38b6c7c221f3d8c4bf50b4908cd591c02b0600987004f14b9772",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage11c_regional_hazards.py",
+      "sha256": "6fb5453869f8590524944226a99f70387274d68890013def2fd91c74d5008269",
+      "size_bytes": 13835,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage11c_regional_hazards.py",
+      "source_sha256": "0c6fb1df2aa828eb266210e5dee52f55b488a65f3f0b74628c86254e345f64b7",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage12a_infrastructure.py",
+      "sha256": "8ccffbf88f3651596ce08d7baddb5d8346b252789bfca1069a675221de7d6923",
+      "size_bytes": 16584,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage12a_infrastructure.py",
+      "source_sha256": "80479c5d2c921420c3d5a142af82ee617a99cd4120414cfb5f242298bcd7e962",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage12b_repair_and_reliability.py",
+      "sha256": "d3f9a40fec049ee7673bab5107309837ca77e6b58b64744c14d96ee30701e4c5",
+      "size_bytes": 17761,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage12b_repair_and_reliability.py",
+      "source_sha256": "db9cfdea1ebebba1d32292d621951b174337b23909d9b2610755ec259ae49492",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/ingestion/stage12c_psps_geography.py",
+      "sha256": "190caed52cad0cbb6faeb07b1bcd4db97c764483568a077bf9118e0e96fa9b1f",
+      "size_bytes": 18335,
+      "role": "research-code",
+      "source_path": "src/ingestion/stage12c_psps_geography.py",
+      "source_sha256": "8e48d5f9b15fc065fa03754fb08e7c1ceed85c34a28b71bfce6f982635a0fccf",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage13a_london_energy.py",
+      "sha256": "c9c57b6ff9a37744140fa87669ff12f1969783c0a541e1ea9f138ade78ad8896",
+      "size_bytes": 21424,
+      "role": "research-code",
+      "source_path": "src/simulation/stage13a_london_energy.py",
+      "source_sha256": "bf5409714aa50b440e189c7a5c6004811e5f259cc4321244ade1d10293469235",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage13b_fix.py",
+      "sha256": "4f71f13cee91dfc9bf79271c2263ef26a9f7d7cd8c4c73e5ddcd54cd34f7140c",
+      "size_bytes": 3377,
+      "role": "research-code",
+      "source_path": "src/simulation/stage13b_fix.py",
+      "source_sha256": "e1a1b00915e64a1b7c6bd5f311645742decb3f387e417723b8722fffdeae637a",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage13b_measured_charge_windows.py",
+      "sha256": "fea9db014b33bbdb9292991f5c08c6946ce3208018e9db0ea07883dca854061b",
+      "size_bytes": 22752,
+      "role": "research-code",
+      "source_path": "src/simulation/stage13b_measured_charge_windows.py",
+      "source_sha256": "20882ead36d23edff52d93df617b3551d746f2ed9bdfce040abadf647c8958a7",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage13c_empirical_transfer.py",
+      "sha256": "80c8654d7023997e6a3837bd851d260495a31cf6cf4dca18a14d34dd2aa296a8",
+      "size_bytes": 27868,
+      "role": "research-code",
+      "source_path": "src/simulation/stage13c_empirical_transfer.py",
+      "source_sha256": "565dfa5649fdb0518482471a0e2261ddeebc49e5ef5d156160793aa3c9173c6e",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage14a_london_charger_access.py",
+      "sha256": "99a49808a753670b69e4b758f4459999d4ce1213ba1a65c0c4e0045fc8f35c2b",
+      "size_bytes": 24437,
+      "role": "research-code",
+      "source_path": "src/simulation/stage14a_london_charger_access.py",
+      "source_sha256": "8c4ca218cb7f2e0ced2ff9ef579c55807406bffac3d75ac6daca851164ab6933",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage14b_london_capacity.py",
+      "sha256": "b028795281d33668109bb5922f7add3b2cf34d3d600db3cffd68517a87fdd6da",
+      "size_bytes": 21800,
+      "role": "research-code",
+      "source_path": "src/simulation/stage14b_london_capacity.py",
+      "source_sha256": "4ea1e1e643feb7dcfbf62c711ce1ff0e4e48e2a59593982bfd0f57334bbbaa5c",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage14c_energy_capacity.py",
+      "sha256": "1f47fb1d0123b5e93de62cdeb30031e0cf9fc5216109f8b2038c4eefd17d42da",
+      "size_bytes": 27056,
+      "role": "research-code",
+      "source_path": "src/simulation/stage14c_energy_capacity.py",
+      "source_sha256": "0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage14d_joint_road_site.py",
+      "sha256": "f8dfa8b4e48504883e605c1d543a4ce019cfd7cd06e1fb8b28349afd071e5f4f",
+      "size_bytes": 27384,
+      "role": "research-code",
+      "source_path": "src/simulation/stage14d_joint_road_site.py",
+      "source_sha256": "4d75af53bcc8a2fd35fb36d4983a8b713ebbe3e6895a0756ded5ed531d1bef23",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage14e_joint_mission_capacity.py",
+      "sha256": "d24af6b5b68b41528ee264211b0c50d258b80171759f1dcd126d012cf4ab66ed",
+      "size_bytes": 37350,
+      "role": "research-code",
+      "source_path": "src/simulation/stage14e_joint_mission_capacity.py",
+      "source_sha256": "b10dc33281a784665615f6d1a9c4aa177bcf561aab490844b67134ae2cfa97eb",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage15a_full_london_joint.py",
+      "sha256": "ee6830ea5d9d7f35c8734ff553d61ed1a1075d9d2a5aae1cda37ee6dbde6a76c",
+      "size_bytes": 33396,
+      "role": "research-code",
+      "source_path": "src/simulation/stage15a_full_london_joint.py",
+      "source_sha256": "6e65ba0ba259f1c7c345af42427c95fe851f81d15976adaf3633261b0fc47fc6",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage15b_paired_effects.py",
+      "sha256": "52886a34fe623cc39048b029a43249b0d8194e791a474548cf2f04fa631bbc0c",
+      "size_bytes": 20509,
+      "role": "research-code",
+      "source_path": "src/simulation/stage15b_paired_effects.py",
+      "source_sha256": "4ca7c38d6cbca15cde746a879ca4e1effb0ca0188915151d21a7b937f4b3f5e6",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage15c_soc_sensitivity.py",
+      "sha256": "6dc63bfb45cb5a949a8a9f2653645ea858d2b3fd5cbda79e1eb8742c8243c318",
+      "size_bytes": 32955,
+      "role": "research-code",
+      "source_path": "src/simulation/stage15c_soc_sensitivity.py",
+      "source_sha256": "9fccfe3c43fb5bdcaafb778912ee8c9325561abd00ded6cbb51a0e7ad4d97cf2",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage15d_dispatch_routes.py",
+      "sha256": "c6a31e5ae2e44ca21acbd7893a2ffc325fb5e0df764fc3d87a3169af282a985a",
+      "size_bytes": 24667,
+      "role": "research-code",
+      "source_path": "src/simulation/stage15d_dispatch_routes.py",
+      "source_sha256": "b1b9e554cc0f74d60be2e4471818ef2e7c4d92734ed7966236526ec405793caf",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage15e_joint_dispatch_charge.py",
+      "sha256": "a47dfb64666242498b2a06d8eb28d5c653a4e3d6fa8a361258d2f8e20dc2d4d6",
+      "size_bytes": 33837,
+      "role": "research-code",
+      "source_path": "src/simulation/stage15e_joint_dispatch_charge.py",
+      "source_sha256": "1a2a87e69453d2365b4dcfc5320f78a9c96ae6a576aa46a2c29a82b6998d8c63",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage15f_paired_decomposition.py",
+      "sha256": "13eeb17f5278f5d6c07de3d14440b3e445148811a1fe43a6d166a6f9b0986c9a",
+      "size_bytes": 14935,
+      "role": "research-code",
+      "source_path": "src/simulation/stage15f_paired_decomposition.py",
+      "source_sha256": "efc86787d7d51a929def2bd89b24b77e3d46fe8994daee591c95942d861571ce",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage15g_strict_assignment_audit.py",
+      "sha256": "565654e79adb04c7ad6302210db8c06842358e712c58bd8b243a634755fb027e",
+      "size_bytes": 29311,
+      "role": "research-code",
+      "source_path": "src/simulation/stage15g_strict_assignment_audit.py",
+      "source_sha256": "061e0ea8148c337d224eeda366e59adb069e9101cc62e12007b41b0e3a51a475",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage15h_cluster_bootstrap.py",
+      "sha256": "95427b6f9b954d0db063b2eaba4016587ba09afeceadef97b5cd27bac0768aed",
+      "size_bytes": 24051,
+      "role": "research-code",
+      "source_path": "src/simulation/stage15h_cluster_bootstrap.py",
+      "source_sha256": "ab341f7e4c54472bc63b21a2341f0a0a4ba796d6d6e56b95a20a07eac561371c",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage15i_incident_cluster_robustness.py",
+      "sha256": "a834264388e9e24548bf5f00f0fce04267b26c7e985027b4be9030e117b76d2d",
+      "size_bytes": 25565,
+      "role": "research-code",
+      "source_path": "src/simulation/stage15i_incident_cluster_robustness.py",
+      "source_sha256": "478a8bc2aac65c28bad7683ab0c8b30510249552d27ce3669ff733f9dbce124f",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage16a_anchor_mask_robustness.py",
+      "sha256": "3b103a0dd601c8776444df05c21a2f9954ccc7253d1293268cf2b1ce3caa58dd",
+      "size_bytes": 38959,
+      "role": "research-code",
+      "source_path": "src/simulation/stage16a_anchor_mask_robustness.py",
+      "source_sha256": "e8d9e423a899530d033ad7b94044a19ff33efaf48274d28e5c47f16cc7efa892",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage16b_topology_mechanisms.py",
+      "sha256": "b36c8f45f178b83be4c9e6e479f628a9fcec409228b2e8302185710425da5071",
+      "size_bytes": 23166,
+      "role": "research-code",
+      "source_path": "src/simulation/stage16b_topology_mechanisms.py",
+      "source_sha256": "b8487f21838fc3457185184ae65e4200ce741585103477546d3684d5be8e1b62",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage16d_equal164_full.py",
+      "sha256": "fddcb37ddcdd5cc293a2d3280340cc33e5ec479520a4bc8e59f859f97a83594b",
+      "size_bytes": 11107,
+      "role": "research-code",
+      "source_path": "src/simulation/stage16d_equal164_full.py",
+      "source_sha256": "f3cec800468c92cfe3a19e1d0e05ec350f02c4a4fcccca0015a417d7a87138b8",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage16d_equal164_pilot.py",
+      "sha256": "e19b34f1381e162450cb2fdd6e8b68fdd59ad8cd56f4e338b905ee901d53caac",
+      "size_bytes": 21337,
+      "role": "research-code",
+      "source_path": "src/simulation/stage16d_equal164_pilot.py",
+      "source_sha256": "d3418a475ab36632f0cb5d569e82f35848e4605a4bd8531142ad988dc51fc2c4",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage16d_equal164_singlemask.py",
+      "sha256": "8e85ccaf4f3b27a9921cae3bc1d925ae6275997090ed53cf133a1d4848d45bac",
+      "size_bytes": 21714,
+      "role": "research-code",
+      "source_path": "src/simulation/stage16d_equal164_singlemask.py",
+      "source_sha256": "129c196de6bc0dd8c3101f6bb745746ca6dff62230fedb6326bbf97534360fc8",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage16e_station_cluster.py",
+      "sha256": "f983450bd1de915079bfb4f1d1cbed37a315ed41d4ec8e6854db1fc8b508138a",
+      "size_bytes": 15888,
+      "role": "research-code",
+      "source_path": "src/simulation/stage16e_station_cluster.py",
+      "source_sha256": "d0cc391f40016e831cd0858d180f60f6d8b3da316c59d29eab56bfc7fc368db6",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage16f_manuscript_audit.py",
+      "sha256": "b1dd62457f5bd26bb14129eb467bbc2680adaf83788b952e530d9573630c85e2",
+      "size_bytes": 18277,
+      "role": "research-code",
+      "source_path": "src/simulation/stage16f_manuscript_audit.py",
+      "source_sha256": "5ad579df23c239eb8a40133cf7c1ba940f69cd60a18394b255afbe7051b2320d",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage17l_sf_directed_incident_routes.py",
+      "sha256": "40107b63ad8af18c7ff6947356859ac91a8458ebf6b6f3f2c5790c5fe2b01dd2",
+      "size_bytes": 18845,
+      "role": "research-code",
+      "source_path": "src/simulation/stage17l_sf_directed_incident_routes.py",
+      "source_sha256": "684e483272161d18d1b636884e3c7e90b44de19935ce59c695dfa01caf700f38",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage17m_sf_roundtrip_geometry.py",
+      "sha256": "3bc8f99b0af4fa3f6205077ba71583f0938e6acc8bd5e3faa1a92be4de388cad",
+      "size_bytes": 19290,
+      "role": "research-code",
+      "source_path": "src/simulation/stage17m_sf_roundtrip_geometry.py",
+      "source_sha256": "350694b8a5df2762d6730ed49cf17f0c66e35548f6958b560c7b98dce7fa82e4",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage17n_sf_precharge_energy.py",
+      "sha256": "69e06c6866fffc2047a12069a72efb124801792af389923be6bb9c263dd50045",
+      "size_bytes": 19927,
+      "role": "research-code",
+      "source_path": "src/simulation/stage17n_sf_precharge_energy.py",
+      "source_sha256": "dafbdd2f1ee45386b93ee068525f26a810ba37273fca09339d0882dbb58bce8e",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage17p_sf_charge_detours.py",
+      "sha256": "f01431faa4805ed2f89b406e20b711873dd40378b8e4ea8c9dd05ff0702f1915",
+      "size_bytes": 18925,
+      "role": "research-code",
+      "source_path": "src/simulation/stage17p_sf_charge_detours.py",
+      "source_sha256": "b6d2aceb346e33dc369b04afccc9e26a7cd86a03f236d29b5463d894136af244",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage17s_sf_site_loss.py",
+      "sha256": "23ee3f4a5045413790997e440e68696652ec98f480142d6f19a1cd62f1f92808",
+      "size_bytes": 14876,
+      "role": "research-code",
+      "source_path": "src/simulation/stage17s_sf_site_loss.py",
+      "source_sha256": "a2fada10168c95812d672fc7a5238c1132c7689547a698d959e958746e943c40",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage17t_sf_joint.py",
+      "sha256": "138bdfdb9e509f9fd2cb964ab07efdc63ca1a3303f6fb39aea8657127a7f2346",
+      "size_bytes": 34783,
+      "role": "research-code",
+      "source_path": "src/simulation/stage17t_sf_joint.py",
+      "source_sha256": "e8f0b15192371ae1b1f22f76c72d068a264a9ad0992cc8e872d11777d6f29a49",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage18ai_eta080_engine_copy.py",
+      "sha256": "b09d7914891563e379da50e4f41495f8c1a774ea9234a8e7d851dd7ae63a92ee",
+      "size_bytes": 32990,
+      "role": "research-code",
+      "source_path": "src/simulation/stage18ai_eta080_engine_copy.py",
+      "source_sha256": "d11a8c6de66af6406723214933e97a90e57e50f972a479f482fd154521885c2f",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage18ai_eta090_engine_copy.py",
+      "sha256": "e1f392f08fee45ba549503d90e2b37ccc440bfe6deb6cd87cd61a3b80b9c9d23",
+      "size_bytes": 32990,
+      "role": "research-code",
+      "source_path": "src/simulation/stage18ai_eta090_engine_copy.py",
+      "source_sha256": "000a5b18ab7b786cc2ce5bb1c86b1eef666b17707aadcd90ae470331448bd996",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage18ai_eta095_engine_copy.py",
+      "sha256": "b9953fdb2eb3137a81a52eba8c27aac2ff80fe97bbc88972ad192e6ab93f4418",
+      "size_bytes": 32990,
+      "role": "research-code",
+      "source_path": "src/simulation/stage18ai_eta095_engine_copy.py",
+      "source_sha256": "3b8cd01344c1560a2a13f20c78a03765b50bf27ef2692ccdc12f199a56d5ceff",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage18g_seattle_directed_roundtrip_pilot.py",
+      "sha256": "2c9da1f039eac33cef12bf6122fcb16909516ddb9ee55147fd2706186a513ff5",
+      "size_bytes": 23466,
+      "role": "research-code",
+      "source_path": "src/simulation/stage18g_seattle_directed_roundtrip_pilot.py",
+      "source_sha256": "a67e6f0c1c40c38870ba5cf018e87dfc3c23418227153c429973d71d9ee6ce42",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage18h_seattle_energy_envelope.py",
+      "sha256": "90de302666b6e44426fad22e7965f762bb890e041363ad6126decdead37b8518",
+      "size_bytes": 20245,
+      "role": "research-code",
+      "source_path": "src/simulation/stage18h_seattle_energy_envelope.py",
+      "source_sha256": "476892e23ed981b265784101d2cc0bc4fa15189d9edd37da015da615230b4695",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage18l_seattle_road_disruption.py",
+      "sha256": "9b6b3fe00d28dc672806a96c30ff600a9024b1d327c5a6fa3bc1d74ead7759ee",
+      "size_bytes": 46015,
+      "role": "research-code",
+      "source_path": "src/simulation/stage18l_seattle_road_disruption.py",
+      "source_sha256": "973a988f63f1bba3f52ad953cb055f995a7c97736dc47dc22663febb31da7452",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage18m_seattle_joint_topology.py",
+      "sha256": "27fef764beb6cd299795e16ba1d158426377acd7b60ce49a6b658d3f9b23b3f0",
+      "size_bytes": 39772,
+      "role": "research-code",
+      "source_path": "src/simulation/stage18m_seattle_joint_topology.py",
+      "source_sha256": "3419f801c422caebb7ebdebe8fd7ed98b98f12a0a9d836b8bdafac9d336741fb",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage18r_seattle_measured_window_completion.py",
+      "sha256": "9acc0a93b9a6e0610f5f27290b53baf60e908ce69aa71909be851d245c033527",
+      "size_bytes": 32985,
+      "role": "research-code",
+      "source_path": "src/simulation/stage18r_seattle_measured_window_completion.py",
+      "source_sha256": "fdd4ef1b8a661f5b0cf900f11a81d836e80fa5d7707198c1e9f41d6dae9b0021",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage18x_berlin_fast_registry_access.py",
+      "sha256": "03f3f459d8992c28a099e2b72c7a56e288ed802e5b583a6b11ebe2a58277f6e2",
+      "size_bytes": 14606,
+      "role": "research-code",
+      "source_path": "src/simulation/stage18x_berlin_fast_registry_access.py",
+      "source_sha256": "8ffc16129d0d45a2e2f5963e17bf1bdef3207bb5f4197981903be1bd98b5171c",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/simulation/stage18y_berlin_joint_pilot.py",
+      "sha256": "3e0b2d85bf71b88a64d431c869dc9d87d53f71e97da2e0ff7df52545b9275a85",
+      "size_bytes": 17168,
+      "role": "research-code",
+      "source_path": "src/simulation/stage18y_berlin_joint_pilot.py",
+      "source_sha256": "27aafd6fa2dc4313323556e5ac3f85885aadcb896c6b4ac9e2f039be49f5eb64",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage09f_verify.py",
+      "sha256": "6ee96ecf75a86777d6c2db92645075ee653e93f59003c480155f60bc422b7354",
+      "size_bytes": 7467,
+      "role": "research-code",
+      "source_path": "src/validation/stage09f_verify.py",
+      "source_sha256": "35996c09a6185d89c04cbc2813d9ab27edd4c849cc08465b787d65793ca9da5f",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage16c_london_edge_budget_preflight.py",
+      "sha256": "ea7b5e463a3e8ef8850891b247d080a2b0282c3beb90599e190b2b469553a623",
+      "size_bytes": 10532,
+      "role": "research-code",
+      "source_path": "src/validation/stage16c_london_edge_budget_preflight.py",
+      "source_sha256": "f3cbbb7e6c62545d720144c7c7eedb06713fb922fba78d7f85a983ebd1ad8c69",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage16cb_london_equal_budget.py",
+      "sha256": "2903b4a6580b70e354c55b8af1a97195e4e1b810b247af72eee469b8f16c18aa",
+      "size_bytes": 19185,
+      "role": "research-code",
+      "source_path": "src/validation/stage16cb_london_equal_budget.py",
+      "source_sha256": "bf05e8f38c0b47d1748c84c0b4cd7faa265c7fc5740d173b75036d217d0e3e06",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage16cc_london_equal164_routes.py",
+      "sha256": "20046a3db891081945f8b6bf3c028ba68a9f4c89f64a5b22cb65498ddabc1c96",
+      "size_bytes": 25271,
+      "role": "research-code",
+      "source_path": "src/validation/stage16cc_london_equal164_routes.py",
+      "source_sha256": "053ee550a678a58a3a608bbb2a738415c928bba91292a922781c863835aca883",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage16d_input_preflight.py",
+      "sha256": "6fcaa5aeb98a0d2acae9b9931333d8b661cabbce8ac131c2ffc2c9643a5123a4",
+      "size_bytes": 3732,
+      "role": "research-code",
+      "source_path": "src/validation/stage16d_input_preflight.py",
+      "source_sha256": "0c78ad32cb8bbb2870858525bf8fbe93b7090db905f5ea30d466a1149660dcfa",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage16d_model_contract.py",
+      "sha256": "9b1c49610793986385806c5d12d5bd45972e29cd3e9281b1fbf03b3fda1a046b",
+      "size_bytes": 6720,
+      "role": "research-code",
+      "source_path": "src/validation/stage16d_model_contract.py",
+      "source_sha256": "cabfcdfe0d67d2ffbd5ada1e264fc0768bb50254a11d2f2336e728fb711975d7",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage16d_pilot_gate.py",
+      "sha256": "d3ca100b81248099683ce972437d71e391e9bb183f7437b26bf41e03fce8c97b",
+      "size_bytes": 11276,
+      "role": "research-code",
+      "source_path": "src/validation/stage16d_pilot_gate.py",
+      "source_sha256": "014fdd091a7e396bd0902785ba182143a1e2d12e09b5aaa8965f89f22f017e0e",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage16g_manuscript_bridge.py",
+      "sha256": "763b0fd466adcab10547e45bbf54d661217d38adfa6422b836b0e29e5ba24350",
+      "size_bytes": 10293,
+      "role": "research-code",
+      "source_path": "src/validation/stage16g_manuscript_bridge.py",
+      "source_sha256": "f3235f6f4a6a0074b0b1e65893fb0a8c8837dff3280e33621d1b787e4585d41e",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17a_multicity_inventory.py",
+      "sha256": "9bc07af68a9a1c481f2193871421a110e2732b54938dce6bf0ffb2a9746afcda",
+      "size_bytes": 13555,
+      "role": "research-code",
+      "source_path": "src/validation/stage17a_multicity_inventory.py",
+      "source_sha256": "9bc07af68a9a1c481f2193871421a110e2732b54938dce6bf0ffb2a9746afcda",
+      "modified_for_portability": false
+    },
+    {
+      "path": "src/validation/stage17b_multicity_readiness.py",
+      "sha256": "d5f1425c366a2045f76cd97136db826e666c6c9488b5f67775748d4cbd13acf0",
+      "size_bytes": 26798,
+      "role": "research-code",
+      "source_path": "src/validation/stage17b_multicity_readiness.py",
+      "source_sha256": "3e831b109c68df46274442c8a8e747208052175afd6e424ecb873326fc95b061",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17c_sf_geometry_dispatch_audit.py",
+      "sha256": "fc815ee08d318782e56bf5960a1c520c95a567afa8b9d4fea38163573865ba0d",
+      "size_bytes": 17714,
+      "role": "research-code",
+      "source_path": "src/validation/stage17c_sf_geometry_dispatch_audit.py",
+      "source_sha256": "cb16ef9a3d072fb69a60cb294867db9e0306c0a47ab8784022b0dbb8f2f3ee3b",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17d_sf_response_unit_structure.py",
+      "sha256": "7b190092f1629b53184850536b1cecc5283b1eac2b4d18cf4fd6eb78356fc36f",
+      "size_bytes": 13624,
+      "role": "research-code",
+      "source_path": "src/validation/stage17d_sf_response_unit_structure.py",
+      "source_sha256": "1cb88b980156ac1eed05c1bb4aedd747bab888e2fb13d7cd43c9f03f8c1a3dca",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17e_sf_canonical_cohorts.py",
+      "sha256": "d7d7fe21ea032f83d66f1af3f23dc438cfd6f4af1791c5f8150a6c5eb14f278c",
+      "size_bytes": 20923,
+      "role": "research-code",
+      "source_path": "src/validation/stage17e_sf_canonical_cohorts.py",
+      "source_sha256": "cca3c98707e37dae616472104cb8e6e7c24758aca2b3a554e27155176a8673ca",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17f_sf_timing_unit_area.py",
+      "sha256": "48d4eed211080c1f5a675567beba05aa6bc40b1a95ce984982a32fc859955ce5",
+      "size_bytes": 16254,
+      "role": "research-code",
+      "source_path": "src/validation/stage17f_sf_timing_unit_area.py",
+      "source_sha256": "b41ff076d675acc73f2241097d290cc83aa5a90b1afd2b7bb125f3b3b3ee62f2",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17g_sf_official_registry_audit.py",
+      "sha256": "5cb62379781705fab3bdecb2d531f6281673bd02bf898295f27d624859c73d14",
+      "size_bytes": 17470,
+      "role": "research-code",
+      "source_path": "src/validation/stage17g_sf_official_registry_audit.py",
+      "source_sha256": "43baf3461a00da0148574c5471830091078a32e9d97958f33cddba4192a16d2c",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17h_sf_esf4_station_geo.py",
+      "sha256": "41e30ea4c1b92dc1014a68b3a471328bcb7868878f9214b9878b82ca78381940",
+      "size_bytes": 17320,
+      "role": "research-code",
+      "source_path": "src/validation/stage17h_sf_esf4_station_geo.py",
+      "source_sha256": "e9121b7fb960ae47dea88600e3e556642f5ca1abc6ca4fb701a032fb52e92032",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17i_sf_station_road_snap.py",
+      "sha256": "10f0cbed63ed172f866096aa44ad2887035a9a19121eb3d6749bfd66e25270b9",
+      "size_bytes": 18279,
+      "role": "research-code",
+      "source_path": "src/validation/stage17i_sf_station_road_snap.py",
+      "source_sha256": "30ce27a1eab3519c9a795f15b8ca1ba07ca6c95d015edbd0796bee32f8297dae",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17j_sf_directed_graph_preflight.py",
+      "sha256": "dde7940a4484f3b61978b315034335a0ccfb9940bf7fd4af7bd8188b99743763",
+      "size_bytes": 11793,
+      "role": "research-code",
+      "source_path": "src/validation/stage17j_sf_directed_graph_preflight.py",
+      "source_sha256": "39b640d507c86f21e59c6e5752df6feddb9e9c7d0bb2d303b4af12e6aed86a67",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17k_sf_oneway_semantics.py",
+      "sha256": "d47b026c890d33a5ff9b734027ff2388085c08b686050b9cf467c1bbabb406e5",
+      "size_bytes": 10787,
+      "role": "research-code",
+      "source_path": "src/validation/stage17k_sf_oneway_semantics.py",
+      "source_sha256": "e1d86e76bfd98717199dfd16d01d76a01219acf8792d6468b0b055738eb94e4a",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17o_sf_energy_tail_chargers.py",
+      "sha256": "a327a1229e0bca3479f891ce76937212ea8f979ab6bdefeb9eef4f612f090ab5",
+      "size_bytes": 18583,
+      "role": "research-code",
+      "source_path": "src/validation/stage17o_sf_energy_tail_chargers.py",
+      "source_sha256": "4cad84465eaa813bfc3714ffda5ea9e3c85dcb6c1e8a384f9cf14add69554956",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17q_sf_charging_requirement.py",
+      "sha256": "19d0020162bf166a6d1165774c98fa2e7a683cca9da70e4ac76081c52420f782",
+      "size_bytes": 16918,
+      "role": "research-code",
+      "source_path": "src/validation/stage17q_sf_charging_requirement.py",
+      "source_sha256": "1123aaa5556f50a6e16f1dff01ce82655cb127481f49521a1ba3b3001d556d62",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17r2_sf_epfl_coverage_reanalysis.py",
+      "sha256": "9713df30de1b6bc5f801bed952bf68381fbcb7f1c9a6add2d1c3f7d963fa16a3",
+      "size_bytes": 13382,
+      "role": "research-code",
+      "source_path": "src/validation/stage17r2_sf_epfl_coverage_reanalysis.py",
+      "source_sha256": "96fb1bde4842e951e27ecccff8085fe5e58b9ee54eb6c3a607606ddaa15988e7",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage17r_sf_epfl_envelope.py",
+      "sha256": "bd8922c74bd390c2146e2c569a14eb0960d7dd063e58c55f500379aca8e0d775",
+      "size_bytes": 14621,
+      "role": "research-code",
+      "source_path": "src/validation/stage17r_sf_epfl_envelope.py",
+      "source_sha256": "fb65fb327ffe2268376ef43a02cace03fbcd6092c6e92be4f905a628eb122ef6",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18a_seattle_berlin_readiness.py",
+      "sha256": "feb7bc4a37ab7fef58eefc59645a1b8b19dc3f14d0f2b9dee6e60878014837f0",
+      "size_bytes": 14672,
+      "role": "research-code",
+      "source_path": "src/validation/stage18a_seattle_berlin_readiness.py",
+      "source_sha256": "5dbd264c2aa3d2817402d88180dead336eeb51ebd5bc8d7ad97d15ed866f5dc9",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18aa_berlin_replay.py",
+      "sha256": "794044b10ef02bbd71c999b5c1b54f84c08079fc2fd68b1fc1143a99b4bde6f4",
+      "size_bytes": 14876,
+      "role": "research-code",
+      "source_path": "src/validation/stage18aa_berlin_replay.py",
+      "source_sha256": "170f6cd6c10bb6d0eb02ddbb7c9cd80a40d17675a68cfb6b9121047c6fa2fe1c",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18ab_four_city_comparability.py",
+      "sha256": "0e781b6d090cb88d81e6bab3059299f4054e743858a6749e090f069456971108",
+      "size_bytes": 14158,
+      "role": "research-code",
+      "source_path": "src/validation/stage18ab_four_city_comparability.py",
+      "source_sha256": "857453079d749363eef6d1e7f5174e8e7e9ba6f0bec6bbfb0c9e98fd510f5b32",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18ac_four_city_mechanism_readiness.py",
+      "sha256": "89e84d4c7054a9464b4380a32daaae0913ab541940d2930b05387cb1a3812852",
+      "size_bytes": 11909,
+      "role": "research-code",
+      "source_path": "src/validation/stage18ac_four_city_mechanism_readiness.py",
+      "source_sha256": "6e6b889606df8971d371f82370588432692822b565bb584daef7796ba749a952",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18ad_four_city_figures.py",
+      "sha256": "818203539b07dbbe0a9bfaf7b8d86931becf978388566eefd6d6da63e102dc13",
+      "size_bytes": 19155,
+      "role": "research-code",
+      "source_path": "src/validation/stage18ad_four_city_figures.py",
+      "source_sha256": "b82484cdc1eaf89357611a1415aa3c7fa432060910c7a09d872894adfc50b3fc",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18ae_figure_quality.py",
+      "sha256": "e2b03d104d5dc6ff038ab9584635a9be62324afa395dba565fee0d99b47c27fa",
+      "size_bytes": 15482,
+      "role": "research-code",
+      "source_path": "src/validation/stage18ae_figure_quality.py",
+      "source_sha256": "79b3ff91c28a7a5c4d832ad79fd15026d91b5bbccb33d82d77bf37f1510b019f",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18af_sensitivity_gate.py",
+      "sha256": "8a42701fe446c80a09c65e29c1e8559435f19428b137ce40fc6ff555d24d84fe",
+      "size_bytes": 23827,
+      "role": "research-code",
+      "source_path": "src/validation/stage18af_sensitivity_gate.py",
+      "source_sha256": "e06b3cdad9517e464cde43fb311ffb84a8859d557f8810b2cfb52094656ffab4",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18ag_seattle_soc_monotonicity.py",
+      "sha256": "70e1a6a76887e83c68743ddf2a91a6cfb910b38eeffcc6320868dfd2f7fdf936",
+      "size_bytes": 15295,
+      "role": "research-code",
+      "source_path": "src/validation/stage18ag_seattle_soc_monotonicity.py",
+      "source_sha256": "9ff09ae06362727607f2a35783db85d6fa77ebe511e1cb61bea978aebdfc5da2",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18ah_efficiency_engine_preflight.py",
+      "sha256": "d6afa6f069effccef141c4ec7ef74d79687542ed91fedd4741a4eb8d34dd5440",
+      "size_bytes": 8346,
+      "role": "research-code",
+      "source_path": "src/validation/stage18ah_efficiency_engine_preflight.py",
+      "source_sha256": "ea73fe8becc9e79535dab7d8bfc4c280fbd22b989017d9dad98e79c82756a770",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18ai_seattle_efficiency_replay.py",
+      "sha256": "fb2dc1b80fae43c6aeb89836109ea9d9e245005fb2d3acbdde048a075957ba72",
+      "size_bytes": 18280,
+      "role": "research-code",
+      "source_path": "src/validation/stage18ai_seattle_efficiency_replay.py",
+      "source_sha256": "e56cc65480b01ec250b4d1a18dcc2a3281f341a7b4176ce1a726ebe79101df42",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18aj_seattle_eta_response_audit.py",
+      "sha256": "2fdaf7737a955abf51d16ca606a9380f99d6aac49d631c3abee95ca345f1b463",
+      "size_bytes": 14882,
+      "role": "research-code",
+      "source_path": "src/validation/stage18aj_seattle_eta_response_audit.py",
+      "source_sha256": "04c93dc807f110b9647004304c10f4bda9d2e1fd8e8649730eac8374418e8c5f",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18ak_london_factor_inventory.py",
+      "sha256": "967c1c0f32efdd8ffd0a817d781ac20191e8a1109a4ee2c9cb370673cc5ec7da",
+      "size_bytes": 10109,
+      "role": "research-code",
+      "source_path": "src/validation/stage18ak_london_factor_inventory.py",
+      "source_sha256": "2de48fb01950ebbe39a847ef8f6d63c1e7066f1b599c15d729c41a975ad97002",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18al_london14c_reconciliation.py",
+      "sha256": "446a07dd703fb97cdeb1369b56a1c5c894a0d9b1e520ff9aea73a5eb8a192eaa",
+      "size_bytes": 14398,
+      "role": "research-code",
+      "source_path": "src/validation/stage18al_london14c_reconciliation.py",
+      "source_sha256": "2f1797e80c3ae6065f2ef6bb1d80ff9b9fe0a7f34157484ee382c50149ae12a9",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18am_london14c_matched.py",
+      "sha256": "9aa2413887bbb38b023b530fe5061975e7b9b69c8301ec8a92a09358f72ce45d",
+      "size_bytes": 13145,
+      "role": "research-code",
+      "source_path": "src/validation/stage18am_london14c_matched.py",
+      "source_sha256": "ac361700ccf75dc679ae729e157ad38d866c1a20329e8da8e68855350abfe87a",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18ao_london_port_regression.py",
+      "sha256": "d40a16a4a2bfac863bb626fbd8baa98c9fb267b4a5addbf5b8a2a573dc8592ed",
+      "size_bytes": 14257,
+      "role": "research-code",
+      "source_path": "src/validation/stage18ao_london_port_regression.py",
+      "source_sha256": "1c931335c6fce477e4358375b52a4e1ebbc729bd15f0e7d8428fe2db8330bb5e",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18ap_london_port_mechanism.py",
+      "sha256": "ada43d4d9d9e2d5544109f0e085199bb58a392ed6937e6896d689270bcaf7133",
+      "size_bytes": 12958,
+      "role": "research-code",
+      "source_path": "src/validation/stage18ap_london_port_mechanism.py",
+      "source_sha256": "9c0c2fe9ca9f49506d0e8775d24f3ae68c4a58b2159eb367b4ebea9c7d94061b",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18aq_london_port_station_diagnostic.py",
+      "sha256": "dd2d4028fd17a1f40364eb0c717474060a02f97ff2960976944a38c064d44a4a",
+      "size_bytes": 18097,
+      "role": "research-code",
+      "source_path": "src/validation/stage18aq_london_port_station_diagnostic.py",
+      "source_sha256": "edc61c1c0fa872a7b702ecf7432bf9e866a6b0b12d46429f98c5c56404d22bc5",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18ar_evidence_lock.py",
+      "sha256": "4b97afd98c6555a072a1a4b473b8817afdd6ad9639f52b8b453d7c4f232a790d",
+      "size_bytes": 17073,
+      "role": "research-code",
+      "source_path": "src/validation/stage18ar_evidence_lock.py",
+      "source_sha256": "12bc184c213e9767c4e37ed92598faf4db6f8845fcf85af1281775ab676a3a7a",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18b_seattle_berlin_semantic_gate.py",
+      "sha256": "f866160d4513691c1f7c33ed0e7a78169514f3bf28b509274b11f10c7ba3ce14",
+      "size_bytes": 17728,
+      "role": "research-code",
+      "source_path": "src/validation/stage18b_seattle_berlin_semantic_gate.py",
+      "source_sha256": "97fdb44c0b16d56bd8528a7573c6f525b8af596ce510f778ddc8e4c9457ae5df",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18c_seattle_berlin_cohorts.py",
+      "sha256": "2d62a0daeb1049f53cc4c78adaab37a9324f0eadd5b1249e6a812c11e6f90ac5",
+      "size_bytes": 23282,
+      "role": "research-code",
+      "source_path": "src/validation/stage18c_seattle_berlin_cohorts.py",
+      "source_sha256": "c0fd4ae988d10120e3b642e49ea21ab658869109a0ad61973a1014ab4f913f59",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18d_station_reference_berlin_baseline.py",
+      "sha256": "91ff9be47c9ecde21418a249cc7745db425454e74c3f9d9ebce305a95073e020",
+      "size_bytes": 16625,
+      "role": "research-code",
+      "source_path": "src/validation/stage18d_station_reference_berlin_baseline.py",
+      "source_sha256": "7695ed2cf7c4c08e7e63731f9fb6c178788b2031a9fae3741e98db2c2954b745",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18e_seattle_station_spatial_gate.py",
+      "sha256": "43b87954dd5dbdc2a8819fdc61480679eec9d9e3419a74ef5358c5f5293ea757",
+      "size_bytes": 19720,
+      "role": "research-code",
+      "source_path": "src/validation/stage18e_seattle_station_spatial_gate.py",
+      "source_sha256": "c67bc499824060db435ba9364bc50458c1ee1288ab855d7ab5501a8e8287ea0d",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18f_seattle_road_semantics_preflight.py",
+      "sha256": "7462a0fbabb91dea67bac8139ae0478b6afb663e291633f9603ad4b68b93d39b",
+      "size_bytes": 15167,
+      "role": "research-code",
+      "source_path": "src/validation/stage18f_seattle_road_semantics_preflight.py",
+      "source_sha256": "f198cdcedc743239d59442e6732d90f4c89fb1121baeeaa9bef72c1f3baa313a",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18i_seattle_paired_soc_thresholds.py",
+      "sha256": "29ca13a11e8191e39cc5a9121ac3b6e37d3709e279cb29b2fde1d13757bf5753",
+      "size_bytes": 24423,
+      "role": "research-code",
+      "source_path": "src/validation/stage18i_seattle_paired_soc_thresholds.py",
+      "source_sha256": "04175dca4c610a27cbda595453c13cf62337ab687e00c95d46389c44699561e0",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18j_seattle_disruption_design.py",
+      "sha256": "424d218eb40e3f410fbab9f8a94c2c203480f93bc8757e9599a635eb26659e0a",
+      "size_bytes": 17939,
+      "role": "research-code",
+      "source_path": "src/validation/stage18j_seattle_disruption_design.py",
+      "source_sha256": "31a02a74841f98a19f77a2dc323441950e77a82a2b860c8a40f51b2c1acc0f65",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18k_seattle_physical_road_masks.py",
+      "sha256": "e66979fffe46e95dd5d4d8281c035dc8eee3d43f88da35f622129867cafc05cf",
+      "size_bytes": 19134,
+      "role": "research-code",
+      "source_path": "src/validation/stage18k_seattle_physical_road_masks.py",
+      "source_sha256": "c95cb0cce2e45cb6b5896229389ae3539486b8e7a93d75f57339eb822390de0f",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18n_seattle_joint_energy_audit.py",
+      "sha256": "4e8aba75db5698b75246b31dc8f7f539d46c92117fe3408cec525a234fbba7b7",
+      "size_bytes": 30428,
+      "role": "research-code",
+      "source_path": "src/validation/stage18n_seattle_joint_energy_audit.py",
+      "source_sha256": "02bf209dee4494a32495e7736e2ef45a2e51a0da36784a7ad35d93c79ec5011f",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18o_seattle_joint_manuscript_gate.py",
+      "sha256": "68c41c59e5ad728456cfab54b18781d02c9733400645a28479362d68755ce2ab",
+      "size_bytes": 20399,
+      "role": "research-code",
+      "source_path": "src/validation/stage18o_seattle_joint_manuscript_gate.py",
+      "source_sha256": "3fd2d81fb56f17b5d66ddc85940c28c06f4a2c97c2c31ff8158631ba37d7fa99",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18p_measured_charging_readiness.py",
+      "sha256": "e59f29683cca0e20170cfd622b30db064fd3fcb746f41d75943d9dfaaf053e5a",
+      "size_bytes": 13939,
+      "role": "research-code",
+      "source_path": "src/validation/stage18p_measured_charging_readiness.py",
+      "source_sha256": "710d05aa5acdb8ff27f117ade5d4ef58903b6918fd6f244aa0f076b85263a442",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18q_epfl_measured_windows.py",
+      "sha256": "99c79c8390416424ed028abe18e95b6719b99823d08669fbf7e520025fbf79a1",
+      "size_bytes": 20377,
+      "role": "research-code",
+      "source_path": "src/validation/stage18q_epfl_measured_windows.py",
+      "source_sha256": "52f9319c39d5442bba61ff4663a535ce6d22d42e00e988d4ee4131d1773d8e0a",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18s_seattle_charge_essential_validation.py",
+      "sha256": "17b436fbda67051fff8b3ef33c6433d048cf14ae1d763821a4c2b19e2dd6bebc",
+      "size_bytes": 24066,
+      "role": "research-code",
+      "source_path": "src/validation/stage18s_seattle_charge_essential_validation.py",
+      "source_sha256": "cf0dc9f8139c0759f757db0f88f5bf768cd07c31b78a64c69bc944461174c9cb",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18t_seattle_manuscript_milestone.py",
+      "sha256": "a175332b70b201485c8b7fdce821094e5dc3dd3078d490435b3048e2a1f39577",
+      "size_bytes": 23741,
+      "role": "research-code",
+      "source_path": "src/validation/stage18t_seattle_manuscript_milestone.py",
+      "source_sha256": "98e20b5c88fa6841140c1a569a3e9b65a33db8da86daf822fe8c54f2548a78c1",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18u_four_city_readiness.py",
+      "sha256": "bad414fb08abe63582154e0f30c3e0ecba7f45b6c0ca7b92ce3ea005067aa8eb",
+      "size_bytes": 14001,
+      "role": "research-code",
+      "source_path": "src/validation/stage18u_four_city_readiness.py",
+      "source_sha256": "04e173372be3d4fdafc171398cc027b6ece3cd940e7debd562f725e5cc296f51",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18v2_london_actual_schema_reconciliation.py",
+      "sha256": "fe3ada42556bc9b7926d022b9deaf1e39efd1311935e11f5b4022a0bf45b55d6",
+      "size_bytes": 21422,
+      "role": "research-code",
+      "source_path": "src/validation/stage18v2_london_actual_schema_reconciliation.py",
+      "source_sha256": "10d7d84b430c92db90e7cd166e8e45e75c79dc1fc20bd3fff937fc5f0edf7cfe",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18v_london_equal164_crosscheck.py",
+      "sha256": "495cfe2323938215e10dedf69db0e25b2ff2026ff2b0f3791bdd5153181861aa",
+      "size_bytes": 17419,
+      "role": "research-code",
+      "source_path": "src/validation/stage18v_london_equal164_crosscheck.py",
+      "source_sha256": "d0b932f10a65beedf7d7feb70b38ce5bd01ae78cdfaf810f1c393d053ccb6085",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18w_berlin_source_preflight.py",
+      "sha256": "a20292ba00acdfbe576f5367d70e1e2114117e8416b9fffc7ca3c734119ef590",
+      "size_bytes": 8578,
+      "role": "research-code",
+      "source_path": "src/validation/stage18w_berlin_source_preflight.py",
+      "source_sha256": "192dfe4cf9573d1d3742760a07fbdce220fc858669b032c6819695581a4dcab3",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage18z_berlin_joint_audit.py",
+      "sha256": "4b24bc99db84899f56d68536c3934074f5520fb406029723d5ffbd57105e7f72",
+      "size_bytes": 8183,
+      "role": "research-code",
+      "source_path": "src/validation/stage18z_berlin_joint_audit.py",
+      "source_sha256": "f7b450e5729313be441b005f680de8a6827f2e8fa60015c40910d4ace4b217b3",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19a_epfl_cohort_preflight.py",
+      "sha256": "9aa653c488e545a7c3bea06356c6cbce440b47327584218ba1b59859659811d4",
+      "size_bytes": 11839,
+      "role": "research-code",
+      "source_path": "src/validation/stage19a_epfl_cohort_preflight.py",
+      "source_sha256": "d80fa22d1027373ad47d8a70cea06433eb1f0dfa5642e56c2f03e6ccd9ff2223",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19b_epfl_source_reconciliation.py",
+      "sha256": "78d1471a1aca5925385e174db7a35650d64e909935619aa4730a6e621ac28068",
+      "size_bytes": 12404,
+      "role": "research-code",
+      "source_path": "src/validation/stage19b_epfl_source_reconciliation.py",
+      "source_sha256": "bcb3be1f0a9fea0a176f2d62df455d6d9e20e699e943815136bf7c21de2d5ad8",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19c_epfl_distribution_lineage.py",
+      "sha256": "12fb1432205ea8f400c21d184b0c38bf9032c152d84e4c58a67027a6b2ced478",
+      "size_bytes": 15749,
+      "role": "research-code",
+      "source_path": "src/validation/stage19c_epfl_distribution_lineage.py",
+      "source_sha256": "94df8c18cf85c70436a9b7014c85c1234e9f4ba03a5c61e2a39ef42f767f75bd",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19d_epfl_session_join.py",
+      "sha256": "9d60ed11d3afc7435ad0785bbea6d0a0be7f7ad73df91c7af5a576eee9a405fb",
+      "size_bytes": 13988,
+      "role": "research-code",
+      "source_path": "src/validation/stage19d_epfl_session_join.py",
+      "source_sha256": "c40a46b38e2a670dd56b537594fbbffd9152a10350e696bbc14e597cbe1b17a3",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19e_epfl_timestamp_preflight.py",
+      "sha256": "b953e38cc24da934bf67352856f08d2b2bda64a0aa15656eede64836a02b5b6a",
+      "size_bytes": 10733,
+      "role": "research-code",
+      "source_path": "src/validation/stage19e_epfl_timestamp_preflight.py",
+      "source_sha256": "a42e6f0255fdee8b7dafafe7f1cdcb33467625adcebe8cd9a1bae074e61f0531",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19f_epfl_same_window_replay.py",
+      "sha256": "22bb8787392e2fed388ee24a9bad0449abd85d4462597fc82a7e4eb46a5f4d8f",
+      "size_bytes": 19771,
+      "role": "research-code",
+      "source_path": "src/validation/stage19f_epfl_same_window_replay.py",
+      "source_sha256": "5eacba8cbf56586e72953ddbbe7b0cb93e6d98e6ae46f0e4a66b75609e42553b",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19g_london_first_window_replay.py",
+      "sha256": "c652ea91b3efe54e62d114dd27b55f5b991e5c03085e0bc3335e7d93c94b6de8",
+      "size_bytes": 17076,
+      "role": "research-code",
+      "source_path": "src/validation/stage19g_london_first_window_replay.py",
+      "source_sha256": "19fa71baf11b5bd279a8576e748d35207b0cf1539a62ec5a263a7bc30f5e87cd",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19h_first_window_gate_decomposition.py",
+      "sha256": "6730ec4745f69e387cb226fc857a02d603f0dadbade8d3aab09c2fd4c989e72f",
+      "size_bytes": 16193,
+      "role": "research-code",
+      "source_path": "src/validation/stage19h_first_window_gate_decomposition.py",
+      "source_sha256": "4732444128680d12efe9d362068a9c00f7e3bd5f286d4be3e4c264746cac0808",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19i_nominal_measured_threshold_screen.py",
+      "sha256": "3626a825c840a7cad6444f160a622e30d54a15604a2249ca7ad3a3569f526d92",
+      "size_bytes": 16464,
+      "role": "research-code",
+      "source_path": "src/validation/stage19i_nominal_measured_threshold_screen.py",
+      "source_sha256": "af9f725326f4fc509c9cde2afeac6cf46a9d4543ad791fd169e953b21e411887",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19j_real_mission_replay_contract.py",
+      "sha256": "0fa31648f870409447086c683242b71319865f47a6a804ed99143b3b40b136b2",
+      "size_bytes": 8528,
+      "role": "research-code",
+      "source_path": "src/validation/stage19j_real_mission_replay_contract.py",
+      "source_sha256": "9be23872e516a07be8574efa746737dc2cb82b6dd8e31c9016d2f04314076781",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19k_event_level_physics_contract.py",
+      "sha256": "941787e8bb60adef7975d0c13dbfaf9a32ea2076aa178b46756bb4b6f078d85d",
+      "size_bytes": 11695,
+      "role": "research-code",
+      "source_path": "src/validation/stage19k_event_level_physics_contract.py",
+      "source_sha256": "d798136e68600e5b62c3792bc01177d6b83ff0cd7395e82033e0ec66f1b565df",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19l_seattle_paired_mission_replay.py",
+      "sha256": "a31a652ab6ee03619b12c03a85ce3e24199a5ae64d5be37a0dcf08faaf33564f",
+      "size_bytes": 30179,
+      "role": "research-code",
+      "source_path": "src/validation/stage19l_seattle_paired_mission_replay.py",
+      "source_sha256": "aa176d74c2307f189deb7b3fc56b0ef6d9cbb0bd45589b9c8526636665d96169",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19m_false_safe_diagnostics.py",
+      "sha256": "562c4c560ad61f3e49f84bba0fa0e7ab166b3682e2dc2b9859e2214a6c3ff078",
+      "size_bytes": 23878,
+      "role": "research-code",
+      "source_path": "src/validation/stage19m_false_safe_diagnostics.py",
+      "source_sha256": "69a0355bb5bfe5ca1df7037c9912df5f972a45b0426e93a7d91c1788461ad003",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage19n_robustness_and_clustering.py",
+      "sha256": "2ef9ab28c5b0f1b989efdfb92f72f12fe34e0142e218657d74064bbc81d13b2e",
+      "size_bytes": 21070,
+      "role": "research-code",
+      "source_path": "src/validation/stage19n_robustness_and_clustering.py",
+      "source_sha256": "51b861dcfb30d4b46fae8370e3ded0edf1be6ca64e922863b30b00aab7b30746",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage20a_london_port_pair_diagnostics.py",
+      "sha256": "be8e70e82c8c79dcfbc6b47246645d1f0ab9303a80927af9435a9e140a04e3ab",
+      "size_bytes": 18580,
+      "role": "research-code",
+      "source_path": "src/validation/stage20a_london_port_pair_diagnostics.py",
+      "source_sha256": "79b45b1b353e9c0da75c222a6000e8fdc4082c4fced331277c375b9e46dcb8f6",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage20b_assignment_mechanism_audit.py",
+      "sha256": "9c965f598f085fbd9ff74ebf34eed97cccdd60de6783f6e047ce6072f36f05fd",
+      "size_bytes": 19261,
+      "role": "research-code",
+      "source_path": "src/validation/stage20b_assignment_mechanism_audit.py",
+      "source_sha256": "1c804973b689e50eadebb7e040dd162d136cef9430bfa8cdae231ac6976f284b",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage20c_london_site_identity_audit.py",
+      "sha256": "87a4069092269108c8a932f400f21e90cd6d4f10af016387bda7b2fe54a21172",
+      "size_bytes": 20817,
+      "role": "research-code",
+      "source_path": "src/validation/stage20c_london_site_identity_audit.py",
+      "source_sha256": "e16a9f7c0416fcbf03d3160710f5959f62bc774cd0c1307acb736da9ebaff0ee",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage20e_london_protected_port_counterfactual.py",
+      "sha256": "d06f4b9fbc6e0c163dcc6592496275433878ea7f899b4ba05945900a003b5138",
+      "size_bytes": 28076,
+      "role": "research-code",
+      "source_path": "src/validation/stage20e_london_protected_port_counterfactual.py",
+      "source_sha256": "2c2836d6122cde682a82345d30ebdc86e95ece9e173efa8609b876f1d72cd1bf",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage20f_london_train_selected_policy.py",
+      "sha256": "dbbd330fa756c38ed747521d41937198b9c7b21bdc53a764e5975397d1a710e1",
+      "size_bytes": 20228,
+      "role": "research-code",
+      "source_path": "src/validation/stage20f_london_train_selected_policy.py",
+      "source_sha256": "6e13ff3f5b0cf903ca29d70cae71e49e0afc5b6fe2ddffc4fe0a8452041ce6af",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage20g_unit_corrected_protected_policy.py",
+      "sha256": "3d270f74d3b972ac313af4111f0e6d20ec7fb5a27807602af2bf4af09bb00f8a",
+      "size_bytes": 27919,
+      "role": "research-code",
+      "source_path": "src/validation/stage20g_unit_corrected_protected_policy.py",
+      "source_sha256": "be51ff0035a5186806fb9ac7be7a0e27f7251484fe0180369f588664d504e5c5",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage20h_full_survivor.py",
+      "sha256": "fab88d18130aedee5ddcab8369e40c881b91ae56a3172c9d7aa0b2bf22e0e121",
+      "size_bytes": 25334,
+      "role": "research-code",
+      "source_path": "src/validation/stage20h_full_survivor.py",
+      "source_sha256": "36735ec85b1ea5d7f274cb69df23d087c1f00887321f6b4416440ed0c2b79b86",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage20i_london_policy_explanation.py",
+      "sha256": "d858f049eaa28f62971b6c3fdfdc2081ffac01e4afb92ca74072e95f0706f138",
+      "size_bytes": 18333,
+      "role": "research-code",
+      "source_path": "src/validation/stage20i_london_policy_explanation.py",
+      "source_sha256": "86f53fa8c8deebee9982cc837fde16779e8fa5ae6312d5e89e6cfdbb97e26390",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage21a_sf_berlin_readiness.py",
+      "sha256": "07e707cd6b97869042f762f4259b76e83a55673dfa83358211c3345de946559b",
+      "size_bytes": 12121,
+      "role": "research-code",
+      "source_path": "src/validation/stage21a_sf_berlin_readiness.py",
+      "source_sha256": "85ccfcbf0422adece0fb5ff70ea9bf6461253aa953b42f5e313b759006bd2be9",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage21b_existing_city_experiments.py",
+      "sha256": "e7b7dcbb85140a570d4378e37efdc84c9cccd8421ca1d1a9756d58573535b0d9",
+      "size_bytes": 17113,
+      "role": "research-code",
+      "source_path": "src/validation/stage21b_existing_city_experiments.py",
+      "source_sha256": "a90765b9c61f5cb26cf2c2b1c6c0c19ccc25076812a5e646ea2dbfcc71ff3890",
+      "modified_for_portability": true
+    },
+    {
+      "path": "src/validation/stage21c_four_city_evidence.py",
+      "sha256": "dc0338a9a6232b6c1cfe0f55cea1e5df7c2f4035264254ee97a74053fb5f7868",
+      "size_bytes": 17459,
+      "role": "research-code",
+      "source_path": "src/validation/stage21c_four_city_evidence.py",
+      "source_sha256": "5cd9b822f8bdbe71432f7e488e717a16f8e2823ab71c0cd6af7dd9af2cc044b6",
+      "modified_for_portability": true
+    },
+    {
+      "path": "tools/stage18as_release_inventory.py",
+      "sha256": "543b270f9c9a2ee4ee4cc8f4c5550169bef4e42d1b4d6a5b0ba6fcd276cdc359",
+      "size_bytes": 11531,
+      "role": "research-code",
+      "source_path": "tools/stage18as_release_inventory.py",
+      "source_sha256": "52a06205af34b1c0b253f40086be7c637f9dc59c4b9536096a68446c10766dde",
+      "modified_for_portability": true
+    },
+    {
+      "path": "tools/stage18at_verified_figures.py",
+      "sha256": "5c9fa7a580ca00a7e0af2db037c20fb5b9de9872f40b13abf6f5943c33047da2",
+      "size_bytes": 13885,
+      "role": "research-code",
+      "source_path": "tools/stage18at_verified_figures.py",
+      "source_sha256": "1091eabef68423f20a29002fed5e750ac3de71e5a5bed95c0d6454130d66073b",
+      "modified_for_portability": true
+    },
+    {
+      "path": "tools/verify_release.py",
+      "sha256": "c66ccc4bb50a24d2d073cea87fa19b1d62fc7eb1703d26bfda866610bceec8cc",
+      "size_bytes": 1692,
+      "role": "generated"
+    }
+  ],
+  "critical_files": [
+    "results/tables/stage19n_seattle_false_safe_robustness_audit.json",
+    "results/tables/stage20i_london_hybrid_policy_holdout_explanation_audit.json",
+    "results/tables/stage21c_four_city_evidence_matrix.csv",
+    "results/tables/stage21c_four_city_separate_estimands_evidence_audit.json",
+    "src/validation/stage19n_robustness_and_clustering.py",
+    "src/validation/stage20g_unit_corrected_protected_policy.py",
+    "src/validation/stage20i_london_policy_explanation.py",
+    "src/validation/stage21c_four_city_evidence.py"
+  ],
+  "root_substitutions": [
+    "results/tables/stage16c_london_edge_budget_source_preflight_audit.json",
+    "results/tables/stage16cb_london_equal164_closure_audit.json",
+    "results/tables/stage16cc_london_equal164_mission_route_audit.json",
+    "results/tables/stage16d_input_preflight.json",
+    "results/tables/stage16d_model_contract.json",
+    "results/tables/stage17b_four_city_readiness_audit.json",
+    "results/tables/stage17c_sf_geometry_dispatch_audit.json",
+    "results/tables/stage17d_sf_response_unit_structure_audit.json",
+    "results/tables/stage17e_sf_canonical_cohorts_audit.json",
+    "results/tables/stage17f_sf_timing_unit_area_audit.json",
+    "results/tables/stage17g_sf_station_origin_evidence_audit.json",
+    "results/tables/stage17h_sf_station_geocoding_audit.json",
+    "results/tables/stage17i_sf_station_road_snap_audit.json",
+    "results/tables/stage17j_sf_directed_graph_preflight_audit.json",
+    "results/tables/stage17k_sf_road_orientation_audit.json",
+    "results/tables/stage17l_sf_directed_incident_accessibility_audit.json",
+    "results/tables/stage17m_sf_directed_roundtrip_geometry_audit.json",
+    "results/tables/stage17n_sf_precharge_energy_feasibility_audit.json",
+    "results/tables/stage17o_sf_energy_tail_charging_source_audit.json",
+    "results/tables/stage17p_sf_charger_detour_audit.json",
+    "results/tables/stage17q_sf_charge_requirement_empirical_preflight_audit.json",
+    "results/tables/stage17r2_sf_epfl_coverage_correction_audit.json",
+    "results/tables/stage17r_sf_epfl_15min_envelope_audit.json",
+    "results/tables/stage17s_sf_dc_site_loss_sensitivity_audit.json",
+    "results/tables/stage17t_sf_joint_road_site_loss_audit.json",
+    "src/03_london_detailed_audit.py",
+    "src/04_london_linkage_quality_audit.py",
+    "src/05_london_relational_build.py",
+    "src/06_london_spatial_readiness.py",
+    "src/cities/stage10b_london_graph.py",
+    "src/cities/stage10c_graphs.py",
+    "src/cities/stage10d_charger_snap.py",
+    "src/cities/stage10e_london_incident_pilot.py",
+    "src/cities/stage10f_london_temporal_validation.py",
+    "src/cities/stage10g_date_repair.py",
+    "src/figures/stage18au_english_essential_figures.py",
+    "src/figures/stage_fig14_15_sf.py",
+    "src/figures/stage_fig16_17_and_sf_inventory.py",
+    "src/ingestion/stage08_charging.py",
+    "src/ingestion/stage08b_09a.py",
+    "src/ingestion/stage09b_energy_audit.py",
+    "src/ingestion/stage09d_hf_epfl_diagnostic.py",
+    "src/ingestion/stage09e_temporal_alignment.py",
+    "src/ingestion/stage10a_osm_acquisition.py",
+    "src/ingestion/stage11a_hazard_acquire.py",
+    "src/ingestion/stage11b_hazard_audit.py",
+    "src/ingestion/stage11c_regional_hazards.py",
+    "src/ingestion/stage12a_infrastructure.py",
+    "src/ingestion/stage12b_repair_and_reliability.py",
+    "src/ingestion/stage12c_psps_geography.py",
+    "src/simulation/stage13a_london_energy.py",
+    "src/simulation/stage13b_fix.py",
+    "src/simulation/stage13b_measured_charge_windows.py",
+    "src/simulation/stage13c_empirical_transfer.py",
+    "src/simulation/stage14a_london_charger_access.py",
+    "src/simulation/stage14b_london_capacity.py",
+    "src/simulation/stage14c_energy_capacity.py",
+    "src/simulation/stage14d_joint_road_site.py",
+    "src/simulation/stage14e_joint_mission_capacity.py",
+    "src/simulation/stage15a_full_london_joint.py",
+    "src/simulation/stage15b_paired_effects.py",
+    "src/simulation/stage15c_soc_sensitivity.py",
+    "src/simulation/stage15d_dispatch_routes.py",
+    "src/simulation/stage15e_joint_dispatch_charge.py",
+    "src/simulation/stage15f_paired_decomposition.py",
+    "src/simulation/stage15g_strict_assignment_audit.py",
+    "src/simulation/stage15h_cluster_bootstrap.py",
+    "src/simulation/stage15i_incident_cluster_robustness.py",
+    "src/simulation/stage16a_anchor_mask_robustness.py",
+    "src/simulation/stage16b_topology_mechanisms.py",
+    "src/simulation/stage16d_equal164_full.py",
+    "src/simulation/stage16d_equal164_pilot.py",
+    "src/simulation/stage16d_equal164_singlemask.py",
+    "src/simulation/stage16e_station_cluster.py",
+    "src/simulation/stage16f_manuscript_audit.py",
+    "src/simulation/stage17l_sf_directed_incident_routes.py",
+    "src/simulation/stage17m_sf_roundtrip_geometry.py",
+    "src/simulation/stage17n_sf_precharge_energy.py",
+    "src/simulation/stage17p_sf_charge_detours.py",
+    "src/simulation/stage17s_sf_site_loss.py",
+    "src/simulation/stage17t_sf_joint.py",
+    "src/simulation/stage18ai_eta080_engine_copy.py",
+    "src/simulation/stage18ai_eta090_engine_copy.py",
+    "src/simulation/stage18ai_eta095_engine_copy.py",
+    "src/simulation/stage18g_seattle_directed_roundtrip_pilot.py",
+    "src/simulation/stage18h_seattle_energy_envelope.py",
+    "src/simulation/stage18l_seattle_road_disruption.py",
+    "src/simulation/stage18m_seattle_joint_topology.py",
+    "src/simulation/stage18r_seattle_measured_window_completion.py",
+    "src/simulation/stage18x_berlin_fast_registry_access.py",
+    "src/simulation/stage18y_berlin_joint_pilot.py",
+    "src/validation/stage09f_verify.py",
+    "src/validation/stage16c_london_edge_budget_preflight.py",
+    "src/validation/stage16cb_london_equal_budget.py",
+    "src/validation/stage16cc_london_equal164_routes.py",
+    "src/validation/stage16d_input_preflight.py",
+    "src/validation/stage16d_model_contract.py",
+    "src/validation/stage16d_pilot_gate.py",
+    "src/validation/stage16g_manuscript_bridge.py",
+    "src/validation/stage17b_multicity_readiness.py",
+    "src/validation/stage17c_sf_geometry_dispatch_audit.py",
+    "src/validation/stage17d_sf_response_unit_structure.py",
+    "src/validation/stage17e_sf_canonical_cohorts.py",
+    "src/validation/stage17f_sf_timing_unit_area.py",
+    "src/validation/stage17g_sf_official_registry_audit.py",
+    "src/validation/stage17h_sf_esf4_station_geo.py",
+    "src/validation/stage17i_sf_station_road_snap.py",
+    "src/validation/stage17j_sf_directed_graph_preflight.py",
+    "src/validation/stage17k_sf_oneway_semantics.py",
+    "src/validation/stage17o_sf_energy_tail_chargers.py",
+    "src/validation/stage17q_sf_charging_requirement.py",
+    "src/validation/stage17r2_sf_epfl_coverage_reanalysis.py",
+    "src/validation/stage17r_sf_epfl_envelope.py",
+    "src/validation/stage18a_seattle_berlin_readiness.py",
+    "src/validation/stage18aa_berlin_replay.py",
+    "src/validation/stage18ab_four_city_comparability.py",
+    "src/validation/stage18ac_four_city_mechanism_readiness.py",
+    "src/validation/stage18ad_four_city_figures.py",
+    "src/validation/stage18ae_figure_quality.py",
+    "src/validation/stage18af_sensitivity_gate.py",
+    "src/validation/stage18ag_seattle_soc_monotonicity.py",
+    "src/validation/stage18ah_efficiency_engine_preflight.py",
+    "src/validation/stage18ai_seattle_efficiency_replay.py",
+    "src/validation/stage18aj_seattle_eta_response_audit.py",
+    "src/validation/stage18ak_london_factor_inventory.py",
+    "src/validation/stage18al_london14c_reconciliation.py",
+    "src/validation/stage18am_london14c_matched.py",
+    "src/validation/stage18ao_london_port_regression.py",
+    "src/validation/stage18ap_london_port_mechanism.py",
+    "src/validation/stage18aq_london_port_station_diagnostic.py",
+    "src/validation/stage18ar_evidence_lock.py",
+    "src/validation/stage18b_seattle_berlin_semantic_gate.py",
+    "src/validation/stage18c_seattle_berlin_cohorts.py",
+    "src/validation/stage18d_station_reference_berlin_baseline.py",
+    "src/validation/stage18e_seattle_station_spatial_gate.py",
+    "src/validation/stage18f_seattle_road_semantics_preflight.py",
+    "src/validation/stage18i_seattle_paired_soc_thresholds.py",
+    "src/validation/stage18j_seattle_disruption_design.py",
+    "src/validation/stage18k_seattle_physical_road_masks.py",
+    "src/validation/stage18n_seattle_joint_energy_audit.py",
+    "src/validation/stage18o_seattle_joint_manuscript_gate.py",
+    "src/validation/stage18p_measured_charging_readiness.py",
+    "src/validation/stage18q_epfl_measured_windows.py",
+    "src/validation/stage18s_seattle_charge_essential_validation.py",
+    "src/validation/stage18t_seattle_manuscript_milestone.py",
+    "src/validation/stage18u_four_city_readiness.py",
+    "src/validation/stage18v2_london_actual_schema_reconciliation.py",
+    "src/validation/stage18v_london_equal164_crosscheck.py",
+    "src/validation/stage18w_berlin_source_preflight.py",
+    "src/validation/stage18z_berlin_joint_audit.py",
+    "src/validation/stage19a_epfl_cohort_preflight.py",
+    "src/validation/stage19b_epfl_source_reconciliation.py",
+    "src/validation/stage19c_epfl_distribution_lineage.py",
+    "src/validation/stage19d_epfl_session_join.py",
+    "src/validation/stage19e_epfl_timestamp_preflight.py",
+    "src/validation/stage19f_epfl_same_window_replay.py",
+    "src/validation/stage19g_london_first_window_replay.py",
+    "src/validation/stage19h_first_window_gate_decomposition.py",
+    "src/validation/stage19i_nominal_measured_threshold_screen.py",
+    "src/validation/stage19j_real_mission_replay_contract.py",
+    "src/validation/stage19k_event_level_physics_contract.py",
+    "src/validation/stage19l_seattle_paired_mission_replay.py",
+    "src/validation/stage19m_false_safe_diagnostics.py",
+    "src/validation/stage19n_robustness_and_clustering.py",
+    "src/validation/stage20a_london_port_pair_diagnostics.py",
+    "src/validation/stage20b_assignment_mechanism_audit.py",
+    "src/validation/stage20c_london_site_identity_audit.py",
+    "src/validation/stage20e_london_protected_port_counterfactual.py",
+    "src/validation/stage20f_london_train_selected_policy.py",
+    "src/validation/stage20g_unit_corrected_protected_policy.py",
+    "src/validation/stage20h_full_survivor.py",
+    "src/validation/stage20i_london_policy_explanation.py",
+    "src/validation/stage21a_sf_berlin_readiness.py",
+    "src/validation/stage21b_existing_city_experiments.py",
+    "src/validation/stage21c_four_city_evidence.py",
+    "tools/stage18as_release_inventory.py",
+    "tools/stage18at_verified_figures.py"
+  ],
+  "other_home_path_redactions": [
+    {
+      "path": "src/ingestion/stage09c_energy_linkage.py",
+      "occurrences": 1
+    }
+  ],
+  "warnings": [
+    "Local home path redacted in src/ingestion/stage09c_energy_linkage.py (1 reference(s)); check before attempting to run that stage"
+  ],
+  "validation": {
+    "syntax": "passed",
+    "external_input_replay": "not performed",
+    "field_validation": "not performed"
+  }
+}

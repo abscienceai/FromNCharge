@@ -1,0 +1,223 @@
+{
+  "field_ev_outcomes_observed": false,
+  "holdout_by_loss_level": [
+    {
+      "loss_fraction": 0.0,
+      "loss_unit": "record",
+      "sum_holdout_row_oracle_upper_bound": 292225,
+      "sum_one_port": 292184,
+      "sum_protected_two": 292184,
+      "sum_reoptimized_two": 292225,
+      "sum_train_selected_mask": 292225,
+      "sum_train_selected_mask_profile": 292225
+    },
+    {
+      "loss_fraction": 0.25,
+      "loss_unit": "record",
+      "sum_holdout_row_oracle_upper_bound": 2918066,
+      "sum_one_port": 2915399,
+      "sum_protected_two": 2915399,
+      "sum_reoptimized_two": 2918066,
+      "sum_train_selected_mask": 2918066,
+      "sum_train_selected_mask_profile": 2918066
+    },
+    {
+      "loss_fraction": 0.5,
+      "loss_unit": "record",
+      "sum_holdout_row_oracle_upper_bound": 2912865,
+      "sum_one_port": 2908175,
+      "sum_protected_two": 2908205,
+      "sum_reoptimized_two": 2912835,
+      "sum_train_selected_mask": 2912835,
+      "sum_train_selected_mask_profile": 2912835
+    },
+    {
+      "loss_fraction": 0.75,
+      "loss_unit": "record",
+      "sum_holdout_row_oracle_upper_bound": 2896853,
+      "sum_one_port": 2892325,
+      "sum_protected_two": 2892437,
+      "sum_reoptimized_two": 2896741,
+      "sum_train_selected_mask": 2896741,
+      "sum_train_selected_mask_profile": 2896741
+    },
+    {
+      "loss_fraction": 0.9,
+      "loss_unit": "record",
+      "sum_holdout_row_oracle_upper_bound": 2866784,
+      "sum_one_port": 2863206,
+      "sum_protected_two": 2863571,
+      "sum_reoptimized_two": 2866519,
+      "sum_train_selected_mask": 2866519,
+      "sum_train_selected_mask_profile": 2866656
+    },
+    {
+      "loss_fraction": 1.0,
+      "loss_unit": "record",
+      "sum_holdout_row_oracle_upper_bound": 278184,
+      "sum_one_port": 278184,
+      "sum_protected_two": 278184,
+      "sum_reoptimized_two": 278184,
+      "sum_train_selected_mask": 278184,
+      "sum_train_selected_mask_profile": 278184
+    },
+    {
+      "loss_fraction": 0.0,
+      "loss_unit": "road_node_proxy",
+      "sum_holdout_row_oracle_upper_bound": 292225,
+      "sum_one_port": 292184,
+      "sum_protected_two": 292184,
+      "sum_reoptimized_two": 292225,
+      "sum_train_selected_mask": 292225,
+      "sum_train_selected_mask_profile": 292225
+    },
+    {
+      "loss_fraction": 0.25,
+      "loss_unit": "road_node_proxy",
+      "sum_holdout_row_oracle_upper_bound": 2915969,
+      "sum_one_port": 2913058,
+      "sum_protected_two": 2913058,
+      "sum_reoptimized_two": 2915969,
+      "sum_train_selected_mask": 2915969,
+      "sum_train_selected_mask_profile": 2915969
+    },
+    {
+      "loss_fraction": 0.5,
+      "loss_unit": "road_node_proxy",
+      "sum_holdout_row_oracle_upper_bound": 2905976,
+      "sum_one_port": 2900972,
+      "sum_protected_two": 2901002,
+      "sum_reoptimized_two": 2905946,
+      "sum_train_selected_mask": 2905946,
+      "sum_train_selected_mask_profile": 2905946
+    },
+    {
+      "loss_fraction": 0.75,
+      "loss_unit": "road_node_proxy",
+      "sum_holdout_row_oracle_upper_bound": 2886457,
+      "sum_one_port": 2881116,
+      "sum_protected_two": 2881368,
+      "sum_reoptimized_two": 2886317,
+      "sum_train_selected_mask": 2886317,
+      "sum_train_selected_mask_profile": 2886317
+    },
+    {
+      "loss_fraction": 0.9,
+      "loss_unit": "road_node_proxy",
+      "sum_holdout_row_oracle_upper_bound": 2852456,
+      "sum_one_port": 2847032,
+      "sum_protected_two": 2847801,
+      "sum_reoptimized_two": 2852048,
+      "sum_train_selected_mask": 2852048,
+      "sum_train_selected_mask_profile": 2852331
+    },
+    {
+      "loss_fraction": 1.0,
+      "loss_unit": "road_node_proxy",
+      "sum_holdout_row_oracle_upper_bound": 278184,
+      "sum_one_port": 278184,
+      "sum_protected_two": 278184,
+      "sum_reoptimized_two": 278184,
+      "sum_train_selected_mask": 278184,
+      "sum_train_selected_mask_profile": 278184
+    }
+  ],
+  "holdout_by_vehicle_profile": {
+    "scenario_H": {
+      "sum_holdout_row_oracle_upper_bound": 5176808,
+      "sum_one_port": 5168024,
+      "sum_protected_two": 5168024,
+      "sum_reoptimized_two": 5176778,
+      "sum_train_selected_mask": 5176778,
+      "sum_train_selected_mask_profile": 5176772
+    },
+    "scenario_L": {
+      "sum_holdout_row_oracle_upper_bound": 12301157,
+      "sum_one_port": 12296006,
+      "sum_protected_two": 12297524,
+      "sum_reoptimized_two": 12300204,
+      "sum_train_selected_mask": 12300204,
+      "sum_train_selected_mask_profile": 12300630
+    },
+    "scenario_M": {
+      "sum_holdout_row_oracle_upper_bound": 6818279,
+      "sum_one_port": 6797989,
+      "sum_protected_two": 6798029,
+      "sum_reoptimized_two": 6818277,
+      "sum_train_selected_mask": 6818277,
+      "sum_train_selected_mask_profile": 6818277
+    }
+  },
+  "holdout_csv": "results/tables/stage20f_london_holdout_policy_comparison.csv",
+  "holdout_csv_sha256": "fcb57364da3c7443a2c97a451030ae8575d2f865a4a76e3854b5d5cf74495406",
+  "holdout_oracle_not_deployable": true,
+  "holdout_repeated_configuration_metrics": {
+    "adverse_vs_one_holdout_row_oracle_upper_bound": 0,
+    "adverse_vs_one_one_port": 0,
+    "adverse_vs_one_protected_two": 0,
+    "adverse_vs_one_reoptimized_two": 70,
+    "adverse_vs_one_train_selected_mask": 70,
+    "adverse_vs_one_train_selected_mask_profile": 28,
+    "better_than_reoptimized_holdout_row_oracle_upper_bound": 221,
+    "better_than_reoptimized_one_port": 70,
+    "better_than_reoptimized_protected_two": 221,
+    "better_than_reoptimized_reoptimized_two": 0,
+    "better_than_reoptimized_train_selected_mask": 0,
+    "better_than_reoptimized_train_selected_mask_profile": 112,
+    "holdout_configuration_rows": 12096,
+    "improve_vs_one_holdout_row_oracle_upper_bound": 2143,
+    "improve_vs_one_one_port": 0,
+    "improve_vs_one_protected_two": 172,
+    "improve_vs_one_reoptimized_two": 2054,
+    "improve_vs_one_train_selected_mask": 2054,
+    "improve_vs_one_train_selected_mask_profile": 2022,
+    "total_feasible_holdout_row_oracle_upper_bound": 24296244,
+    "total_feasible_one_port": 24262019,
+    "total_feasible_protected_two": 24263577,
+    "total_feasible_reoptimized_two": 24295259,
+    "total_feasible_train_selected_mask": 24295259,
+    "total_feasible_train_selected_mask_profile": 24295679,
+    "worse_than_reoptimized_holdout_row_oracle_upper_bound": 0,
+    "worse_than_reoptimized_one_port": 2054,
+    "worse_than_reoptimized_protected_two": 1981,
+    "worse_than_reoptimized_reoptimized_two": 0,
+    "worse_than_reoptimized_train_selected_mask": 0,
+    "worse_than_reoptimized_train_selected_mask_profile": 69
+  },
+  "holdout_scenarios": 12096,
+  "holdout_station_incident_pairs_per_config": 3096,
+  "manuscript_modified": false,
+  "mask_csv": "results/tables/stage20f_london_mask_train_policy_selection.csv",
+  "mask_csv_sha256": "ddf931881afb6c0d783e0179058b317cddfb38fbe92ebe7a9c7872223aa5bbd1",
+  "original20e_replayed_counts": {
+    "original_adverse": 184,
+    "paired": 24192,
+    "protected_beats_reoptimized": 493,
+    "protected_worse_reoptimized": 4879
+  },
+  "policy_selection_used_holdout_labels": false,
+  "previous_results_modified": false,
+  "primary_policy_score": "uniform sum of 144 training-model configuration completion counts",
+  "primary_policy_selection_unit": "structural mask (loss unit/fraction/replicate)",
+  "repeated_configurations_not_independent_missions": true,
+  "scenario_conditioned_retrospective_policy_not_operational_controller": true,
+  "secondary_mask_profile_selection_exploratory": true,
+  "selected_mask_policies": {
+    "reoptimized_two": 84
+  },
+  "selected_mask_profile_policies": {
+    "protected_two": 15,
+    "reoptimized_two": 237
+  },
+  "source14c_results_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "source20e_audit_sha256": "9bc7b7d903e521d4788bce081148c78079dcd9899273b54cb066f999de4e072d",
+  "source20e_results_sha256": "d445311cbd094b296408c2d673466a12f233c6362498f0a1cf886d5928754eaf",
+  "source_site_candidates_conservatively_limited_in_20e": true,
+  "stage": "0.20F",
+  "status": "LONDON_TRAIN_ONLY_MASK_POLICY_SELECTION_HOLDOUT_EVALUATED",
+  "structural_masks": 84,
+  "tie_break": "reoptimized_two",
+  "train_station_incident_pairs_per_config": 13384,
+  "training_split": "2025 Jan-Sep = all_2025 counts minus Oct-Dec holdout counts",
+  "variations_per_mask": 144
+}

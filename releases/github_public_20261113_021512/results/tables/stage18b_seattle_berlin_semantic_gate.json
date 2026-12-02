@@ -1,0 +1,775 @@
+{
+  "berlin": {
+    "bna_encoding_preview": "utf-8-sig",
+    "bna_header_candidates": [
+      {
+        "line_number": 4,
+        "preview": "Die Liste beinhaltet die Ladeeinrichtungen aller Betreiberinnen und Betreiber, die das Anzeigeverfahren der Bundesnetzagentur ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"
+      },
+      {
+        "line_number": 6,
+        "preview": "Die Zahl der öffentlich zugänglichen Ladeeinrichtungen in Deutschland ist daher größer als hier dargestellt. ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"
+      },
+      {
+        "line_number": 11,
+        "preview": "Ladeeinrichtungs-ID;Betreiber;Anzeigename (Karte);Status;Art der Ladeeinrichtung;Anzahl Ladepunkte;Nennleistung Ladeeinrichtung [kW];Inbetriebnahmedatum;Straße;Hausnummer;Adresszusatz;Postleitzahl;Ort;Kreis/kreisfreie Stadt;Bundesland;Breitengrad;Längengrad;Standortbezeichnung;Informationen zum Parkraum;Bezahlsysteme;Öffnungszeiten;Öffnungszeiten: Wochentage;Öffnungszeiten: Tageszeiten;Steckertypen1;Nennleistung Stecker1;EVSE-ID1;Public Key1;Steckertypen2;Nennleistung Stecker2;EVSE-ID2;Public Key2;Steckertypen3;Nennleistung Stecker3;EVSE-ID3;Pu"
+      },
+      {
+        "line_number": 12,
+        "preview": "1010338;Albwerk Elektro- und Kommunikationstechnik GmbH;Albwerk Elektro- und Kommunikationstechnik GmbH;In Betrieb;Normalladeeinrichtung;2;22;11.01.2020;Am Berg;1;;72535;Heroldstatt;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,442398;9,659075;;Keine Beschränkung;\"RFID-Karte;Onlinezahlungsverfahren\";247;\"Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag\";\"00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59\";AC Typ 2 Steckdose;22;DEAEWE002501;CA49E2E0941DA7B788E787D6E500C316D6A2084FEB651A270"
+      },
+      {
+        "line_number": 13,
+        "preview": "1063962;smopi® - Multi Chargepoint Solution GmbH;smopi;In Betrieb;Normalladeeinrichtung;4;22;23.11.2022;Albstraße;15;;72535;Heroldstatt;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,449424;9,672201;;;\"Onlinezahlungsverfahren;RFID-Karte\";Keine Angabe;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;;;;;;;;"
+      },
+      {
+        "line_number": 14,
+        "preview": "1063963;smopi® - Multi Chargepoint Solution GmbH;smopi;In Betrieb;Normalladeeinrichtung;4;22;23.11.2022;Albstraße;15;;72535;Heroldstatt;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,449424;9,672201;;;\"Onlinezahlungsverfahren;RFID-Karte\";Keine Angabe;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;;;;;;;;"
+      },
+      {
+        "line_number": 15,
+        "preview": "1063964;smopi® - Multi Chargepoint Solution GmbH;smopi;In Betrieb;Normalladeeinrichtung;2;22;23.11.2022;Albstraße;15;;72535;Heroldstatt;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,449424;9,672201;;;\"Onlinezahlungsverfahren;RFID-Karte\";Keine Angabe;;;AC Typ 2 Steckdose;22;;;AC Typ 2 Steckdose;22;;;;;;;;;;;;;;;;;;"
+      },
+      {
+        "line_number": 16,
+        "preview": "1160637;Albwerk Elektro- und Kommunikationstechnik GmbH;Albwerk Elektro- und Kommunikationstechnik GmbH;In Betrieb;Normalladeeinrichtung;1;22;09.07.2026;Lange Str.;53;;72535;Heroldstatt;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,446067;9,668408;;Keine Beschränkung;\"Onlinezahlungsverfahren;RFID-Karte\";247;\"Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag\";\"00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59\";AC Typ 2 Steckdose;22;DEAEWE011101;3059 3013 0607 2A86 48CE 3D02 0106 082A 8648 "
+      },
+      {
+        "line_number": 17,
+        "preview": "1160638;Albwerk Elektro- und Kommunikationstechnik GmbH;Albwerk Elektro- und Kommunikationstechnik GmbH;In Betrieb;Normalladeeinrichtung;1;22;09.07.2026;Lange Str.;53;;72535;Heroldstatt;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,446067;9,668408;;Keine Beschränkung;\"Onlinezahlungsverfahren;RFID-Karte\";247;\"Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag\";\"00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59\";AC Typ 2 Steckdose;22;DEAEWE011102;3059 3013 0607 2A86 48CE 3D02 0106 082A 8648 "
+      },
+      {
+        "line_number": 18,
+        "preview": "1160639;Albwerk Elektro- und Kommunikationstechnik GmbH;Albwerk Elektro- und Kommunikationstechnik GmbH;In Betrieb;Normalladeeinrichtung;1;22;09.07.2026;Lange Str.;53;;72535;Heroldstatt;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,446067;9,668408;;Keine Beschränkung;\"Onlinezahlungsverfahren;RFID-Karte\";247;\"Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag\";\"00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59\";AC Typ 2 Steckdose;22;DEAEWE011103;3059 3013 0607 2A86 48CE 3D02 0106 082A 8648 "
+      },
+      {
+        "line_number": 19,
+        "preview": "1010329;Albwerk Elektro- und Kommunikationstechnik GmbH;Albwerk Elektro- und Kommunikationstechnik GmbH;In Betrieb;Normalladeeinrichtung;2;22;07.01.2019;Beim Campingplatz;1;;72589;Westerheim;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,5105;9,609;;Keine Beschränkung;\"RFID-Karte;Onlinezahlungsverfahren\";247;\"Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag\";\"00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59\";AC Typ 2 Steckdose;22;DEAEWE001501;54A7C55ED7A52040168B4D58AA08B5BA5EBA9DFEA7134"
+      },
+      {
+        "line_number": 20,
+        "preview": "1120617;Gasthaus & Albhotel zum Bahnhöfle;;In Betrieb;Normalladeeinrichtung;2;22;07.03.2025;Bräunisheimer Str.;22;Parkplatz Albhotel;73340;Amstetten;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,595016;9,921854;Albhotel Bahnhöfle;Keine Beschränkung;\"Kreditkarte (NFC);Debitkarte (NFC);Onlinezahlungsverfahren;RFID-Karte\";247;\"Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag\";\"00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59\";AC Typ 2 Steckdose;22;DE CSA 24D 006;G92147*1;AC Typ 2 Steckdose"
+      },
+      {
+        "line_number": 21,
+        "preview": "1121121;Gasthaus & Albhotel zum Bahnhöfle;;In Betrieb;Normalladeeinrichtung;2;22;07.03.2025;Bräunisheimer Str.;22;Parkplatz Albhotel Bahnhoefle;73340;Amstetten;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,595016;9,921854;Albhotel Bahnhöfle;Keine Beschränkung;\"Kreditkarte (NFC);Debitkarte (NFC)\";247;\"Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag\";\"00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59\";AC Typ 2 Steckdose;22;;G92146*1;AC Typ 2 Steckdose;22;;G92146*2;;;;;;;;;;;;;;;;"
+      },
+      {
+        "line_number": 22,
+        "preview": "1158224;EnBW mobility+ AG und Co.KG ;;In Betrieb;Schnellladeeinrichtung;2;100;09.06.2026;Hauptstraße;91;;73340;Amstetten;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,578533;9,87484;73340 Amstetten, Hauptstraße 91c;Keine Beschränkung;\"Onlinezahlungsverfahren;RFID-Karte;Debitkarte (Lesegerät);Debitkarte (NFC);Kreditkarte (Lesegerät);Kreditkarte (NFC);Sonstige\";247;\"Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag\";\"00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59\";DC Fahrzeugkupplung Typ"
+      },
+      {
+        "line_number": 23,
+        "preview": "1033071;SWU Energie GmbH;;In Betrieb;Normalladeeinrichtung;2;44;01.05.2022;Sterngasse;6;;88481;Balzheim;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,179959;10,076977;;Keine Beschränkung;\"Onlinezahlungsverfahren;RFID-Karte\";247;\"Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag\";\"00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59\";AC Typ 2 Steckdose;22;;303D9D089B1B71BDB4022397D16C4256340D87C39CC1B29DBC796D1F0A558C37D4C5AA53B26878B8D9DE33B33AD422A4;AC Typ 2 Steckdose;22;;44F05AA564C6660A3F"
+      },
+      {
+        "line_number": 24,
+        "preview": "1026233;EnBW mobility+ AG und Co.KG ;;In Betrieb;Normalladeeinrichtung;2;30;19.11.2020;Parkplatz Burghof;0;;89129;Langenau;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,500057;10,123939;;;\"Onlinezahlungsverfahren;RFID-Karte\";Keine Angabe;;;\"AC Typ 2 Steckdose; AC Schuko\";\"22; 22\";;;\"AC Typ 2 Steckdose; AC Schuko\";\"22; 22\";;;;;;;;;;;;;;;;;;"
+      },
+      {
+        "line_number": 25,
+        "preview": "1096831;autohaus Langenau GmbH;;In Betrieb;Normalladeeinrichtung;2;33;24.02.2021;Kiesgräble;1;;89129;Langenau;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,493378;10,108723;;;\"Onlinezahlungsverfahren;RFID-Karte;Sonstige\";Keine Angabe;;;DC Fahrzeugkupplung Typ Combo 2 (CCS);22;;;AC Typ 2 Steckdose;11;;;;;;;;;;;;;;;;;;"
+      },
+      {
+        "line_number": 26,
+        "preview": "1009242;Shell Deutschland GmbH;;In Betrieb;Schnellladeeinrichtung;2;300;25.07.2023;Kiesgräble;2;;89129;Langenau;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,49339;10,10783;;;\"Kreditkarte (NFC);Debitkarte (NFC);Onlinezahlungsverfahren;RFID-Karte\";Keine Angabe;;;DC Fahrzeugkupplung Typ Combo 2 (CCS);150;;;DC Fahrzeugkupplung Typ Combo 2 (CCS);150;;;;;;;;;;;;;;;;;;"
+      },
+      {
+        "line_number": 27,
+        "preview": "1027213;EnBW mobility+ AG und Co.KG ;;In Betrieb;Schnellladeeinrichtung;2;150;29.12.2022;Benzstraße;3;;89129;Langenau;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,49975;10,13395;;;\"Onlinezahlungsverfahren;RFID-Karte;Sonstige\";Keine Angabe;;;DC Fahrzeugkupplung Typ Combo 2 (CCS);150;;;DC Fahrzeugkupplung Typ Combo 2 (CCS);150;;;;;;;;;;;;;;;;;;"
+      },
+      {
+        "line_number": 28,
+        "preview": "1051143;EnBW Ostwürttemberg DonauRies AG;EnBW ODR AG;In Betrieb;Normalladeeinrichtung;4;44;22.04.2023;Hindenburgstraße;3;Volksbank Alb eG Langenau Besucherparkplatz;89129;Langenau;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,498966;10,120978;;;\"Onlinezahlungsverfahren;RFID-Karte\";Keine Angabe;;;AC Typ 2 Fahrzeugkupplung;11;;3059 3013 0607 2A86 48CE 3D02 0106 082A 8648 CE3D 0301 0703 4200 049B 18D3 E937 B068 29BD 19B1 BED2 63AF 3D55 2D46 E5C0 19BD 40C8 FBCC 1B1B F8E4 5300 CB3E 44FB 298F 7640 41C9 52A9 54D0 DFEC 3F6E 9B79 CF5B B223 5507 5198 70"
+      },
+      {
+        "line_number": 29,
+        "preview": "1033006;SWU Energie GmbH;;In Betrieb;Normalladeeinrichtung;1;22;01.10.2020;Sonnenstraße;4;;89129;Langenau;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,500211;10,121083;;;;Keine Angabe;;;AC Typ 2 Steckdose;22;;;;;;;;;;;;;;;;;;;;;;"
+      },
+      {
+        "line_number": 30,
+        "preview": "1033008;SWU Energie GmbH;;In Betrieb;Normalladeeinrichtung;1;22;01.10.2020;Kuftenstraße;4;;89129;Langenau;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,497369;10,121542;;;;Keine Angabe;;;AC Typ 2 Steckdose;22;;;;;;;;;;;;;;;;;;;;;;"
+      },
+      {
+        "line_number": 31,
+        "preview": "1157322;MVV Energie AG;;In Betrieb;Schnellladeeinrichtung;2;300;11.05.2026;Benzstr.;7;Parkplatzfläche Müller;89129;Langenau;Landkreis Alb-Donau-Kreis;Baden-Württemberg;48,49874;10,133653;MaLIS_Mueller_Langenau;Keine Beschränkung;\"Kreditkarte (Lesegerät);Kreditkarte (NFC);Debitkarte (Lesegerät);Debitkarte (NFC);Onlinezahlungsverfahren;RFID-Karte\";247;\"Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag\";\"00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59; 00:00-23:59\";DC Fahrzeugkupplung Typ Combo 2 (CCS);"
+      }
+    ],
+    "bna_source": "data/raw/charging/berlin/bna_charging_snapshot.csv",
+    "bna_source_bytes": 55559083,
+    "incident_level_data_confirmed": false,
+    "individual_mission_routes_confirmed": false,
+    "mission_sources": [
+      {
+        "bytes": 957059,
+        "delimiter": "','",
+        "encoding": "utf-8-sig",
+        "first_row_field_count": 30,
+        "first_row_fields": [
+          "mission_created_date",
+          "mission_count_all",
+          "mission_count_ems",
+          "mission_count_ems_critical",
+          "mission_count_ems_critical_cpr",
+          "mission_count_fire",
+          "mission_count_technical_rescue",
+          "mission_count_rd1",
+          "mission_count_rd2",
+          "mission_count_rd3",
+          "mission_count_rd4",
+          "mission_count_rd5",
+          "response_time_ems_critical_mean",
+          "response_time_ems_critical_median",
+          "response_time_ems_critical_std",
+          "response_time_ems_critical_cpr_mean",
+          "response_time_ems_critical_cpr_median",
+          "response_time_ems_critical_cpr_std",
+          "response_time_fire_time_to_first_pump_mean",
+          "response_time_fire_time_to_first_pump_median",
+          "response_time_fire_time_to_first_pump_std",
+          "response_time_fire_time_to_first_ladder_mean",
+          "response_time_fire_time_to_first_ladder_median",
+          "response_time_fire_time_to_first_ladder_std",
+          "response_time_fire_time_to_full_crew_mean",
+          "response_time_fire_time_to_full_crew_median",
+          "response_time_fire_time_to_full_crew_std",
+          "response_time_technical_rescue_mean",
+          "response_time_technical_rescue_median",
+          "response_time_technical_rescue_std"
+        ],
+        "first_three_nonempty_rows": [
+          [
+            "mission_created_date",
+            "mission_count_all",
+            "mission_count_ems",
+            "mission_count_ems_critical",
+            "mission_count_ems_critical_cpr",
+            "mission_count_fire",
+            "mission_count_technical_rescue",
+            "mission_count_rd1",
+            "mission_count_rd2",
+            "mission_count_rd3",
+            "mission_count_rd4",
+            "mission_count_rd5",
+            "response_time_ems_critical_mean",
+            "response_time_ems_critical_median",
+            "response_time_ems_critical_std"
+          ],
+          [
+            "2018-01-01",
+            "2229",
+            "1781",
+            "1019",
+            "22",
+            "393",
+            "55",
+            "129",
+            "466",
+            "459",
+            "67",
+            "5",
+            "591.0940919037199",
+            "560.0",
+            "192.78287109269564"
+          ],
+          [
+            "2018-01-02",
+            "1240",
+            "1164",
+            "987",
+            "17",
+            "34",
+            "42",
+            "74",
+            "342",
+            "232",
+            "40",
+            "2",
+            "609.3820224719101",
+            "569.0",
+            "205.85133417088167"
+          ]
+        ],
+        "path": "data/raw/berlin/BFw_mission_data_daily.csv",
+        "physical_csv_rows": 3226,
+        "row_width_counts": {
+          "30": 3226
+        },
+        "sha256": "d762c8513eca879d462702ed19fcc997a8ef21311dc0779b5b571124bef8f32d"
+      },
+      {
+        "bytes": 35452,
+        "delimiter": "','",
+        "encoding": "utf-8-sig",
+        "first_row_field_count": 30,
+        "first_row_fields": [
+          "mission_created_month",
+          "mission_count_all",
+          "mission_count_ems",
+          "mission_count_ems_critical",
+          "mission_count_ems_critical_cpr",
+          "mission_count_fire",
+          "mission_count_technical_rescue",
+          "mission_count_rd1",
+          "mission_count_rd2",
+          "mission_count_rd3",
+          "mission_count_rd4",
+          "mission_count_rd5",
+          "response_time_ems_critical_mean",
+          "response_time_ems_critical_median",
+          "response_time_ems_critical_std",
+          "response_time_ems_critical_cpr_mean",
+          "response_time_ems_critical_cpr_median",
+          "response_time_ems_critical_cpr_std",
+          "response_time_fire_time_to_first_pump_mean",
+          "response_time_fire_time_to_first_pump_median",
+          "response_time_fire_time_to_first_pump_std",
+          "response_time_fire_time_to_first_ladder_mean",
+          "response_time_fire_time_to_first_ladder_median",
+          "response_time_fire_time_to_first_ladder_std",
+          "response_time_fire_time_to_full_crew_mean",
+          "response_time_fire_time_to_full_crew_median",
+          "response_time_fire_time_to_full_crew_std",
+          "response_time_technical_rescue_mean",
+          "response_time_technical_rescue_median",
+          "response_time_technical_rescue_std"
+        ],
+        "first_three_nonempty_rows": [
+          [
+            "mission_created_month",
+            "mission_count_all",
+            "mission_count_ems",
+            "mission_count_ems_critical",
+            "mission_count_ems_critical_cpr",
+            "mission_count_fire",
+            "mission_count_technical_rescue",
+            "mission_count_rd1",
+            "mission_count_rd2",
+            "mission_count_rd3",
+            "mission_count_rd4",
+            "mission_count_rd5",
+            "response_time_ems_critical_mean",
+            "response_time_ems_critical_median",
+            "response_time_ems_critical_std"
+          ],
+          [
+            "2018-01",
+            "40698",
+            "38114",
+            "32348",
+            "575",
+            "1399",
+            "1166",
+            "2297",
+            "10747",
+            "8015",
+            "1472",
+            "88",
+            "613.0043754700212",
+            "575.0",
+            "205.48094945100948"
+          ],
+          [
+            "2018-02",
+            "37116",
+            "35023",
+            "30418",
+            "503",
+            "980",
+            "1097",
+            "2053",
+            "9971",
+            "7165",
+            "1409",
+            "103",
+            "624.057181581743",
+            "584.0",
+            "210.5868779507653"
+          ]
+        ],
+        "path": "data/raw/berlin/BFw_mission_data_monthly.csv",
+        "physical_csv_rows": 108,
+        "row_width_counts": {
+          "30": 108
+        },
+        "sha256": "590a1bc69c5c8929843ae768cbd42c1902f672bfab6e34b8bcce0380e8196691"
+      }
+    ],
+    "semantic_status": "AWAITING_COLUMN_INTERPRETATION"
+  },
+  "infrastructure": {
+    "berlin": {
+      "charging_counts": {
+        "has_nearest_road_node": 4953,
+        "rows": 4953
+      },
+      "charging_operational_status_verified": false,
+      "charging_snap_file": "results/tables/berlin_charging_road_snap.csv",
+      "charging_snap_quality": {
+        "GT_500M": 2,
+        "LE_150M": 4951
+      },
+      "charging_snap_sha256": "7f512ae7fec51b214362ffeee1ca8a0c87c7644bf5aa826e52d7341eb1d90eb9",
+      "charging_source_status": {
+        "not_live_verified": 4953
+      },
+      "charging_source_types": {
+        "Normalladeeinrichtung": 4259,
+        "Schnellladeeinrichtung": 694
+      },
+      "road_db": "data/processed/roads/berlin/berlin_roads.sqlite3",
+      "road_db_bytes": 141996032,
+      "road_table_columns": {
+        "road_edges": [
+          "edge_id",
+          "osm_way_id",
+          "segment_index",
+          "from_node",
+          "to_node",
+          "length_m",
+          "highway",
+          "oneway_tag",
+          "maxspeed_tag",
+          "bridge_tag",
+          "tunnel_tag"
+        ],
+        "road_nodes": [
+          "osm_id",
+          "lon",
+          "lat"
+        ]
+      },
+      "route_connectivity_verified_here": false
+    },
+    "seattle": {
+      "charging_counts": {
+        "analysis_access_candidate": 1705,
+        "dc_ports_reported_rows": 179,
+        "has_nearest_road_node": 1814,
+        "positive_dc_ports_rows": 179,
+        "rows": 1814
+      },
+      "charging_operational_status_verified": false,
+      "charging_snap_file": "results/tables/seattle_charging_road_snap.csv",
+      "charging_snap_quality": {
+        "GT_500M": 3,
+        "LE_150M": 1808,
+        "LE_500M": 3
+      },
+      "charging_snap_sha256": "3b998d15e2ed065b7ebc380c2c94dfc1a657623feddda4924c32ba411aea7c70",
+      "charging_source_status": {
+        "E": 1789,
+        "P": 3,
+        "T": 22
+      },
+      "charging_source_types": {
+        "AFDC station": 1814
+      },
+      "road_db": "data/processed/roads/seattle/seattle_roads.sqlite3",
+      "road_db_bytes": 501780480,
+      "road_table_columns": {
+        "road_edges": [
+          "edge_id",
+          "osm_way_id",
+          "segment_index",
+          "from_node",
+          "to_node",
+          "length_m",
+          "highway",
+          "oneway_tag",
+          "maxspeed_tag",
+          "bridge_tag",
+          "tunnel_tag"
+        ],
+        "road_nodes": [
+          "osm_id",
+          "lon",
+          "lat"
+        ]
+      },
+      "route_connectivity_verified_here": false
+    }
+  },
+  "input_18a_sha256": "e7e5555f6be2b5cb8924a10661968f70170d77641ee733c27f82ced71092dab1",
+  "manuscript_modified": false,
+  "previous_results_modified": false,
+  "raw_data_modified": false,
+  "scientific_constraints": {
+    "aggregate_berlin_records_not_disaggregated": true,
+    "charging_registry_not_operational_proof": true,
+    "historical_station_departure_not_assumed": true,
+    "individual_mission_energy_not_yet_calculated": true,
+    "no_synthetic_missions": true,
+    "observed_electric_fleet_not_assumed": true
+  },
+  "seattle": {
+    "coordinate_diagnostics": {
+      "BROAD_SEATTLE_ENVELOPE": 119089,
+      "MISSING_OR_INVALID": 201,
+      "OUTSIDE_DIAGNOSTIC_ENVELOPE": 9
+    },
+    "coordinate_envelope_is_diagnostic_only": true,
+    "datetime_month_distribution": {
+      "2025-01": 10780,
+      "2025-02": 10147,
+      "2025-03": 10886,
+      "2025-04": 10361,
+      "2025-05": 10596,
+      "2025-06": 9590,
+      "2025-07": 10275,
+      "2025-08": 9863,
+      "2025-09": 9235,
+      "2025-10": 9584,
+      "2025-11": 8874,
+      "2025-12": 9108
+    },
+    "distinct_nonempty_incident_ids": 119299,
+    "duplicates_are_not_automatically_removed": true,
+    "event_type_count": 133,
+    "historical_vehicle_departure_verified": false,
+    "incident_ids_across_multiple_months": 0,
+    "incident_ids_with_multiple_rows": 0,
+    "monthly_files": 12,
+    "months": [
+      {
+        "bytes": 1444127,
+        "counts": {
+          "BROAD_SEATTLE_ENVELOPE": 10749,
+          "MISSING_OR_INVALID": 31,
+          "date_parsed": 10780,
+          "rows": 10780
+        },
+        "file": "data/raw/seattle/calls_2025/seattle_2025-01.csv",
+        "month": "2025-01",
+        "sample_event_types": [
+          "Nurseline/AMR",
+          "Aid Response",
+          "Medic Response",
+          "Aid Response Yellow",
+          "Auto Fire Alarm"
+        ],
+        "sha256": "cd4bc4728e4edbbc3f2ae4fefa60419516be187100f26bde3b2d344efdc627aa"
+      },
+      {
+        "bytes": 1359612,
+        "counts": {
+          "BROAD_SEATTLE_ENVELOPE": 10123,
+          "MISSING_OR_INVALID": 24,
+          "date_parsed": 10147,
+          "rows": 10147
+        },
+        "file": "data/raw/seattle/calls_2025/seattle_2025-02.csv",
+        "month": "2025-02",
+        "sample_event_types": [
+          "1RED 1 Unit",
+          "Nurseline/AMR",
+          "Alarm Bell",
+          "Aid Response Yellow",
+          "Dumpster Fire"
+        ],
+        "sha256": "79579c0018f38de1fe70a9d32e62556596018472087efe575cb013c707b5c560"
+      },
+      {
+        "bytes": 1459704,
+        "counts": {
+          "BROAD_SEATTLE_ENVELOPE": 10853,
+          "MISSING_OR_INVALID": 31,
+          "OUTSIDE_DIAGNOSTIC_ENVELOPE": 2,
+          "date_parsed": 10886,
+          "rows": 10886
+        },
+        "file": "data/raw/seattle/calls_2025/seattle_2025-03.csv",
+        "month": "2025-03",
+        "sample_event_types": [
+          "Nurseline/AMR",
+          "Aid Response Yellow",
+          "Aid Response",
+          "Automatic Medical Alarm",
+          "AFA4 - Auto Alarm 2 + 1 + 1"
+        ],
+        "sha256": "168f9bea4e28ea5a295c420ee9e8d4bd569cd1383d3e8821d38767e5380e3960"
+      },
+      {
+        "bytes": 1391022,
+        "counts": {
+          "BROAD_SEATTLE_ENVELOPE": 10334,
+          "MISSING_OR_INVALID": 23,
+          "OUTSIDE_DIAGNOSTIC_ENVELOPE": 4,
+          "date_parsed": 10361,
+          "rows": 10361
+        },
+        "file": "data/raw/seattle/calls_2025/seattle_2025-04.csv",
+        "month": "2025-04",
+        "sample_event_types": [
+          "Rescue Elevator",
+          "Aid Response",
+          "Auto Fire Alarm",
+          "Rubbish Fire",
+          "Aid Response Yellow"
+        ],
+        "sha256": "a3efa261f087842dd425b01ec5a4ebab303c1501eedd7ed25e03a0f00a00bb01"
+      },
+      {
+        "bytes": 1424524,
+        "counts": {
+          "BROAD_SEATTLE_ENVELOPE": 10582,
+          "MISSING_OR_INVALID": 13,
+          "OUTSIDE_DIAGNOSTIC_ENVELOPE": 1,
+          "date_parsed": 10596,
+          "rows": 10596
+        },
+        "file": "data/raw/seattle/calls_2025/seattle_2025-05.csv",
+        "month": "2025-05",
+        "sample_event_types": [
+          "Aid Response Yellow",
+          "Rubbish Fire",
+          "Aid Response",
+          "Illegal Burn",
+          "Medic Response- 7 per Rule"
+        ],
+        "sha256": "119655868e25cb1541884dcb21ac652b3aae145c3271933eddf1406eccc7acb7"
+      },
+      {
+        "bytes": 1290207,
+        "counts": {
+          "BROAD_SEATTLE_ENVELOPE": 9586,
+          "MISSING_OR_INVALID": 4,
+          "date_parsed": 9590,
+          "rows": 9590
+        },
+        "file": "data/raw/seattle/calls_2025/seattle_2025-06.csv",
+        "month": "2025-06",
+        "sample_event_types": [
+          "Medic Response",
+          "Aid Response",
+          "Fire in Building",
+          "Medic Response- Overdose",
+          "Brush Fire"
+        ],
+        "sha256": "d206e6d48d7642f0ba2ac7444520ec99686e34c1256fdaa9e54be3c33ece7787"
+      },
+      {
+        "bytes": 1383439,
+        "counts": {
+          "BROAD_SEATTLE_ENVELOPE": 10266,
+          "MISSING_OR_INVALID": 8,
+          "OUTSIDE_DIAGNOSTIC_ENVELOPE": 1,
+          "date_parsed": 10275,
+          "rows": 10275
+        },
+        "file": "data/raw/seattle/calls_2025/seattle_2025-07.csv",
+        "month": "2025-07",
+        "sample_event_types": [
+          "Aid Response",
+          "Water Job Minor",
+          "Auto Fire Alarm",
+          "Scenes Of Violence Aid",
+          "2RED - 1 + 1"
+        ],
+        "sha256": "5c467d8a607b8c49d2e54f052e715d62de7444faf83a7f34ef256e0b4a88485f"
+      },
+      {
+        "bytes": 1329085,
+        "counts": {
+          "BROAD_SEATTLE_ENVELOPE": 9838,
+          "MISSING_OR_INVALID": 25,
+          "date_parsed": 9863,
+          "rows": 9863
+        },
+        "file": "data/raw/seattle/calls_2025/seattle_2025-08.csv",
+        "month": "2025-08",
+        "sample_event_types": [
+          "Aid Response",
+          "Rescue Elevator",
+          "Medic Response",
+          "Automatic Fire Alarm Resd",
+          "MVI Medic"
+        ],
+        "sha256": "30a34fe731cd0a0201b9dd478d2cda8f43d1cb3e8338f304100e8ff6b82e0dab"
+      },
+      {
+        "bytes": 1242446,
+        "counts": {
+          "BROAD_SEATTLE_ENVELOPE": 9233,
+          "MISSING_OR_INVALID": 1,
+          "OUTSIDE_DIAGNOSTIC_ENVELOPE": 1,
+          "date_parsed": 9235,
+          "rows": 9235
+        },
+        "file": "data/raw/seattle/calls_2025/seattle_2025-09.csv",
+        "month": "2025-09",
+        "sample_event_types": [
+          "Aid Response Yellow",
+          "Aid Response",
+          "Medic Response- Overdose",
+          "Medic Response",
+          "Rescue Elevator"
+        ],
+        "sha256": "299448e4e5fcd0505ba9d2128aa01d1dc2becbf58dc4cbc588d975dc966bb5aa"
+      },
+      {
+        "bytes": 1287309,
+        "counts": {
+          "BROAD_SEATTLE_ENVELOPE": 9559,
+          "MISSING_OR_INVALID": 25,
+          "date_parsed": 9584,
+          "rows": 9584
+        },
+        "file": "data/raw/seattle/calls_2025/seattle_2025-10.csv",
+        "month": "2025-10",
+        "sample_event_types": [
+          "Medic Response",
+          "Aid Response",
+          "Crisis Center",
+          "RV Fire",
+          "Aid Response Yellow"
+        ],
+        "sha256": "e7aefeb6d796b8a3caa8f24ac66aded5423638acbea6194de13e7b88dcb4fd4e"
+      },
+      {
+        "bytes": 1191265,
+        "counts": {
+          "BROAD_SEATTLE_ENVELOPE": 8859,
+          "MISSING_OR_INVALID": 15,
+          "date_parsed": 8874,
+          "rows": 8874
+        },
+        "file": "data/raw/seattle/calls_2025/seattle_2025-11.csv",
+        "month": "2025-11",
+        "sample_event_types": [
+          "Engine Code Red",
+          "Aid Response",
+          "Investigate Out Of Service",
+          "Medic Response",
+          "Aid Response Yellow"
+        ],
+        "sha256": "287797e8db000da5c892f02d77701842de6263715523c9fb5a55b2c586eecd58"
+      },
+      {
+        "bytes": 1222311,
+        "counts": {
+          "BROAD_SEATTLE_ENVELOPE": 9107,
+          "MISSING_OR_INVALID": 1,
+          "date_parsed": 9108,
+          "rows": 9108
+        },
+        "file": "data/raw/seattle/calls_2025/seattle_2025-12.csv",
+        "month": "2025-12",
+        "sample_event_types": [
+          "Illegal Burn",
+          "Aid Response",
+          "Ladder Code Red",
+          "Automatic Medical Alarm",
+          "Medic Response- 6 per Rule"
+        ],
+        "sha256": "a2526ca6df3215ae779716eca18b79f9c5dd055795f546bca28514bed415635a"
+      }
+    ],
+    "observed_response_duration_columns_available": false,
+    "source_rows": 119299,
+    "top_event_types": [
+      [
+        "Aid Response",
+        57619
+      ],
+      [
+        "Medic Response",
+        10784
+      ],
+      [
+        "Auto Fire Alarm",
+        7053
+      ],
+      [
+        "Aid Response Yellow",
+        4748
+      ],
+      [
+        "Triaged Incident",
+        3649
+      ],
+      [
+        "Nurseline/AMR",
+        3416
+      ],
+      [
+        "Illegal Burn",
+        2712
+      ],
+      [
+        "MVI - Motor Vehicle Incident",
+        2509
+      ],
+      [
+        "Rescue Elevator",
+        2130
+      ],
+      [
+        "Investigate Out Of Service",
+        1926
+      ],
+      [
+        "Medic Response- Overdose",
+        1809
+      ],
+      [
+        "Rubbish Fire",
+        1714
+      ],
+      [
+        "Low Acuity Response",
+        1562
+      ],
+      [
+        "Automatic Fire Alarm Resd",
+        1283
+      ],
+      [
+        "Alarm Bell",
+        1172
+      ],
+      [
+        "Automatic Medical Alarm",
+        1165
+      ],
+      [
+        "Medic Response- 7 per Rule",
+        1103
+      ],
+      [
+        "Activated CO Detector",
+        936
+      ],
+      [
+        "1RED 1 Unit",
+        860
+      ],
+      [
+        "2RED - 1 + 1",
+        730
+      ],
+      [
+        "EVENT - Special Event",
+        713
+      ],
+      [
+        "Brush Fire",
+        593
+      ],
+      [
+        "AFA4 - Auto Alarm 2 + 1 + 1",
+        584
+      ],
+      [
+        "Medic Response- 6 per Rule",
+        539
+      ],
+      [
+        "Ladder Code Yellow",
+        478
+      ]
+    ]
+  },
+  "stage": "0.18B",
+  "status": "SEATTLE_BERLIN_SEMANTIC_GATE_COMPLETED"
+}

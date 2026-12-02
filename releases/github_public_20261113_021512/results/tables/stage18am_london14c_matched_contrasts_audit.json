@@ -1,0 +1,91 @@
+{
+  "factor_summary": {
+    "energy_quantile": {
+      "high": "p90",
+      "levels": [
+        "median",
+        "p10",
+        "p90"
+      ],
+      "low": "p10",
+      "matched_scenario_pairs": 16128
+    },
+    "initial_soc_assumed": {
+      "high": 0.25,
+      "levels": [
+        0.15,
+        0.25
+      ],
+      "low": 0.15,
+      "matched_scenario_pairs": 24192
+    },
+    "loss_fraction": {
+      "high": 0.9,
+      "levels": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        0.9,
+        1.0
+      ],
+      "low": 0.0,
+      "matched_scenario_pairs": 1152
+    },
+    "measured_charging_group": {
+      "high": "EPFL_ALL",
+      "levels": [
+        "EPFL_ALL",
+        "KIT_AC"
+      ],
+      "low": "KIT_AC",
+      "matched_scenario_pairs": 24192
+    },
+    "ports_per_proxy_assumed": {
+      "high": 2.0,
+      "levels": [
+        1.0,
+        2.0
+      ],
+      "low": 1.0,
+      "matched_scenario_pairs": 24192
+    },
+    "power_cap_kw": {
+      "high": 50.0,
+      "levels": [
+        11.0,
+        50.0
+      ],
+      "low": 11.0,
+      "matched_scenario_pairs": 24192
+    },
+    "reserve_policy": {
+      "high": "reserve_at_every_leg",
+      "levels": [
+        "physical_nonnegative",
+        "reserve_at_every_leg"
+      ],
+      "low": "physical_nonnegative",
+      "matched_scenario_pairs": 24192
+    }
+  },
+  "group_csv": "results/tables/stage18am_london14c_matched_scenario_contrasts.csv",
+  "group_csv_sha256": "817e2ad46a604ba84ae13a39685fd44b95e4e6a9aa584551b01c122e2eaea010",
+  "limits": {
+    "manuscript_modified": false,
+    "marginal_battery_or_traction_effect_identified": false,
+    "measured_EV_energy_from_external_sessions_not_emergency_fleet": true,
+    "prior_results_modified": false,
+    "raw_data_modified": false,
+    "real_charger_operational_availability_observed": false,
+    "repeated_masks_not_independent": true,
+    "vehicle_profile_battery_traction_aux_reserve_confounding_persists": true
+  },
+  "matched_group_rows": 42,
+  "source14c_csv_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "source_rows": 48384,
+  "stage": "0.18AM",
+  "stage14c_audit_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+  "stage18al_audit_sha256": "389521cd43f997a5b0c22c5772182d70c3be7cddb50c609b5b71566652667c72",
+  "status": "LONDON_14C_EXISTING_MATCHED_ENERGY_SOURCE_AND_CAPACITY_CONTRASTS_AUDITED"
+}

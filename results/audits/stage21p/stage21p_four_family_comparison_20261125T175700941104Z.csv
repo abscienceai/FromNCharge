@@ -1,0 +1,5 @@
+mask_id,selected_lambda,refit_total_feasible,refit_net_vs_frozen,refit_worst_station_loss,selected_total_feasible,selected_worst_station_loss,fixed_lambda_025_total_feasible,fixed_lambda_025_net_vs_frozen,fixed_lambda_025_worst_station_loss,fixed_lambda_025_gross_station_loss,fixed_lambda_025_validation_gain,standard_validation_gain,case_report
+original101__equal164__rep00,8.0,1568,7,0,1566,0,1568,7,0,0,2259,2259,results/audits/stage21p/stage21p_crossmask_original101__equal164__rep00_20261125T175507326455Z.json
+corridor_q25__equal164__rep00,0.0,1547,6,0,1547,0,1547,6,0,0,2278,2278,results/audits/stage21p/stage21p_crossmask_corridor_q25__equal164__rep00_20261125T175544002375Z.json
+corridor_q50__equal164__rep00,0.0,1583,6,26,1583,26,1578,1,2,2,2305,2324,results/audits/stage21p/stage21p_crossmask_corridor_q50__equal164__rep00_20261125T175623847133Z.json
+corridor_q75__equal164__rep00,0.0,1591,2,24,1591,24,1591,2,0,0,2304,2317,results/audits/stage21p/stage21p_crossmask_corridor_q75__equal164__rep00_20261125T175700904209Z.json

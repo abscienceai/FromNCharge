@@ -1,0 +1,42 @@
+{
+  "stage": "0.17F",
+  "status": "SF_CAD_TIME_COMPONENTS_AND_UNIT_AREA_STABILITY_VERIFIED",
+  "project_root": "/home/msoylu/alper/FromNCharge",
+  "created_utc": "2026-11-08T18:25:22.273851+00:00",
+  "source_17b_sha256": "98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a",
+  "source_17c_sha256": "9cfab55d9be0b981c9a203f8dd31df72740d21fc4fb289462855797b1fc51038",
+  "source_17d_sha256": "9a099ded5afa3d70af3fd2c8ae00ea2050b631c0b8fd65e3cdcf2ea1275620fb",
+  "source_17e_sha256": "4226bf0e3a7432622a17bdc232962f294b0853dc71d1919bec8f03d9ae7b217e",
+  "verified_2025_source_months": 12,
+  "raw_response_rows": 369089,
+  "reproduced_17e_eligible_response_rows": 287843,
+  "time_classification": {
+    "raw_response_rows": 369089,
+    "stage17e_eligible_reproduced": 287843,
+    "valid_three_timestamp_rows": 287825,
+    "enroute_timestamp_invalid_order_or_parse": 18
+  },
+  "cad_dispatch_to_enroute_median_s": 42.0,
+  "cad_enroute_to_scene_median_s": 259.0,
+  "cad_enroute_to_scene_p90_s": 922.0,
+  "cad_dispatch_to_scene_median_triplet_s": 331.0,
+  "units_with_incident_area": 298,
+  "units_min_support_50_train_20_holdout": 189,
+  "supported_unit_holdout_pairs": 73361,
+  "supported_unit_train_modal_area_holdout_match_fraction": 0.417361,
+  "unit_event_pair_counts": {
+    "distinct_unit_incident_area_pairs": 287838,
+    "missing_unit_incident_or_area": 5
+  },
+  "unit_area_csv": "results/tables/stage17f_sf_unit_area_train_holdout.csv",
+  "unit_area_sha256": "87d8900a9304525a862d03f4ead94863dd98c91f86bd0c88ffc67576aff50e76",
+  "cad_timing_csv": "results/tables/stage17f_sf_cad_timing_by_unit_type.csv",
+  "cad_timing_sha256": "ebccbfd0878f06ae1ba739a8aa59852eee8db68f68d5b9106f310aed21d6c7d3",
+  "departure_station_verified": false,
+  "response_dttm_is_not_GPS": true,
+  "station_area_is_incident_area_not_origin": true,
+  "electric_emergency_fleet_outcomes_observed": false,
+  "original_sources_modified": false,
+  "previous_results_modified": false,
+  "prism_manuscript_modified": false
+}

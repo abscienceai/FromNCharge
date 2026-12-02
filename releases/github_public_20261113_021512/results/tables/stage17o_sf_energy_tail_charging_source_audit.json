@@ -1,0 +1,53 @@
+{
+  "stage": "0.17O",
+  "status": "SF_ENERGY_TAIL_AND_CHARGING_SOURCE_DISCOVERY_AUDITED",
+  "generated_utc": "2026-11-08T20:20:56.547014+00:00",
+  "project_root": ".",
+  "stage17n_audit_sha256": "adae126196d391d4be0bbdc1c2482778a841b96fc956d47956747d17fdfa0f09",
+  "stage17m_audit_sha256": "b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50",
+  "stage17l_audit_sha256": "378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784",
+  "holdout_H_30min_soc25_routable": 43963,
+  "holdout_H_30min_soc25_reserve_feasible": 43862,
+  "holdout_H_30min_soc25_reserve_failures": 101,
+  "H_30min_soc25_reserve_distance_threshold_km": 7.916666667,
+  "H_failure_roundtrip_km_min": 8.5832,
+  "H_failure_roundtrip_km_median": 16.040828,
+  "H_failure_roundtrip_km_max": 16.623388,
+  "reference_counts": {
+    "scenario_M/train": {
+      "total": 128800,
+      "routable": 128509,
+      "physical": 128509
+    },
+    "scenario_M/holdout": {
+      "total": 44035,
+      "routable": 43963,
+      "physical": 43963
+    },
+    "scenario_H/train": {
+      "total": 128800,
+      "routable": 128509,
+      "physical": 128509,
+      "reserve": 128202,
+      "reserve_fail_routed": 307
+    },
+    "scenario_H/holdout": {
+      "total": 44035,
+      "routable": 43963,
+      "physical": 43963,
+      "reserve": 43862,
+      "reserve_fail_routed": 101
+    }
+  },
+  "charging_file_candidates": 20,
+  "charging_sources_are_verified_operational": false,
+  "charging_access_routing_computed": false,
+  "charger_outage_simulated": false,
+  "H_failure_csv": "results/tables/stage17o_sf_h_holdout_reserve_deficit_events.csv",
+  "H_failure_csv_sha256": "92b178633fe27314a1b833582656b4cf6c37fd0af6073bf668049ea5bd29f08a",
+  "charging_inventory_csv": "results/tables/stage17o_sf_charging_candidate_source_inventory.csv",
+  "charging_inventory_sha256": "b0e314a146c3edde9d5f95c6c016917a701bcab77831b3c76e6df9d16b632ca4",
+  "previous_results_modified": false,
+  "prism_modified": false,
+  "limitations": "H energy failures reflect counterfactual minimum roundtrip and stated energy constraints. Charging file discovery does not establish charger operation, compatibility or access."
+}

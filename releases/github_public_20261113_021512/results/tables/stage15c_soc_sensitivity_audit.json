@@ -1,0 +1,69 @@
+{
+  "stage": "0.15C",
+  "status": "FROZEN_ASSIGNMENT_SOC_SWEEP_VERIFIED",
+  "created_utc": "2026-11-08T04:09:49.763836+00:00",
+  "stations": 101,
+  "train_pairs": 13384,
+  "holdout_pairs": 3096,
+  "soc_values": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.5
+  ],
+  "vehicle_reference_socs": {
+    "scenario_M": 0.15,
+    "scenario_H": 0.25
+  },
+  "measured_sources": {
+    "EPFL_11kW": 2.75,
+    "EPFL_50kW": 12.5,
+    "KIT_11kW": 1.449634,
+    "KIT_50kW": 1.449634
+  },
+  "power_caps_kw": [
+    11,
+    50
+  ],
+  "road_cases": [
+    "intact",
+    "all_anchor_arcs"
+  ],
+  "site_loss_fractions": [
+    0,
+    0.9
+  ],
+  "ports_assumed": [
+    1,
+    2
+  ],
+  "reserve_policies": [
+    "physical_nonnegative",
+    "reserve_at_every_leg"
+  ],
+  "scenario_rows": 1536,
+  "soc_curve_groups": 256,
+  "holdout_soc_monotonicity_violations": 0,
+  "stage15a_exact_reproduction_checks": 128,
+  "original_graph_matrix_max_abs_error_m": 0.0004999984485039022,
+  "assignment_policy": "Fit on Jan-Sep at reference SOC; freeze assignments for all SOC values and Oct-Dec holdout evaluation.",
+  "stage15a_audit_sha256": "ea2651a0433cc63daec4d693984cb3731ce6242301583d3dbc07d72100a178aa",
+  "stage15b_audit_sha256": "8f64aebf4ec5a33f82d5f8bac8d8f3593d577aee84cb12a6ab36949ee8934c1d",
+  "output_csv": "results/tables/stage15c_frozen_assignment_soc_sweep.csv",
+  "output_sha256": "53c5de99bdd1b5d04e754c95a297f7452fd21a707ae834aa716f0ccd220f85a9",
+  "limitations": [
+    "2025 incidents and unverified 2026 charger locations.",
+    "Vehicle battery capacities and SOC are hypothetical.",
+    "Measured charging data are from non-emergency EVs.",
+    "SOC-specific charging assignments are not reoptimized.",
+    "Road losses affect charger access, not incident routes.",
+    "Charging appointments, travel speed and ports are assumed.",
+    "No real road, charger or power-grid outages are observed.",
+    "Repeated station-incident pairs are not independent vehicles."
+  ],
+  "raw_sources_modified": false,
+  "old_results_modified": false,
+  "manuscript_modified": false
+}

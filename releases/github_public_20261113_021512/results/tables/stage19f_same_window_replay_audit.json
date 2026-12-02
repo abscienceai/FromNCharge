@@ -1,0 +1,54 @@
+{
+  "accepted_windows": 751,
+  "eligible_common_sessions": 447,
+  "interpretation": {
+    "independent_raw_xlsx_reintegration_performed": false,
+    "left_hold_is_exact_original_london_method": false,
+    "measured_battery_delivered_energy_observed": false,
+    "original_london_first_window_time_verified": false,
+    "repeated_windows_are_independent_missions": false,
+    "trapezoid_and_left_hold_share_time_bounds": true
+  },
+  "manuscript_modified": false,
+  "new_mission_simulations": false,
+  "old_results_modified": false,
+  "processed_epfl_power_sha256": "bcf7495ca581448b55d173172686f8345ea5412015c2e8a37dcadf3edf5aa74b",
+  "processed_input_quality": {
+    "conflicting_duplicate_timestamps": 0,
+    "identical_duplicate_timestamps": 0,
+    "invalid_power_rows": 0,
+    "processed_power_rows": 61816,
+    "processed_sessions": 1878
+  },
+  "same_window_left_hold_minus_trapezoid_kwh": {
+    "maximum": 0.41085000274181205,
+    "median": 0.07842499960083327,
+    "minimum": -0.4086999991569691,
+    "n": 751,
+    "p10": -0.037199999707940634,
+    "p90": 0.2521750017810609
+  },
+  "same_window_replay_error_kwh": {
+    "maximum": 5.172994121949159e-08,
+    "median": 1.6993469742487832e-08,
+    "minimum": -8.343420887513275e-08,
+    "n": 751,
+    "p10": -5.896203347788287e-08,
+    "p90": 3.7189948898230796e-08
+  },
+  "session_medians_mismatched": 0,
+  "session_medians_reproduced": 447,
+  "source19d_sha256": "89fb4c15269f089b9c80a07fa4a0c563e859463f9ce3efece108c02a9b606275",
+  "source19e_sha256": "193cedda28da7d111384e24e947c36095dcd9c4bd0a57dae1cadf905b7508194",
+  "source_data_modified": false,
+  "stage": "0.19F",
+  "stage18q_generator_sha256": "52f9319c39d5442bba61ff4663a535ce6d22d42e00e988d4ee4131d1773d8e0a",
+  "stage18q_window_csv_sha256": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+  "stage19d_common_session_csv_sha256": "d82b73d9827c41cc881f87dbd401fd2296743fb07afeda89f6edc9262b8d0458",
+  "status": "EPFL_751_SAME_WINDOW_TRAPEZOIDAL_ENERGIES_INDEPENDENTLY_REPRODUCED",
+  "window_detail_csv": "results/tables/stage19f_same_window_integration_comparison.csv",
+  "window_detail_sha256": "6dded6375daee9c1f7023497013ab8197c79979f8b4e30c25da70d4517b6dd11",
+  "window_replay_status_counts": {
+    "REPLAYED": 751
+  }
+}

@@ -1,0 +1,810 @@
+{
+  "cohort_repeated_config_counts": {
+    "all_2025": {
+      "original_adverse": 114,
+      "paired": 12096,
+      "protected_beats_reoptimized": 272,
+      "protected_improved": 188
+    },
+    "holdout_oct_dec": {
+      "original_adverse": 70,
+      "paired": 12096,
+      "protected_beats_reoptimized": 221,
+      "protected_improved": 172
+    }
+  },
+  "comparison_is_model_counterfactual": true,
+  "manuscript_modified": false,
+  "old14c_replay_mismatches": 0,
+  "old14c_rows_exactly_reproduced": 48384,
+  "original_adverse_pairs_protected_above_reoptimized": 184,
+  "original_reoptimized_two_port_adverse_pairs": 184,
+  "output_csv": "results/tables/stage20e_london_protected_second_port_counterfactual.csv",
+  "output_sha256": "d445311cbd094b296408c2d673466a12f233c6362498f0a1cf886d5928754eaf",
+  "paired_1port_vs_2port_comparisons": 24192,
+  "per_mask_new_assignment_counts": [
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.0,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 1
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 1
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.25,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 2
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 3
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 4
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 5
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 6
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 7
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 8
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 9
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 10
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.5,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 1
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.5,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 2
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.5,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 3
+    },
+    {
+      "formerly_unassigned": 1,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.5,
+      "loss_unit": "record",
+      "newly_assigned": 1,
+      "preserved": 100,
+      "replicate": 4
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.5,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 5
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.5,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 6
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.5,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 7
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.5,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 8
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 99,
+      "loss_fraction": 0.5,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 9
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.5,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 10
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 93,
+      "loss_fraction": 0.75,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 1
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 96,
+      "loss_fraction": 0.75,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 2
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 97,
+      "loss_fraction": 0.75,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 3
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 92,
+      "loss_fraction": 0.75,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 4
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 98,
+      "loss_fraction": 0.75,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 5
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 94,
+      "loss_fraction": 0.75,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 6
+    },
+    {
+      "formerly_unassigned": 1,
+      "known_survivor_site_count": 93,
+      "loss_fraction": 0.75,
+      "loss_unit": "record",
+      "newly_assigned": 1,
+      "preserved": 100,
+      "replicate": 7
+    },
+    {
+      "formerly_unassigned": 1,
+      "known_survivor_site_count": 89,
+      "loss_fraction": 0.75,
+      "loss_unit": "record",
+      "newly_assigned": 1,
+      "preserved": 100,
+      "replicate": 8
+    },
+    {
+      "formerly_unassigned": 1,
+      "known_survivor_site_count": 93,
+      "loss_fraction": 0.75,
+      "loss_unit": "record",
+      "newly_assigned": 1,
+      "preserved": 100,
+      "replicate": 9
+    },
+    {
+      "formerly_unassigned": 1,
+      "known_survivor_site_count": 95,
+      "loss_fraction": 0.75,
+      "loss_unit": "record",
+      "newly_assigned": 1,
+      "preserved": 100,
+      "replicate": 10
+    },
+    {
+      "formerly_unassigned": 1,
+      "known_survivor_site_count": 56,
+      "loss_fraction": 0.9,
+      "loss_unit": "record",
+      "newly_assigned": 1,
+      "preserved": 100,
+      "replicate": 1
+    },
+    {
+      "formerly_unassigned": 3,
+      "known_survivor_site_count": 56,
+      "loss_fraction": 0.9,
+      "loss_unit": "record",
+      "newly_assigned": 3,
+      "preserved": 98,
+      "replicate": 2
+    },
+    {
+      "formerly_unassigned": 2,
+      "known_survivor_site_count": 54,
+      "loss_fraction": 0.9,
+      "loss_unit": "record",
+      "newly_assigned": 2,
+      "preserved": 99,
+      "replicate": 3
+    },
+    {
+      "formerly_unassigned": 2,
+      "known_survivor_site_count": 53,
+      "loss_fraction": 0.9,
+      "loss_unit": "record",
+      "newly_assigned": 2,
+      "preserved": 99,
+      "replicate": 4
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 57,
+      "loss_fraction": 0.9,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 5
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 56,
+      "loss_fraction": 0.9,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 6
+    },
+    {
+      "formerly_unassigned": 2,
+      "known_survivor_site_count": 51,
+      "loss_fraction": 0.9,
+      "loss_unit": "record",
+      "newly_assigned": 2,
+      "preserved": 99,
+      "replicate": 7
+    },
+    {
+      "formerly_unassigned": 3,
+      "known_survivor_site_count": 53,
+      "loss_fraction": 0.9,
+      "loss_unit": "record",
+      "newly_assigned": 3,
+      "preserved": 98,
+      "replicate": 8
+    },
+    {
+      "formerly_unassigned": 3,
+      "known_survivor_site_count": 54,
+      "loss_fraction": 0.9,
+      "loss_unit": "record",
+      "newly_assigned": 3,
+      "preserved": 98,
+      "replicate": 9
+    },
+    {
+      "formerly_unassigned": 5,
+      "known_survivor_site_count": 56,
+      "loss_fraction": 0.9,
+      "loss_unit": "record",
+      "newly_assigned": 5,
+      "preserved": 96,
+      "replicate": 10
+    },
+    {
+      "formerly_unassigned": 101,
+      "known_survivor_site_count": 0,
+      "loss_fraction": 1.0,
+      "loss_unit": "record",
+      "newly_assigned": 0,
+      "preserved": 0,
+      "replicate": 1
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.0,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 1
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.25,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 1
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 2
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.25,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 3
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 4
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 5
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 6
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 7
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.25,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 8
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.25,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 9
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.25,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 10
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.5,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 1
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 99,
+      "loss_fraction": 0.5,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 2
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 98,
+      "loss_fraction": 0.5,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 3
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.5,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 4
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.5,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 5
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.5,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 6
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.5,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 7
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 101,
+      "loss_fraction": 0.5,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 8
+    },
+    {
+      "formerly_unassigned": 1,
+      "known_survivor_site_count": 98,
+      "loss_fraction": 0.5,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 1,
+      "preserved": 100,
+      "replicate": 9
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 100,
+      "loss_fraction": 0.5,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 10
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 84,
+      "loss_fraction": 0.75,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 1
+    },
+    {
+      "formerly_unassigned": 1,
+      "known_survivor_site_count": 85,
+      "loss_fraction": 0.75,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 1,
+      "preserved": 100,
+      "replicate": 2
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 83,
+      "loss_fraction": 0.75,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 3
+    },
+    {
+      "formerly_unassigned": 1,
+      "known_survivor_site_count": 83,
+      "loss_fraction": 0.75,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 1,
+      "preserved": 100,
+      "replicate": 4
+    },
+    {
+      "formerly_unassigned": 1,
+      "known_survivor_site_count": 78,
+      "loss_fraction": 0.75,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 1,
+      "preserved": 100,
+      "replicate": 5
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 80,
+      "loss_fraction": 0.75,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 6
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 89,
+      "loss_fraction": 0.75,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 7
+    },
+    {
+      "formerly_unassigned": 2,
+      "known_survivor_site_count": 81,
+      "loss_fraction": 0.75,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 2,
+      "preserved": 99,
+      "replicate": 8
+    },
+    {
+      "formerly_unassigned": 0,
+      "known_survivor_site_count": 81,
+      "loss_fraction": 0.75,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 101,
+      "replicate": 9
+    },
+    {
+      "formerly_unassigned": 2,
+      "known_survivor_site_count": 81,
+      "loss_fraction": 0.75,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 2,
+      "preserved": 99,
+      "replicate": 10
+    },
+    {
+      "formerly_unassigned": 9,
+      "known_survivor_site_count": 36,
+      "loss_fraction": 0.9,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 9,
+      "preserved": 92,
+      "replicate": 1
+    },
+    {
+      "formerly_unassigned": 8,
+      "known_survivor_site_count": 36,
+      "loss_fraction": 0.9,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 8,
+      "preserved": 93,
+      "replicate": 2
+    },
+    {
+      "formerly_unassigned": 7,
+      "known_survivor_site_count": 36,
+      "loss_fraction": 0.9,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 7,
+      "preserved": 94,
+      "replicate": 3
+    },
+    {
+      "formerly_unassigned": 9,
+      "known_survivor_site_count": 36,
+      "loss_fraction": 0.9,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 9,
+      "preserved": 92,
+      "replicate": 4
+    },
+    {
+      "formerly_unassigned": 6,
+      "known_survivor_site_count": 36,
+      "loss_fraction": 0.9,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 6,
+      "preserved": 95,
+      "replicate": 5
+    },
+    {
+      "formerly_unassigned": 10,
+      "known_survivor_site_count": 36,
+      "loss_fraction": 0.9,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 10,
+      "preserved": 91,
+      "replicate": 6
+    },
+    {
+      "formerly_unassigned": 9,
+      "known_survivor_site_count": 36,
+      "loss_fraction": 0.9,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 9,
+      "preserved": 92,
+      "replicate": 7
+    },
+    {
+      "formerly_unassigned": 9,
+      "known_survivor_site_count": 36,
+      "loss_fraction": 0.9,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 9,
+      "preserved": 92,
+      "replicate": 8
+    },
+    {
+      "formerly_unassigned": 3,
+      "known_survivor_site_count": 36,
+      "loss_fraction": 0.9,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 3,
+      "preserved": 98,
+      "replicate": 9
+    },
+    {
+      "formerly_unassigned": 9,
+      "known_survivor_site_count": 36,
+      "loss_fraction": 0.9,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 9,
+      "preserved": 92,
+      "replicate": 10
+    },
+    {
+      "formerly_unassigned": 101,
+      "known_survivor_site_count": 0,
+      "loss_fraction": 1.0,
+      "loss_unit": "road_node_proxy",
+      "newly_assigned": 0,
+      "preserved": 0,
+      "replicate": 1
+    }
+  ],
+  "prior_results_modified": false,
+  "protected_monotonicity_structurally_enforced": true,
+  "protected_policy": "Preserve all original one-port station-site-wait assignments; assign previously unserved stations to additional second-port time slots using Hungarian matching",
+  "protected_two_port_adverse_pairs": 0,
+  "protected_worse_than_reoptimized_other_configs": 4879,
+  "raw_data_modified": false,
+  "real_charger_queues_observed": false,
+  "real_emergency_ev_missions_observed": false,
+  "repeated_config_total_counts": {
+    "original_adverse": 184,
+    "paired": 24192,
+    "protected_beats_reoptimized": 493,
+    "protected_equals_reoptimized": 18820,
+    "protected_improved": 360
+  },
+  "source14b_assignments_sha256": "095d13d0b2a6c8a1a0eb72133ecaf746e9346c68ceba2c47cc3374bc09e77445",
+  "source14b_audit_sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+  "source14b_engine_sha256": "4ea1e1e643feb7dcfbf62c711ce1ff0e4e48e2a59593982bfd0f57334bbbaa5c",
+  "source14c_audit_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+  "source14c_engine_sha256": "0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359",
+  "source14c_results_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "source20c_sha256": "558314f786670595a7985ef7616f8d54f059aa65faeac7286d2eca9f0a8e8829",
+  "source_charger_registry_is_2026_proxy": true,
+  "stage": "0.20E",
+  "status": "LONDON_PROTECTED_SECOND_PORT_POLICY_AND_14C_EXACT_REPLAY_AUDITED",
+  "structural_masks": 84,
+  "surviving_site_candidates": "Conservative union of sites appearing in verified original one-port or two-port assignments within each mask; not the full surviving site universe"
+}

@@ -1,0 +1,204 @@
+========== FROMNCHARGE STAGE 0.19B ==========
+LONDON_13B_AUDIT: results/tables/stage13b_empirical_charging_envelopes.json
+LONDON_13B_LINKAGE: 13B_SELF_AUDITED_14C_LINK_NOT_PROVEN
+LONDON_13B_WINDOW_ROWS: 1668
+LONDON_13B_COLUMNS: ["source", "session_key", "sample_resolution", "observed_bins", "observed_interval_min", "observed_ac_kwh_uncapped", "observed_ac_kwh_cap_11kw", "observed_ac_kwh_cap_50kw", "coverage_status", "peak_measured_kw"]
+LONDON_13B_SOURCE_GROUPS: {'EPFL_DC_AC_INPUT': 1650, 'KIT_LF_AC_PHASE_POWER': 18}
+LONDON_13B_EPFL_SESSION_IDS: 1650
+SEATTLE_18Q_COVERAGE_ROWS: 1878
+SEATTLE_18Q_COMPLETE_WINDOW_ROWS: 751
+SEATTLE_18R_SESSION_MEDIAN_ROWS: 447
+SEATTLE_COVERAGE_COLUMNS: ["connector", "observed_session_id", "official_session_id", "raw_power_points", "accepted_power_points", "invalid_power_points", "negative_power_points", "over_50kw_points_excluded", "duplicated_timestamps", "conflicting_timestamps", "median_sample_gap_min", "p90_sample_gap_min", "observed_span_min", "complete_15min_windows", "positive_energy_windows", "coverage_decision", "in_existing_linkage_table"]
+SEATTLE_WINDOW_COLUMNS: ["connector", "observed_session_id", "official_session_id", "window_number", "start_excel_serial", "end_excel_serial", "duration_min", "max_observation_gap_min", "measured_ac_input_kwh_trapezoidal", "positive_energy", "power_50kw_gate_applied", "battery_delivered_energy_verified"]
+SEATTLE_MEDIAN_COLUMNS: ["connector", "observed_session_id", "official_session_id", "accepted_15min_windows", "session_median_ac_input_kwh", "session_median_modelled_battery_kwh_eta90", "source_is_measured_ccs_not_seattle_ev"]
+UNVALIDATED_ID_STRING_OVERLAP: {"london_vs_seattle_observed": 0, "london_vs_seattle_official": 0}
+SESSION_IDENTITY_CROSSWALK_PROVEN: NO
+SOURCE_SHA256: LONDON_13B_WINDOWS e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b
+SOURCE_SHA256: SEATTLE_18Q_COVERAGE e6201182ca7ecc3a31014e5bb9633544bc5d0a81fe8ff5fc50dc03963466d1c6
+SOURCE_SHA256: SEATTLE_18Q_WINDOWS 408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf
+SOURCE_SHA256: SEATTLE_18R_MEDIANS d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b
+========== ENGINE: LONDON_SELECTION ==========
+0260: 
+0261:     if set(stress_rows) != set(scenarios):
+0262:         raise ValueError('Missing capacity stress scenarios')
+0263: 
+0264:     return scenarios
+0265: 
+0266: 
+0267: def load_measured_energy(path, metadata):
+0268:     groups = defaultdict(list)
+0269:     seen = set()
+0270: 
+0271:     for row in read_csv(path):
+0272:         source = row['source']
+0273:         session = row['session_key']
+0274: 
+0275:         key = (source, session)
+0276: 
+0277:         if key in seen:
+0278:             raise ValueError('Duplicate measured session')
+0279: 
+0280:         seen.add(key)
+0281: 
+0282:         e11 = finite(
+0283:             row['observed_ac_kwh_cap_11kw'], '11kW AC energy'
+0284:         )
+0285:         e50 = finite(
+0286:             row['observed_ac_kwh_cap_50kw'], '50kW AC energy'
+0287:         )
+0288: 
+0289:         if not (
+0290:             0 <= e11 <= e50 + EPS
+0291:             and e11 <= 2.75001
+0292:             and e50 <= 12.50001
+0293:         ):
+0294:             raise ValueError('Measured energy bounds invalid')
+0295: 
+0296:         if source == 'EPFL_DC_AC_INPUT':
+0297:             groups['EPFL_ALL'].append((e11, e50))
+0298: 
+0299:         elif source == 'KIT_LF_AC_PHASE_POWER':
+0300:             groups['KIT_AC'].append((e11, e50))
+0301: 
+0302:         else:
+0303:             raise ValueError('Unknown measured charging source')
+0304: 
+0305:     for group, source in (
+0306:         ('EPFL_ALL', 'epfl'),
+0307:         ('KIT_AC', 'kit')
+0308:     ):
+0309:         expected = metadata['tasks'][source]['counts'][
+0310:             'sessions_with_15min_window'
+0311:         ]
+0312: 
+0313:         if len(groups[group]) != int(expected):
+0314:             raise ValueError(f'Measured source count changed: {group}')
+0315: 
+0316:     output = {}
+0317: 
+0318:     for name in GROUPS:
+0319:         values = np.asarray(groups[name], dtype=float)
+0320: 
+0321:         output[name] = {
+0322:             'count': len(values)
+0323:         }
+0324: 
+0325:         for cap, column in ((11, 0), (50, 1)):
+0326:             quant = np.quantile(
+0327:                 values[:, column],
+0328:                 [q[1] for q in QUANTILES]
+0329:             )
+0330: 
+0331:             output[name][str(cap)] = {
+0332:                 QUANTILES[i][0]: float(quant[i])
+0333:                 for i in range(len(QUANTILES))
+0334:             }
+0335: 
+0336:     return output
+0337: 
+========== ENGINE: SEATTLE_SELECTION ==========
+0165:         flush=True
+0166:     )
+0167: 
+0168:     # Each verified charging session is one reference unit.
+0169:     session_path = checked(
+0170:         ROOT / q['session_csv'], q['session_sha256']
+0171:     )
+0172:     window_path = checked(
+0173:         ROOT / q['window_csv'], q['window_sha256']
+0174:     )
+0175: 
+0176:     coverage = {}
+0177:     for row in csv_lines(session_path):
+0178:         key = (
+0179:             row['connector'],
+0180:             row['observed_session_id']
+0181:         )
+0182:         if key in coverage:
+0183:             raise RuntimeError('Duplicate measured session')
+0184:         coverage[key] = row
+0185: 
+0186:     windows = defaultdict(list)
+0187:     n_windows = 0
+0188: 
+0189:     for row in csv_lines(window_path):
+0190:         key = (
+0191:             row['connector'],
+0192:             row['observed_session_id']
+0193:         )
+0194: 
+0195:         if (
+0196:             key not in coverage
+0197:             or row['official_session_id']
+0198:             != coverage[key]['official_session_id']
+0199:         ):
+0200:             raise RuntimeError(
+0201:                 'Unknown verified EPFL session/window'
+0202:             )
+0203: 
+0204:         if (
+0205:             row['power_50kw_gate_applied'],
+0206:             row['battery_delivered_energy_verified']
+0207:         ) != ('YES', 'NO'):
+0208:             raise RuntimeError(
+0209:                 'EPFL window contract changed'
+0210:             )
+0211: 
+0212:         if (
+0213:             float(row['duration_min']) != 15
+0214:             or float(
+0215:                 row['max_observation_gap_min']
+0216:             ) > 2.000001
+0217:         ):
+0218:             raise RuntimeError(
+0219:                 'Invalid 15min observed window'
+0220:             )
+0221: 
+0222:         kwh = float(
+0223:             row['measured_ac_input_kwh_trapezoidal']
+0224:         )
+0225: 
+0226:         if (
+0227:             not 0 < kwh <= 12.5000001
+0228:             or row['positive_energy'] != 'YES'
+0229:         ):
+0230:             raise RuntimeError(
+0231:                 'Invalid accepted AC energy'
+0232:             )
+0233: 
+0234:         windows[key].append(kwh)
+0235:         n_windows += 1
+0236: 
+0237:     if (
+0238:         len(coverage) != 1878
+0239:         or len(windows) != 447
+0240:         or n_windows != 751
+0241:     ):
+0242:         raise RuntimeError(
+0243:             'EPFL session/window coverage differs from 0.18Q'
+0244:         )
+0245: 
+0246:     session_rows = []
+0247: 
+0248:     for key, row in sorted(coverage.items()):
+0249:         v = windows.get(key, [])
+0250: 
+0251:         if len(v) != int(
+0252:             row['complete_15min_windows']
+0253:         ):
+0254:             raise RuntimeError(
+0255:                 'Session window count inconsistent'
+0256:             )
+0257: 
+0258:         if (
+0259:             row['coverage_decision']
+0260:             == 'COMPLETE_15MIN_WINDOWS'
+========== FINAL STAGE 0.19B ==========
+STATUS: LONDON_SEATTLE_EPFL_WINDOW_AND_ID_NAMESPACE_PREFLIGHT_AUDITED
+AUDIT: CREATED SHA256: a2bc0c6176841f54c9c451ca58848c531d4a68f4d9d74416ad5f9359ce4fe9ee
+REPORT: CREATED SHA256: 8a75169b67546e41d33a40fa1e7bd000a4871c8b57e728770ef14c69a3845ecb
+RAW_DATA_MODIFIED: NO
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+NEW_SIMULATIONS: NO
+========== REPORT END =========

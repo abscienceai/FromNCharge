@@ -1,0 +1,39 @@
+{
+  "existing_master_modified": false,
+  "existing_scientific_tables_modified": false,
+  "existing_tex_inventory": [],
+  "git_push_performed": false,
+  "latex_compilation_performed": false,
+  "results_fragment_path": "results/manuscript/stage18t_seattle_verified_results_TR.tex",
+  "results_fragment_sha256": "a4615d0a3beb2192cafb91295c71375d3d3a3b3ccb0cd642778d76e23506d1a5",
+  "scientific_constraints": {
+    "modelled_p50_measured_session_envelope_only": true,
+    "observed_emergency_vehicle_missions": false,
+    "sample_is_fixed_pilot_not_city_population": true,
+    "strict_charge_gains_require_positive_charge": true,
+    "true_charger_operational_status_known": false
+  },
+  "selected_manuscript_table_scenarios": 20,
+  "source_18o_turkish_draft_sha256": "e51872ed9fe4c6f88b441dcfcec154cf252114e01ffdfdeb4e56337dfc0b1ee1",
+  "source_audit_sha256": {
+    "h": "48680caacb825fce0484434b0945788126fe563eac318c8d9ff16101e8717fb5",
+    "m": "6523f1ca427192b6573102f55a3a3064611806d040fa14ed695aa30a09942c96",
+    "n": "8ec6d9d0e5bdde22df38101937688a4ac66ab44f7c7947b7baba4ba4e2a003ed",
+    "o": "2df72e6bb1757928ea07e97c587b97d9ebebfe5c328b31ac288e7f50842605af",
+    "q": "ec927e9627b9c4d9af2fd3867c673cd64717cbe579637ac58892e7691173c5b1",
+    "r": "056c65e21b49ef1919660aeef375db2418f95ed4d9b406ecba6ce26c182b088c",
+    "s": "578ace98cdcc8dc75b53334bb6281649d5a7078455ea51aa275e9d8305efd06c"
+  },
+  "stage": "0.18T",
+  "status": "SEATTLE_TURKISH_RESULTS_VERSIONED_MANUSCRIPT_GATE_AUDITED",
+  "verified_18s_focal_rows": 70,
+  "versioned_integration": {
+    "candidate_main_paths": [],
+    "insertion_anchor": null,
+    "integration_status": "FRAGMENT_ONLY_NO_SAFE_UNAMBIGUOUS_MASTER",
+    "source_master_path": null,
+    "source_master_sha256": null,
+    "versioned_master_path": null,
+    "versioned_master_sha256": null
+  }
+}

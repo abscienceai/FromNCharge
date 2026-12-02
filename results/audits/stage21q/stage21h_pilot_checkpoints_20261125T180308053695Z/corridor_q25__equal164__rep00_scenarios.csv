@@ -1,0 +1,2 @@
+mask_id,road_variant,site_loss_fraction,site_replicate,site_seed,ports_per_site,vehicle_profile,starting_soc,measured_source,reserve_policy,holdout_pairs,unreachable_pairs,old_nocharge_feasible,new_nocharge_feasible,old_charging_feasible,frozen_charging_feasible,refitted_charging_feasible,frozen_vs_old_pp,refit_vs_old_pp,refit_vs_frozen_pp,holdout_used_for_fit,observed_outage
+corridor_q25__equal164__rep00,corridor_q25,0.9,3,20270111,1,scenario_M,0.15,EPFL,physical_nonnegative,3096,75,0,0,1856,1751,1800,-3.391473,-1.808786,1.582687,0,0

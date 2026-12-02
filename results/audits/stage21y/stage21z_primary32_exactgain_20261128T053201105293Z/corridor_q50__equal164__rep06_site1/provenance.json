@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "identity": "corridor_q50__equal164__rep06|rep=1|loss=.9|ports=1|M|SOC=.15|physical_nonnegative|EPFL|trainJanSep_holdoutOctDec",
+  "training_gain": 6656,
+  "refitted_holdout": 1590,
+  "frozen_holdout": 1589,
+  "site_seed": "20270109",
+  "source_sha256": {
+    "stage21h": "eaef2f91c23bd73e1cd60319e50aae30fb2403689784bbc026ef4ecd6c78d297",
+    "stage21x": "b7ac2792146740a4d47cb78c0e1a795af1c27ca07cb4b7719288943eaf3d1cfe",
+    "stage16d": "129c196de6bc0dd8c3101f6bb745746ca6dff62230fedb6326bbf97534360fc8",
+    "scenarios": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0"
+  },
+  "input_sha256": "9e48eaf6d509516c534f4742ee59710148d76c814784133a8a60a9baf33f88b5",
+  "holdout_used_to_select_assignment": false
+}

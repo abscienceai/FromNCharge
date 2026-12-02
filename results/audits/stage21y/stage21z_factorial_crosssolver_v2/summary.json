@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "cases": 206,
+  "direct_solver_tests": 8240,
+  "counts": {
+    "gap0_cost1": {
+      "UNAVOIDABLE": 152,
+      "AVOIDABLE": 54
+    },
+    "gap0_cost2": {
+      "UNAVOIDABLE": 152,
+      "AVOIDABLE": 54
+    },
+    "gap1_cost1": {
+      "AVOIDABLE": 94,
+      "UNAVOIDABLE": 112
+    },
+    "gap1_cost2": {
+      "AVOIDABLE": 94,
+      "UNAVOIDABLE": 112
+    },
+    "gap2_cost1": {
+      "AVOIDABLE": 110,
+      "UNAVOIDABLE": 96
+    },
+    "gap2_cost2": {
+      "AVOIDABLE": 110,
+      "UNAVOIDABLE": 96
+    },
+    "gap5_cost1": {
+      "AVOIDABLE": 143,
+      "UNAVOIDABLE": 63
+    },
+    "gap5_cost2": {
+      "AVOIDABLE": 143,
+      "UNAVOIDABLE": 63
+    },
+    "gap10_cost1": {
+      "AVOIDABLE": 168,
+      "UNAVOIDABLE": 38
+    },
+    "gap10_cost2": {
+      "AVOIDABLE": 168,
+      "UNAVOIDABLE": 38
+    }
+  },
+  "unknown_cells": 0,
+  "source_index_sha256": "98d4b978bdcb968ba0b027cafa9729feb2ca63ace7a47ca28bf4a80e356d930e",
+  "script_sha256": "310b97ce64218cbadda02ae6c0de9f6da8246bbcfa6f9eee2d3faae43ab9b789"
+}

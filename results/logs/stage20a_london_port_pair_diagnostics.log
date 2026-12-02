@@ -1,0 +1,142 @@
+========== FROMNCHARGE STAGE 0.20A FIXED ==========
+INITIAL_KEY_DIAGNOSTIC: {"complete_pairs": 6048, "duplicate_rows": 36288, "port_counts": {"1": 24192, "2": 24192}, "unique_groups": 6048, "unpaired_groups": 0}
+PLUS_RESERVE_POLICY: {"complete_pairs": 12096, "duplicate_rows": 24192, "port_counts": {"1": 24192, "2": 24192}, "unique_groups": 12096, "unpaired_groups": 0}
+PLUS_LOSS_UNIT: {"complete_pairs": 24192, "duplicate_rows": 0, "port_counts": {"1": 24192, "2": 24192}, "unique_groups": 24192, "unpaired_groups": 0}
+FINAL_PAIR_KEYS: ["cohort", "loss_unit", "loss_fraction", "replicate", "vehicle_profile_assumed", "initial_soc_assumed", "reserve_policy", "measured_charging_group", "measured_charging_sessions", "power_cap_kw", "energy_quantile", "ac_energy_15min_kwh", "assumed_battery_energy_eta_090_kwh", "service_limit_minutes_assumed", "scene_minutes_assumed", "mission_deadline_minutes_assumed"]
+FINAL_PAIR_DIAGNOSTIC: {"complete_pairs": 24192, "duplicate_rows": 0, "port_counts": {"1": 24192, "2": 24192}, "unique_groups": 24192, "unpaired_groups": 0}
+ALL_PORT_CONTRASTS: {"assigned_stations_from_14b": {"equal": 20448, "improve": 3744, "worsen": 0}, "energy_reachable_assigned_stations": {"equal": 19730, "improve": 4446, "worsen": 16}, "gain_percentage_points": {"equal": 18961, "improve": 5047, "worsen": 184}, "mission_pair_gain_count": {"equal": 18961, "improve": 5047, "worsen": 184}, "net_positive_precharge_stations": {"equal": 14086, "improve": 9786, "worsen": 320}, "no_precharge_feasible_fraction": {"equal": 24192, "improve": 0, "worsen": 0}, "no_precharge_feasible_pairs": {"equal": 24192, "improve": 0, "worsen": 0}, "service_constrained_feasible_fraction": {"equal": 18961, "improve": 5047, "worsen": 184}, "service_constrained_feasible_pairs": {"equal": 18961, "improve": 5047, "worsen": 184}}
+CONTRAST_METRICS_MATCHING_5047_18961_184: ["mission_pair_gain_count", "service_constrained_feasible_pairs", "gain_percentage_points", "service_constrained_feasible_fraction"]
+PRIMARY_CONTRAST_METRIC: mission_pair_gain_count
+ADVERSE_PAIRS: 184
+ADVERSE_PAIRS_SERVICE_FEASIBLE_DIRECTION: {"decrease": 184}
+ALL_PAIRS_SERVICE_FEASIBLE_DECREASES: 184
+ADVERSE_BY_COHORT: {"all_2025": 114, "holdout_oct_dec": 70}
+ADVERSE_BY_LOSS_UNIT: {"record": 60, "road_node_proxy": 124}
+ADVERSE_TOP_MASK_DESCRIPTORS: [{"adverse_pairs": 22, "cohort": "all_2025", "loss_fraction": "0.9", "loss_unit": "record", "replicate": "3"}, {"adverse_pairs": 18, "cohort": "holdout_oct_dec", "loss_fraction": "0.9", "loss_unit": "record", "replicate": "3"}, {"adverse_pairs": 16, "cohort": "all_2025", "loss_fraction": "0.9", "loss_unit": "road_node_proxy", "replicate": "7"}, {"adverse_pairs": 14, "cohort": "all_2025", "loss_fraction": "0.9", "loss_unit": "road_node_proxy", "replicate": "5"}, {"adverse_pairs": 12, "cohort": "all_2025", "loss_fraction": "0.9", "loss_unit": "road_node_proxy", "replicate": "4"}, {"adverse_pairs": 12, "cohort": "holdout_oct_dec", "loss_fraction": "0.9", "loss_unit": "road_node_proxy", "replicate": "4"}, {"adverse_pairs": 12, "cohort": "holdout_oct_dec", "loss_fraction": "0.9", "loss_unit": "road_node_proxy", "replicate": "7"}, {"adverse_pairs": 10, "cohort": "holdout_oct_dec", "loss_fraction": "0.9", "loss_unit": "road_node_proxy", "replicate": "5"}, {"adverse_pairs": 8, "cohort": "all_2025", "loss_fraction": "0.9", "loss_unit": "road_node_proxy", "replicate": "2"}, {"adverse_pairs": 8, "cohort": "all_2025", "loss_fraction": "0.9", "loss_unit": "road_node_proxy", "replicate": "8"}, {"adverse_pairs": 8, "cohort": "holdout_oct_dec", "loss_fraction": "0.75", "loss_unit": "road_node_proxy", "replicate": "8"}, {"adverse_pairs": 6, "cohort": "all_2025", "loss_fraction": "0.9", "loss_unit": "record", "replicate": "5"}]
+ADVERSE_CASE_SAMPLE: {"ac_energy_15min_kwh": "1.557637", "assigned_stations_from_14b_port1": "100", "assigned_stations_from_14b_port2": "100", "assignment_identity_changed": "NOT_IDENTIFIED", "assumed_battery_energy_eta_090_kwh": "1.401873", "cohort": "all_2025", "energy_quantile": "p90", "energy_reachable_assigned_stations_port1": "100", "energy_reachable_assigned_stations_port2": "100", "frozen_assignment_counterfactual": "NOT_PERFORMED", "gain_percentage_points_port1": "0.2184", "gain_percentage_points_port2": "0.2124", "gain_two_minus_one": "-1.000000000", "initial_soc_assumed": "0.25", "loss_fraction": "0.75", "loss_unit": "record", "measured_charging_group": "KIT_AC", "measured_charging_sessions": "18", "mission_deadline_minutes_assumed": "120", "mission_pair_gain_count_port1": "36", "mission_pair_gain_count_port2": "35", "net_positive_precharge_stations_port1": "9", "net_positive_precharge_stations_port2": "8", "no_precharge_feasible_pairs_port1": "13110", "no_precharge_feasible_pairs_port2": "13110", "no_precharge_feasible_two_minus_one": "0.000000000", "power_cap_kw": "11", "real_station_incident_pairs_port1": "16480", "real_station_incident_pairs_port2": "16480", "replicate": "8", "reserve_policy": "physical_nonnegative", "scene_minutes_assumed": "30", "selected_contrast_metric": "mission_pair_gain_count", "selected_contrast_two_minus_one": "-1.000000000", "service_constrained_feasible_pairs_port1": "13146", "service_constrained_feasible_pairs_port2": "13145", "service_feasibility_decreased": "YES", "service_feasible_two_minus_one": "-1.000000000", "service_limit_minutes_assumed": "60.0", "vehicle_profile_assumed": "scenario_H"}
+ADVERSE_CASE_SAMPLE: {"ac_energy_15min_kwh": "1.559367", "assigned_stations_from_14b_port1": "100", "assigned_stations_from_14b_port2": "100", "assignment_identity_changed": "NOT_IDENTIFIED", "assumed_battery_energy_eta_090_kwh": "1.40343", "cohort": "all_2025", "energy_quantile": "p90", "energy_reachable_assigned_stations_port1": "100", "energy_reachable_assigned_stations_port2": "100", "frozen_assignment_counterfactual": "NOT_PERFORMED", "gain_percentage_points_port1": "0.2184", "gain_percentage_points_port2": "0.2124", "gain_two_minus_one": "-1.000000000", "initial_soc_assumed": "0.25", "loss_fraction": "0.75", "loss_unit": "record", "measured_charging_group": "KIT_AC", "measured_charging_sessions": "18", "mission_deadline_minutes_assumed": "120", "mission_pair_gain_count_port1": "36", "mission_pair_gain_count_port2": "35", "net_positive_precharge_stations_port1": "9", "net_positive_precharge_stations_port2": "8", "no_precharge_feasible_pairs_port1": "13110", "no_precharge_feasible_pairs_port2": "13110", "no_precharge_feasible_two_minus_one": "0.000000000", "power_cap_kw": "50", "real_station_incident_pairs_port1": "16480", "real_station_incident_pairs_port2": "16480", "replicate": "8", "reserve_policy": "physical_nonnegative", "scene_minutes_assumed": "30", "selected_contrast_metric": "mission_pair_gain_count", "selected_contrast_two_minus_one": "-1.000000000", "service_constrained_feasible_pairs_port1": "13146", "service_constrained_feasible_pairs_port2": "13145", "service_feasibility_decreased": "YES", "service_feasible_two_minus_one": "-1.000000000", "service_limit_minutes_assumed": "60.0", "vehicle_profile_assumed": "scenario_H"}
+ADVERSE_CASE_SAMPLE: {"ac_energy_15min_kwh": "1.557637", "assigned_stations_from_14b_port1": "100", "assigned_stations_from_14b_port2": "100", "assignment_identity_changed": "NOT_IDENTIFIED", "assumed_battery_energy_eta_090_kwh": "1.401873", "cohort": "all_2025", "energy_quantile": "p90", "energy_reachable_assigned_stations_port1": "90", "energy_reachable_assigned_stations_port2": "92", "frozen_assignment_counterfactual": "NOT_PERFORMED", "gain_percentage_points_port1": "0.2184", "gain_percentage_points_port2": "0.2124", "gain_two_minus_one": "-1.000000000", "initial_soc_assumed": "0.25", "loss_fraction": "0.75", "loss_unit": "record", "measured_charging_group": "KIT_AC", "measured_charging_sessions": "18", "mission_deadline_minutes_assumed": "120", "mission_pair_gain_count_port1": "36", "mission_pair_gain_count_port2": "35", "net_positive_precharge_stations_port1": "9", "net_positive_precharge_stations_port2": "8", "no_precharge_feasible_pairs_port1": "13110", "no_precharge_feasible_pairs_port2": "13110", "no_precharge_feasible_two_minus_one": "0.000000000", "power_cap_kw": "11", "real_station_incident_pairs_port1": "16480", "real_station_incident_pairs_port2": "16480", "replicate": "8", "reserve_policy": "reserve_at_every_leg", "scene_minutes_assumed": "30", "selected_contrast_metric": "mission_pair_gain_count", "selected_contrast_two_minus_one": "-1.000000000", "service_constrained_feasible_pairs_port1": "13146", "service_constrained_feasible_pairs_port2": "13145", "service_feasibility_decreased": "YES", "service_feasible_two_minus_one": "-1.000000000", "service_limit_minutes_assumed": "60.0", "vehicle_profile_assumed": "scenario_H"}
+ADVERSE_CASE_SAMPLE: {"ac_energy_15min_kwh": "1.559367", "assigned_stations_from_14b_port1": "100", "assigned_stations_from_14b_port2": "100", "assignment_identity_changed": "NOT_IDENTIFIED", "assumed_battery_energy_eta_090_kwh": "1.40343", "cohort": "all_2025", "energy_quantile": "p90", "energy_reachable_assigned_stations_port1": "90", "energy_reachable_assigned_stations_port2": "92", "frozen_assignment_counterfactual": "NOT_PERFORMED", "gain_percentage_points_port1": "0.2184", "gain_percentage_points_port2": "0.2124", "gain_two_minus_one": "-1.000000000", "initial_soc_assumed": "0.25", "loss_fraction": "0.75", "loss_unit": "record", "measured_charging_group": "KIT_AC", "measured_charging_sessions": "18", "mission_deadline_minutes_assumed": "120", "mission_pair_gain_count_port1": "36", "mission_pair_gain_count_port2": "35", "net_positive_precharge_stations_port1": "9", "net_positive_precharge_stations_port2": "8", "no_precharge_feasible_pairs_port1": "13110", "no_precharge_feasible_pairs_port2": "13110", "no_precharge_feasible_two_minus_one": "0.000000000", "power_cap_kw": "50", "real_station_incident_pairs_port1": "16480", "real_station_incident_pairs_port2": "16480", "replicate": "8", "reserve_policy": "reserve_at_every_leg", "scene_minutes_assumed": "30", "selected_contrast_metric": "mission_pair_gain_count", "selected_contrast_two_minus_one": "-1.000000000", "service_constrained_feasible_pairs_port1": "13146", "service_constrained_feasible_pairs_port2": "13145", "service_feasibility_decreased": "YES", "service_feasible_two_minus_one": "-1.000000000", "service_limit_minutes_assumed": "60.0", "vehicle_profile_assumed": "scenario_H"}
+ADVERSE_CASE_SAMPLE: {"ac_energy_15min_kwh": "2.75", "assigned_stations_from_14b_port1": "96", "assigned_stations_from_14b_port2": "98", "assignment_identity_changed": "NOT_IDENTIFIED", "assumed_battery_energy_eta_090_kwh": "2.475", "cohort": "all_2025", "energy_quantile": "median", "energy_reachable_assigned_stations_port1": "96", "energy_reachable_assigned_stations_port2": "98", "frozen_assignment_counterfactual": "NOT_PERFORMED", "gain_percentage_points_port1": "0.2245", "gain_percentage_points_port2": "0.2124", "gain_two_minus_one": "-2.000000000", "initial_soc_assumed": "0.25", "loss_fraction": "0.9", "loss_unit": "record", "measured_charging_group": "EPFL_ALL", "measured_charging_sessions": "1650", "mission_deadline_minutes_assumed": "120", "mission_pair_gain_count_port1": "37", "mission_pair_gain_count_port2": "35", "net_positive_precharge_stations_port1": "8", "net_positive_precharge_stations_port2": "7", "no_precharge_feasible_pairs_port1": "13110", "no_precharge_feasible_pairs_port2": "13110", "no_precharge_feasible_two_minus_one": "0.000000000", "power_cap_kw": "11", "real_station_incident_pairs_port1": "16480", "real_station_incident_pairs_port2": "16480", "replicate": "10", "reserve_policy": "physical_nonnegative", "scene_minutes_assumed": "30", "selected_contrast_metric": "mission_pair_gain_count", "selected_contrast_two_minus_one": "-2.000000000", "service_constrained_feasible_pairs_port1": "13147", "service_constrained_feasible_pairs_port2": "13145", "service_feasibility_decreased": "YES", "service_feasible_two_minus_one": "-2.000000000", "service_limit_minutes_assumed": "60.0", "vehicle_profile_assumed": "scenario_H"}
+ENGINE_SOURCE_EXCERPTS: 110
+14C_CODE: 0019 C13 = T / 'stage13c_empirical_transfer_audit.json'
+14C_CODE: 0020 B14 = T / 'stage14b_london_capacity_audit.json'
+14C_CODE: 0021 
+14C_CODE: 0022 OUT = T / 'stage14c_energy_capacity_coupling.csv'
+14C_CODE: 0023 AUDIT = T / 'stage14c_energy_capacity_coupling_audit.json'
+14C_CODE: 0024 
+14C_CODE: 0025 GROUPS = ('EPFL_ALL', 'KIT_AC')
+14C_CODE: 0075 
+14C_CODE: 0076     if d['status'] != 'SIMULTANEOUS_SITE_CAPACITY_STRESS_COMPLETED':
+14C_CODE: 0077         raise ValueError('Stage 14B incomplete')
+14C_CODE: 0078 
+14C_CODE: 0097 
+14C_CODE: 0098     assignments = check_csv(
+14C_CODE: 0099         d, 'assignment_csv', 'assignment_csv_sha256'
+14C_CODE: 0100     )
+14C_CODE: 0101 
+14C_CODE: 0106     distance = check_csv(
+14C_CODE: 0107         d, 'station_site_matrix_file',
+14C_CODE: 0108         'station_site_matrix_sha256'
+14C_CODE: 0109     )
+14C_CODE: 0110 
+14C_CODE: 0112         int(d['road_node_site_proxies']) != 357
+14C_CODE: 0113         or int(d['fire_stations_with_hypothetical_requests']) != 101
+14C_CODE: 0114     ):
+14C_CODE: 0115         raise ValueError('Stage 14B dimensions changed')
+14C_CODE: 0121         a, b, c, d, routes, original,
+14C_CODE: 0122         measured, assignments, stress, distance
+14C_CODE: 0123     )
+14C_CODE: 0124 
+14C_CODE: 0129     for row in read_csv(path):
+14C_CODE: 0130         grouped[row['station_name']].append((
+14C_CODE: 0131             row['charger_road_node_osm_id'],
+14C_CODE: 0132             finite(row['station_to_site_km'], 'outbound distance'),
+14C_CODE: 0133             finite(row['site_to_station_km'], 'return distance')
+14C_CODE: 0134         ))
+14C_CODE: 0135 
+14C_CODE: 0138     if len(names) != 101:
+14C_CODE: 0139         raise ValueError('Expected 101 fire stations')
+14C_CODE: 0140 
+14C_CODE: 0141     if any(len(grouped[name]) != 357 for name in names):
+14C_CODE: 0142         raise ValueError('Incomplete station-site distance matrix')
+14C_CODE: 0143 
+14C_CODE: 0144     nodes = [r[0] for r in grouped[names[0]]]
+14C_CODE: 0168     ):
+14C_CODE: 0169         raise ValueError('Invalid station-site distances')
+14C_CODE: 0170 
+14C_CODE: 0171     return names, outbound, returning
+14C_CODE: 0173 
+14C_CODE: 0174 def load_assignments(path, stress_path, names, outbound, returning, expected):
+14C_CODE: 0175     station_index = {
+14C_CODE: 0176         name: i for i, name in enumerate(names)
+14C_CODE: 0177     }
+14C_CODE: 0185             int(row['replicate']),
+14C_CODE: 0186             int(row['assumed_ports_per_proxy'])
+14C_CODE: 0187         )
+14C_CODE: 0188 
+14C_CODE: 0195         item = scenarios[key]
+14C_CODE: 0196         i = station_index[row['station_name']]
+14C_CODE: 0197 
+14C_CODE: 0198         if item['seen'][i]:
+14C_CODE: 0199             raise ValueError('Duplicate station assignment')
+14C_CODE: 0200 
+14C_CODE: 0201         item['seen'][i] = True
+14C_CODE: 0202 
+14C_CODE: 0203         assigned = int(row['assigned'])
+14C_CODE: 0204 
+14C_CODE: 0205         if assigned not in (0, 1):
+14C_CODE: 0206             raise ValueError('Invalid assigned flag')
+14C_CODE: 0207 
+14C_CODE: 0208         if not assigned:
+14C_CODE: 0209             continue
+14C_CODE: 0210 
+14C_CODE: 0218         if abs(float(row['roundtrip_km']) - expected_km) > 0.0001:
+14C_CODE: 0219             raise ValueError('Assigned site distance mismatch')
+14C_CODE: 0220 
+14C_CODE: 0221         wait = float(row['queue_wait_min'])
+14C_CODE: 0228         ):
+14C_CODE: 0229             raise ValueError('Invalid service-time assignment')
+14C_CODE: 0230 
+14C_CODE: 0231         item['site'][i] = j
+14C_CODE: 0234         if not item['seen'].all():
+14C_CODE: 0235             raise ValueError(f'Incomplete assignments: {key}')
+14C_CODE: 0236         del item['seen']
+14C_CODE: 0237 
+14C_CODE: 0247             int(row['replicate']),
+14C_CODE: 0248             int(row['assumed_ports_per_proxy'])
+14C_CODE: 0249         )
+14C_CODE: 0250 
+14C_CODE: 0251         if key in stress_rows or key not in scenarios:
+14C_CODE: 0252             raise ValueError('Capacity stress join mismatch')
+14C_CODE: 0253 
+14C_CODE: 0254         served = int(np.sum(scenarios[key]['site'] >= 0))
+14C_CODE: 0255 
+14C_CODE: 0256         if served != int(row['served_stations']):
+14C_CODE: 0257             raise ValueError('Capacity assignment count mismatch')
+14C_CODE: 0258 
+14C_CODE: 0259         stress_rows[key] = row
+14C_CODE: 0261     if set(stress_rows) != set(scenarios):
+14C_CODE: 0262         raise ValueError('Missing capacity stress scenarios')
+14C_CODE: 0263 
+14C_CODE: 0264     return scenarios
+14C_CODE: 0348     for row in read_csv(path):
+14C_CODE: 0349         station = row['station_name']
+14C_CODE: 0350 
+14C_CODE: 0351         if station not in lookup:
+14C_CODE: 0352             raise ValueError('Unknown station in mission file')
+14C_CODE: 0353 
+14C_CODE: 0354         key = (
+14C_CODE: 0355             row['incident_number'],
+14C_CODE: 0356             station
+========== FINAL STAGE 0.20A FIXED ==========
+STATUS: LONDON_24192_PORT_PAIRS_AND_184_ADVERSE_CONTRASTS_DECOMPOSED
+MATCHED_PAIRS: 24192
+EXPECTED_IMPROVE_EQUAL_WORSEN: {"equal": 18961, "improve": 5047, "worsen": 184}
+NEGATIVE_CSV: CREATED SHA256: 3288fe13da3db967ee90096a02afe6e1e6040e81c40f146f7113918a6eca4b70
+AUDIT: CREATED SHA256: 938bed912353724f7b07f70b022839c735fa669615f646c6b9e4e03e5592fe46
+FROZEN_ASSIGNMENT_COUNTERFACTUAL_COMPLETE: NO
+RAW_DATA_MODIFIED: NO
+PREVIOUS_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END ==========

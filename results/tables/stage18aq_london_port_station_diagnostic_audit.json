@@ -1,0 +1,53 @@
+{
+  "14b_assignment_csv_sha256": "095d13d0b2a6c8a1a0eb72133ecaf746e9346c68ceba2c47cc3374bc09e77445",
+  "14b_audit_sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+  "14c_audit_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+  "14c_result_csv_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "18ap_audit_sha256": "dd8427606dc73034d3a19b204133d788534766ce3179179909c90e2d3049e600",
+  "18ap_mask_csv_sha256": "3f91c4ee39c42b4aae974475ea88b0107b08366d3d2115b0e84a353176028b00",
+  "all_masks": 84,
+  "engine_relevant_line_numbers": {
+    "src/simulation/stage14b_london_capacity.py": [
+      350,
+      449,
+      450,
+      451,
+      461,
+      553,
+      554,
+      555,
+      586,
+      587,
+      589,
+      609,
+      840,
+      842
+    ],
+    "src/simulation/stage14c_energy_capacity.py": [
+      29,
+      99,
+      211,
+      218,
+      221,
+      747,
+      749,
+      773,
+      777,
+      869
+    ]
+  },
+  "limits": {
+    "manuscript_modified": false,
+    "no_causal_mechanism_proven": true,
+    "not_a_frozen_assignment_counterfactual": true,
+    "source_files_modified": false
+  },
+  "mask_csv": "results/tables/stage18aq_london_port_weighted_routes.csv",
+  "mask_csv_sha256": "b01abfce8dd6246b4ac9605e37ee61dff4f886fc887a33cfdf79e09668807337",
+  "negative_masks": 16,
+  "stage": "0.18AQ",
+  "station_change_rows": 2576,
+  "station_csv": "results/tables/stage18aq_london_port_station_changes.csv",
+  "station_csv_sha256": "28cd03f5d6082a67b75234635bca81cb7d63b0603c637d25aced3ee2da5f00d7",
+  "status": "LONDON_84_MASK_STATION_WEIGHTED_ROUTE_AND_QUEUE_ASSOCIATIONS_RECONCILED"
+}

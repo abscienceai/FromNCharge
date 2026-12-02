@@ -1,0 +1,581 @@
+
+### build_thresholds : src/simulation/stage14e_joint_mission_capacity.py
+0376 def build_thresholds(a, names, missions, profiles):
+0377     result = {}
+0378 
+0379     for cohort in COHORTS:
+0380         for pname, soc in VEHICLES:
+0381             profile = profiles[pname]
+0382 
+0383             battery = float(
+0384                 profile['battery_kwh']
+0385             )
+0386 
+0387             reserve = (
+0388                 battery
+0389                 * float(
+0390                     profile['arrival_reserve_fraction']
+0391                 )
+0392             )
+0393 
+0394             consumption = float(
+0395                 profile['traction_kwh_per_km']
+0396             )
+0397 
+0398             auxiliary = float(
+0399                 profile['scene_aux_kw']
+0400             )
+0401 
+0402             initial = battery * soc
+0403 
+0404             by_station = []
+0405             denominators = []
+0406             baselines = []
+0407 
+0408             for name in names:
+0409                 required = []
+0410 
+0411                 for (
+0412                     split,
+0413                     km,
+0414                     return_km,
+0415                     observed_s
+0416                 ) in missions[name]:
+0417 
+0418                     if (
+0419                         cohort == 'train_jan_sep'
+0420                         and split != 'train'
+0421                     ):
+0422                         continue
+0423 
+0424                     if (
+0425                         cohort == 'holdout_oct_dec'
+0426                         and split != 'holdout'
+0427                     ):
+0428                         continue
+0429 
+0430                     duration = (
+0431                         observed_s
+0432                         + float(
+0433                             a['return_time_proxy_intercept_s']
+0434                         )
+0435                         + float(
+0436                             a['return_time_proxy_slope_s_per_km']
+0437                         ) * return_km
+0438                     ) / 60 + SCENE_MIN
+0439 
+0440                     denominators.append(1)
+0441 
+0442                     if duration <= MISSION_DEADLINE + EPS:
+0443                         required.append(
+0444                             km * consumption
+0445                             + auxiliary * SCENE_MIN / 60
+0446                             + reserve
+0447                         )
+0448 
+0449                 values = np.sort(
+0450                     np.asarray(
+0451                         required,
+0452                         dtype=float
+0453                     )
+0454                 )
+0455 
+0456                 by_station.append(values)
+0457 
+0458                 baselines.append(
+0459                     int(
+0460                         np.searchsorted(
+0461                             values,
+0462                             initial + EPS,
+0463                             side='right'
+0464                         )
+0465                     )
+0466                 )
+0467 
+0468             result[
+0469                 (cohort, pname, soc)
+0470             ] = {
+0471                 'thresholds': by_station,
+0472                 'baseline': np.asarray(
+0473                     baselines,
+0474                     dtype=np.int32
+0475                 ),
+0476                 'total_tasks': len(
+0477                     denominators
+0478                 )
+0479             }
+0480 
+0481     return result
+
+### slot_matrix : src/simulation/stage14e_joint_mission_capacity.py
+0627 def slot_matrix(outbound, returning, sites, ports):
+0628     sites = np.asarray(
+0629         sites,
+0630         dtype=np.int32
+0631     )
+0632 
+0633     n = outbound.shape[0]
+0634 
+0635     if not len(sites):
+0636         return (
+0637             np.empty((n, 0), dtype=bool),
+0638             np.empty((n, 0)),
+0639             np.asarray([], dtype=int)
+0640         )
+0641 
+0642     slot_sites = np.repeat(
+0643         sites,
+0644         ports * len(STARTS)
+0645     )
+0646 
+0647     slot_starts = np.tile(
+0648         np.repeat(
+0649             np.asarray(STARTS),
+0650             ports
+0651         ),
+0652         len(sites)
+0653     )
+0654 
+0655     arrival_min = (
+0656         outbound[:, slot_sites]
+0657         / 1000
+0658         / SPEED_KMH
+0659         * 60
+0660     )
+0661 
+0662     return_min = (
+0663         returning[:, slot_sites]
+0664         / 1000
+0665         / SPEED_KMH
+0666         * 60
+0667     )
+0668 
+0669     finish_min = (
+0670         slot_starts[None, :]
+0671         + CHARGE_MIN
+0672         + return_min
+0673     )
+0674 
+0675     valid = (
+0676         (arrival_min <= slot_starts[None, :] + EPS)
+0677         & (finish_min <= SERVICE_LIMIT + EPS)
+0678         & np.isfinite(arrival_min)
+0679         & np.isfinite(return_min)
+0680     )
+0681 
+0682     return valid, finish_min, slot_sites
+
+### gains_by_site : src/simulation/stage14e_joint_mission_capacity.py
+0718 def gains_by_site(
+0719     cohort_data,
+0720     profile,
+0721     soc,
+0722     measured_ac,
+0723     outbound,
+0724     returning,
+0725     policy
+0726 ):
+0727     n, m = outbound.shape
+0728 
+0729     battery = float(
+0730         profile['battery_kwh']
+0731     )
+0732 
+0733     traction = float(
+0734         profile['traction_kwh_per_km']
+0735     )
+0736 
+0737     reserve = (
+0738         battery
+0739         * float(
+0740             profile['arrival_reserve_fraction']
+0741         )
+0742     )
+0743 
+0744     initial = battery * soc
+0745 
+0746     at_charger = (
+0747         initial
+0748         - traction * outbound / 1000
+0749     )
+0750 
+0751     after_return = (
+0752         np.minimum(
+0753             battery,
+0754             at_charger + ETA * measured_ac
+0755         )
+0756         - traction * returning / 1000
+0757     )
+0758 
+0759     floor = (
+0760         0.0
+0761         if policy == 'physical_nonnegative'
+0762         else reserve
+0763     )
+0764 
+0765     eligible = (
+0766         np.isfinite(after_return)
+0767         & (at_charger >= floor - EPS)
+0768         & (after_return >= floor - EPS)
+0769     )
+0770 
+0771     gains = np.zeros(
+0772         (n, m),
+0773         dtype=np.int32
+0774     )
+0775 
+0776     for i in range(n):
+0777         completed = np.searchsorted(
+0778             cohort_data['thresholds'][i],
+0779             after_return[i],
+0780             side='right'
+0781         )
+0782 
+0783         gains[i] = np.where(
+0784             eligible[i],
+0785             np.maximum(
+0786                 completed
+0787                 - cohort_data['baseline'][i],
+0788                 0
+0789             ),
+0790             0
+0791         )
+0792 
+0793     return gains
+
+### mission_tables : src/simulation/stage15e_joint_dispatch_charge.py
+0135 def mission_tables(route_file, names):
+0136     tasks = defaultdict(list)
+0137     ids = defaultdict(list)
+0138     counts = Counter()
+0139     seen = set()
+0140 
+0141     for r in read(route_file):
+0142         name = r['station_name']
+0143         incident = r['incident_number']
+0144         split = r['split']
+0145 
+0146         if (
+0147             name not in names
+0148             or split not in ('train', 'holdout')
+0149         ):
+0150             raise ValueError(
+0151                 'Unknown mission station/split'
+0152             )
+0153 
+0154         k = (name, incident)
+0155 
+0156         if k in seen:
+0157             raise ValueError(
+0158                 'Repeated station-incident key'
+0159             )
+0160 
+0161         seen.add(k)
+0162 
+0163         tasks[name].append((
+0164             split,
+0165             float(r['roundtrip_distance_m']) / 1000,
+0166             float(r['return_distance_m']) / 1000,
+0167             float(r['observed_outbound_travel_s'])
+0168         ))
+0169 
+0170         ids[name].append((incident, split))
+0171         counts[split] += 1
+0172 
+0173     if (
+0174         len(seen) != 16480
+0175         or counts != Counter({
+0176             'train': 13384,
+0177             'holdout': 3096
+0178         })
+0179     ):
+0180         raise ValueError(
+0181             '2025 task cohort mismatch'
+0182         )
+0183 
+0184     return tasks, ids
+
+### disrupted_thresholds : src/simulation/stage15e_joint_dispatch_charge.py
+0289 def disrupted_thresholds(
+0290     names, mission_data, mission_ids,
+0291     detail, profiles
+0292 ):
+0293     result = {}
+0294 
+0295     for profile_name in (
+0296         'scenario_M', 'scenario_H'
+0297     ):
+0298         p = profiles[profile_name]
+0299 
+0300         battery = float(p['battery_kwh'])
+0301         traction = float(
+0302             p['traction_kwh_per_km']
+0303         )
+0304 
+0305         reserve = (
+0306             battery
+0307             * float(
+0308                 p['arrival_reserve_fraction']
+0309             )
+0310         )
+0311 
+0312         auxiliary = (
+0313             float(p['scene_aux_kw']) * 0.5
+0314         )
+0315 
+0316         for split, cohort in COHORTS:
+0317             thresholds = []
+0318             denominator = 0
+0319 
+0320             for name in names:
+0321                 values = []
+0322 
+0323                 for task, (
+0324                     incident,
+0325                     own_split
+0326                 ) in zip(
+0327                     mission_data[name],
+0328                     mission_ids[name]
+0329                 ):
+0330                     if task[0] != own_split:
+0331                         raise ValueError(
+0332                             'Mission alignment mismatch'
+0333                         )
+0334 
+0335                     if own_split != split:
+0336                         continue
+0337 
+0338                     denominator += 1
+0339 
+0340                     (
+0341                         _,
+0342                         active,
+0343                         new_time,
+0344                         extra_m
+0345                     ) = detail[name, incident]
+0346 
+0347                     if (
+0348                         active
+0349                         and new_time <= 7200 + EPS
+0350                     ):
+0351                         new_km = (
+0352                             task[1]
+0353                             + extra_m / 1000
+0354                         )
+0355 
+0356                         values.append(
+0357                             new_km * traction
+0358                             + auxiliary
+0359                             + reserve
+0360                         )
+0361 
+0362                 thresholds.append(
+0363                     np.sort(
+0364                         np.asarray(
+0365                             values,
+0366                             dtype=float
+0367                         )
+0368                     )
+0369                 )
+0370 
+0371             expected = (
+0372                 13384 if split == 'train'
+0373                 else 3096
+0374             )
+0375 
+0376             if denominator != expected:
+0377                 raise ValueError(
+0378                     'Disrupted cohort changed'
+0379                 )
+0380 
+0381             for pname, soc in CHECK_VEHICLES:
+0382                 if pname != profile_name:
+0383                     continue
+0384 
+0385                 initial = battery * soc
+0386 
+0387                 baseline = np.array([
+0388                     np.searchsorted(
+0389                         v,
+0390                         initial + EPS,
+0391                         side='right'
+0392                     )
+0393                     for v in thresholds
+0394                 ], dtype=np.int32)
+0395 
+0396                 result[
+0397                     (cohort, profile_name, soc)
+0398                 ] = {
+0399                     'thresholds': thresholds,
+0400                     'baseline': baseline,
+0401                     'total_tasks': denominator
+0402                 }
+0403 
+0404     return result
+
+### strict_assignment : src/simulation/stage15g_strict_assignment_audit.py
+0104 def strict_assignment(valid, finish, slot_sites, gains):
+0105     n, slots = valid.shape
+0106     selected = np.full(n, -1, dtype=np.int32)
+0107 
+0108     if slots == 0:
+0109         return selected, 0, 0, 0.0
+0110 
+0111     slot_gain = gains[:, slot_sites]
+0112     eligible = valid & (slot_gain > 0)
+0113 
+0114     objective = np.where(
+0115         eligible,
+0116         -BIG * slot_gain.astype(float) + finish,
+0117         INVALID,
+0118     )
+0119 
+0120     dummy = np.zeros((n, n), dtype=float)
+0121 
+0122     rr, cc = linear_sum_assignment(
+0123         np.hstack((objective, dummy))
+0124     )
+0125 
+0126     real = cc < slots
+0127     taken_r, taken_c = rr[real], cc[real]
+0128 
+0129     if len(taken_r) and not np.all(
+0130         eligible[taken_r, taken_c]
+0131     ):
+0132         raise ValueError(
+0133             'Invalid slot in strict assignment'
+0134         )
+0135 
+0136     selected[taken_r] = slot_sites[taken_c]
+0137 
+0138     gain = int(
+0139         slot_gain[taken_r, taken_c].sum()
+0140     )
+0141 
+0142     total_finish = float(
+0143         finish[taken_r, taken_c].sum()
+0144     )
+0145 
+0146     return (
+0147         selected,
+0148         int(len(taken_r)),
+0149         gain,
+0150         total_finish,
+0151     )
+
+### exact : src/simulation/stage15h_cluster_bootstrap.py
+0109 def exact(value, expected, label, key):
+0110     if int(value) != int(expected):
+0111         raise ValueError(
+0112             label + ' mismatch ' + str(key)
+0113             + ': observed=' + str(value)
+0114             + ', expected=' + str(expected)
+0115         )
+
+### totals : src/simulation/stage16d_equal164_pilot.py
+0078 def totals(gain, selected):
+0079     out = np.zeros(len(selected), dtype=int)
+0080     ok = np.flatnonzero(selected >= 0)
+0081     out[ok] = gain[ok, selected[ok]]
+0082     return out
+
+### exact : src/simulation/stage16d_equal164_pilot.py
+0085 def exact(valid, finish, slots, gain):
+0086     n, m = valid.shape
+0087     if m == 0:
+0088         return np.full(n, -1, int), np.full(n, -1, int)
+0089 
+0090     permitted = valid & (gain[:, slots] > 0)
+0091     objective = np.where(
+0092         permitted,
+0093         -10000. * gain[:, slots] + finish,
+0094         1e12
+0095     )
+0096     rr, cc = linear_sum_assignment(
+0097         np.hstack((objective, np.zeros((n, n))))
+0098     )
+0099     take = cc < m
+0100     r, c = rr[take], cc[take]
+0101 
+0102     if np.any(~permitted[r, c]):
+0103         raise ValueError('Invalid assignment')
+0104 
+0105     sel = np.full(n, -1, int)
+0106     sidx = np.full(n, -1, int)
+0107     sel[r] = slots[c]
+0108     sidx[r] = c
+0109 
+0110     chk, count, score, cost = strict_assignment(
+0111         valid, finish, slots, gain
+0112     )
+0113     if not (
+0114         np.array_equal(chk, sel)
+0115         and count == len(r)
+0116         and score == int(gain[r, sel[r]].sum())
+0117         and abs(cost - float(finish[r, c].sum())) < 1e-5
+0118     ):
+0119         raise ValueError('Stage15G solver mismatch')
+0120     return sel, sidx
+
+### totals : src/simulation/stage16d_equal164_singlemask.py
+0079 def totals(gain, selected):
+0080     out = np.zeros(len(selected), dtype=int)
+0081     ok = np.flatnonzero(selected >= 0)
+0082     out[ok] = gain[ok, selected[ok]]
+0083     return out
+
+### exact : src/simulation/stage16d_equal164_singlemask.py
+0086 def exact(valid, finish, slots, gain):
+0087     n, m = valid.shape
+0088     if m == 0:
+0089         return np.full(n, -1, int), np.full(n, -1, int)
+0090 
+0091     permitted = valid & (gain[:, slots] > 0)
+0092     objective = np.where(
+0093         permitted,
+0094         -10000. * gain[:, slots] + finish,
+0095         1e12
+0096     )
+0097     rr, cc = linear_sum_assignment(
+0098         np.hstack((objective, np.zeros((n, n))))
+0099     )
+0100     take = cc < m
+0101     r, c = rr[take], cc[take]
+0102 
+0103     if np.any(~permitted[r, c]):
+0104         raise ValueError('Invalid assignment')
+0105 
+0106     sel = np.full(n, -1, int)
+0107     sidx = np.full(n, -1, int)
+0108     sel[r] = slots[c]
+0109     sidx[r] = c
+0110 
+0111     chk, count, score, cost = strict_assignment(
+0112         valid, finish, slots, gain
+0113     )
+0114     if not (
+0115         np.array_equal(chk, sel)
+0116         and count == len(r)
+0117         and score == int(gain[r, sel[r]].sum())
+0118         and abs(cost - float(finish[r, c].sum())) < 1e-5
+0119     ):
+0120         raise ValueError('Stage15G solver mismatch')
+0121     return sel, sidx
+
+### exact : src/validation/stage19a_epfl_cohort_preflight.py
+0062 def exact(relative, digest):
+0063     p = safe(relative)
+0064     need(
+0065         sha(p) == digest,
+0066         'SOURCE_SHA_MISMATCH: ' + str(relative)
+0067     )
+0068     return p
+
+### exact : src/validation/stage19c_epfl_distribution_lineage.py
+0046 def exact(relative, digest):
+0047     p = safe(relative)
+0048     need(
+0049         sha(p) == digest,
+0050         'SOURCE_SHA_MISMATCH: ' + str(relative)
+0051     )
+0052     return p

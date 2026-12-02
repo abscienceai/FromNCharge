@@ -1,0 +1,223 @@
+{
+  "stage": "0.20B-2",
+  "baseline_status": "PASS",
+  "input_sha256": {
+    "raw": "bcf7495ca581448b55d173172686f8345ea5412015c2e8a37dcadf3edf5aa74b",
+    "coverage": "e6201182ca7ecc3a31014e5bb9633544bc5d0a81fe8ff5fc50dc03963466d1c6",
+    "reference": "d88175f5573919f97e79158d79e3d909544084246712b8df4babf15d700bd42b",
+    "windows": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+    "rules": "16fcdfd133c66b9bd99b930f678e2e748247669b7bd4b4de95c37579ce929763"
+  },
+  "SOC_definition": "First observed SOC inside the first eligible 15-minute window, not necessarily arrival SOC",
+  "phase_definition": "First/middle/last eligible windows, not necessarily early/middle/late physical charging session",
+  "minimum_SOC_group_n": 30,
+  "groups": {
+    "EXCLUDE_447": {
+      "n_sessions": 447,
+      "one_window_sessions": 263,
+      "observed_SOC_sessions": 447,
+      "median_first_eligible_window_offset_min": 14.0,
+      "phase": {
+        "session_median": {
+          "n": 447,
+          "P10": 4.335151,
+          "P50": 7.601917,
+          "P90": 9.847787
+        },
+        "first": {
+          "n": 447,
+          "P10": 5.401768,
+          "P50": 8.24805,
+          "P90": 10.165347
+        },
+        "middle": {
+          "n": 447,
+          "P10": 4.738716,
+          "P50": 7.950127,
+          "P90": 10.056415
+        },
+        "last": {
+          "n": 447,
+          "P10": 2.879069,
+          "P50": 7.107345,
+          "P90": 9.697239
+        }
+      },
+      "SOC_groups": {
+        "SOC_00_20": {
+          "n": 28,
+          "P10": 5.296745,
+          "P50": 5.754133,
+          "P90": 9.847409,
+          "status": "DESCRIPTIVE_N_LT30"
+        },
+        "SOC_20_40": {
+          "n": 39,
+          "P10": 5.557441,
+          "P50": 7.222084,
+          "P90": 10.227866,
+          "status": "N_OK"
+        },
+        "SOC_40_60": {
+          "n": 83,
+          "P10": 4.608864,
+          "P50": 7.971075,
+          "P90": 10.280542,
+          "status": "N_OK"
+        },
+        "SOC_60_80": {
+          "n": 114,
+          "P10": 4.53625,
+          "P50": 7.842825,
+          "P90": 9.99392,
+          "status": "N_OK"
+        },
+        "SOC_80_100": {
+          "n": 183,
+          "P10": 3.704571,
+          "P50": 7.637355,
+          "P90": 9.137079,
+          "status": "N_OK"
+        }
+      }
+    },
+    "CLIP_SAME_447": {
+      "n_sessions": 447,
+      "one_window_sessions": 82,
+      "observed_SOC_sessions": 447,
+      "median_first_eligible_window_offset_min": 0.0,
+      "phase": {
+        "session_median": {
+          "n": 447,
+          "P10": 5.243121,
+          "P50": 9.456266,
+          "P90": 11.236165
+        },
+        "first": {
+          "n": 447,
+          "P10": 5.788633,
+          "P50": 10.73094,
+          "P90": 11.25
+        },
+        "middle": {
+          "n": 447,
+          "P10": 5.417176,
+          "P50": 10.14435,
+          "P90": 11.25
+        },
+        "last": {
+          "n": 447,
+          "P10": 2.8579,
+          "P50": 7.448385,
+          "P90": 10.338174
+        }
+      },
+      "SOC_groups": {
+        "SOC_00_20": {
+          "n": 82,
+          "P10": 5.689771,
+          "P50": 10.749296,
+          "P90": 11.25,
+          "status": "N_OK"
+        },
+        "SOC_20_40": {
+          "n": 137,
+          "P10": 6.177676,
+          "P50": 10.465957,
+          "P90": 11.25,
+          "status": "N_OK"
+        },
+        "SOC_40_60": {
+          "n": 141,
+          "P10": 5.123565,
+          "P50": 9.405225,
+          "P90": 11.050732,
+          "status": "N_OK"
+        },
+        "SOC_60_80": {
+          "n": 64,
+          "P10": 4.571479,
+          "P50": 8.028326,
+          "P90": 10.064822,
+          "status": "N_OK"
+        },
+        "SOC_80_100": {
+          "n": 23,
+          "P10": 3.513838,
+          "P50": 5.235885,
+          "P90": 8.744863,
+          "status": "DESCRIPTIVE_N_LT30"
+        }
+      }
+    },
+    "CLIP_ALL_1620": {
+      "n_sessions": 1620,
+      "one_window_sessions": 699,
+      "observed_SOC_sessions": 1620,
+      "median_first_eligible_window_offset_min": 0.0,
+      "phase": {
+        "session_median": {
+          "n": 1620,
+          "P10": 8.17214,
+          "P50": 11.140162,
+          "P90": 11.25
+        },
+        "first": {
+          "n": 1620,
+          "P10": 9.411349,
+          "P50": 11.25,
+          "P90": 11.25
+        },
+        "middle": {
+          "n": 1620,
+          "P10": 8.65785,
+          "P50": 11.25,
+          "P90": 11.25
+        },
+        "last": {
+          "n": 1620,
+          "P10": 6.016347,
+          "P50": 11.154229,
+          "P90": 11.25
+        }
+      },
+      "SOC_groups": {
+        "SOC_00_20": {
+          "n": 418,
+          "P10": 10.40023,
+          "P50": 11.25,
+          "P90": 11.25,
+          "status": "N_OK"
+        },
+        "SOC_20_40": {
+          "n": 646,
+          "P10": 9.73557,
+          "P50": 11.243257,
+          "P90": 11.25,
+          "status": "N_OK"
+        },
+        "SOC_40_60": {
+          "n": 413,
+          "P10": 7.552151,
+          "P50": 11.021085,
+          "P90": 11.25,
+          "status": "N_OK"
+        },
+        "SOC_60_80": {
+          "n": 115,
+          "P10": 5.287495,
+          "P50": 10.01307,
+          "P90": 11.25,
+          "status": "N_OK"
+        },
+        "SOC_80_100": {
+          "n": 28,
+          "P10": 3.527766,
+          "P50": 7.246642,
+          "P90": 10.077173,
+          "status": "DESCRIPTIVE_N_LT30"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "cell_csv": "results/tables/stage18aj_eta_robustness_holdout_cells.csv",
+  "cell_sha256": "319552c26ca12e8c891fc847e8bfb39c7e73f668e51c5cba6926bf7b91ff0288",
+  "holdout_cells": 2856,
+  "limits": {
+    "independent_event_level_outcomes_available": false,
+    "manuscript_modified": false,
+    "masks_independent_observations": false,
+    "no_new_simulations": true,
+    "observed_ev_service": false,
+    "previous_results_modified": false,
+    "source_files_modified": false
+  },
+  "metric_cell_change_counts": {
+    "direct_or_one_15min_p50_completion": {
+      "80to90": 13,
+      "80to95": 14,
+      "90to95": 1,
+      "max80to90": 1.0,
+      "max90to95": 1.0
+    },
+    "mean_completion_count_across_447_session_medians": {
+      "80to90": 699,
+      "80to95": 701,
+      "90to95": 680,
+      "max80to90": 9.697987000000012,
+      "max90to95": 3.9082769999999982
+    },
+    "one_15min_session_p10_completion": {
+      "80to90": 344,
+      "80to95": 361,
+      "90to95": 220,
+      "max80to90": 17.0,
+      "max90to95": 13.0
+    },
+    "one_15min_session_p50_completion": {
+      "80to90": 105,
+      "80to95": 114,
+      "90to95": 59,
+      "max80to90": 10.0,
+      "max90to95": 7.0
+    },
+    "one_15min_session_p90_completion": {
+      "80to90": 79,
+      "80to95": 82,
+      "90to95": 6,
+      "max80to90": 16.0,
+      "max90to95": 4.0
+    }
+  },
+  "source_18ab_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+  "source_18ah_sha256": "95491e40f9506c5768e82af23cc7c17d4d334210faa918a11c01e638360e7d52",
+  "source_18ai_sha256": "dae7520bdc32755ddce5892027756b5b09f8136c48d3dd06f71d47f33ef14f65",
+  "stage": "0.18AJ",
+  "status": "SEATTLE_ETA_REPLAY_447_SESSION_PHYSICS_AND_2856_HOLDOUT_MULTI_METRIC_ROBUSTNESS_AUDITED",
+  "strata": 120,
+  "strata_csv": "results/tables/stage18aj_eta_robustness_strata.csv",
+  "strata_sha256": "26a2c4becacf7c56165ffd6c8dde82ad120d5301d0a6b4b8674276969991c565",
+  "verified_replay_etas": [
+    80,
+    90,
+    95
+  ]
+}

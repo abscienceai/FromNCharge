@@ -1,0 +1,41 @@
+[LIVE] Verified: san_francisco_2025-01.csv | response rows: 33196
+[LIVE] Verified: san_francisco_2025-02.csv | response rows: 30434
+[LIVE] Verified: san_francisco_2025-03.csv | response rows: 30744
+[LIVE] Verified: san_francisco_2025-04.csv | response rows: 29347
+[LIVE] Verified: san_francisco_2025-05.csv | response rows: 30638
+[LIVE] Verified: san_francisco_2025-06.csv | response rows: 29130
+[LIVE] Verified: san_francisco_2025-07.csv | response rows: 29681
+[LIVE] Verified: san_francisco_2025-08.csv | response rows: 30842
+[LIVE] Verified: san_francisco_2025-09.csv | response rows: 30518
+[LIVE] Verified: san_francisco_2025-10.csv | response rows: 31845
+[LIVE] Verified: san_francisco_2025-11.csv | response rows: 29540
+[LIVE] Verified: san_francisco_2025-12.csv | response rows: 33174
+
+========== STAGE 0.17D REPORT ==========
+STATUS: SF_RESPONSE_UNIT_AND_INCIDENT_STRUCTURE_VERIFIED
+VERIFIED_SOURCE_MONTHS: 12
+TOTAL_RESPONSE_ROWS: 369089
+EVENTS: 183325
+EVENTS_CROSSING_SPLIT_BOUNDARY: 0
+EVENTS_HOLDOUT: 46543
+EVENTS_MULTI_RESPONSE_ROWS: 107143
+EVENTS_MULTIPLE_CALL_NUMBERS: 0
+EVENTS_MULTIPLE_STATION_AREAS: 0
+EVENTS_MULTIPLE_UNIQUE_UNITS: 107143
+EVENTS_TRAIN: 136782
+EVENTS_WITH_ANY_GEO_VALID_DISPATCH_SCENE: 172835
+EVENTS_WITH_ANY_VALID_DISPATCH_SCENE: 172845
+EVENTS_WITH_MULTIPLE_GEO_VALID_RESPONSES: 82597
+MAX_RESPONSES_PER_INCIDENT: 59
+UNIT_IDS_WITH_AREA: 305
+TOP_UNIT_TYPES: [('ENGINE', 112949), ('MEDIC', 100320), ('TRUCK', 37731), ('PRIVATE', 32189), ('CHIEF', 27914), ('CP', 23251), ('RESCUE CAPTAIN', 12261), ('BLS', 9795), ('SUPPORT', 7751), ('RESCUE SQUAD', 4694), ('INVESTIGATION', 219), ('AIRPORT', 15)]
+TOP_CALL_GROUPS: [('Potentially Life-Threatening', 179969), ('Alarm', 90815), ('Non Life-threatening', 72989), ('Fire', 16087)]
+INCIDENT_AREA_IS_DEPARTURE_STATION: NO
+UNIT_MODAL_AREA_IS_PROVEN_DEPARTURE_STATION: NO
+UNIT_AREA_TABLE: results/tables/stage17d_sf_unit_area_summary.csv
+UNIT_AREA_SHA256: c3da2813bb470a5a7723ca195d7f6983b7fe857a0b5669f2121d1c1390eb8cc7
+AUDIT: results/tables/stage17d_sf_response_unit_structure_audit.json
+AUDIT_SHA256: 9a099ded5afa3d70af3fd2c8ae00ea2050b631c0b8fd65e3cdcf2ea1275620fb
+DATA_MODIFIED: NO
+PRISM_MODIFIED: NO
+========== END ==========

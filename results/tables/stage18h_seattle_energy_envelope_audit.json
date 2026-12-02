@@ -1,0 +1,66 @@
+{
+  "candidate_station_proxies": 33,
+  "dwell_minutes_grid": [
+    30,
+    90
+  ],
+  "event_csv": "results/tables/stage18h_seattle_energy_event_scenarios.csv",
+  "event_csv_sha256": "85c076d19d64bf9d9b2321f75fe031dbec3abefc1395281e9550cd1848d7d331",
+  "event_scenario_rows": 24576,
+  "pilot_incidents": 1024,
+  "profiles": {
+    "scenario_H": {
+      "battery_kwh": 240.0,
+      "reference_initial_soc_fraction": 0.25,
+      "reserve_soc_fraction": 0.2,
+      "scene_aux_kw": 5.0,
+      "traction_kwh_per_km": 1.2
+    },
+    "scenario_M": {
+      "battery_kwh": 140.0,
+      "reference_initial_soc_fraction": 0.15,
+      "reserve_soc_fraction": 0.15,
+      "scene_aux_kw": 2.5,
+      "traction_kwh_per_km": 0.65
+    }
+  },
+  "scenario_count": 24,
+  "scientific_contract": {
+    "battery_energy_kwh": "capacity_kwh*starting_soc_fraction",
+    "charging_route_or_road_outage_modelled": false,
+    "energy_formula": "traction_kWh_per_km*roundtrip_km + scene_aux_kW*dwell_min/60",
+    "geometry": "minimum directed same-station roundtrip of contemporary GIS reference stations on OSM road graph",
+    "manuscript_modified": false,
+    "observed_operational_charging": false,
+    "observed_real_world_ev_missions": false,
+    "observed_road_access_permissions": false,
+    "observed_vehicle_origins": false,
+    "pilot_is_balanced_512_train_512_holdout_not_random_city_representative": true,
+    "previous_results_modified": false,
+    "raw_data_modified": false,
+    "reserve_feasible": "battery_energy_kwh - modelled_energy_kwh >= battery_capacity_kwh*reserve_fraction",
+    "vehicle_profiles_are_san_francisco_model_assumptions_transferred_not_calibrated_seattle_ev_fleets": true
+  },
+  "sf_profile_formula_crosscheck_rows": {
+    "scenario_H": 30,
+    "scenario_M": 30
+  },
+  "soc_grid": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.5
+  ],
+  "source_17n_audit_sha256": "adae126196d391d4be0bbdc1c2482778a841b96fc956d47956747d17fdfa0f09",
+  "source_18g_audit_sha256": "a8620fe8b10485bf1e00a1bada6f103e183d199e755184681730675a3635079a",
+  "source_route_events_sha256": "bd691f455fcd3f9e607e47d9a55cb8e85f45833f4c1c573b84fdbed8115e7dcb",
+  "source_sf_reference_events_sha256": "7e9ef49e2c313be46d0caeed3bac0acb9688376ceebfc9b7a76e93670d5a7644",
+  "source_sf_scenario_summary_sha256": "550d1971ea57700604907db8fdbc42c47af8796c0812685ab5bc35bc2be28af8",
+  "stage": "0.18H",
+  "station_assignment_changed_events": 52,
+  "status": "SEATTLE_24_SCENARIO_TRANSFERRED_ENERGY_ENVELOPE_PILOT_AUDITED",
+  "summary_csv": "results/tables/stage18h_seattle_energy_scenario_summary.csv",
+  "summary_csv_sha256": "e90e66cfa9776a1ace7d0b9c08690d3e89136593aea27924127943b0183e4b3f"
+}

@@ -1,0 +1,6 @@
+incident_number,origin_station_number,selected_dc_proxy_source_id,battery_energy_required_kwh,ac_input_required_kwh_eta90,valid_epfl_15min_windows,valid_epfl_session_count,window_energy_meets_requirement,window_fraction,session_median_energy_meets_requirement,session_median_fraction,interpretation,reserve_preserved_precharge,sf_site_energy_delivered_observed,real_time_availability_verified,vehicle_connector_compatibility_verified,mission_completion_observed
+25142228,19,AFDC:167543,1.828776,2.031973,1650,1650,1650,1.000000,1650,1.000000,INDEPENDENT_MEASURED_ENERGY_ENVELOPE,YES,NO,NO,NO,NO
+25143119,19,AFDC:228229,3.882479,4.313866,1650,1650,1644,0.996364,1644,0.996364,INDEPENDENT_MEASURED_ENERGY_ENVELOPE,YES,NO,NO,NO,NO
+25169982,19,AFDC:167543,1.828776,2.031973,1650,1650,1650,1.000000,1650,1.000000,INDEPENDENT_MEASURED_ENERGY_ENVELOPE,YES,NO,NO,NO,NO
+25173886,19,AFDC:228229,3.882479,4.313866,1650,1650,1644,0.996364,1644,0.996364,INDEPENDENT_MEASURED_ENERGY_ENVELOPE,YES,NO,NO,NO,NO
+25185036,19,AFDC:167543,1.828776,2.031973,1650,1650,1650,1.000000,1650,1.000000,INDEPENDENT_MEASURED_ENERGY_ENVELOPE,YES,NO,NO,NO,NO

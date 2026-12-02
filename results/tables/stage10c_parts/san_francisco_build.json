@@ -1,0 +1,43 @@
+{
+  "status": "BUILT",
+  "road_nodes": 1443008,
+  "directed_edges": 2754490,
+  "physical_segments": 1558957,
+  "physical_length_km": 37952.24,
+  "ways_scanned": 7412436,
+  "eligible_ways": 1132113,
+  "selected_ways": 306301,
+  "access_excluded_ways": 189066,
+  "invalid_location_refs": 0,
+  "zero_length_segments": 0,
+  "direction_counts": {
+    "forward": 80978,
+    "both": 225205,
+    "reverse": 118
+  },
+  "class_counts": {
+    "secondary_link": 1097,
+    "service": 162485,
+    "motorway": 4212,
+    "primary": 13148,
+    "trunk": 1997,
+    "secondary": 23961,
+    "tertiary": 17376,
+    "trunk_link": 528,
+    "motorway_link": 6058,
+    "residential": 70363,
+    "unclassified": 3417,
+    "primary_link": 1030,
+    "living_street": 119,
+    "tertiary_link": 510
+  },
+  "source_sha256": "2823f1f5f3fe68969805f68b024f8125a93cf2283ee6d122caf9ff74f0473693",
+  "scope_bbox_wgs84": [
+    -122.96871956995443,
+    37.34070493727236,
+    -121.87008043004556,
+    38.20909506272764
+  ],
+  "sqlite_file": "data/processed/roads/san_francisco/san_francisco_roads.sqlite3",
+  "sqlite_size_bytes": 387612672
+}

@@ -1,0 +1,72 @@
+{
+  "stage": "0.17R",
+  "status": "SF_EPFL_COVERAGE_GATE_UNRESOLVED_NO_CAPACITY_COMPARISON",
+  "project_root": "/home/msoylu/alper/FromNCharge",
+  "generated_utc": "2026-11-08T20:40:01.660950+00:00",
+  "source_stage17q_sha256": "fbae69223baea343fcaf3f9b98d6d3e0b0aaee95fc25d3aa228da13726adb850",
+  "source_stage17p_sha256": "12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088",
+  "source_stage13b_sha256": "438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e",
+  "measured_windows_source_sha256": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+  "measured_windows_source_path": "results/tables/stage13b_measured_ac_15min_windows.csv",
+  "source_counts": {
+    "EPFL_DC_AC_INPUT": 1650,
+    "KIT_LF_AC_PHASE_POWER": 18
+  },
+  "coverage_status_counts": {
+    "FIRST_COMPLETE_CONSECUTIVE_15MIN": 1650,
+    "FIRST_900_CONSECUTIVE_1SEC_BINS_MIN_25_SAMPLES": 18
+  },
+  "sample_resolution_counts": {
+    "1min": 1650,
+    "1sec_means": 18
+  },
+  "explicit_coverage_label_whitelist": [
+    "15_min_complete",
+    "15min_complete",
+    "complete",
+    "complete_15_min",
+    "complete_15_min_window",
+    "complete_15min",
+    "complete_window",
+    "contiguous_15_min",
+    "contiguous_15min",
+    "continuous_15_min",
+    "continuous_15min",
+    "full",
+    "full_15_min",
+    "full_15_min_window",
+    "full_15min",
+    "full_window",
+    "fully_covered",
+    "fully_observed",
+    "observed_complete",
+    "ok",
+    "pass",
+    "passed",
+    "valid"
+  ],
+  "qc_counts": {
+    "EXCLUDED_COVERAGE_LABEL_NOT_EXPLICITLY_VERIFIED": 1650,
+    "EXCLUDED_NON_EPFL_DC": 18
+  },
+  "epfl_valid_15min_windows": 0,
+  "epfl_distinct_sessions": 0,
+  "epfl_battery_kwh_eta90_distribution": null,
+  "epfl_session_median_battery_kwh_distribution": null,
+  "reserve_safe_events_compared": 5,
+  "reserve_breached_precharge_events_excluded": 96,
+  "per_event_csv": "results/tables/stage17r_sf_reserve_safe_empirical_charge_envelope.csv",
+  "per_event_csv_sha256": "aa4688a8e23a679a341a50643f910f7b04f6fc6fa62e328deb7791044300fb46",
+  "window_qc_csv": "results/tables/stage17r_sf_epfl_measured_window_qc.csv",
+  "window_qc_sha256": "388284a0e002c96040a55112a56fead03e7958e9ebf07600417b0ca2bd41c32b",
+  "theoretical_50kw_15min_ac_kwh": 12.5,
+  "assumed_ac_to_battery_efficiency": 0.9,
+  "inference_scope": "Comparison to independent EPFL DC AC-input 15min reference windows, not probability of San Francisco charger availability or mission completion.",
+  "empirical_site_specific_transfer_verified": false,
+  "charger_real_time_availability_verified": false,
+  "vehicle_charger_compatibility_verified": false,
+  "observed_2025_electric_emergency_vehicle_outcome": false,
+  "source_files_modified": false,
+  "previous_results_modified": false,
+  "prism_modified": false
+}

@@ -1,0 +1,123 @@
+{
+  "stage": "0.17E",
+  "status": "SF_INCIDENT_AND_RESPONSE_COHORTS_VERIFIED",
+  "generated_utc": "2026-11-08T18:18:47.460661+00:00",
+  "project_root": "/home/msoylu/alper/FromNCharge",
+  "source_stage17b_sha256": "98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a",
+  "source_stage17c_sha256": "9cfab55d9be0b981c9a203f8dd31df72740d21fc4fb289462855797b1fc51038",
+  "source_stage17d_sha256": "9a099ded5afa3d70af3fd2c8ae00ea2050b631c0b8fd65e3cdcf2ea1275620fb",
+  "source_months_verified_sha256": 12,
+  "response_counts": {
+    "all_response_rows": 369089,
+    "geocoded_rows": 369075,
+    "both_times_present_rows": 287886,
+    "valid_time_rows": 287854,
+    "geo_valid_time_rows": 287843
+  },
+  "incident_counts": {
+    "incidents": 183325,
+    "multiunit_incidents": 107143,
+    "cross_split_incidents": 0,
+    "eligible_incidents": 172835,
+    "geocode_conflicts": 0,
+    "area_conflicts": 0,
+    "multiple_call_numbers": 0,
+    "train_incidents": 136782,
+    "holdout_incidents": 46543
+  },
+  "source_file_month_mismatch_counts": {},
+  "parsed_unit_code_prefixes": {
+    "E": 92087,
+    "M": 82709,
+    "T": 26657,
+    "AM": 22133,
+    "B": 17167,
+    "SCRT": 14836,
+    "KM": 13108,
+    "RC": 5477,
+    "QRV": 5279,
+    "CP": 2417,
+    "RS": 1629,
+    "EMS": 1143,
+    "D": 989,
+    "SORT": 520,
+    "RA": 414,
+    "AR": 192,
+    "BT": 142,
+    "VAN": 122,
+    "BLS": 79,
+    "HT": 68,
+    "FB": 64,
+    "RB": 59,
+    "SR": 44,
+    "RWC": 41,
+    "MP": 36,
+    "MA": 33,
+    "BE": 32,
+    "G": 24,
+    "MCU": 21,
+    "CR": 21,
+    "CD": 18,
+    "ALS": 15,
+    "SFR": 13,
+    "OBP": 11,
+    "HZ": 9,
+    "CHPH": 7,
+    "TF": 5,
+    "TL": 3,
+    "SO": 3,
+    "HYD": 2,
+    "MC": 1,
+    "LR": 1
+  },
+  "unparsed_unit_codes_examples": [
+    [
+      "CPLOG",
+      177
+    ],
+    [
+      "AP",
+      15
+    ],
+    [
+      "MP2605",
+      4
+    ],
+    [
+      "MP2602",
+      4
+    ],
+    [
+      "MP2601",
+      4
+    ],
+    [
+      "MP2603",
+      3
+    ],
+    [
+      "MP2604",
+      3
+    ],
+    [
+      "BARSEC",
+      1
+    ],
+    [
+      "DOT",
+      1
+    ]
+  ],
+  "incident_table": "results/tables/stage17e_sf_incident_cohorts.csv",
+  "incident_table_sha256": "1fefa578fdc7372b8a0a5e21f1118c23433500a3362791f7721ee0f4cc52175b",
+  "response_table": "results/tables/stage17e_sf_measured_unit_responses.csv",
+  "response_table_sha256": "bac3a7902ad806af4ae270ad1bbda85aa27e3e2e3071920f368143915cdf3f8e",
+  "verified_departure_stations": 0,
+  "unit_code_numbers_are_not_proven_station_origins": true,
+  "station_area_is_incident_first_response_area": true,
+  "observed_time_is_dispatch_to_scene_not_pure_driving": true,
+  "observed_electric_emergency_vehicle_missions": false,
+  "source_files_modified": false,
+  "previous_results_modified": false,
+  "prism_modified": false
+}

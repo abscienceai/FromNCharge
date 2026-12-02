@@ -1,0 +1,19 @@
+========== STAGE 0.18AV ==========
+VERIFIED: fig01_study_workflow.pdf
+VERIFIED: fig02_measured_charge_profiles.pdf
+VERIFIED: stage18ad_sf_reserve_safe.pdf
+VERIFIED: stage18ad_seattle_charge_essential.pdf
+VERIFIED: stage18ad_london_refit_effect.pdf
+VERIFIED: stage18ad_berlin_excess_access_loss.pdf
+VERIFIED: fig21_audited_sensitivity_overview.pdf
+VERIFIED: stage18ad_four_city_overview.pdf
+========== FINAL 0.18AV ==========
+STATUS: EIGHT_VERIFIED_ENGLISH_PDFS_BUNDLED
+PDF_COUNT: 8
+ZIP_STATUS: CREATED
+ZIP_PATH: /home/msoylu/alper/FromNCharge/results/release/FromNCharge_8_English_PDF_Figures.zip
+ZIP_SHA256: 550cc2c490d411d9d91b2b4dfd38e5e6e1d1053cb4e00fed53f40325cfd57389
+SOURCE_DATA_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+ORIGINAL_FIGURES_MODIFIED: NO
+========== REPORT END =========

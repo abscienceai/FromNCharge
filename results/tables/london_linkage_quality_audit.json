@@ -1,0 +1,174 @@
+{
+  "project": "FromNCharge",
+  "stage": "0.4",
+  "mobilisations": {
+    "rows": 375977,
+    "unique_incident_ids": 238405,
+    "unique_mobilisation_ids": 373690,
+    "duplicate_id_categories": {
+      "exact_duplicate": 2252,
+      "different_row_same_incident": 35
+    },
+    "duplicate_id_examples": [
+      {
+        "id": "6862339",
+        "type": "exact_duplicate",
+        "previous_incident": "000108-01012025",
+        "current_incident": "000108-01012025"
+      },
+      {
+        "id": "6862690",
+        "type": "exact_duplicate",
+        "previous_incident": "000519-01012025",
+        "current_incident": "000519-01012025"
+      },
+      {
+        "id": "6862690",
+        "type": "exact_duplicate",
+        "previous_incident": "000519-01012025",
+        "current_incident": "000519-01012025"
+      },
+      {
+        "id": "6863934",
+        "type": "exact_duplicate",
+        "previous_incident": "001481-03012025",
+        "current_incident": "001481-03012025"
+      },
+      {
+        "id": "6864885",
+        "type": "exact_duplicate",
+        "previous_incident": "002207-04012025",
+        "current_incident": "002207-04012025"
+      },
+      {
+        "id": "6864885",
+        "type": "exact_duplicate",
+        "previous_incident": "002207-04012025",
+        "current_incident": "002207-04012025"
+      },
+      {
+        "id": "6864885",
+        "type": "exact_duplicate",
+        "previous_incident": "002207-04012025",
+        "current_incident": "002207-04012025"
+      },
+      {
+        "id": "6864885",
+        "type": "exact_duplicate",
+        "previous_incident": "002207-04012025",
+        "current_incident": "002207-04012025"
+      }
+    ],
+    "year_counts": {
+      "2025": 207982,
+      "2026": 167995
+    },
+    "nonnumeric_duration_tokens": {
+      "TurnoutTimeSeconds": [
+        [
+          "NULL",
+          1719
+        ]
+      ],
+      "TravelTimeSeconds": [
+        [
+          "NULL",
+          1730
+        ]
+      ],
+      "AttendanceTimeSeconds": []
+    },
+    "duration_consistency": {
+      "valid_triples": 374245,
+      "within_1_second": 374245
+    }
+  },
+  "incidents": {
+    "xlsx_xml_rows": 385143,
+    "incident_rows": 385142,
+    "unique_incident_ids": 385142,
+    "duplicate_incident_id_rows": 0,
+    "blank_incident_ids": 0,
+    "year_counts": {
+      "2024": 134123,
+      "2025": 137981,
+      "2026": 113038
+    },
+    "incident_groups": [
+      [
+        "False Alarm",
+        175806
+      ],
+      [
+        "Special Service",
+        155937
+      ],
+      [
+        "Fire",
+        53224
+      ],
+      [
+        "NULL",
+        175
+      ]
+    ],
+    "top_stop_codes": [
+      [
+        "Special Service",
+        155407
+      ],
+      [
+        "AFA",
+        135707
+      ],
+      [
+        "False alarm - Good intent",
+        36842
+      ],
+      [
+        "Secondary Fire",
+        28857
+      ],
+      [
+        "Primary Fire",
+        24320
+      ],
+      [
+        "False alarm - Malicious",
+        3248
+      ],
+      [
+        "Flood call attended - Batch mobilised",
+        426
+      ],
+      [
+        "Alleged Fire Risk",
+        210
+      ],
+      [
+        "Use of Special Operations Room",
+        72
+      ],
+      [
+        "Chimney Fire",
+        28
+      ]
+    ],
+    "coordinates": {
+      "missing": 236928,
+      "valid_numeric": 148214
+    }
+  },
+  "linkage": {
+    "matched_unique_incidents": 237197,
+    "unmatched_mobilisation_incidents": 1208,
+    "unmatched_excel_incidents": 147945,
+    "matched_mobilisation_rows": 374306,
+    "unmatched_mobilisation_rows": 1671,
+    "matched_mobilisation_incident_pct": 99.493,
+    "matched_mobilisation_row_pct": 99.556
+  },
+  "synthetic_data_generated": false,
+  "source_records_modified": false,
+  "record_level_join_exported": false
+}

@@ -1,0 +1,269 @@
+{
+  "stage": "0.21D",
+  "status": "PASS",
+  "input_sha256": {
+    "results/tables/stage16d_london_equal164_charge_mission_scenarios.csv": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+    "results/tables/stage16d_london_equal164_station_outcomes.csv": "ea37b0965174fc867a3e01e2e1f74c41feea63feacb0c1f58de09a3b1605466c",
+    "results/audits/stage20d/stage20d12_primary32_audit_20261123T171020611317Z.json": "da7e2f00596287358f0f79f2a8e91c0b6f1b099ea88c262678115f0ca5508b7d"
+  },
+  "primary_scenarios": 1024,
+  "mean_refit_gain_pp": 0.334636678375323,
+  "average_extra_feasible_pairs_per_configuration": 10.3603515625,
+  "mean_modeled_road_loss_frozen_pp": 2.210765907622739,
+  "mean_modeled_road_loss_refitted_pp": 1.876129229247416,
+  "percent_of_modeled_road_loss_offset": 15.13668530989613,
+  "risk_by_site_loss": {
+    "0.0": {
+      "configurations": 128,
+      "mixed": 9,
+      "any_station_loss": 9,
+      "mean_gross_station_loss_pairs": 0.13281,
+      "mean_gross_station_gain_pairs": 23.53125,
+      "max_station_net_loss_pairs": 2
+    },
+    "0.5": {
+      "configurations": 384,
+      "mixed": 31,
+      "any_station_loss": 38,
+      "mean_gross_station_loss_pairs": 0.10156,
+      "mean_gross_station_gain_pairs": 15.52083,
+      "max_station_net_loss_pairs": 2
+    },
+    "0.9": {
+      "configurations": 384,
+      "mixed": 166,
+      "any_station_loss": 166,
+      "mean_gross_station_loss_pairs": 3.53906,
+      "mean_gross_station_gain_pairs": 7.94792,
+      "max_station_net_loss_pairs": 22
+    },
+    "1.0": {
+      "configurations": 128,
+      "mixed": 0,
+      "any_station_loss": 0,
+      "mean_gross_station_loss_pairs": 0,
+      "mean_gross_station_gain_pairs": 0,
+      "max_station_net_loss_pairs": 0
+    }
+  },
+  "mixed_station_scenarios": 206,
+  "positive_with_local_loss": 175,
+  "mask_pairing": [
+    {
+      "mask": "corridor_q25__equal164__rep00",
+      "mixed_50_of_12": 0,
+      "mixed_90_of_12": 7,
+      "difference": 7
+    },
+    {
+      "mask": "corridor_q25__equal164__rep01",
+      "mixed_50_of_12": 0,
+      "mixed_90_of_12": 8,
+      "difference": 8
+    },
+    {
+      "mask": "corridor_q25__equal164__rep02",
+      "mixed_50_of_12": 0,
+      "mixed_90_of_12": 7,
+      "difference": 7
+    },
+    {
+      "mask": "corridor_q25__equal164__rep03",
+      "mixed_50_of_12": 0,
+      "mixed_90_of_12": 7,
+      "difference": 7
+    },
+    {
+      "mask": "corridor_q25__equal164__rep04",
+      "mixed_50_of_12": 0,
+      "mixed_90_of_12": 8,
+      "difference": 8
+    },
+    {
+      "mask": "corridor_q25__equal164__rep05",
+      "mixed_50_of_12": 0,
+      "mixed_90_of_12": 8,
+      "difference": 8
+    },
+    {
+      "mask": "corridor_q25__equal164__rep06",
+      "mixed_50_of_12": 0,
+      "mixed_90_of_12": 8,
+      "difference": 8
+    },
+    {
+      "mask": "corridor_q25__equal164__rep07",
+      "mixed_50_of_12": 0,
+      "mixed_90_of_12": 8,
+      "difference": 8
+    },
+    {
+      "mask": "corridor_q50__equal164__rep00",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 4,
+      "difference": 3
+    },
+    {
+      "mask": "corridor_q50__equal164__rep01",
+      "mixed_50_of_12": 2,
+      "mixed_90_of_12": 4,
+      "difference": 2
+    },
+    {
+      "mask": "corridor_q50__equal164__rep02",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 4,
+      "difference": 3
+    },
+    {
+      "mask": "corridor_q50__equal164__rep03",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 4,
+      "difference": 3
+    },
+    {
+      "mask": "corridor_q50__equal164__rep04",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 4,
+      "difference": 3
+    },
+    {
+      "mask": "corridor_q50__equal164__rep05",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 4,
+      "difference": 3
+    },
+    {
+      "mask": "corridor_q50__equal164__rep06",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 4,
+      "difference": 3
+    },
+    {
+      "mask": "corridor_q50__equal164__rep07",
+      "mixed_50_of_12": 0,
+      "mixed_90_of_12": 4,
+      "difference": 4
+    },
+    {
+      "mask": "corridor_q75__equal164__rep00",
+      "mixed_50_of_12": 2,
+      "mixed_90_of_12": 6,
+      "difference": 4
+    },
+    {
+      "mask": "corridor_q75__equal164__rep01",
+      "mixed_50_of_12": 2,
+      "mixed_90_of_12": 6,
+      "difference": 4
+    },
+    {
+      "mask": "corridor_q75__equal164__rep02",
+      "mixed_50_of_12": 2,
+      "mixed_90_of_12": 6,
+      "difference": 4
+    },
+    {
+      "mask": "corridor_q75__equal164__rep03",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 6,
+      "difference": 5
+    },
+    {
+      "mask": "corridor_q75__equal164__rep04",
+      "mixed_50_of_12": 2,
+      "mixed_90_of_12": 6,
+      "difference": 4
+    },
+    {
+      "mask": "corridor_q75__equal164__rep05",
+      "mixed_50_of_12": 2,
+      "mixed_90_of_12": 6,
+      "difference": 4
+    },
+    {
+      "mask": "corridor_q75__equal164__rep06",
+      "mixed_50_of_12": 2,
+      "mixed_90_of_12": 6,
+      "difference": 4
+    },
+    {
+      "mask": "corridor_q75__equal164__rep07",
+      "mixed_50_of_12": 2,
+      "mixed_90_of_12": 6,
+      "difference": 4
+    },
+    {
+      "mask": "original101__equal164__rep00",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 3,
+      "difference": 2
+    },
+    {
+      "mask": "original101__equal164__rep01",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 3,
+      "difference": 2
+    },
+    {
+      "mask": "original101__equal164__rep02",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 3,
+      "difference": 2
+    },
+    {
+      "mask": "original101__equal164__rep03",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 3,
+      "difference": 2
+    },
+    {
+      "mask": "original101__equal164__rep04",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 3,
+      "difference": 2
+    },
+    {
+      "mask": "original101__equal164__rep05",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 4,
+      "difference": 3
+    },
+    {
+      "mask": "original101__equal164__rep06",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 3,
+      "difference": 2
+    },
+    {
+      "mask": "original101__equal164__rep07",
+      "mixed_50_of_12": 1,
+      "mixed_90_of_12": 3,
+      "difference": 2
+    }
+  ],
+  "mask_more_mixed_at_90": 32,
+  "mask_same_mixed_at_90": 0,
+  "mask_fewer_mixed_at_90": 0,
+  "negative_c_local_station_effects": [
+    {
+      "station": "Dockhead",
+      "net_loss_pairs": 22,
+      "holdout_pairs": 23,
+      "local_loss_pp": 95.65217
+    },
+    {
+      "station": "Brixton",
+      "net_loss_pairs": 12,
+      "holdout_pairs": 49,
+      "local_loss_pp": 24.4898
+    },
+    {
+      "station": "Islington",
+      "net_loss_pairs": 1,
+      "holdout_pairs": 51,
+      "local_loss_pp": 1.96078
+    }
+  ],
+  "scientific_scope": "Repeated counterfactual scenarios on shared historical holdout pairs."
+}

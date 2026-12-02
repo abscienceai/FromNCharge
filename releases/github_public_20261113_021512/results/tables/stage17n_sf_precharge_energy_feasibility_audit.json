@@ -1,0 +1,79 @@
+{
+  "stage": "0.17N",
+  "status": "SF_COUNTERFACTUAL_PRECHARGE_ENERGY_ENVELOPE_VERIFIED",
+  "created_utc": "2026-11-08T20:12:58.013362+00:00",
+  "project_root": ".",
+  "stage17m_audit_sha256": "b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50",
+  "stage17l_audit_sha256": "378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784",
+  "source_roundtrip_csv_sha256": "61e7b99075f9174e3a0b5ee1ecef91fc008683a4ec14c1f635ed1011ad4bf6b0",
+  "vehicle_profiles": {
+    "scenario_M": {
+      "capacity_kwh": 140.0,
+      "traction_kwh_per_km": 0.65,
+      "auxiliary_kw": 2.5,
+      "reserve_soc": 0.15,
+      "reference_initial_soc": 0.15
+    },
+    "scenario_H": {
+      "capacity_kwh": 240.0,
+      "traction_kwh_per_km": 1.2,
+      "auxiliary_kw": 5.0,
+      "reserve_soc": 0.2,
+      "reference_initial_soc": 0.25
+    }
+  },
+  "initial_soc_grid": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.5
+  ],
+  "scene_dwell_minutes": [
+    30,
+    90
+  ],
+  "eligible_incidents": 172835,
+  "routable_incidents": 172472,
+  "route_status_counts": {
+    "SAME_STATION_ROUNDTRIP_FOUND": 172472,
+    "NO_OUTBOUND_ROUTE": 342,
+    "SNAP_GT_250M": 21
+  },
+  "cohort_counts": {
+    "train": 128800,
+    "holdout": 44035
+  },
+  "simulation_scenarios": 24,
+  "summary_row_count": 72,
+  "reference_event_row_count": 345670,
+  "reference_counts": {
+    "scenario_M": {
+      "rows": 172835,
+      "physical_pass": 172472,
+      "reserve_pass": 0
+    },
+    "scenario_H": {
+      "rows": 172835,
+      "physical_pass": 172472,
+      "reserve_pass": 172064
+    }
+  },
+  "scenario_summary_csv": "results/tables/stage17n_sf_energy_scenario_summary.csv",
+  "scenario_summary_sha256": "550d1971ea57700604907db8fdbc42c47af8796c0812685ab5bc35bc2be28af8",
+  "reference_event_csv": "results/tables/stage17n_sf_reference_event_energy.csv",
+  "reference_event_sha256": "7e9ef49e2c313be46d0caeed3bac0acb9688376ceebfc9b7a76e93670d5a7644",
+  "model_definition": "E_need = traction_kWh_per_km * minimum_same_station_roundtrip_km + auxiliary_kW * scene_minutes / 60. No charging or driving auxiliary load.",
+  "physical_policy": "C * initial_SOC - E_need >= 0",
+  "reserve_policy": "C * initial_SOC - E_need >= C * reserve_SOC",
+  "route_origin_policy": "Retrospective minimum roundtrip among 40 contemporary station proxies; optimistic geographical lower bound.",
+  "source_incidents_synthetic": false,
+  "vehicle_classes_measured": false,
+  "observed_departure_station": false,
+  "observed_electric_mission_completion": false,
+  "road_failures_simulated": false,
+  "chargers_simulated": false,
+  "previous_outputs_modified": false,
+  "prism_modified": false
+}

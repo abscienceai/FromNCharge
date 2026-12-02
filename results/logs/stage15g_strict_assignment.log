@@ -1,0 +1,6 @@
+[LIVE] Loading London graph and SCC labels
+[LIVE] Road case: intact replicate: 1 validated scenarios: 128
+[LIVE] Road case: half_anchor_arcs replicate: 1 validated scenarios: 256
+[LIVE] Road case: half_anchor_arcs replicate: 2 validated scenarios: 384
+[LIVE] Road case: half_anchor_arcs replicate: 3 validated scenarios: 512
+[LIVE] Road case: all_anchor_arcs replicate: 1 validated scenarios: 640

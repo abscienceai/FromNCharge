@@ -1,0 +1,142 @@
+0036 WINDOW_OUT = T / 'stage18q_epfl_nonoverlap_15min_ac_input_windows.csv'
+0037 AUDIT_OUT = T / 'stage18q_epfl_measured_15min_coverage_audit.json'
+0038 
+0039 WINDOW_MIN = 15.0
+0040 MAX_GAP_MIN = 2.0
+0041 POWER_MAX_W = 50000.0
+0042 
+0043 
+0044 def sha(path):
+0045     h = hashlib.sha256()
+0182 
+0183         gap = times[j] - times[j - 1]
+0184 
+0185         if gap > MAX_GAP_MIN + 1e-8:
+0186             raise RuntimeError('Forbidden interpolation across gap')
+0187 
+0188         return (
+0189             powers[j - 1]
+0204     for (t1, p1), (t2, p2) in zip(knots, knots[1:]):
+0205         gap = max(0.0, t2 - t1)
+0206 
+0207         if gap > MAX_GAP_MIN + 1e-8:
+0208             raise RuntimeError('Large gap in accepted window')
+0209 
+0210         energy_wh += 0.5 * (p1 + p2) * gap / 60
+0211         biggest_gap = max(biggest_gap, gap)
+0212 
+0213     if (
+0214         energy_wh < -1e-8
+0215         or energy_wh > POWER_MAX_W * (stop - start) / 60 + 1e-5
+0216     ):
+0217         raise RuntimeError('Integrated energy beyond accepted bounds')
+0218 
+0219     return energy_wh / 1000, biggest_gap
+0254             invalid += 1
+0255         elif p < 0:
+0256             negative += 1
+0257         elif p > POWER_MAX_W:
+0258             above_50kw += 1
+0259 
+0260     # Conflicting duplicates cannot be resolved without source inspection.
+0261     if conflicts:
+0277     runs = []
+0278     current = []
+0279     gaps = []
+0280     valid_count = 0
+0281 
+0282     for t, p in unique:
+0283         if p is None or p < 0 or p > POWER_MAX_W:
+0284             if current:
+0285                 runs.append(current)
+0286             current = []
+0287             continue
+0288 
+0289         valid_count += 1
+0290 
+0291         if current:
+0292             gap = t - current[-1][0]
+0293             gaps.append(gap)
+0294 
+0295             if gap > MAX_GAP_MIN + 1e-8 or gap <= 0:
+0296                 runs.append(current)
+0297                 current = []
+0298 
+0299         current.append((t, p))
+0300 
+0301     if current:
+0302         runs.append(current)
+0303 
+0304     windows = []
+0305 
+0306     for run in runs:
+0311         last = run[-1][0]
+0312 
+0313         count = int(
+0314             math.floor((last - first + 1e-8) / WINDOW_MIN)
+0315         )
+0316 
+0317         for i in range(count):
+0318             start = first + i * WINDOW_MIN
+0319             end = start + WINDOW_MIN
+0320 
+0321             kwh, gap = integrate(run, start, end)
+0322             windows.append((start, end, kwh, gap))
+0323 
+0327         'above_50kw': above_50kw,
+0328         'duplicates': duplicates,
+0329         'conflicts': conflicts,
+0330         'valid_points': valid_count,
+0331         'median_gap': percentile(gaps, .5),
+0332         'p90_gap': percentile(gaps, .9),
+0333         'span': (
+0334             unique[-1][0] - unique[0][0]
+0571         elif qc['conflicts']:
+0572             status = 'CONFLICTING_TIMESTAMPS_EXCLUDED'
+0573         elif windows:
+0574             status = 'COMPLETE_15MIN_WINDOWS'
+0575         else:
+0576             status = 'INSUFFICIENT_CONTIGUOUS_COVERAGE'
+0577 
+0578         quality[status] += 1
+0579         connector_windows[key[0]] += len(windows)
+0580 
+0587             'accepted_power_points': qc['valid_points'],
+0588             'invalid_power_points': qc['invalid'],
+0589             'negative_power_points': qc['negative'],
+0590             'over_50kw_points_excluded': qc['above_50kw'],
+0591             'duplicated_timestamps': qc['duplicates'],
+0592             'conflicting_timestamps': qc['conflicts'],
+0593             'median_sample_gap_min': fmt(qc['median_gap']),
+0594             'p90_sample_gap_min': fmt(qc['p90_gap']),
+0595             'observed_span_min': fmt(qc['span']),
+0596             'complete_15min_windows': len(windows),
+0597             'positive_energy_windows':
+0598                 sum(w[2] > 1e-8 for w in windows),
+0599             'coverage_decision': status,
+0600             'in_existing_linkage_table':
+0601                 'YES' if key in link_keys else 'NO'
+0602         })
+0603 
+0649         'unmatched_measured_session_keys': len(extra),
+0650         'verified_sessions_without_power': len(absent),
+0651         'session_coverage_status': dict(quality),
+0652         'complete_15min_windows': len(window_rows),
+0653         'positive_energy_windows':
+0654             sum(r['positive_energy'] == 'YES' for r in window_rows),
+0655         'windows_by_connector': dict(connector_windows),
+0656         'maximum_allowed_measurement_gap_minutes': MAX_GAP_MIN,
+0657         'measurement_power_ceiling_w': POWER_MAX_W,
+0658         'session_csv': str(SESSION_OUT.relative_to(R)),
+0659         'session_sha256': sha(SESSION_OUT),
+0660         'window_csv': str(WINDOW_OUT.relative_to(R)),
+0661         'window_sha256': sha(WINDOW_OUT),
+0697         flush=True
+0698     )
+0699     print(
+0700         'POSITIVE_ENERGY_WINDOWS:',
+0701         report['positive_energy_windows'],
+0702         flush=True
+0703     )
+0704     print(
+0705         'WINDOWS_PER_CONNECTOR:',

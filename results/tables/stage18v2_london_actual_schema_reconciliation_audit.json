@@ -1,0 +1,59 @@
+{
+  "holdout_pairs_per_scenario": 3096,
+  "masks": 33,
+  "measured_source_labels": {
+    "EPFL": 1056
+  },
+  "method_limits": {
+    "actual_stage16d_engine_source_file_located_and_hash_verified": false,
+    "git_push_performed": false,
+    "holdout_not_used_for_fit_as_recorded_in_every_scenario": true,
+    "manuscript_modified": false,
+    "previous_outputs_modified": false,
+    "raw_data_modified": false,
+    "real_emergency_EV_missions_observed": false,
+    "real_road_outages_observed": false,
+    "same_holdout_observations_repeated_across_masks": true,
+    "seattle_physical_segment_masks_equivalent_to_london_164_arcs": false,
+    "station_level_nocharge_fields_unavailable": true,
+    "training_route_not_recomputed_as_declared_in_stage16d_audit": true
+  },
+  "refit_vs_frozen_mean_pp": 0.3294512234848485,
+  "refit_vs_frozen_sign_counts": {
+    "negative": 22,
+    "positive": 732,
+    "zero": 302
+  },
+  "reserve_policy_labels": {
+    "physical_nonnegative": 1056
+  },
+  "scenario_file": "results/tables/stage16d_london_equal164_charge_mission_scenarios.csv",
+  "scenario_level_nocharge_arithmetic_checked": true,
+  "scenario_rows": 1056,
+  "scenario_sha256": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+  "source_16cb_audit_sha256": "4430003bc6018d4d458662670022b3b237c35c377dca7f6581ec54d33581aef9",
+  "source_16cc_audit_sha256": "b082f348f39124c0e3b20a4cadeaa7df4be676873059a94a5c4da29e45a6df2b",
+  "source_16d_audit_sha256": "7509f0f5cfcfdd00109d8cccfa83c09a246514dfd8d86e6a1b3883cc72dfd93b",
+  "source_18s_audit_sha256": "578ace98cdcc8dc75b53334bb6281649d5a7078455ea51aa275e9d8305efd06c",
+  "source_18u_audit_sha256": "fbddf1e25118304b9136f8a6a74bc027eb23c97ea9caeec43102494e08d800fc",
+  "stage": "0.18V-R2",
+  "station_aggregates_reconciled": [
+    "old_charging_feasible",
+    "frozen_charging_feasible",
+    "refitted_charging_feasible"
+  ],
+  "station_column_map": {
+    "frozen": "frozen_feasible",
+    "holdout_pairs": "holdout_pairs",
+    "old_charging": "old_feasible",
+    "refitted": "refitted_feasible",
+    "station": "station_name"
+  },
+  "station_file": "results/tables/stage16d_london_equal164_station_outcomes.csv",
+  "station_level_nocharge_aggregation_performed": false,
+  "station_outcome_rows": 106656,
+  "station_sha256": "ea37b0965174fc867a3e01e2e1f74c41feea63feacb0c1f58de09a3b1605466c",
+  "status": "LONDON_1056_REAL_SCHEMA_SCENARIOS_106656_STATIONS_RECONCILED",
+  "summary_csv": "results/tables/stage18v2_london_33_mask_actual_schema_summary.csv",
+  "summary_sha256": "14907b2f1dd985bb2bc7d97326a0a6ed0d068cffb982ea17fed74cabaab2c922"
+}

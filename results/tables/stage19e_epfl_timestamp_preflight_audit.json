@@ -1,0 +1,1194 @@
+{
+  "common_source_sessions": 447,
+  "energy_recalculation_completed": false,
+  "london_generator_excerpts": {
+    "excerpts": [
+      {
+        "code": "#!/usr/bin/env python3",
+        "line": 1
+      },
+      {
+        "code": "\"\"\"FromNCharge 0.13B: empirical grid-side AC charging envelopes.\"\"\"",
+        "line": 2
+      },
+      {
+        "code": "",
+        "line": 3
+      },
+      {
+        "code": "import csv",
+        "line": 4
+      },
+      {
+        "code": "import hashlib",
+        "line": 5
+      },
+      {
+        "code": "T = ROOT / 'results/tables'",
+        "line": 16
+      },
+      {
+        "code": "",
+        "line": 17
+      },
+      {
+        "code": "EPFL = ROOT / 'data/raw/energy/epfl_dc/Measurement_data.xlsx'",
+        "line": 18
+      },
+      {
+        "code": "CROSS = T / 'epfl_verified_session_crosswalk.csv'",
+        "line": 19
+      },
+      {
+        "code": "KIT = ROOT / 'data/raw/energy/kit/ev-charging_lf.parquet'",
+        "line": 20
+      },
+      {
+        "code": "",
+        "line": 21
+      },
+      {
+        "code": "WINDOWS = T / 'stage13b_measured_ac_15min_windows.csv'",
+        "line": 22
+      },
+      {
+        "code": "REPORT = T / 'stage13b_empirical_charging_envelopes.json'",
+        "line": 23
+      },
+      {
+        "code": "        return None",
+        "line": 61
+      },
+      {
+        "code": "",
+        "line": 62
+      },
+      {
+        "code": "",
+        "line": 63
+      },
+      {
+        "code": "def session_id(x):",
+        "line": 64
+      },
+      {
+        "code": "    if x is None or str(x).strip() == '':",
+        "line": 65
+      },
+      {
+        "code": "        return None",
+        "line": 66
+      },
+      {
+        "code": "",
+        "line": 67
+      },
+      {
+        "code": "    if isinstance(x, (int, float)):",
+        "line": 68
+      },
+      {
+        "code": "    )",
+        "line": 84
+      },
+      {
+        "code": "",
+        "line": 85
+      },
+      {
+        "code": "",
+        "line": 86
+      },
+      {
+        "code": "def minute_key(value, epoch):",
+        "line": 87
+      },
+      {
+        "code": "    from openpyxl.utils.datetime import from_excel",
+        "line": 88
+      },
+      {
+        "code": "",
+        "line": 89
+      },
+      {
+        "code": "    if isinstance(value, datetime):",
+        "line": 90
+      },
+      {
+        "code": "        dt = value.replace(tzinfo=None)",
+        "line": 91
+      },
+      {
+        "code": "    previous = None",
+        "line": 156
+      },
+      {
+        "code": "    duplicates = 0",
+        "line": 157
+      },
+      {
+        "code": "",
+        "line": 158
+      },
+      {
+        "code": "    for timestamp, power_w in rows:",
+        "line": 159
+      },
+      {
+        "code": "        if (",
+        "line": 160
+      },
+      {
+        "code": "            previous is not None",
+        "line": 161
+      },
+      {
+        "code": "            and timestamp == previous",
+        "line": 162
+      },
+      {
+        "code": "        ):",
+        "line": 163
+      },
+      {
+        "code": "            duplicates += 1",
+        "line": 164
+      },
+      {
+        "code": "            streak = []",
+        "line": 165
+      },
+      {
+        "code": "",
+        "line": 166
+      },
+      {
+        "code": "        elif (",
+        "line": 167
+      },
+      {
+        "code": "            previous is not None",
+        "line": 168
+      },
+      {
+        "code": "            and timestamp != previous + 1",
+        "line": 169
+      },
+      {
+        "code": "        ):",
+        "line": 170
+      },
+      {
+        "code": "            streak = []",
+        "line": 171
+      },
+      {
+        "code": "",
+        "line": 172
+      },
+      {
+        "code": "        streak.append((",
+        "line": 173
+      },
+      {
+        "code": "            timestamp, power_w",
+        "line": 174
+      },
+      {
+        "code": "        ))",
+        "line": 175
+      },
+      {
+        "code": "",
+        "line": 176
+      },
+      {
+        "code": "        previous = timestamp",
+        "line": 177
+      },
+      {
+        "code": "",
+        "line": 178
+      },
+      {
+        "code": "        if len(streak) == 15:",
+        "line": 179
+      },
+      {
+        "code": "            return streak, duplicates",
+        "line": 180
+      },
+      {
+        "code": "",
+        "line": 181
+      },
+      {
+        "code": "",
+        "line": 196
+      },
+      {
+        "code": "    if cross_hash != CROSS_EXPECTED:",
+        "line": 197
+      },
+      {
+        "code": "        raise ValueError(",
+        "line": 198
+      },
+      {
+        "code": "            'Verified EPFL session crosswalk '",
+        "line": 199
+      },
+      {
+        "code": "            'is missing or SHA256 has changed'",
+        "line": 200
+      },
+      {
+        "code": "        )",
+        "line": 201
+      },
+      {
+        "code": "",
+        "line": 202
+      },
+      {
+        "code": "    wb = load_workbook(",
+        "line": 203
+      },
+      {
+        "code": "                            'dateandtime',",
+        "line": 245
+      },
+      {
+        "code": "                            'dataandtime',",
+        "line": 246
+      },
+      {
+        "code": "                            'datetime',",
+        "line": 247
+      },
+      {
+        "code": "                            'timestamp',",
+        "line": 248
+      },
+      {
+        "code": "                            'date',",
+        "line": 249
+      },
+      {
+        "code": "                            'datatime',",
+        "line": 250
+      },
+      {
+        "code": "                        )",
+        "line": 251
+      },
+      {
+        "code": "",
+        "line": 252
+      },
+      {
+        "code": "                        if (",
+        "line": 253
+      },
+      {
+        "code": "                            'session' in names",
+        "line": 254
+      },
+      {
+        "code": "                            and ('pw' in names or 'p' in names)",
+        "line": 255
+      },
+      {
+        "code": "                            and any(",
+        "line": 256
+      },
+      {
+        "code": "                                c in names",
+        "line": 257
+      },
+      {
+        "code": "                                for c in time_names",
+        "line": 258
+      },
+      {
+        "code": "                            )",
+        "line": 259
+      },
+      {
+        "code": "                        ):",
+        "line": 260
+      },
+      {
+        "code": "                            columns = {",
+        "line": 261
+      },
+      {
+        "code": "                                'session':",
+        "line": 262
+      },
+      {
+        "code": "                                    names.index('session'),",
+        "line": 263
+      },
+      {
+        "code": "                                'power':",
+        "line": 264
+      },
+      {
+        "code": "                                    (names.index('pw') if 'pw' in names else names.index('p')),",
+        "line": 265
+      },
+      {
+        "code": "                                'time': next(",
+        "line": 266
+      },
+      {
+        "code": "                                    names.index(c)",
+        "line": 267
+      },
+      {
+        "code": "                        else None",
+        "line": 297
+      },
+      {
+        "code": "                    )",
+        "line": 298
+      },
+      {
+        "code": "",
+        "line": 299
+      },
+      {
+        "code": "                sid = session_id(",
+        "line": 300
+      },
+      {
+        "code": "                    val('session')",
+        "line": 301
+      },
+      {
+        "code": "                )",
+        "line": 302
+      },
+      {
+        "code": "",
+        "line": 303
+      },
+      {
+        "code": "                if sid is None:",
+        "line": 304
+      },
+      {
+        "code": "                    continue",
+        "line": 305
+      },
+      {
+        "code": "",
+        "line": 306
+      },
+      {
+        "code": "                counts[",
+        "line": 307
+      },
+      {
+        "code": "                    'rows_with_session_id'",
+        "line": 308
+      },
+      {
+        "code": "                ] += 1",
+        "line": 309
+      },
+      {
+        "code": "",
+        "line": 310
+      },
+      {
+        "code": "                timestamp = minute_key(",
+        "line": 311
+      },
+      {
+        "code": "                    val('time'),",
+        "line": 312
+      },
+      {
+        "code": "                    wb.epoch",
+        "line": 313
+      },
+      {
+        "code": "                )",
+        "line": 314
+      },
+      {
+        "code": "",
+        "line": 315
+      },
+      {
+        "code": "                )",
+        "line": 318
+      },
+      {
+        "code": "",
+        "line": 319
+      },
+      {
+        "code": "                if (",
+        "line": 320
+      },
+      {
+        "code": "                    timestamp is None",
+        "line": 321
+      },
+      {
+        "code": "                    or power is None",
+        "line": 322
+      },
+      {
+        "code": "                    or power < 0",
+        "line": 323
+      },
+      {
+        "code": "                    or power > 200000",
+        "line": 324
+      },
+      {
+        "code": "                ):",
+        "line": 325
+      },
+      {
+        "code": "                key = (norm(plug), sid)",
+        "line": 342
+      },
+      {
+        "code": "",
+        "line": 343
+      },
+      {
+        "code": "                runs[key].append((",
+        "line": 344
+      },
+      {
+        "code": "                    timestamp, power",
+        "line": 345
+      },
+      {
+        "code": "                ))",
+        "line": 346
+      },
+      {
+        "code": "",
+        "line": 347
+      },
+      {
+        "code": "                counts[",
+        "line": 348
+      },
+      {
+        "code": "                    'usable_ac_power_rows'",
+        "line": 349
+      },
+      {
+        "code": "                'grid_rows_scanned': scanned,",
+        "line": 354
+      },
+      {
+        "code": "                'header_row': header,",
+        "line": 355
+      },
+      {
+        "code": "                'columns': columns,",
+        "line": 356
+      },
+      {
+        "code": "                'first_nonempty_rows': previews,",
+        "line": 357
+      },
+      {
+        "code": "            })",
+        "line": 358
+      },
+      {
+        "code": "",
+        "line": 359
+      },
+      {
+        "code": "        missing_headers = [",
+        "line": 360
+      },
+      {
+        "code": "            s['sheet_name']",
+        "line": 361
+      },
+      {
+        "code": "        )",
+        "line": 387
+      }
+    ],
+    "matching_lines": 60,
+    "sha256": "20882ead36d23edff52d93df617b3551d746f2ed9bdfce040abadf647c8958a7"
+  },
+  "london_original_generator": "src/simulation/stage13b_measured_charge_windows.py",
+  "london_processed": {
+    "columns": [
+      "ccs",
+      "session",
+      "excel_datetime_serial",
+      "ac_power_w",
+      "setpoint_w",
+      "request_w",
+      "cumulative_energy_wh",
+      "soc_percent"
+    ],
+    "first_rows": [
+      {
+        "ac_power_w": "80238",
+        "ccs": "CCS1",
+        "cumulative_energy_wh": "668.65",
+        "excel_datetime_serial": "44663.810416666667",
+        "request_w": "96600",
+        "session": "1",
+        "setpoint_w": "96600",
+        "soc_percent": "82.998732572877003"
+      },
+      {
+        "ac_power_w": "40107",
+        "ccs": "CCS1",
+        "cumulative_energy_wh": "1215.6500000000001",
+        "excel_datetime_serial": "44663.811111111114",
+        "request_w": "44100",
+        "session": "1",
+        "setpoint_w": "44100",
+        "soc_percent": "84"
+      },
+      {
+        "ac_power_w": "36129",
+        "ccs": "CCS1",
+        "cumulative_energy_wh": "1701.65",
+        "excel_datetime_serial": "44663.811805555553",
+        "request_w": "44100",
+        "session": "1",
+        "setpoint_w": "44100",
+        "soc_percent": "85"
+      }
+    ],
+    "sha256": "bcf7495ca581448b55d173172686f8345ea5412015c2e8a37dcadf3edf5aa74b",
+    "size_bytes": 3589137
+  },
+  "manuscript_modified": false,
+  "new_mission_simulations": false,
+  "previous_results_modified": false,
+  "reference_seattle_windows": [
+    {
+      "duration_min": "15",
+      "end_excel_serial": "44665.7854166667",
+      "max_observation_gap_min": "1.000000",
+      "measured_ac_input_kwh_trapezoidal": "8.59500000",
+      "start_excel_serial": "44665.7750000000",
+      "window_number": "1"
+    }
+  ],
+  "reference_session": {
+    "connector": "ccs1",
+    "observed_session_id": "10"
+  },
+  "same_timestamp_window_alignment_completed": false,
+  "seattle_generator_candidates": [
+    {
+      "details": {
+        "excerpts": [
+          {
+            "code": "#!/usr/bin/env python3",
+            "line": 1
+          },
+          {
+            "code": "\"\"\"FromNCharge 0.18Q: EPFL measured 15-minute AC energy windows.",
+            "line": 2
+          },
+          {
+            "code": "",
+            "line": 3
+          },
+          {
+            "code": "No missing-time filling, DC battery energy assertion,",
+            "line": 4
+          },
+          {
+            "code": "Seattle charger compatibility assumption, or raw modification.",
+            "line": 5
+          },
+          {
+            "code": "\"\"\"",
+            "line": 6
+          },
+          {
+            "code": "F = T / 'stage09f_verified_energy.json'",
+            "line": 24
+          },
+          {
+            "code": "R2 = T / 'stage17r2_sf_epfl_coverage_correction_audit.json'",
+            "line": 25
+          },
+          {
+            "code": "",
+            "line": 26
+          },
+          {
+            "code": "POWER = R / 'data/processed/energy/epfl_observed_ccs_power.csv'",
+            "line": 27
+          },
+          {
+            "code": "CROSS = T / 'epfl_verified_session_crosswalk.csv'",
+            "line": 28
+          },
+          {
+            "code": "LINK = T / 'epfl_ccs_session_linkage.csv'",
+            "line": 29
+          },
+          {
+            "code": "OLD_QC = T / 'stage17r2_sf_epfl_coverage_qc.csv'",
+            "line": 30
+          },
+          {
+            "code": "",
+            "line": 31
+          },
+          {
+            "code": "BOOK2 = R / 'data/raw/energy/epfl_dc/Session_data.xlsx'",
+            "line": 33
+          },
+          {
+            "code": "",
+            "line": 34
+          },
+          {
+            "code": "SESSION_OUT = T / 'stage18q_epfl_verified_session_sampling_coverage.csv'",
+            "line": 35
+          },
+          {
+            "code": "WINDOW_OUT = T / 'stage18q_epfl_nonoverlap_15min_ac_input_windows.csv'",
+            "line": 36
+          },
+          {
+            "code": "AUDIT_OUT = T / 'stage18q_epfl_measured_15min_coverage_audit.json'",
+            "line": 37
+          },
+          {
+            "code": "",
+            "line": 38
+          },
+          {
+            "code": "WINDOW_MIN = 15.0",
+            "line": 39
+          },
+          {
+            "code": "MAX_GAP_MIN = 2.0",
+            "line": 40
+          },
+          {
+            "code": "POWER_MAX_W = 50000.0",
+            "line": 41
+          },
+          {
+            "code": "",
+            "line": 42
+          },
+          {
+            "code": "",
+            "line": 43
+          },
+          {
+            "code": "def sha(path):",
+            "line": 44
+          },
+          {
+            "code": "    h = hashlib.sha256()",
+            "line": 45
+          },
+          {
+            "code": "",
+            "line": 161
+          },
+          {
+            "code": "",
+            "line": 162
+          },
+          {
+            "code": "def integrate(run, start, stop):",
+            "line": 163
+          },
+          {
+            "code": "    \"\"\"Piecewise trapezoidal AC meter input from real observations.\"\"\"",
+            "line": 164
+          },
+          {
+            "code": "    times = [p[0] for p in run]",
+            "line": 165
+          },
+          {
+            "code": "    powers = [p[1] for p in run]",
+            "line": 166
+          },
+          {
+            "code": "",
+            "line": 167
+          },
+          {
+            "code": "    if start < times[0] - 1e-7 or stop > times[-1] + 1e-7:",
+            "line": 168
+          },
+          {
+            "code": "        raise RuntimeError('Integration endpoint not covered')",
+            "line": 169
+          },
+          {
+            "code": "",
+            "line": 170
+          },
+          {
+            "code": "    def power_at(t):",
+            "line": 171
+          },
+          {
+            "code": "        j = bisect.bisect_left(times, t)",
+            "line": 172
+          },
+          {
+            "code": "",
+            "line": 173
+          },
+          {
+            "code": "        if j < len(times) and abs(times[j] - t) < 1e-7:",
+            "line": 174
+          },
+          {
+            "code": "            return powers[j]",
+            "line": 175
+          },
+          {
+            "code": "",
+            "line": 176
+          },
+          {
+            "code": "        if j == len(times) and abs(t - times[-1]) < 1e-7:",
+            "line": 177
+          },
+          {
+            "code": "            return powers[-1]",
+            "line": 178
+          },
+          {
+            "code": "",
+            "line": 179
+          },
+          {
+            "code": "        if j == 0 or j >= len(times):",
+            "line": 180
+          },
+          {
+            "code": "            raise RuntimeError('No measured bracket for interpolation')",
+            "line": 181
+          },
+          {
+            "code": "",
+            "line": 182
+          },
+          {
+            "code": "        gap = times[j] - times[j - 1]",
+            "line": 183
+          },
+          {
+            "code": "",
+            "line": 184
+          },
+          {
+            "code": "        if gap > MAX_GAP_MIN + 1e-8:",
+            "line": 185
+          },
+          {
+            "code": "            raise RuntimeError('Forbidden interpolation across gap')",
+            "line": 186
+          },
+          {
+            "code": "",
+            "line": 187
+          },
+          {
+            "code": "        return (",
+            "line": 188
+          },
+          {
+            "code": "            powers[j - 1]",
+            "line": 189
+          },
+          {
+            "code": "            + (powers[j] - powers[j - 1])",
+            "line": 190
+          },
+          {
+            "code": "            * (t - times[j - 1]) / gap",
+            "line": 191
+          },
+          {
+            "code": "        )",
+            "line": 192
+          },
+          {
+            "code": "",
+            "line": 193
+          },
+          {
+            "code": "    left = bisect.bisect_right(times, start)",
+            "line": 194
+          },
+          {
+            "code": "    right = bisect.bisect_left(times, stop)",
+            "line": 195
+          },
+          {
+            "code": "",
+            "line": 196
+          },
+          {
+            "code": "    knots = [(start, power_at(start))]",
+            "line": 197
+          },
+          {
+            "code": "    knots.extend(run[left:right])",
+            "line": 198
+          },
+          {
+            "code": "    knots.append((stop, power_at(stop)))",
+            "line": 199
+          },
+          {
+            "code": "",
+            "line": 200
+          },
+          {
+            "code": "    energy_wh = 0.0",
+            "line": 201
+          },
+          {
+            "code": "    biggest_gap = 0.0",
+            "line": 202
+          },
+          {
+            "code": "",
+            "line": 203
+          },
+          {
+            "code": "    for (t1, p1), (t2, p2) in zip(knots, knots[1:]):",
+            "line": 204
+          },
+          {
+            "code": "        gap = max(0.0, t2 - t1)",
+            "line": 205
+          },
+          {
+            "code": "",
+            "line": 206
+          },
+          {
+            "code": "        if gap > MAX_GAP_MIN + 1e-8:",
+            "line": 207
+          },
+          {
+            "code": "            raise RuntimeError('Large gap in accepted window')",
+            "line": 208
+          },
+          {
+            "code": "",
+            "line": 209
+          },
+          {
+            "code": "        energy_wh += 0.5 * (p1 + p2) * gap / 60",
+            "line": 210
+          },
+          {
+            "code": "        biggest_gap = max(biggest_gap, gap)",
+            "line": 211
+          },
+          {
+            "code": "",
+            "line": 212
+          },
+          {
+            "code": "    if (",
+            "line": 213
+          },
+          {
+            "code": "        energy_wh < -1e-8",
+            "line": 214
+          },
+          {
+            "code": "        or energy_wh > POWER_MAX_W * (stop - start) / 60 + 1e-5",
+            "line": 215
+          },
+          {
+            "code": "    ):",
+            "line": 216
+          },
+          {
+            "code": "        raise RuntimeError('Integrated energy beyond accepted bounds')",
+            "line": 217
+          },
+          {
+            "code": "",
+            "line": 218
+          },
+          {
+            "code": "    return energy_wh / 1000, biggest_gap",
+            "line": 219
+          },
+          {
+            "code": "",
+            "line": 220
+          },
+          {
+            "code": "",
+            "line": 221
+          },
+          {
+            "code": "def make_windows(samples):",
+            "line": 222
+          },
+          {
+            "code": "    \"\"\"Exclude invalid points and discontinuities; never fill gaps.\"\"\"",
+            "line": 223
+          },
+          {
+            "code": "    invalid = 0",
+            "line": 224
+          },
+          {
+            "code": "    negative = 0",
+            "line": 225
+          },
+          {
+            "code": "    above_50kw = 0",
+            "line": 226
+          },
+          {
+            "code": "            invalid += 1",
+            "line": 254
+          },
+          {
+            "code": "        elif p < 0:",
+            "line": 255
+          },
+          {
+            "code": "            negative += 1",
+            "line": 256
+          },
+          {
+            "code": "        elif p > POWER_MAX_W:",
+            "line": 257
+          },
+          {
+            "code": "            above_50kw += 1",
+            "line": 258
+          },
+          {
+            "code": "",
+            "line": 259
+          },
+          {
+            "code": "    # Conflicting duplicates cannot be resolved without source inspection.",
+            "line": 260
+          },
+          {
+            "code": "    if conflicts:",
+            "line": 261
+          },
+          {
+            "code": "    valid_count = 0",
+            "line": 280
+          },
+          {
+            "code": "",
+            "line": 281
+          },
+          {
+            "code": "    for t, p in unique:",
+            "line": 282
+          },
+          {
+            "code": "        if p is None or p < 0 or p > POWER_MAX_W:",
+            "line": 283
+          },
+          {
+            "code": "            if current:",
+            "line": 284
+          },
+          {
+            "code": "                runs.append(current)",
+            "line": 285
+          },
+          {
+            "code": "            current = []",
+            "line": 286
+          },
+          {
+            "code": "            continue",
+            "line": 287
+          },
+          {
+            "code": "            gap = t - current[-1][0]",
+            "line": 292
+          },
+          {
+            "code": "            gaps.append(gap)",
+            "line": 293
+          },
+          {
+            "code": "",
+            "line": 294
+          },
+          {
+            "code": "            if gap > MAX_GAP_MIN + 1e-8 or gap <= 0:",
+            "line": 295
+          },
+          {
+            "code": "                runs.append(current)",
+            "line": 296
+          },
+          {
+            "code": "                current = []",
+            "line": 297
+          },
+          {
+            "code": "",
+            "line": 298
+          },
+          {
+            "code": "        current.append((t, p))",
+            "line": 299
+          },
+          {
+            "code": "    if current:",
+            "line": 301
+          },
+          {
+            "code": "        runs.append(current)",
+            "line": 302
+          },
+          {
+            "code": "",
+            "line": 303
+          },
+          {
+            "code": "    windows = []",
+            "line": 304
+          },
+          {
+            "code": "",
+            "line": 305
+          },
+          {
+            "code": "    for run in runs:",
+            "line": 306
+          },
+          {
+            "code": "        if len(run) < 2:",
+            "line": 307
+          },
+          {
+            "code": "            continue",
+            "line": 308
+          },
+          {
+            "code": "        last = run[-1][0]",
+            "line": 311
+          },
+          {
+            "code": "",
+            "line": 312
+          },
+          {
+            "code": "        count = int(",
+            "line": 313
+          },
+          {
+            "code": "            math.floor((last - first + 1e-8) / WINDOW_MIN)",
+            "line": 314
+          },
+          {
+            "code": "        )",
+            "line": 315
+          }
+        ],
+        "matching_lines": 115,
+        "sha256": "52f9319c39d5442bba61ff4663a535ce6d22d42e00e988d4ee4131d1773d8e0a"
+      },
+      "path": "src/validation/stage18q_epfl_measured_windows.py"
+    }
+  ],
+  "seattle_windows": {
+    "columns": [
+      "connector",
+      "observed_session_id",
+      "official_session_id",
+      "window_number",
+      "start_excel_serial",
+      "end_excel_serial",
+      "duration_min",
+      "max_observation_gap_min",
+      "measured_ac_input_kwh_trapezoidal",
+      "positive_energy",
+      "power_50kw_gate_applied",
+      "battery_delivered_energy_verified"
+    ],
+    "first_rows": [
+      {
+        "battery_delivered_energy_verified": "NO",
+        "connector": "CCS1",
+        "duration_min": "15",
+        "end_excel_serial": "44665.7854166667",
+        "max_observation_gap_min": "1.000000",
+        "measured_ac_input_kwh_trapezoidal": "8.59500000",
+        "observed_session_id": "10",
+        "official_session_id": "10",
+        "positive_energy": "YES",
+        "power_50kw_gate_applied": "YES",
+        "start_excel_serial": "44665.7750000000",
+        "window_number": "1"
+      },
+      {
+        "battery_delivered_energy_verified": "NO",
+        "connector": "CCS1",
+        "duration_min": "15",
+        "end_excel_serial": "45085.6826388889",
+        "max_observation_gap_min": "1.000000",
+        "measured_ac_input_kwh_trapezoidal": "10.49600000",
+        "observed_session_id": "1001",
+        "official_session_id": "1001",
+        "positive_energy": "YES",
+        "power_50kw_gate_applied": "YES",
+        "start_excel_serial": "45085.6722222222",
+        "window_number": "1"
+      },
+      {
+        "battery_delivered_energy_verified": "NO",
+        "connector": "CCS1",
+        "duration_min": "15",
+        "end_excel_serial": "45085.8902777778",
+        "max_observation_gap_min": "1.000000",
+        "measured_ac_input_kwh_trapezoidal": "11.48842500",
+        "observed_session_id": "1003",
+        "official_session_id": "1003",
+        "positive_energy": "YES",
+        "power_50kw_gate_applied": "YES",
+        "start_excel_serial": "45085.8798611111",
+        "window_number": "1"
+      }
+    ],
+    "sha256": "408c2a7d8b90e5a062c052356bc59106042e1e501b7b05c3e707789286f9edaf",
+    "size_bytes": 63072
+  },
+  "source19b_audit_sha256": "a2bc0c6176841f54c9c451ca58848c531d4a68f4d9d74416ad5f9359ce4fe9ee",
+  "source19d_audit_sha256": "89fb4c15269f089b9c80a07fa4a0c563e859463f9ce3efece108c02a9b606275",
+  "source19d_paired_csv_sha256": "d82b73d9827c41cc881f87dbd401fd2296743fb07afeda89f6edc9262b8d0458",
+  "source_data_modified": false,
+  "stage": "0.19E",
+  "status": "EPFL_447_COMMON_SESSIONS_TIMESTAMP_SOURCE_READINESS_AUDITED"
+}

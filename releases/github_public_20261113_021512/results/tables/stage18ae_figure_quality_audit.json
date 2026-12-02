@@ -1,0 +1,23 @@
+{
+  "caption_notes": "results/tables/stage18ae_figure_captions_TR.md",
+  "caption_notes_sha256": "dae5b1e21d6e6b3fcbd07857b56dca250ee8eb5bbbfc05d1bcc132e9f91bfe8e",
+  "contact_sheet": "results/figures/stage18ae_contact_sheet.png",
+  "contact_sheet_sha256": "933e6b30c17d28367cc2602a67ad9be42b8d4de98b33ae011711496c653f77bf",
+  "figure_sets": 5,
+  "input_18ab_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+  "input_18ac_sha256": "5d4c4ac5630dcc6968b6a4f240243f267b77af112129656a683beac9f9d162b5",
+  "input_18ad_sha256": "6b2f40dabda7c741244c9c74ce2d4df0dacc4d2e48414733a9e44b9c1ce1b6f8",
+  "limitations": {
+    "manuscript_modified": false,
+    "no_new_simulations": true,
+    "previous_results_modified": false,
+    "programmatic_check_not_visual_editorial_review": true,
+    "repeated_conditions_not_independent": true
+  },
+  "qc_csv": "results/tables/stage18ae_figure_scientific_qc.csv",
+  "qc_csv_sha256": "808d3ea48032617bd812d0be492ea567e98170797eed9294754146e2d1a5f692",
+  "scientific_strata": 19,
+  "stage": "0.18AE",
+  "status": "FOUR_CITY_15_FIGURE_FILES_AND_SCIENTIFIC_CAPTIONS_STRUCTURALLY_AUDITED",
+  "verified_figure_files": 15
+}

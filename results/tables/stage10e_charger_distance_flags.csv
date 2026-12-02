@@ -1,0 +1,8 @@
+city,source_id,snap_distance_m,over_3000m
+berlin,BNA:csv_row_43382,511.04,0
+berlin,BNA:csv_row_45123,3328.63,1
+seattle,AFDC:77671,718.97,0
+seattle,AFDC:77674,718.97,0
+seattle,AFDC:443085,962.59,0
+san_francisco,AFDC:184471,646.39,0
+san_francisco,AFDC:374790,1985.56,0

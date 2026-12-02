@@ -1,0 +1,23 @@
+DATABASE_TABLES: [('node_rtree', ['osm_id', 'min_lon', 'max_lon', 'min_lat', 'max_lat']), ('node_rtree_node', ['nodeno', 'data']), ('node_rtree_parent', ['nodeno', 'parentnode']), ('node_rtree_rowid', ['rowid', 'nodeno']), ('road_edges', ['edge_id', 'osm_way_id', 'segment_index', 'from_node', 'to_node', 'length_m', 'highway', 'oneway_tag', 'maxspeed_tag', 'bridge_tag', 'tunnel_tag']), ('road_nodes', ['osm_id', 'lon', 'lat'])]
+SELECTED_DIRECTED_EDGE_SCHEMA: {'score': 145, 'table': 'road_edges', 'source_column': 'from_node', 'target_column': 'to_node'}
+EDGE_ENDPOINT_SAMPLES: [(5288682196, 5288682201), (5288682201, 5288682200), (5288682200, 5687297542), (5687297542, 2425657372), (2425657372, 2425657371)]
+[LIVE] EDGE_ROWS_SCANNED: 1000000
+[LIVE] EDGE_ROWS_SCANNED: 2000000
+
+===== FROMNCHARGE 0.17J =====
+STATUS: SF_STATION_DIRECTED_EDGE_INCIDENCE_AUDITED
+SELECTED_EDGE_SCHEMA: {'score': 145, 'table': 'road_edges', 'source_column': 'from_node', 'target_column': 'to_node'}
+EDGE_ROWS_SCANNED: 2754490
+SELF_LOOP_EDGE_ROWS: 0
+STATIONS_INSPECTED: 40
+STATION_CONNECTION_CATEGORIES: {'HAS_INCOMING_AND_OUTGOING': 40}
+STATIONS_WITH_OUTGOING_EDGES: 40
+STATIONS_WITH_INCOMING_EDGES: 40
+REMAINING_UNRESOLVED_STATION_NUMBERS: ['25', '33', '37', '48', '49']
+RESULT_CSV_SHA256: 20a34ac7d53c45f45c098089d3a59c9b8083b5e43dba8cf71b8e474e987b978a
+AUDIT_JSON: results/tables/stage17j_sf_directed_graph_preflight_audit.json
+AUDIT_SHA256: 66f8e04062f31b2a3d0f6047e0287ba6fc74cd5bcf2a912543a2bb0c3d20630c
+DIRECTED_MISSION_ROUTES_VERIFIED: NO
+HISTORICAL_DEPARTURE_ORIGINS_VERIFIED: NO
+RAW_SOURCES_MODIFIED: NO
+PRISM_MODIFIED: NO

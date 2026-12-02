@@ -1,0 +1,33 @@
+{
+  "artifact_count": 29,
+  "candidate_role_counts": {
+    "CHARGER_INFRASTRUCTURE_NOT_POWER_TRACE": 3,
+    "EPFL_MEASUREMENT_WORKBOOK_CANDIDATE": 2,
+    "KIT_HIGH_FREQUENCY_MEASUREMENTS_CANDIDATE": 1,
+    "KIT_LOW_FREQUENCY_MEASUREMENTS_CANDIDATE": 1,
+    "MEASURED_CHARGING_DERIVED_CANDIDATE": 7,
+    "OTHER_RELEVANT_FILE": 6,
+    "SESSION_LINKAGE_CANDIDATE": 4,
+    "STAGE_09_AUDIT_CANDIDATE": 5
+  },
+  "inspection_contract": {
+    "epfl_session_crosswalk_reconciled_in_this_stage": false,
+    "first_csv_header_only_read": true,
+    "github_uploaded": false,
+    "kit_high_frequency_file_contents_read": false,
+    "large_files_hashed": false,
+    "measurement_charging_profile_calibrated": false,
+    "previous_outputs_modified": false,
+    "source_files_modified": false,
+    "turkish_manuscript_modified": false,
+    "xlsx_cell_values_read": false
+  },
+  "manifest_csv": "results/tables/stage18p_measured_charging_source_inventory.csv",
+  "manifest_sha256": "122a4ee17702732fc054d07104739c7b2d16e0644df6667d014db1579c0eb6d5",
+  "source_18m_audit_sha256": "6523f1ca427192b6573102f55a3a3064611806d040fa14ed695aa30a09942c96",
+  "source_18n_audit_sha256": "8ec6d9d0e5bdde22df38101937688a4ac66ab44f7c7947b7baba4ba4e2a003ed",
+  "source_18o_audit_sha256": "2df72e6bb1757928ea07e97c587b97d9ebebfe5c328b31ac288e7f50842605af",
+  "source_turkish_draft_sha256": "e51872ed9fe4c6f88b441dcfcec154cf252114e01ffdfdeb4e56337dfc0b1ee1",
+  "stage": "0.18P",
+  "status": "CHARGING_MEASUREMENT_ARTIFACT_PROVENANCE_GATE_AUDITED"
+}

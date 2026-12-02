@@ -1,0 +1,80 @@
+{
+  "stage": "0.14E",
+  "status": "TIME_CONSISTENT_JOINT_ROAD_SITE_CAPACITY_ENERGY_COMPLETED",
+  "generated_utc": "2026-11-08T03:08:18.248994+00:00",
+  "pilot_stations": 20,
+  "real_2025_station_incident_pairs_in_pilot": 3080,
+  "pilot_holdout_station_incident_pairs": 550,
+  "charger_site_proxies": 357,
+  "road_graph_variants": 5,
+  "paired_site_loss_masks": 8,
+  "geography_scenarios": 40,
+  "port_options": [
+    1,
+    2
+  ],
+  "vehicle_soc_profiles": [
+    [
+      "scenario_M",
+      0.15
+    ],
+    [
+      "scenario_H",
+      0.25
+    ]
+  ],
+  "charging_sources": [
+    "EPFL",
+    "KIT"
+  ],
+  "reserve_policies": [
+    "physical_nonnegative",
+    "reserve_at_every_leg"
+  ],
+  "coupled_rows": 640,
+  "median_measured_ac_50kw_energy": {
+    "EPFL": 12.5,
+    "KIT": 1.449634
+  },
+  "charging_efficiency_assumed": 0.9,
+  "fixed_nonoverlapping_slot_starts_minutes": [
+    0.0,
+    15.0,
+    30.0,
+    45.0
+  ],
+  "simultaneous_station_departure_time_min": 0,
+  "arrive_before_slot_start_enforced": true,
+  "service_return_within_60min_enforced": true,
+  "optimization": "Train Jan-Sep: maximize additional feasible mission pairs, then minimize service completion time. Holdout Oct-Dec scored on frozen assignments.",
+  "train_only_assignment": true,
+  "heldout_oct_dec_not_used_in_assignment": true,
+  "road_graph_baseline_max_abs_error_metres": 0.0004999735101591796,
+  "input_stage14d_audit_sha256": "d1043d07b6f2bbd618fee07e336a5ba9ce0107ac41a443e88dbaa58e3d1acb0f",
+  "input_stage14b_matrix_sha256": "af5345776e14191c457f6abde2ea5300df96115229ebc998525ab9a7fc6804ec",
+  "input_stage13a_routes_sha256": "8c22d58169bcfbe3ac37fe2e4f49f276588ae0ba1857ca8b28d826a615d0144a",
+  "input_stage13b_windows_sha256": "e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b",
+  "out_csv": "results/tables/stage14e_joint_mission_capacity_results.csv",
+  "out_sha256": "084106b332b94fdfa9fab4ccb5b5055dd0a9658f4761aacfc17527a425e07292",
+  "detour_csv": "results/tables/stage14e_road_detour_diagnostics.csv",
+  "detour_sha256": "1f201db2a06aba44ba931ad055f7c75652ef58a2990d2de814ad7cabf347a046",
+  "limitations": [
+    "20-station pilot, not a London-wide resilience estimate.",
+    "2025 missions are combined with unverified 2026 chargers.",
+    "Road and charger losses are hypothetical.",
+    "Fixed 15-minute charging slots, not observed queue behavior.",
+    "Assignments learn from Jan-Sep mission frequencies.",
+    "Oct-Dec mission outcomes are excluded from assignment.",
+    "2026 charger geography makes this a retrospective cross-year transfer.",
+    "One simultaneous hypothetical request per station.",
+    "Vehicle battery, SOC, reserve and travel speed are assumptions.",
+    "EPFL/KIT charging does not measure emergency fleet charging.",
+    "Real charger availability, power and compatibility are unknown.",
+    "Real incident return journey times are not observed.",
+    "Historical station-incident pairs are not independent missions.",
+    "No empirical electric emergency mission success is established.",
+    "No actual infrastructure failure cascade is observed."
+  ],
+  "raw_source_files_modified": false,
+  "original_graph_modified": false
+}

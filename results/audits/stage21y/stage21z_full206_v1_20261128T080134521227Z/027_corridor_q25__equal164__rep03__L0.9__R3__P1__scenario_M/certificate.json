@@ -1,0 +1,41 @@
+{
+  "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+  "baseline_mixed": true,
+  "tests": {
+    "NO_LOSS": {
+      "solver_status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "status": "PROVEN_INFEASIBLE"
+    },
+    "NO_GAIN": {
+      "solver_status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "status": "PROVEN_INFEASIBLE"
+    }
+  },
+  "reference_training_gain": 7551,
+  "baseline_holdout_total": 1792,
+  "frozen_holdout_total": 1778,
+  "baseline_worst_loss": 8,
+  "cost_cap": 3275.1345658881046,
+  "valid_edges": 725,
+  "zero_train_edges": 30,
+  "identity": [
+    "corridor_q25__equal164__rep03",
+    0.9,
+    3,
+    1,
+    "scenario_M",
+    0.15
+  ],
+  "input_sha256": "6a0f5e6f5fa84d3cf2c95a10e51935d94df140d6c43da715c2b09361b470da4f",
+  "source_sha256": {
+    "risk": "c9b6235c830b14b75ebc177a3bfe7313f6e442ceb1eb991fa24a30324e9a119d",
+    "scenario": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+    "stage21h": "eaef2f91c23bd73e1cd60319e50aae30fb2403689784bbc026ef4ecd6c78d297",
+    "stage21x": "b7ac2792146740a4d47cb78c0e1a795af1c27ca07cb4b7719288943eaf3d1cfe",
+    "stage16d": "129c196de6bc0dd8c3101f6bb745746ca6dff62230fedb6326bbf97534360fc8",
+    "export": "a4536d33b9de6c30772dd01c2f890a2b6c007e2e3c0f8e3c5d2d761cdcf44991"
+  },
+  "provenance_sha256": "5654f4ca7bd4604c3ff22914525e108e931f3d543dfb8a7acf480b042206e7e2"
+}

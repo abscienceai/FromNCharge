@@ -1,0 +1,3 @@
+road_mask_id,site_mask_id,incident_number,profile,initial_soc_fraction,scene_dwell_min,required_charge_kwh,measured_p50_battery_kwh,nominal_battery_kwh,required_minus_p50_kwh,nominal_minus_required_kwh,failing_reference_sessions_of_447,failing_reference_fraction,real_emergency_ev_mission_observed
+ROAD_0050BP_R02,L075_R00,F250162485,scenario_H,0.300000,30,10.094719287,7.601917000,11.250000,2.492802287,1.155280713,417,0.932885906,NO
+ROAD_0050BP_R02,L090_R02,F250162485,scenario_M,0.250000,90,7.615105690,7.601917000,11.250000,0.013188690,3.634894310,224,0.501118568,NO

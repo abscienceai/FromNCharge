@@ -1,0 +1,620 @@
+{
+  "identity": [
+    "corridor_q75__equal164__rep04",
+    0.9,
+    1,
+    1,
+    "scenario_M",
+    0.15
+  ],
+  "baseline_classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+  "input_sha256": "8db64c28d63839802f7c8b86367d530af230f1e7a15db05984d23da34779981a",
+  "scenarios": {
+    "GAIN_MINUS_1_BASE_COST": {
+      "requested_training_gain_gap": 1,
+      "cost_margin_multiplier": 1.0,
+      "original_training_gain": 6657,
+      "minimum_allowed_training_gain": 6656,
+      "original_cost": 2838.6183697229953,
+      "base_cost_margin": 141.93091848614978,
+      "cost_cap": 2980.5492882091453,
+      "tests": {
+        "NO_LOSS": {
+          "solver_status": 2,
+          "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "PROVEN_INFEASIBLE"
+        },
+        "NO_GAIN": {
+          "solver_status": 2,
+          "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "PROVEN_INFEASIBLE"
+        }
+      },
+      "classification": "UNAVOIDABLE"
+    },
+    "GAIN_MINUS_2_BASE_COST": {
+      "requested_training_gain_gap": 2,
+      "cost_margin_multiplier": 1.0,
+      "original_training_gain": 6657,
+      "minimum_allowed_training_gain": 6655,
+      "original_cost": 2838.6183697229953,
+      "base_cost_margin": 141.93091848614978,
+      "cost_cap": 2980.5492882091453,
+      "tests": {
+        "NO_LOSS": {
+          "solver_status": 0,
+          "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "status": "FEASIBLE_WITNESS",
+          "training_gain": 6655,
+          "training_gain_shortfall": 2,
+          "training_cost": 2867.1814667085096,
+          "holdout_total": 1593,
+          "worst_station_loss": 0,
+          "zero_gain_edges_used": 0,
+          "selected_edges": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              109
+            ],
+            [
+              4,
+              34
+            ],
+            [
+              6,
+              41
+            ],
+            [
+              8,
+              49
+            ],
+            [
+              9,
+              93
+            ],
+            [
+              11,
+              29
+            ],
+            [
+              12,
+              118
+            ],
+            [
+              13,
+              9
+            ],
+            [
+              14,
+              30
+            ],
+            [
+              15,
+              125
+            ],
+            [
+              16,
+              110
+            ],
+            [
+              18,
+              61
+            ],
+            [
+              19,
+              5
+            ],
+            [
+              20,
+              13
+            ],
+            [
+              27,
+              53
+            ],
+            [
+              29,
+              134
+            ],
+            [
+              31,
+              73
+            ],
+            [
+              33,
+              141
+            ],
+            [
+              34,
+              74
+            ],
+            [
+              38,
+              97
+            ],
+            [
+              39,
+              10
+            ],
+            [
+              41,
+              21
+            ],
+            [
+              42,
+              70
+            ],
+            [
+              43,
+              82
+            ],
+            [
+              44,
+              121
+            ],
+            [
+              45,
+              142
+            ],
+            [
+              46,
+              37
+            ],
+            [
+              47,
+              65
+            ],
+            [
+              48,
+              38
+            ],
+            [
+              50,
+              6
+            ],
+            [
+              52,
+              17
+            ],
+            [
+              54,
+              113
+            ],
+            [
+              58,
+              18
+            ],
+            [
+              59,
+              86
+            ],
+            [
+              60,
+              137
+            ],
+            [
+              61,
+              66
+            ],
+            [
+              62,
+              90
+            ],
+            [
+              63,
+              129
+            ],
+            [
+              65,
+              105
+            ],
+            [
+              66,
+              46
+            ],
+            [
+              67,
+              130
+            ],
+            [
+              70,
+              57
+            ],
+            [
+              72,
+              25
+            ],
+            [
+              73,
+              81
+            ],
+            [
+              75,
+              42
+            ],
+            [
+              76,
+              106
+            ],
+            [
+              78,
+              54
+            ],
+            [
+              79,
+              2
+            ],
+            [
+              80,
+              133
+            ],
+            [
+              82,
+              69
+            ],
+            [
+              83,
+              58
+            ],
+            [
+              85,
+              85
+            ],
+            [
+              86,
+              94
+            ],
+            [
+              87,
+              22
+            ],
+            [
+              90,
+              114
+            ],
+            [
+              91,
+              26
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              94,
+              122
+            ],
+            [
+              95,
+              138
+            ],
+            [
+              96,
+              62
+            ],
+            [
+              97,
+              98
+            ],
+            [
+              99,
+              117
+            ],
+            [
+              100,
+              126
+            ]
+          ]
+        }
+      },
+      "classification": "AVOIDABLE"
+    },
+    "EXACT_GAIN_DOUBLE_COST_MARGIN": {
+      "requested_training_gain_gap": 0,
+      "cost_margin_multiplier": 2.0,
+      "original_training_gain": 6657,
+      "minimum_allowed_training_gain": 6657,
+      "original_cost": 2838.6183697229953,
+      "base_cost_margin": 141.93091848614978,
+      "cost_cap": 3122.480206695295,
+      "tests": {
+        "NO_LOSS": {
+          "solver_status": 2,
+          "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "PROVEN_INFEASIBLE"
+        },
+        "NO_GAIN": {
+          "solver_status": 2,
+          "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "PROVEN_INFEASIBLE"
+        }
+      },
+      "classification": "UNAVOIDABLE"
+    },
+    "GAIN_MINUS_2_DOUBLE_COST_MARGIN": {
+      "requested_training_gain_gap": 2,
+      "cost_margin_multiplier": 2.0,
+      "original_training_gain": 6657,
+      "minimum_allowed_training_gain": 6655,
+      "original_cost": 2838.6183697229953,
+      "base_cost_margin": 141.93091848614978,
+      "cost_cap": 3122.480206695295,
+      "tests": {
+        "NO_LOSS": {
+          "solver_status": 0,
+          "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "status": "FEASIBLE_WITNESS",
+          "training_gain": 6655,
+          "training_gain_shortfall": 2,
+          "training_cost": 2867.1814667085096,
+          "holdout_total": 1593,
+          "worst_station_loss": 0,
+          "zero_gain_edges_used": 0,
+          "selected_edges": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              109
+            ],
+            [
+              4,
+              34
+            ],
+            [
+              6,
+              41
+            ],
+            [
+              8,
+              49
+            ],
+            [
+              9,
+              93
+            ],
+            [
+              11,
+              29
+            ],
+            [
+              12,
+              118
+            ],
+            [
+              13,
+              9
+            ],
+            [
+              14,
+              30
+            ],
+            [
+              15,
+              125
+            ],
+            [
+              16,
+              110
+            ],
+            [
+              18,
+              61
+            ],
+            [
+              19,
+              5
+            ],
+            [
+              20,
+              13
+            ],
+            [
+              27,
+              53
+            ],
+            [
+              29,
+              134
+            ],
+            [
+              31,
+              73
+            ],
+            [
+              33,
+              141
+            ],
+            [
+              34,
+              74
+            ],
+            [
+              38,
+              97
+            ],
+            [
+              39,
+              10
+            ],
+            [
+              41,
+              21
+            ],
+            [
+              42,
+              70
+            ],
+            [
+              43,
+              82
+            ],
+            [
+              44,
+              121
+            ],
+            [
+              45,
+              142
+            ],
+            [
+              46,
+              37
+            ],
+            [
+              47,
+              65
+            ],
+            [
+              48,
+              38
+            ],
+            [
+              50,
+              6
+            ],
+            [
+              52,
+              17
+            ],
+            [
+              54,
+              113
+            ],
+            [
+              58,
+              18
+            ],
+            [
+              59,
+              86
+            ],
+            [
+              60,
+              137
+            ],
+            [
+              61,
+              66
+            ],
+            [
+              62,
+              90
+            ],
+            [
+              63,
+              129
+            ],
+            [
+              65,
+              105
+            ],
+            [
+              66,
+              46
+            ],
+            [
+              67,
+              130
+            ],
+            [
+              70,
+              57
+            ],
+            [
+              72,
+              25
+            ],
+            [
+              73,
+              81
+            ],
+            [
+              75,
+              42
+            ],
+            [
+              76,
+              106
+            ],
+            [
+              78,
+              54
+            ],
+            [
+              79,
+              2
+            ],
+            [
+              80,
+              133
+            ],
+            [
+              82,
+              69
+            ],
+            [
+              83,
+              58
+            ],
+            [
+              85,
+              85
+            ],
+            [
+              86,
+              94
+            ],
+            [
+              87,
+              22
+            ],
+            [
+              90,
+              114
+            ],
+            [
+              91,
+              26
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              94,
+              122
+            ],
+            [
+              95,
+              138
+            ],
+            [
+              96,
+              62
+            ],
+            [
+              97,
+              98
+            ],
+            [
+              99,
+              117
+            ],
+            [
+              100,
+              126
+            ]
+          ]
+        }
+      },
+      "classification": "AVOIDABLE"
+    }
+  }
+}

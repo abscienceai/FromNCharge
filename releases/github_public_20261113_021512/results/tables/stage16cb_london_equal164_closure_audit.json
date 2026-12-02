@@ -1,0 +1,42 @@
+{
+  "stage": "0.16C-B",
+  "status": "LONDON_EQUAL_164_DIRECTED_ARC_CLOSURE_MASKS_VERIFIED",
+  "project_root": ".",
+  "generated_utc": "2026-11-08T21:50:19.799254+00:00",
+  "upstream_sha256": {
+    "stage16a_anchor_mask_audit.json": "bbedd98b2011d3ea7898ebaef0e03c1adbe36649117e9d6ed08f1acc26034b07",
+    "stage16b_topology_mechanism_audit.json": "2c43469d06ba50a08af57b44361b8ea9783ff8ab2342b7732c578ac5cb9dfed0",
+    "stage16c_london_edge_budget_source_preflight_audit.json": "ece19abe0b8cdbdfbd28abade8ff70c2a9cba17df1add32cfcfb7e2e54ea7673",
+    "stage16b_road_network_diagnostics.csv": "1b29ba600876aa4624a0637ed30c1c97ca255db4772cbe68216ef865655985ae",
+    "stage15a_full_london_targeted_arcs.csv": "2f09296e51fe71b97f11430656589756757018bd0d9c176293110b0416af1d2b"
+  },
+  "road_sqlite_bytes": 278581248,
+  "road_sqlite_sha256": "44dee039f0d5c78be20b1b52e30d5e0c37ebd6d3f3197ab46852d7e0e20b5966",
+  "reconstructed_stage16b_directed_arcs": {
+    "corridor_q25": 175,
+    "corridor_q50": 167,
+    "corridor_q75": 173,
+    "corridor_q50_repeat": 164,
+    "original101": 168
+  },
+  "graph_node_index_order": "Sorted road_nodes.osm_id; Stage16B edge counts independently reproduced",
+  "candidate_artifacts": {
+    "results/tables/stage16a_alternative_corridor_arcs.csv": {
+      "corridor_q25": 101,
+      "corridor_q50": 101,
+      "corridor_q75": 101,
+      "corridor_q50_repeat": 101
+    }
+  },
+  "equal_directed_arc_budget": 164,
+  "scenario_masks": 33,
+  "mask_csv": "results/tables/stage16cb_london_equal164_closure_masks.csv",
+  "mask_csv_sha256": "850d5de96e7744c02e445cf9faf50e74d9dfe680733478f1d5b2032786d5b9b2",
+  "summary_csv": "results/tables/stage16cb_london_equal164_closure_summary.csv",
+  "summary_sha256": "7114ecae5508723cafa0ee8d820325ec55da28e4f717ccca3de568ef442a6b25",
+  "road_routes_recomputed": false,
+  "real_outages_observed": false,
+  "original_data_modified": false,
+  "earlier_stage_outputs_modified": false,
+  "prism_modified": false
+}

@@ -1,0 +1,86 @@
+{
+  "stage": "0.21P",
+  "status": "PASS",
+  "design": {
+    "road_families": 4,
+    "site_loss_fraction": 0.9,
+    "site_replicate": 1,
+    "ports_per_site": 1,
+    "vehicle_profile": "scenario_M",
+    "initial_soc_fraction": 0.15,
+    "selection_rule_changed": false,
+    "fixed_lambda_025_role": "Exploratory sensitivity only",
+    "independent_external_validation": false
+  },
+  "original_source_hashes": {
+    "results/audits/stage21o/stage21o_lambda_sensitivity.py": "8dcc5bc75e7dd2bf5d0a13d1b7669a2c4043f4be3ac8dfd9e3a2031a374cb7fd",
+    "results/audits/stage21h/stage21h_raca_pilot.py": "eaef2f91c23bd73e1cd60319e50aae30fb2403689784bbc026ef4ecd6c78d297"
+  },
+  "comparison": [
+    {
+      "mask_id": "original101__equal164__rep00",
+      "selected_lambda": 8.0,
+      "refit_total_feasible": 1568,
+      "refit_net_vs_frozen": 7,
+      "refit_worst_station_loss": 0,
+      "selected_total_feasible": 1566,
+      "selected_worst_station_loss": 0,
+      "fixed_lambda_025_total_feasible": 1568,
+      "fixed_lambda_025_net_vs_frozen": 7,
+      "fixed_lambda_025_worst_station_loss": 0,
+      "fixed_lambda_025_gross_station_loss": 0,
+      "fixed_lambda_025_validation_gain": 2259,
+      "standard_validation_gain": 2259,
+      "case_report": "results/audits/stage21p/stage21p_crossmask_original101__equal164__rep00_20261125T175507326455Z.json"
+    },
+    {
+      "mask_id": "corridor_q25__equal164__rep00",
+      "selected_lambda": 0.0,
+      "refit_total_feasible": 1547,
+      "refit_net_vs_frozen": 6,
+      "refit_worst_station_loss": 0,
+      "selected_total_feasible": 1547,
+      "selected_worst_station_loss": 0,
+      "fixed_lambda_025_total_feasible": 1547,
+      "fixed_lambda_025_net_vs_frozen": 6,
+      "fixed_lambda_025_worst_station_loss": 0,
+      "fixed_lambda_025_gross_station_loss": 0,
+      "fixed_lambda_025_validation_gain": 2278,
+      "standard_validation_gain": 2278,
+      "case_report": "results/audits/stage21p/stage21p_crossmask_corridor_q25__equal164__rep00_20261125T175544002375Z.json"
+    },
+    {
+      "mask_id": "corridor_q50__equal164__rep00",
+      "selected_lambda": 0.0,
+      "refit_total_feasible": 1583,
+      "refit_net_vs_frozen": 6,
+      "refit_worst_station_loss": 26,
+      "selected_total_feasible": 1583,
+      "selected_worst_station_loss": 26,
+      "fixed_lambda_025_total_feasible": 1578,
+      "fixed_lambda_025_net_vs_frozen": 1,
+      "fixed_lambda_025_worst_station_loss": 2,
+      "fixed_lambda_025_gross_station_loss": 2,
+      "fixed_lambda_025_validation_gain": 2305,
+      "standard_validation_gain": 2324,
+      "case_report": "results/audits/stage21p/stage21p_crossmask_corridor_q50__equal164__rep00_20261125T175623847133Z.json"
+    },
+    {
+      "mask_id": "corridor_q75__equal164__rep00",
+      "selected_lambda": 0.0,
+      "refit_total_feasible": 1591,
+      "refit_net_vs_frozen": 2,
+      "refit_worst_station_loss": 24,
+      "selected_total_feasible": 1591,
+      "selected_worst_station_loss": 24,
+      "fixed_lambda_025_total_feasible": 1591,
+      "fixed_lambda_025_net_vs_frozen": 2,
+      "fixed_lambda_025_worst_station_loss": 0,
+      "fixed_lambda_025_gross_station_loss": 0,
+      "fixed_lambda_025_validation_gain": 2304,
+      "standard_validation_gain": 2317,
+      "case_report": "results/audits/stage21p/stage21p_crossmask_corridor_q75__equal164__rep00_20261125T175700904209Z.json"
+    }
+  ],
+  "original_sources_modified": false
+}

@@ -1,0 +1,79 @@
+[LIVE] Verified site masks: 26 | Original masks: 8
+[LIVE] Loading London graph and SCC labels
+[LIVE] Candidate corridors: 1 /101
+[LIVE] Candidate corridors: 25 /101
+[LIVE] Candidate corridors: 50 /101
+[LIVE] Candidate corridors: 75 /101
+[LIVE] Candidate corridors: 101 /101
+[LIVE] Built alternative: corridor_q25 ARCS: 101 MEDIAN_PATH_POSITION: 0.25
+[LIVE] Built alternative: corridor_q50 ARCS: 101 MEDIAN_PATH_POSITION: 0.496
+[LIVE] Built alternative: corridor_q75 ARCS: 101 MEDIAN_PATH_POSITION: 0.75
+[LIVE] Built alternative: corridor_q50_repeat ARCS: 101 MEDIAN_PATH_POSITION: 0.495
+[LIVE] baseline routed 1/101 stations
+[LIVE] baseline routed 10/101 stations
+[LIVE] baseline routed 20/101 stations
+[LIVE] baseline routed 30/101 stations
+[LIVE] baseline routed 40/101 stations
+[LIVE] baseline routed 50/101 stations
+[LIVE] baseline routed 60/101 stations
+[LIVE] baseline routed 70/101 stations
+[LIVE] baseline routed 80/101 stations
+[LIVE] baseline routed 90/101 stations
+[LIVE] baseline routed 100/101 stations
+[LIVE] baseline routed 101/101 stations
+[LIVE] Original mission geometry verified
+[LIVE] Road variant completed: intact RESULT_ROWS: 104
+[LIVE] Road variant completed: original101 RESULT_ROWS: 208
+[LIVE] corridor_q25 routed 1/101 stations
+[LIVE] corridor_q25 routed 10/101 stations
+[LIVE] corridor_q25 routed 20/101 stations
+[LIVE] corridor_q25 routed 30/101 stations
+[LIVE] corridor_q25 routed 40/101 stations
+[LIVE] corridor_q25 routed 50/101 stations
+[LIVE] corridor_q25 routed 60/101 stations
+[LIVE] corridor_q25 routed 70/101 stations
+[LIVE] corridor_q25 routed 80/101 stations
+[LIVE] corridor_q25 routed 90/101 stations
+[LIVE] corridor_q25 routed 100/101 stations
+[LIVE] corridor_q25 routed 101/101 stations
+[LIVE] Road variant completed: corridor_q25 RESULT_ROWS: 312
+[LIVE] corridor_q50 routed 1/101 stations
+[LIVE] corridor_q50 routed 10/101 stations
+[LIVE] corridor_q50 routed 20/101 stations
+[LIVE] corridor_q50 routed 30/101 stations
+[LIVE] corridor_q50 routed 40/101 stations
+[LIVE] corridor_q50 routed 50/101 stations
+[LIVE] corridor_q50 routed 60/101 stations
+[LIVE] corridor_q50 routed 70/101 stations
+[LIVE] corridor_q50 routed 80/101 stations
+[LIVE] corridor_q50 routed 90/101 stations
+[LIVE] corridor_q50 routed 100/101 stations
+[LIVE] corridor_q50 routed 101/101 stations
+[LIVE] Road variant completed: corridor_q50 RESULT_ROWS: 416
+[LIVE] corridor_q75 routed 1/101 stations
+[LIVE] corridor_q75 routed 10/101 stations
+[LIVE] corridor_q75 routed 20/101 stations
+[LIVE] corridor_q75 routed 30/101 stations
+[LIVE] corridor_q75 routed 40/101 stations
+[LIVE] corridor_q75 routed 50/101 stations
+[LIVE] corridor_q75 routed 60/101 stations
+[LIVE] corridor_q75 routed 70/101 stations
+[LIVE] corridor_q75 routed 80/101 stations
+[LIVE] corridor_q75 routed 90/101 stations
+[LIVE] corridor_q75 routed 100/101 stations
+[LIVE] corridor_q75 routed 101/101 stations
+[LIVE] Road variant completed: corridor_q75 RESULT_ROWS: 520
+[LIVE] corridor_q50_repeat routed 1/101 stations
+[LIVE] corridor_q50_repeat routed 10/101 stations
+[LIVE] corridor_q50_repeat routed 20/101 stations
+[LIVE] corridor_q50_repeat routed 30/101 stations
+[LIVE] corridor_q50_repeat routed 40/101 stations
+[LIVE] corridor_q50_repeat routed 50/101 stations
+[LIVE] corridor_q50_repeat routed 60/101 stations
+[LIVE] corridor_q50_repeat routed 70/101 stations
+[LIVE] corridor_q50_repeat routed 80/101 stations
+[LIVE] corridor_q50_repeat routed 90/101 stations
+[LIVE] corridor_q50_repeat routed 100/101 stations
+[LIVE] corridor_q50_repeat routed 101/101 stations
+[LIVE] Road variant completed: corridor_q50_repeat RESULT_ROWS: 624
+[LIVE] Completed: 624 strict assignment scenarios; 80 paired summaries

@@ -1,0 +1,30 @@
+{
+  "mask": "corridor_q75__equal164__rep00",
+  "rep": 1,
+  "soc": 0.18,
+  "outcome_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "outcome_changes": [],
+  "station_details": [
+    {
+      "station": "Plaistow",
+      "standard_site": -1,
+      "minimax_site": -1,
+      "frozen_train": 84,
+      "standard_train": 0,
+      "minimax_train": 0,
+      "frozen_holdout": 19,
+      "standard_holdout": 0,
+      "minimax_holdout": 0,
+      "train_delta": 0,
+      "holdout_delta": 0,
+      "standard_loss": 19,
+      "minimax_loss": 19
+    }
+  ],
+  "standard_worst_stations": [
+    "Plaistow"
+  ],
+  "minimax_worst_stations": [
+    "Plaistow"
+  ]
+}

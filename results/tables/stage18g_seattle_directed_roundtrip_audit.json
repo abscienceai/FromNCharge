@@ -1,0 +1,57 @@
+{
+  "candidate_station_count": 33,
+  "directional_station_event_pairs": 33792,
+  "distinct_directed_node_pairs": 3605776,
+  "event_summary_csv": "results/tables/stage18g_seattle_same_station_roundtrip_pilot.csv",
+  "event_summary_sha256": "bd691f455fcd3f9e607e47d9a55cb8e85f45833f4c1c573b84fdbed8115e7dcb",
+  "graph_nodes_with_directed_edge": 1801984,
+  "incident_nodes_with_directed_edge": 1024,
+  "independent_incident_direction_check_count": 3,
+  "parallel_directed_edge_rows_collapsed_by_min": 2,
+  "raw_stored_edge_rows": 3605778,
+  "reachability_counts": {
+    "events_with_roundtrip": 1024,
+    "forward_reachable_pairs": 33792,
+    "outbound_best_differs_from_roundtrip_best": 52,
+    "return_reachable_pairs": 33792,
+    "same_station_roundtrip_pairs": 33792
+  },
+  "real_incident_pilot_count": 1024,
+  "roundtrip_reachable_events_by_exploratory_class": {
+    "FIRE_ALARM_CALL_CANDIDATE": 103,
+    "FIRE_RELATED_CALL_CANDIDATE": 77,
+    "MEDICAL_CALL_CANDIDATE": 706,
+    "OTHER_UNMAPPED_CALL": 106,
+    "ROAD_TRAFFIC_CALL_REVIEW": 20,
+    "TECHNICAL_RESCUE_CALL_CANDIDATE": 12
+  },
+  "roundtrip_reachable_events_by_split": {
+    "holdout": 512,
+    "train": 512
+  },
+  "science_contract": {
+    "energy_simulated": false,
+    "graph_direction_policy": "as encoded in earlier stage10c road builder, no new mirror edges",
+    "historical_route_observed": false,
+    "manuscript_modified": false,
+    "motor_vehicle_access_permissions_verified": false,
+    "parallel_arcs": "minimum positive length per directed node pair",
+    "prior_results_modified": false,
+    "raw_data_modified": false,
+    "records": "real 2025 incident coordinates with a deterministic 1024-event QA sample",
+    "return": "incident to same station along stored directed graph",
+    "road_closures_simulated": false,
+    "route_weight": "length_m of stored directed OSM graph, metres",
+    "station_origin": "contemporary GIS station proxy, not actual 2025 origin"
+  },
+  "source_road_graph_sha256": "bc2c228e58c9ef002417cbfb0cc9c31a5a6a30684bdba366d94f2cde0302ca39",
+  "stage": "0.18G",
+  "station_event_csv": "results/tables/stage18g_seattle_station_incident_directed_pairs.csv",
+  "station_event_sha256": "bd832a0f18b8fa084d38cc1c3ab70cdb8ec93e8ca26c835134eea5fd36bf9b2c",
+  "status": "SEATTLE_33_STATION_1024_INCIDENT_DIRECTED_ROUNDTRIP_PILOT_AUDITED",
+  "unique_station_road_nodes": 33,
+  "upstream_18c_sha256": "593d50335515e3e5f43567546633e2cd0eb0251cfb3e6a0b3195ad9349a89fbe",
+  "upstream_18d_sha256": "b5707684ec3011ee7a7bd9cdb6784b2990287e4397800e9e3c2d5edae2baeed6",
+  "upstream_18e_sha256": "a0e3d3a4baf01b50969988c55d31778973dfdd8e9707272216c3383cf57e094d",
+  "upstream_18f_sha256": "018e00484d5c43798b83fdd8d6d8f2a16dafc43ad3e4117ae47dfa16d1c3d530"
+}

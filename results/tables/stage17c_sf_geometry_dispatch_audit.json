@@ -1,0 +1,59 @@
+{
+  "stage": "0.17C",
+  "status": "SF_LOCATION_AND_DISPATCH_TIME_AUDITED",
+  "root": "/home/msoylu/alper/FromNCharge",
+  "created_utc": "2026-11-08T06:40:19.232223+00:00",
+  "source_17b_audit_sha256": "98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a",
+  "verified_sf_monthly_files": 12,
+  "sf_records": 369089,
+  "sf_case_location_formats": {
+    "wkt_point": 369075,
+    "empty": 14
+  },
+  "sf_regionally_plausible_geocoded_rows": 369075,
+  "sf_outside_region_coordinate_rows": 0,
+  "sf_missing_geocode_with_address": 0,
+  "sf_unique_rounded_coordinates": 7725,
+  "sf_incidents_with_geocoded_rows": 183314,
+  "sf_incidents_with_conflicting_rounded_positions": 0,
+  "sf_unique_unit_ids": 307,
+  "sf_unit_id_rows": 369089,
+  "sf_unique_station_areas": 45,
+  "sf_station_area_rows": 369075,
+  "sf_dispatch_scene_pairs_present": 287886,
+  "sf_dispatch_scene_duration_categories": {
+    "valid_0_to_2h": 287854,
+    "missing_one_or_both": 81203,
+    "over_2h": 12,
+    "negative": 20
+  },
+  "sf_valid_dispatch_scene_0_to_2h": 287854,
+  "sf_valid_geocoded_and_dispatch_scene": 287843,
+  "sf_dispatch_scene_duration_seconds_p10": 160.0,
+  "sf_dispatch_scene_duration_seconds_median": 331.0,
+  "sf_dispatch_scene_duration_seconds_p90": 960.0,
+  "sf_independent_station_origin_proven": false,
+  "seattle_2025_geocoded_rows_from_stage17b": 119098,
+  "seattle_observed_dispatch_to_scene_available": false,
+  "berlin_incident_level_validation_available": false,
+  "potential_station_reference_paths": [
+    "data/raw/london/england_fire_stations_2025_official.ods",
+    "results/tables/london_2025_fire_station_incident_pairs.csv",
+    "results/tables/london_2025_fire_station_incident_pairs_dated.csv",
+    "results/tables/london_station_crosswalk.csv"
+  ],
+  "monthly_csv": "results/tables/stage17c_sf_monthly_quality.csv",
+  "limitations": [
+    "Regional coordinates do not independently verify incident locations.",
+    "station_area is not a verified responding station origin.",
+    "unit_id alone does not prove an origin station.",
+    "Dispatch-to-scene is not necessarily pure driving time.",
+    "Multiple unit rows may represent one incident.",
+    "Incident and infrastructure snapshot years may differ.",
+    "Real electric emergency vehicle outcomes are not observed."
+  ],
+  "source_data_modified": false,
+  "prior_results_modified": false,
+  "manuscript_modified": false,
+  "monthly_sha256": "2fa6b56a846c0f6c7141054981ef50872c489d90f2ab55ce3ea5c965b1422793"
+}

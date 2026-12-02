@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "method": "Exact training-gain MILP; randomized training-cost objective; nonuniform alternative search; site-map exclusion",
+  "holdout_used_in_candidate_selection": false,
+  "input": "results/audits/stage21y/stage21z_primary_inputs_fixed_20261126T190218642436Z/original101__equal164__rep00_site1/input.npz",
+  "input_sha256": "d2385eae469ab71f2b57f419e14974ee2e6c6cbf9a4e6cb453a7ce80cef95de7",
+  "n_stations": 101,
+  "n_slots": 144,
+  "n_eligible_edges": 771,
+  "seed": 20261129,
+  "trials_requested": 6,
+  "trials_solved": 6,
+  "stop_reason": "TRIAL_LIMIT",
+  "reference_training_gain": 6503,
+  "reference_cost": 2805.086058,
+  "cost_cap": 2945.340361,
+  "frozen_holdout_total": 1561,
+  "baseline": {
+    "training_gain": 6503,
+    "holdout_total": 1568,
+    "holdout_net_gain": 7,
+    "gross_loss": 0,
+    "worst_loss": 0,
+    "mixed": false,
+    "stations_with_loss": 0,
+    "site_map_digest": "0d3187befc6e90fd9534f724334ef9d6848f3b5f02f29e6daf47f220814573e6",
+    "outcome_digest": "1bbe01099660a81249b66f6024c7804e07965224960053401ffe88bcd49d3544",
+    "worst_stations": []
+  },
+  "alternative_maps": 6,
+  "different_station_effect_patterns": 2,
+  "mixed_alternatives": 3,
+  "alternatives": [
+    {
+      "training_gain": 6503,
+      "holdout_total": 1568,
+      "holdout_net_gain": 7,
+      "gross_loss": 12,
+      "worst_loss": 12,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "359be6d9177df2758ae764bc8eff07509551ad8a11a031427cb6d1e2e02ed313",
+      "outcome_digest": "18ed69fd0c52af2127436e40d65a33fcf7f5a1cfeb61b36aefad652541c7df41",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2807.346811
+    },
+    {
+      "training_gain": 6503,
+      "holdout_total": 1568,
+      "holdout_net_gain": 7,
+      "gross_loss": 12,
+      "worst_loss": 12,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "25862d1cc140046595d658034fe3b9c8847d6b7eb88dd82b01dd71d8dcfbc8d9",
+      "outcome_digest": "18ed69fd0c52af2127436e40d65a33fcf7f5a1cfeb61b36aefad652541c7df41",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2822.346811
+    },
+    {
+      "training_gain": 6503,
+      "holdout_total": 1568,
+      "holdout_net_gain": 7,
+      "gross_loss": 0,
+      "worst_loss": 0,
+      "mixed": false,
+      "stations_with_loss": 0,
+      "site_map_digest": "ad31458218e2561105b0efbaac28fb73b943f9f07276c28d8b8db7e62e522717",
+      "outcome_digest": "1bbe01099660a81249b66f6024c7804e07965224960053401ffe88bcd49d3544",
+      "worst_stations": [],
+      "training_cost": 2805.086058
+    },
+    {
+      "training_gain": 6503,
+      "holdout_total": 1568,
+      "holdout_net_gain": 7,
+      "gross_loss": 0,
+      "worst_loss": 0,
+      "mixed": false,
+      "stations_with_loss": 0,
+      "site_map_digest": "15bb9828b241a3db68c1a14d9a5c10c2952a330d23b3b915e03b8858bdf74158",
+      "outcome_digest": "1bbe01099660a81249b66f6024c7804e07965224960053401ffe88bcd49d3544",
+      "worst_stations": [],
+      "training_cost": 2820.070304
+    },
+    {
+      "training_gain": 6503,
+      "holdout_total": 1568,
+      "holdout_net_gain": 7,
+      "gross_loss": 0,
+      "worst_loss": 0,
+      "mixed": false,
+      "stations_with_loss": 0,
+      "site_map_digest": "30b57646bf4f55cae2f7b608572922408f0c247e6f4bbaa01fc8dff8ecf4ff1c",
+      "outcome_digest": "1bbe01099660a81249b66f6024c7804e07965224960053401ffe88bcd49d3544",
+      "worst_stations": [],
+      "training_cost": 2820.070304
+    },
+    {
+      "training_gain": 6503,
+      "holdout_total": 1568,
+      "holdout_net_gain": 7,
+      "gross_loss": 12,
+      "worst_loss": 12,
+      "mixed": true,
+      "stations_with_loss": 1,
+      "site_map_digest": "7ab8a28954419d396b531b76f17feb550745b1121478def7bff72a5bbe32e316",
+      "outcome_digest": "18ed69fd0c52af2127436e40d65a33fcf7f5a1cfeb61b36aefad652541c7df41",
+      "worst_stations": [
+        "New Cross"
+      ],
+      "training_cost": 2822.331057
+    }
+  ],
+  "mask": "original101__equal164__rep00"
+}

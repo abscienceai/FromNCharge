@@ -1,0 +1,221 @@
+{
+  "adverse_change_presence_counts": {
+    "adverse_with_gained": 100,
+    "adverse_with_lost": 0,
+    "adverse_with_switched": 0,
+    "adverse_with_wait_down": 184,
+    "adverse_with_wait_up": 176
+  },
+  "adverse_detail_csv": "results/tables/stage20b_london_adverse_assignment_switches.csv",
+  "adverse_detail_sha256": "6c314ce61ad0d4bbe51d0137fc420f706799134db3a82c9fdb0c499fc3ab6c2f",
+  "adverse_structural_mask_summary": [
+    {
+      "assignment_category": "same_membership_wait_changed_site_unresolved",
+      "mask_key": [
+        "record",
+        0.75,
+        8
+      ],
+      "repeated_adverse_configs": 4
+    },
+    {
+      "assignment_category": "same_membership_wait_changed_site_unresolved",
+      "mask_key": [
+        "record",
+        0.9,
+        3
+      ],
+      "repeated_adverse_configs": 40
+    },
+    {
+      "assignment_category": "same_membership_wait_changed_site_unresolved",
+      "mask_key": [
+        "record",
+        0.9,
+        4
+      ],
+      "repeated_adverse_configs": 2
+    },
+    {
+      "assignment_category": "same_membership_wait_changed_site_unresolved",
+      "mask_key": [
+        "record",
+        0.9,
+        5
+      ],
+      "repeated_adverse_configs": 6
+    },
+    {
+      "assignment_category": "membership_or_charger_site_changed",
+      "mask_key": [
+        "record",
+        0.9,
+        10
+      ],
+      "repeated_adverse_configs": 8
+    },
+    {
+      "assignment_category": "membership_or_charger_site_changed",
+      "mask_key": [
+        "road_node_proxy",
+        0.75,
+        8
+      ],
+      "repeated_adverse_configs": 8
+    },
+    {
+      "assignment_category": "same_membership_wait_changed_site_unresolved",
+      "mask_key": [
+        "road_node_proxy",
+        0.75,
+        9
+      ],
+      "repeated_adverse_configs": 4
+    },
+    {
+      "assignment_category": "membership_or_charger_site_changed",
+      "mask_key": [
+        "road_node_proxy",
+        0.9,
+        1
+      ],
+      "repeated_adverse_configs": 6
+    },
+    {
+      "assignment_category": "membership_or_charger_site_changed",
+      "mask_key": [
+        "road_node_proxy",
+        0.9,
+        2
+      ],
+      "repeated_adverse_configs": 8
+    },
+    {
+      "assignment_category": "same_membership_wait_changed_site_unresolved",
+      "mask_key": [
+        "road_node_proxy",
+        0.9,
+        4
+      ],
+      "repeated_adverse_configs": 24
+    },
+    {
+      "assignment_category": "membership_or_charger_site_changed",
+      "mask_key": [
+        "road_node_proxy",
+        0.9,
+        5
+      ],
+      "repeated_adverse_configs": 24
+    },
+    {
+      "assignment_category": "membership_or_charger_site_changed",
+      "mask_key": [
+        "road_node_proxy",
+        0.9,
+        6
+      ],
+      "repeated_adverse_configs": 6
+    },
+    {
+      "assignment_category": "membership_or_charger_site_changed",
+      "mask_key": [
+        "road_node_proxy",
+        0.9,
+        7
+      ],
+      "repeated_adverse_configs": 28
+    },
+    {
+      "assignment_category": "membership_or_charger_site_changed",
+      "mask_key": [
+        "road_node_proxy",
+        0.9,
+        8
+      ],
+      "repeated_adverse_configs": 8
+    },
+    {
+      "assignment_category": "same_membership_wait_changed_site_unresolved",
+      "mask_key": [
+        "road_node_proxy",
+        0.9,
+        9
+      ],
+      "repeated_adverse_configs": 4
+    },
+    {
+      "assignment_category": "membership_or_charger_site_changed",
+      "mask_key": [
+        "road_node_proxy",
+        0.9,
+        10
+      ],
+      "repeated_adverse_configs": 4
+    }
+  ],
+  "all_pair_assignment_categories": {
+    "membership_or_charger_site_changed": 3744,
+    "same_membership_same_wait_site_unresolved": 7776,
+    "same_membership_wait_changed_site_unresolved": 12672
+  },
+  "assignment_rows": 16968,
+  "assignment_source_columns": [
+    "loss_unit",
+    "loss_fraction",
+    "replicate",
+    "seed",
+    "assumed_ports_per_proxy",
+    "remaining_proxy_sites",
+    "remaining_registry_rows",
+    "removed_units",
+    "station_name",
+    "historical_pair_weight",
+    "assigned",
+    "site_position",
+    "roundtrip_km",
+    "queue_wait_min",
+    "service_finish_min"
+  ],
+  "assignment_source_has_cohort": false,
+  "candidate_site_columns": [],
+  "distinct_adverse_structural_masks": 16,
+  "frozen_assignment_counterfactual_performed": false,
+  "manuscript_modified": false,
+  "observational_association_not_causal_decomposition": true,
+  "old_results_modified": false,
+  "outcome_by_assignment_category": {
+    "membership_or_charger_site_changed": {
+      "equal": 2834,
+      "improve": 810,
+      "worsen": 100
+    },
+    "same_membership_same_wait_site_unresolved": {
+      "equal": 6388,
+      "improve": 1388
+    },
+    "same_membership_wait_changed_site_unresolved": {
+      "equal": 9739,
+      "improve": 2849,
+      "worsen": 84
+    }
+  },
+  "paired_port_conditions": 24192,
+  "port_contrast_sign_counts": {
+    "equal": 18961,
+    "improve": 5047,
+    "worsen": 184
+  },
+  "site_identity_inference_from_distance": false,
+  "source14b_assignment_csv_sha256": "095d13d0b2a6c8a1a0eb72133ecaf746e9346c68ceba2c47cc3374bc09e77445",
+  "source14b_audit_sha256": "c370f24853daa09da7182514e40c1a6abe469cfd86f7c8fda77e77b279b94568",
+  "source14c_audit_sha256": "d9f0392e4135d793461d13fddbd0d5fc5ea29a7ad4f42a0528ae0edd3d7c253d",
+  "source14c_engine_sha256": "0769ce92b2b7be6f7e5215cadf6dbf5b254137e353e42aaf18a53d41c4a24359",
+  "source14c_output_sha256": "1bf24a3b07ba3bf4cbf06405819df5a4f1fbf8dcd0929ec1d3f69b53669401cd",
+  "source20a_sha256": "938bed912353724f7b07f70b022839c735fa669615f646c6b9e4e03e5592fe46",
+  "source_data_modified": false,
+  "stage": "0.20B",
+  "status": "LONDON_184_ADVERSE_PORT_CONTRASTS_STATION_MEMBERSHIP_AND_WAITS_AUDITED_SITE_UNRESOLVED",
+  "structural_masks_joined": 84,
+  "verified_site_column": null
+}

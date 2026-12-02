@@ -1,0 +1,26 @@
+========== FROMNCHARGE STAGE 0.18AU ==========
+PDF_ENGLISH_VERIFIED: stage18ad_sf_reserve_safe.pdf
+ORIGINAL_PDF_SHA256_VERIFIED: stage18ad_sf_reserve_safe.pdf
+PDF_ENGLISH_VERIFIED: stage18ad_seattle_charge_essential.pdf
+ORIGINAL_PDF_SHA256_VERIFIED: stage18ad_seattle_charge_essential.pdf
+PDF_ENGLISH_VERIFIED: stage18ad_london_refit_effect.pdf
+ORIGINAL_PDF_SHA256_VERIFIED: stage18ad_london_refit_effect.pdf
+PDF_ENGLISH_VERIFIED: stage18ad_berlin_excess_access_loss.pdf
+ORIGINAL_PDF_SHA256_VERIFIED: stage18ad_berlin_excess_access_loss.pdf
+PDF_ENGLISH_VERIFIED: stage18ad_four_city_overview.pdf
+ORIGINAL_PDF_SHA256_VERIFIED: stage18ad_four_city_overview.pdf
+PDF_ENGLISH_VERIFIED: fig01_study_workflow.tmp.pdf
+OUTPUT_PDF: results/figures/fig01_study_workflow.pdf SHA256: 6f550772e8bb8c5c145cbbe6d4a8ddd76668f032811b5cdea7f9c2f77f3b98cb
+PDF_ENGLISH_VERIFIED: fig02_measured_charge_profiles.tmp.pdf
+OUTPUT_PDF: results/figures/fig02_measured_charge_profiles.pdf SHA256: 3d45d64f2c2a25910bf4d2b6ce0ebb5c1abaaa641a92b998b3a431046ad699f2
+PDF_ENGLISH_VERIFIED: fig21_audited_sensitivity_overview.tmp.pdf
+OUTPUT_PDF: results/figures/fig21_audited_sensitivity_overview.pdf SHA256: 153d9fcaf28729c8f5d81527d3496a08b41201927b80f0475c53fc808792e219
+========== FINAL STAGE 0.18AU ==========
+STATUS: EIGHT_ENGLISH_ESSENTIAL_PDF_FIGURES_READY
+ENGLISH_PDF_TEXT_VERIFIED: 8 OF: 8
+ORIGINAL_FIVE_PDFS_MODIFIED: NO
+ONLY_THREE_NEW_PDFS_CREATED: YES
+PNG_SVG_GENERATED: NO
+SOURCE_DATA_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

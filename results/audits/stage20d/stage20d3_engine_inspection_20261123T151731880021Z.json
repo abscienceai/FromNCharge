@@ -1,0 +1,423 @@
+{
+  "stage": "0.20D-3",
+  "engine_sha256": "129c196de6bc0dd8c3101f6bb745746ca6dff62230fedb6326bbf97534360fc8",
+  "functions": [
+    {
+      "name": "sha",
+      "first_line": 40,
+      "last_line": 45
+    },
+    {
+      "name": "rows",
+      "first_line": 48,
+      "last_line": 50
+    },
+    {
+      "name": "metadata",
+      "first_line": 53,
+      "last_line": 58
+    },
+    {
+      "name": "checked",
+      "first_line": 61,
+      "last_line": 65
+    },
+    {
+      "name": "write",
+      "first_line": 68,
+      "last_line": 76
+    },
+    {
+      "name": "totals",
+      "first_line": 79,
+      "last_line": 83
+    },
+    {
+      "name": "exact",
+      "first_line": 86,
+      "last_line": 121
+    },
+    {
+      "name": "main",
+      "first_line": 124,
+      "last_line": 711
+    }
+  ],
+  "checkpoint_directory_exists": true,
+  "checkpoint_examples": [
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep00_audit.json",
+      "size_bytes": 1236,
+      "keys": [
+        "stage",
+        "status",
+        "mask_id",
+        "directed_arcs_removed",
+        "scenarios",
+        "station_rows",
+        "holdout_pairs",
+        "holdout_newly_unreachable",
+        "holdout_detoured_gt10m",
+        "source_stage16cb_sha256",
+        "source_stage16cc_sha256",
+        "scenario_file",
+        "scenario_sha256",
+        "station_file",
+        "station_sha256",
+        "intact_charger_max_error_m",
+        "training_incident_routes_recomputed",
+        "observed_emergency_ev_outcomes",
+        "raw_source_modified",
+        "prior_results_modified",
+        "manuscript_modified",
+        "mask_engine_sha256"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep00_scenarios.csv",
+      "size_bytes": 5600,
+      "columns": [
+        "mask_id",
+        "road_variant",
+        "site_loss_fraction",
+        "site_replicate",
+        "site_seed",
+        "ports_per_site",
+        "vehicle_profile",
+        "starting_soc",
+        "measured_source",
+        "reserve_policy",
+        "holdout_pairs",
+        "unreachable_pairs",
+        "old_nocharge_feasible",
+        "new_nocharge_feasible",
+        "old_charging_feasible",
+        "frozen_charging_feasible",
+        "refitted_charging_feasible",
+        "frozen_vs_old_pp",
+        "refit_vs_old_pp",
+        "refit_vs_frozen_pp",
+        "holdout_used_for_fit",
+        "observed_outage"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep00_stations.csv",
+      "size_bytes": 229041,
+      "columns": [
+        "mask_id",
+        "site_loss_fraction",
+        "site_replicate",
+        "ports_per_site",
+        "vehicle_profile",
+        "station_name",
+        "holdout_pairs",
+        "old_feasible",
+        "frozen_feasible",
+        "refitted_feasible"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep01_audit.json",
+      "size_bytes": 1236,
+      "keys": [
+        "stage",
+        "status",
+        "mask_id",
+        "directed_arcs_removed",
+        "scenarios",
+        "station_rows",
+        "holdout_pairs",
+        "holdout_newly_unreachable",
+        "holdout_detoured_gt10m",
+        "source_stage16cb_sha256",
+        "source_stage16cc_sha256",
+        "scenario_file",
+        "scenario_sha256",
+        "station_file",
+        "station_sha256",
+        "intact_charger_max_error_m",
+        "training_incident_routes_recomputed",
+        "observed_emergency_ev_outcomes",
+        "raw_source_modified",
+        "prior_results_modified",
+        "manuscript_modified",
+        "mask_engine_sha256"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep01_scenarios.csv",
+      "size_bytes": 5607,
+      "columns": [
+        "mask_id",
+        "road_variant",
+        "site_loss_fraction",
+        "site_replicate",
+        "site_seed",
+        "ports_per_site",
+        "vehicle_profile",
+        "starting_soc",
+        "measured_source",
+        "reserve_policy",
+        "holdout_pairs",
+        "unreachable_pairs",
+        "old_nocharge_feasible",
+        "new_nocharge_feasible",
+        "old_charging_feasible",
+        "frozen_charging_feasible",
+        "refitted_charging_feasible",
+        "frozen_vs_old_pp",
+        "refit_vs_old_pp",
+        "refit_vs_frozen_pp",
+        "holdout_used_for_fit",
+        "observed_outage"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep01_stations.csv",
+      "size_bytes": 229087,
+      "columns": [
+        "mask_id",
+        "site_loss_fraction",
+        "site_replicate",
+        "ports_per_site",
+        "vehicle_profile",
+        "station_name",
+        "holdout_pairs",
+        "old_feasible",
+        "frozen_feasible",
+        "refitted_feasible"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep02_audit.json",
+      "size_bytes": 1236,
+      "keys": [
+        "stage",
+        "status",
+        "mask_id",
+        "directed_arcs_removed",
+        "scenarios",
+        "station_rows",
+        "holdout_pairs",
+        "holdout_newly_unreachable",
+        "holdout_detoured_gt10m",
+        "source_stage16cb_sha256",
+        "source_stage16cc_sha256",
+        "scenario_file",
+        "scenario_sha256",
+        "station_file",
+        "station_sha256",
+        "intact_charger_max_error_m",
+        "training_incident_routes_recomputed",
+        "observed_emergency_ev_outcomes",
+        "raw_source_modified",
+        "prior_results_modified",
+        "manuscript_modified",
+        "mask_engine_sha256"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep02_scenarios.csv",
+      "size_bytes": 5612,
+      "columns": [
+        "mask_id",
+        "road_variant",
+        "site_loss_fraction",
+        "site_replicate",
+        "site_seed",
+        "ports_per_site",
+        "vehicle_profile",
+        "starting_soc",
+        "measured_source",
+        "reserve_policy",
+        "holdout_pairs",
+        "unreachable_pairs",
+        "old_nocharge_feasible",
+        "new_nocharge_feasible",
+        "old_charging_feasible",
+        "frozen_charging_feasible",
+        "refitted_charging_feasible",
+        "frozen_vs_old_pp",
+        "refit_vs_old_pp",
+        "refit_vs_frozen_pp",
+        "holdout_used_for_fit",
+        "observed_outage"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep02_stations.csv",
+      "size_bytes": 229087,
+      "columns": [
+        "mask_id",
+        "site_loss_fraction",
+        "site_replicate",
+        "ports_per_site",
+        "vehicle_profile",
+        "station_name",
+        "holdout_pairs",
+        "old_feasible",
+        "frozen_feasible",
+        "refitted_feasible"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep03_audit.json",
+      "size_bytes": 1236,
+      "keys": [
+        "stage",
+        "status",
+        "mask_id",
+        "directed_arcs_removed",
+        "scenarios",
+        "station_rows",
+        "holdout_pairs",
+        "holdout_newly_unreachable",
+        "holdout_detoured_gt10m",
+        "source_stage16cb_sha256",
+        "source_stage16cc_sha256",
+        "scenario_file",
+        "scenario_sha256",
+        "station_file",
+        "station_sha256",
+        "intact_charger_max_error_m",
+        "training_incident_routes_recomputed",
+        "observed_emergency_ev_outcomes",
+        "raw_source_modified",
+        "prior_results_modified",
+        "manuscript_modified",
+        "mask_engine_sha256"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep03_scenarios.csv",
+      "size_bytes": 5592,
+      "columns": [
+        "mask_id",
+        "road_variant",
+        "site_loss_fraction",
+        "site_replicate",
+        "site_seed",
+        "ports_per_site",
+        "vehicle_profile",
+        "starting_soc",
+        "measured_source",
+        "reserve_policy",
+        "holdout_pairs",
+        "unreachable_pairs",
+        "old_nocharge_feasible",
+        "new_nocharge_feasible",
+        "old_charging_feasible",
+        "frozen_charging_feasible",
+        "refitted_charging_feasible",
+        "frozen_vs_old_pp",
+        "refit_vs_old_pp",
+        "refit_vs_frozen_pp",
+        "holdout_used_for_fit",
+        "observed_outage"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep03_stations.csv",
+      "size_bytes": 229090,
+      "columns": [
+        "mask_id",
+        "site_loss_fraction",
+        "site_replicate",
+        "ports_per_site",
+        "vehicle_profile",
+        "station_name",
+        "holdout_pairs",
+        "old_feasible",
+        "frozen_feasible",
+        "refitted_feasible"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep04_audit.json",
+      "size_bytes": 1236,
+      "keys": [
+        "stage",
+        "status",
+        "mask_id",
+        "directed_arcs_removed",
+        "scenarios",
+        "station_rows",
+        "holdout_pairs",
+        "holdout_newly_unreachable",
+        "holdout_detoured_gt10m",
+        "source_stage16cb_sha256",
+        "source_stage16cc_sha256",
+        "scenario_file",
+        "scenario_sha256",
+        "station_file",
+        "station_sha256",
+        "intact_charger_max_error_m",
+        "training_incident_routes_recomputed",
+        "observed_emergency_ev_outcomes",
+        "raw_source_modified",
+        "prior_results_modified",
+        "manuscript_modified",
+        "mask_engine_sha256"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep04_scenarios.csv",
+      "size_bytes": 5591,
+      "columns": [
+        "mask_id",
+        "road_variant",
+        "site_loss_fraction",
+        "site_replicate",
+        "site_seed",
+        "ports_per_site",
+        "vehicle_profile",
+        "starting_soc",
+        "measured_source",
+        "reserve_policy",
+        "holdout_pairs",
+        "unreachable_pairs",
+        "old_nocharge_feasible",
+        "new_nocharge_feasible",
+        "old_charging_feasible",
+        "frozen_charging_feasible",
+        "refitted_charging_feasible",
+        "frozen_vs_old_pp",
+        "refit_vs_old_pp",
+        "refit_vs_frozen_pp",
+        "holdout_used_for_fit",
+        "observed_outage"
+      ]
+    },
+    {
+      "path": "results/tables/stage16d_equal164_charging_checkpoints/corridor_q25__equal164__rep04_stations.csv",
+      "size_bytes": 229033,
+      "columns": [
+        "mask_id",
+        "site_loss_fraction",
+        "site_replicate",
+        "ports_per_site",
+        "vehicle_profile",
+        "station_name",
+        "holdout_pairs",
+        "old_feasible",
+        "frozen_feasible",
+        "refitted_feasible"
+      ]
+    }
+  ],
+  "event_level_file_candidates": [
+    "results/tables/london_2025_fire_station_incident_pairs.csv",
+    "results/tables/stage18al_london14c_grouped_outcome_summary.csv",
+    "results/tables/stage14b_station_assignments.csv",
+    "results/tables/stage16d_london_equal164_station_outcomes.csv",
+    "results/tables/stage15c_frozen_assignment_soc_sweep.csv",
+    "results/tables/london_2025_incident_road_snap.csv",
+    "results/tables/london_2025_fire_station_incident_pairs_dated.csv",
+    "results/tables/stage15g_strict_assignment_comparison.csv",
+    "results/tables/stage20b_london_adverse_assignment_switches.csv",
+    "results/tables/stage14a_london_incident_charger_access.csv"
+  ],
+  "simulation_executed": false,
+  "upstream_files_modified": false
+}

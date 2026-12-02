@@ -1,0 +1,7 @@
+
+Traceback (most recent call last):
+  File "/home/msoylu/alper/FromNCharge/src/audits/stage21z_primary_export_fixed.py", line 254, in <module>
+    run_worker(args.worker[0], int(args.worker[1]), args.worker[2])
+  File "/home/msoylu/alper/FromNCharge/src/audits/stage21z_primary_export_fixed.py", line 64, in run_worker
+    raise RuntimeError('UNSAFE_OUTPUT_DIR')
+RuntimeError: UNSAFE_OUTPUT_DIR

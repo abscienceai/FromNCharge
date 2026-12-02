@@ -1,0 +1,410 @@
+{
+  "berlin_aggregate_reconciliation": {
+    "daily_data_rows": 3225,
+    "first_full_month_mismatches": [
+      [
+        "2026-02",
+        [
+          "mission_count_all",
+          "mission_count_ems",
+          "mission_count_ems_critical",
+          "mission_count_ems_critical_cpr",
+          "mission_count_fire",
+          "mission_count_technical_rescue",
+          "mission_count_rd1",
+          "mission_count_rd2",
+          "mission_count_rd3",
+          "mission_count_rd4",
+          "mission_count_rd5"
+        ]
+      ],
+      [
+        "2026-03",
+        [
+          "mission_count_all",
+          "mission_count_ems",
+          "mission_count_ems_critical",
+          "mission_count_ems_critical_cpr",
+          "mission_count_fire",
+          "mission_count_technical_rescue",
+          "mission_count_rd1",
+          "mission_count_rd2",
+          "mission_count_rd3",
+          "mission_count_rd4",
+          "mission_count_rd5"
+        ]
+      ],
+      [
+        "2026-05",
+        [
+          "mission_count_all",
+          "mission_count_ems",
+          "mission_count_ems_critical",
+          "mission_count_ems_critical_cpr",
+          "mission_count_fire",
+          "mission_count_technical_rescue",
+          "mission_count_rd1",
+          "mission_count_rd2",
+          "mission_count_rd3",
+          "mission_count_rd4",
+          "mission_count_rd5"
+        ]
+      ],
+      [
+        "2026-09",
+        [
+          "mission_count_all",
+          "mission_count_ems",
+          "mission_count_ems_critical",
+          "mission_count_ems_critical_cpr",
+          "mission_count_fire",
+          "mission_count_technical_rescue",
+          "mission_count_rd1",
+          "mission_count_rd2",
+          "mission_count_rd3",
+          "mission_count_rd4",
+          "mission_count_rd5"
+        ]
+      ],
+      [
+        "2026-10",
+        [
+          "mission_count_all",
+          "mission_count_ems",
+          "mission_count_ems_critical",
+          "mission_count_ems_critical_cpr",
+          "mission_count_fire",
+          "mission_count_technical_rescue",
+          "mission_count_rd1",
+          "mission_count_rd2",
+          "mission_count_rd3",
+          "mission_count_rd4",
+          "mission_count_rd5"
+        ]
+      ]
+    ],
+    "max_day": "2026-11-06",
+    "min_day": "2018-01-01",
+    "missing_count_fields": {},
+    "monthly_data_rows": 107,
+    "reconciliation_status_counts": {
+      "FULL_MONTH_COUNTS_MATCH": 96,
+      "FULL_MONTH_COUNTS_MISMATCH": 5,
+      "PARTIAL_DAILY_COVERAGE": 6
+    },
+    "source_resolution": "daily_and_monthly_citywide_aggregates_not_event_records",
+    "year_day_coverage": {
+      "2018": 365,
+      "2019": 365,
+      "2020": 366,
+      "2021": 365,
+      "2022": 365,
+      "2023": 365,
+      "2024": 366,
+      "2025": 365,
+      "2026": 303
+    },
+    "year_missions_daily": {
+      "2018": 465755,
+      "2019": 474736,
+      "2020": 468682,
+      "2021": 492231,
+      "2022": 528921,
+      "2023": 514830,
+      "2024": 534452,
+      "2025": 558721,
+      "2026": 476268
+    }
+  },
+  "berlin_output_csv": "results/tables/stage18c_berlin_daily_monthly_reconciliation.csv",
+  "berlin_output_sha256": "ce3c00b5603923082b79cd7e32a2ec9582acc07045cefd621b6766422876e9df",
+  "graph_metadata": {
+    "berlin": {
+      "node_rtree": {
+        "columns": [
+          "osm_id",
+          "min_lon",
+          "max_lon",
+          "min_lat",
+          "max_lat"
+        ],
+        "first_row": [
+          27396789,
+          13.131133079528809,
+          13.131134986877441,
+          52.382080078125,
+          52.38208770751953
+        ]
+      },
+      "road_edges": {
+        "columns": [
+          "edge_id",
+          "osm_way_id",
+          "segment_index",
+          "from_node",
+          "to_node",
+          "length_m",
+          "highway",
+          "oneway_tag",
+          "maxspeed_tag",
+          "bridge_tag",
+          "tunnel_tag"
+        ],
+        "first_row": [
+          1,
+          4045150,
+          1,
+          6376074932,
+          262146912,
+          3.333676801925535,
+          "residential",
+          "",
+          "50",
+          "",
+          ""
+        ]
+      },
+      "road_nodes": {
+        "columns": [
+          "osm_id",
+          "lon",
+          "lat"
+        ],
+        "first_row": [
+          172539,
+          13.335496,
+          52.5652095
+        ]
+      }
+    },
+    "seattle": {
+      "node_rtree": {
+        "columns": [
+          "osm_id",
+          "min_lon",
+          "max_lon",
+          "min_lat",
+          "max_lat"
+        ],
+        "first_row": [
+          1743212429,
+          -122.69859313964844,
+          -122.69857788085938,
+          47.20404052734375,
+          47.20404815673828
+        ]
+      },
+      "road_edges": {
+        "columns": [
+          "edge_id",
+          "osm_way_id",
+          "segment_index",
+          "from_node",
+          "to_node",
+          "length_m",
+          "highway",
+          "oneway_tag",
+          "maxspeed_tag",
+          "bridge_tag",
+          "tunnel_tag"
+        ],
+        "first_row": [
+          1,
+          4634293,
+          1,
+          335444348,
+          4240314157,
+          6.059082639688019,
+          "motorway",
+          "yes",
+          "40 mph",
+          "",
+          ""
+        ]
+      },
+      "road_nodes": {
+        "columns": [
+          "osm_id",
+          "lon",
+          "lat"
+        ],
+        "first_row": [
+          29445653,
+          -122.3196898,
+          47.64248
+        ]
+      }
+    }
+  },
+  "manuscript_modified": false,
+  "prior_results_modified": false,
+  "raw_data_modified": false,
+  "science_constraints": {
+    "berlin_aggregates_not_event_level": true,
+    "charging_station_operational_not_verified": true,
+    "no_route_or_energy_simulation": true,
+    "no_synthetic_events": true,
+    "seattle_coordinate_box_not_official_boundary": true,
+    "seattle_dispatch_origin_not_verified": true,
+    "seattle_type_labels_exploratory": true
+  },
+  "seattle_candidate_type_counts": {
+    "FIRE_ALARM_CALL_CANDIDATE": 10713,
+    "FIRE_RELATED_CALL_CANDIDATE": 6655,
+    "MEDICAL_CALL_CANDIDATE": 83066,
+    "OTHER_UNMAPPED_CALL": 13399,
+    "ROAD_TRAFFIC_CALL_REVIEW": 2960,
+    "TECHNICAL_RESCUE_CALL_CANDIDATE": 2506
+  },
+  "seattle_coordinate_diagnostics": {
+    "BROAD_SEATTLE_ENVELOPE": 119089,
+    "MISSING_OR_INVALID": 201,
+    "OUTSIDE_DIAGNOSTIC_ENVELOPE": 9
+  },
+  "seattle_holdout_months": "2025-10_to_2025-12",
+  "seattle_month_rows": [
+    [
+      "2025-01",
+      10780
+    ],
+    [
+      "2025-02",
+      10147
+    ],
+    [
+      "2025-03",
+      10886
+    ],
+    [
+      "2025-04",
+      10361
+    ],
+    [
+      "2025-05",
+      10596
+    ],
+    [
+      "2025-06",
+      9590
+    ],
+    [
+      "2025-07",
+      10275
+    ],
+    [
+      "2025-08",
+      9863
+    ],
+    [
+      "2025-09",
+      9235
+    ],
+    [
+      "2025-10",
+      9584
+    ],
+    [
+      "2025-11",
+      8874
+    ],
+    [
+      "2025-12",
+      9108
+    ]
+  ],
+  "seattle_output_csv": "results/tables/stage18c_seattle_2025_candidate_incidents.csv",
+  "seattle_output_sha256": "2673d420104f337e8c8185f9981564711d684f34c7629888e2247cae35da1ebf",
+  "seattle_source_rows": 119299,
+  "seattle_station_file_candidates": [
+    "data/raw/charging/seattle/afdc_station_snapshot.json"
+  ],
+  "seattle_temporal_split": {
+    "holdout": 27566,
+    "train": 91733
+  },
+  "seattle_top_types": [
+    [
+      "Aid Response",
+      57619
+    ],
+    [
+      "Medic Response",
+      10784
+    ],
+    [
+      "Auto Fire Alarm",
+      7053
+    ],
+    [
+      "Aid Response Yellow",
+      4748
+    ],
+    [
+      "Triaged Incident",
+      3649
+    ],
+    [
+      "Nurseline/AMR",
+      3416
+    ],
+    [
+      "Illegal Burn",
+      2712
+    ],
+    [
+      "MVI - Motor Vehicle Incident",
+      2509
+    ],
+    [
+      "Rescue Elevator",
+      2130
+    ],
+    [
+      "Investigate Out Of Service",
+      1926
+    ],
+    [
+      "Medic Response- Overdose",
+      1809
+    ],
+    [
+      "Rubbish Fire",
+      1714
+    ],
+    [
+      "Low Acuity Response",
+      1562
+    ],
+    [
+      "Automatic Fire Alarm Resd",
+      1283
+    ],
+    [
+      "Alarm Bell",
+      1172
+    ],
+    [
+      "Automatic Medical Alarm",
+      1165
+    ],
+    [
+      "Medic Response- 7 per Rule",
+      1103
+    ],
+    [
+      "Activated CO Detector",
+      936
+    ],
+    [
+      "1RED 1 Unit",
+      860
+    ],
+    [
+      "2RED - 1 + 1",
+      730
+    ]
+  ],
+  "stage": "0.18C",
+  "status": "SEATTLE_CANDIDATE_COHORT_BERLIN_AGGREGATES_AUDITED",
+  "upstream_18b_report_sha256": "f593f5a717901525f9b92efcaa29f2c616357d2a017030500b4eb1cdc6d0d391"
+}

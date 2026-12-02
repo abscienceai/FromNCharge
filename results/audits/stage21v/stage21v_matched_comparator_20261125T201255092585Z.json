@@ -1,0 +1,49 @@
+{
+  "stage": "0.21V",
+  "status": "PASS",
+  "case": {
+    "mask": "corridor_q75__equal164__rep00",
+    "site_loss": 0.9,
+    "site_replicate": 1,
+    "ports": 1,
+    "profile": "scenario_M",
+    "soc": 0.15
+  },
+  "comparison": {
+    "standard_training_gain": 6657,
+    "raca_training_gain": 6655,
+    "training_gain_gap": 2,
+    "standard_completion_cost_seconds": 2838.476585384625,
+    "raca_completion_cost_seconds": 2837.0554362879857,
+    "maximum_allowed_cost_seconds": 2980.4004146538564,
+    "raca_within_original_cost_budget": true,
+    "raca_within_original_training_gain_budget": true,
+    "matched_benchmark_eligibility": true,
+    "standard_holdout_total": 1594,
+    "raca_holdout_total": 1593,
+    "standard_worst_station_loss": 11,
+    "raca_worst_station_loss": 0,
+    "changed_station_site_assignments": 2,
+    "changed_station_slot_assignments": 12,
+    "station_changes": [
+      {
+        "station": "East Greenwich",
+        "standard_site": 48,
+        "raca_site": -1,
+        "training_gain_difference": -77,
+        "holdout_gain_difference": -12
+      },
+      {
+        "station": "New Cross",
+        "standard_site": -1,
+        "raca_site": 48,
+        "training_gain_difference": 75,
+        "holdout_gain_difference": 11
+      }
+    ],
+    "random_equal_gain_distinct_site_assignments": 8,
+    "random_near_gain_distinct_site_assignments": 11,
+    "interpretation": "Selected diagnostic case; holdout outcomes previously inspected; comparison is exploratory."
+  },
+  "source_files_unchanged": true
+}

@@ -1,0 +1,137 @@
+{
+  "project": "FromNCharge",
+  "stages": [
+    "0.8B",
+    "0.9A"
+  ],
+  "execution_utc": "2026-11-07T21:13:31.120513+00:00",
+  "berlin": {
+    "status": "VERIFIED_BERLIN_ROWS",
+    "original_file_preserved": true,
+    "sha256": "cdd8e38f1fa7e8512bd97caa8cf77e9f875436be1f8fe3fe1f2bd9789a504c5b",
+    "encoding": "utf-8-sig",
+    "delimiter": "semicolon",
+    "header_line": 11,
+    "column_count": 47,
+    "headers": [
+      "Ladeeinrichtungs-ID",
+      "Betreiber",
+      "Anzeigename (Karte)",
+      "Status",
+      "Art der Ladeeinrichtung",
+      "Anzahl Ladepunkte",
+      "Nennleistung Ladeeinrichtung [kW]",
+      "Inbetriebnahmedatum",
+      "Straße",
+      "Hausnummer",
+      "Adresszusatz",
+      "Postleitzahl",
+      "Ort",
+      "Kreis/kreisfreie Stadt",
+      "Bundesland",
+      "Breitengrad",
+      "Längengrad",
+      "Standortbezeichnung",
+      "Informationen zum Parkraum",
+      "Bezahlsysteme",
+      "Öffnungszeiten",
+      "Öffnungszeiten: Wochentage",
+      "Öffnungszeiten: Tageszeiten",
+      "Steckertypen1",
+      "Nennleistung Stecker1",
+      "EVSE-ID1",
+      "Public Key1",
+      "Steckertypen2",
+      "Nennleistung Stecker2",
+      "EVSE-ID2",
+      "Public Key2",
+      "Steckertypen3",
+      "Nennleistung Stecker3",
+      "EVSE-ID3",
+      "Public Key3",
+      "Steckertypen4",
+      "Nennleistung Stecker4",
+      "EVSE-ID4",
+      "Public Key4",
+      "Steckertypen5",
+      "Nennleistung Stecker5",
+      "EVSE-ID5",
+      "Public Key5",
+      "Steckertypen6",
+      "Nennleistung Stecker6",
+      "EVSE-ID6",
+      "Public Key6"
+    ],
+    "national_data_rows": 116443,
+    "berlin_station_rows": 4953,
+    "berlin_valid_coordinate_rows": 4953,
+    "berlin_invalid_coordinate_rows": 0,
+    "rows_with_positive_point_count": 4953,
+    "sum_reported_charging_points": 7561,
+    "charging_type_rows": {
+      "Normalladeeinrichtung": 4259,
+      "Schnellladeeinrichtung": 694
+    },
+    "commissioning_year_rows": {
+      "2015": 58,
+      "2016": 82,
+      "2017": 53,
+      "2018": 44,
+      "2019": 140,
+      "2020": 298,
+      "2021": 220,
+      "2022": 323,
+      "2023": 1406,
+      "2024": 852,
+      "2025": 860,
+      "2026": 617
+    },
+    "warning": "A 2026 register with commissioning dates is not a verified 2025 operational snapshot."
+  },
+  "epfl": {
+    "Measurement_data.xlsx": {
+      "source": "EPFL DESL Level-3 EV charging dataset",
+      "url": "https://raw.githubusercontent.com/DESL-EPFL/Level-3-EV-charging-dataset/main/Measurement_data.xlsx",
+      "original_file_preserved": true,
+      "status": "VERIFIED_XLSX",
+      "download_action": "downloaded",
+      "sheets": [
+        {
+          "sheet_file": "xl/worksheets/sheet1.xml",
+          "xml_rows": 646681,
+          "estimated_data_rows": 646680,
+          "first_row_cell_count": 14
+        },
+        {
+          "sheet_file": "xl/worksheets/sheet2.xml",
+          "xml_rows": 646681,
+          "estimated_data_rows": 646680,
+          "first_row_cell_count": 14
+        }
+      ],
+      "sha256": "a0a489e2897ec79235ed914376ab7751ab21c68418543234a60042eaee73a89c",
+      "size_bytes": 23558382,
+      "file": "data/raw/energy/epfl_dc/Measurement_data.xlsx"
+    },
+    "Session_data.xlsx": {
+      "source": "EPFL DESL Level-3 EV charging dataset",
+      "url": "https://raw.githubusercontent.com/DESL-EPFL/Level-3-EV-charging-dataset/main/Session_data.xlsx",
+      "original_file_preserved": true,
+      "status": "VERIFIED_XLSX",
+      "download_action": "downloaded",
+      "sheets": [
+        {
+          "sheet_file": "xl/worksheets/sheet1.xml",
+          "xml_rows": 1879,
+          "estimated_data_rows": 1878,
+          "first_row_cell_count": 14
+        }
+      ],
+      "sha256": "b886943bf86520f24f5a53870886c4c43709d265cbebdd65e1345321e22cc192",
+      "size_bytes": 204514,
+      "file": "data/raw/energy/epfl_dc/Session_data.xlsx"
+    }
+  },
+  "synthetic_data_generated": false,
+  "original_data_modified": false
+}

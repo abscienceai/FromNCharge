@@ -1,0 +1,13 @@
+mask,site_replicate,source,selected_lambda,standard_total,fixed_025_total,selected_total,standard_worst_loss,fixed_025_worst_loss,selected_worst_loss,standard_net_vs_frozen,fixed_025_net_vs_frozen,case_report
+original101__equal164__rep00,1,Stage21P verified,8.0,1568,1568,1566,0,0,0,7,7,results/audits/stage21p/stage21p_crossmask_original101__equal164__rep00_20261125T175507326455Z.json
+corridor_q25__equal164__rep00,1,Stage21P verified,0.0,1547,1547,1547,0,0,0,6,6,results/audits/stage21p/stage21p_crossmask_corridor_q25__equal164__rep00_20261125T175544002375Z.json
+corridor_q50__equal164__rep00,1,Stage21P verified,0.0,1583,1578,1583,26,2,26,6,1,results/audits/stage21p/stage21p_crossmask_corridor_q50__equal164__rep00_20261125T175623847133Z.json
+corridor_q75__equal164__rep00,1,Stage21P verified,0.0,1591,1591,1591,24,0,24,2,2,results/audits/stage21p/stage21p_crossmask_corridor_q75__equal164__rep00_20261125T175700904209Z.json
+original101__equal164__rep00,2,Stage21Q new run,0.5,1662,1667,1669,29,11,11,5,10,results/audits/stage21q/stage21q_raca_original101__equal164__rep00_rep2_20261125T180040837217Z.json
+corridor_q25__equal164__rep00,2,Stage21Q new run,1.0,1630,1630,1626,5,3,0,24,24,results/audits/stage21q/stage21q_raca_corridor_q25__equal164__rep00_rep2_20261125T180117246606Z.json
+corridor_q50__equal164__rep00,2,Stage21Q new run,0.0,1678,1678,1678,15,15,15,3,3,results/audits/stage21q/stage21q_raca_corridor_q50__equal164__rep00_rep2_20261125T180154223249Z.json
+corridor_q75__equal164__rep00,2,Stage21Q new run,0.0,1627,1626,1627,17,17,17,6,5,results/audits/stage21q/stage21q_raca_corridor_q75__equal164__rep00_rep2_20261125T180231089246Z.json
+original101__equal164__rep00,3,Stage21Q new run,0.5,1805,1805,1802,8,8,0,13,13,results/audits/stage21q/stage21q_raca_original101__equal164__rep00_rep3_20261125T180307684694Z.json
+corridor_q25__equal164__rep00,3,Stage21Q new run,0.5,1800,1789,1785,8,8,1,48,37,results/audits/stage21q/stage21q_raca_corridor_q25__equal164__rep00_rep3_20261125T180344133840Z.json
+corridor_q50__equal164__rep00,3,Stage21Q new run,0.5,1828,1819,1815,8,8,0,13,4,results/audits/stage21q/stage21q_raca_corridor_q50__equal164__rep00_rep3_20261125T180421141069Z.json
+corridor_q75__equal164__rep00,3,Stage21Q new run,0.25,1817,1831,1831,22,1,1,-15,-1,results/audits/stage21q/stage21q_raca_corridor_q75__equal164__rep00_rep3_20261125T180458022426Z.json

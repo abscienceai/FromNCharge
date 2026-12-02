@@ -1,0 +1,362 @@
+========== FROMNCHARGE FIGURES 14-17 ==========
+FIG_16_PDF: results/figures/fig16_london_equal164_routes.pdf
+FIG_16_BYTES: 27067
+FIG_16_SHA256: 7673708175cb116db00c02f2f86cbe9499a15b4d51bb13e5f699b0e2360373fd
+FIG_17_PDF: results/figures/fig17_london_equal164_assignment.pdf
+FIG_17_BYTES: 26446
+FIG_17_SHA256: 897f5eaba2b9c14e7c4edb1fbdb16662096f84832a68d07170dd903565023713
+LONDON_FIGURES_STATUS: GENERATED_FROM_CHECKSUMMED_CSV
+
+========== SF FIGURE 14/15 SOURCE INVENTORY ==========
+SF_CANDIDATE_FILES: 52
+
+SOURCE: results/tables/san_francisco_charging_road_snap.csv BYTES: 327131
+COLUMNS: ['source_id', 'source_type', 'latitude', 'longitude', 'access_code', 'source_status', 'analysis_access_candidate', 'ac_ports', 'dc_ports', 'power_kw', 'commission_date', 'nearest_osm_node_id', 'straight_line_snap_m', 'snap_quality']
+FIRST_ROW: {'source_id': 'AFDC:196732', 'source_type': 'AFDC station', 'latitude': '37.77493', 'longitude': '-122.419416', 'access_code': 'private', 'source_status': 'E', 'analysis_access_candidate': '0', 'ac_ports': '', 'dc_ports': '', 'power_kw': '', 'commission_date': '2021-09-21', 'nearest_osm_node_id': '1260547112', 'straight_line_snap_m': '4.42', 'snap_quality': 'LE_150M'}
+
+SOURCE: results/tables/stage12a_san_francisco_2025_permit_date_candidates.csv BYTES: 234
+COLUMNS: ['objectid', 'case_num', 'case_name', 'type', 'status', 'start_date', 'start_time', 'start_dt', 'end_date', 'end_time', 'end_dt', 'loc_desc', 'cnn', 'street', 'from_st', 'to_st', 'direction', 'veh_imp', 'info', 'start_utc', 'end_utc', 'shape', 'data_as_of', 'data_loaded_at', 'created_date', 'last_edited_date']
+FIRST_ROW: None
+
+SOURCE: results/tables/stage12b_san_francisco_2025_permit_candidates.csv BYTES: 295
+COLUMNS: ['objectid', 'case_num', 'case_name', 'type', 'status', 'start_date', 'start_time', 'start_dt', 'end_date', 'end_time', 'end_dt', 'loc_desc', 'cnn', 'street', 'from_st', 'to_st', 'direction', 'veh_imp', 'info', 'start_utc', 'end_utc', 'shape', 'data_as_of', 'data_loaded_at', 'created_date', 'last_edited_date', 'qc_start_date', 'qc_end_date', 'qc_2025_overlap', 'qc_source_snapshot']
+FIRST_ROW: None
+
+SOURCE: results/tables/stage17c_sf_geometry_dispatch_audit.json BYTES: 2485
+AUDIT: status = SF_LOCATION_AND_DISPATCH_TIME_AUDITED
+AUDIT: source_17b_audit_sha256 = 98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a
+AUDIT: verified_sf_monthly_files = 12
+AUDIT: monthly_csv = results/tables/stage17c_sf_monthly_quality.csv
+AUDIT: source_data_modified = False
+AUDIT: monthly_sha256 = 2fa6b56a846c0f6c7141054981ef50872c489d90f2ab55ce3ea5c965b1422793
+
+SOURCE: results/tables/stage17c_sf_monthly_quality.csv BYTES: 1807
+COLUMNS: ['month', 'source_rows', 'geocoded_regional', 'both_dispatch_scene_times', 'valid_dispatch_to_scene_0_to_2h', 'geocoded_and_valid_time', 'location_format_counts_json', 'source_sha256']
+FIRST_ROW: {'month': '2025-01', 'source_rows': '33196', 'geocoded_regional': '33191', 'both_dispatch_scene_times': '25660', 'valid_dispatch_to_scene_0_to_2h': '25660', 'geocoded_and_valid_time': '25655', 'location_format_counts_json': '{"empty": 5, "wkt_point": 33191}', 'source_sha256': '142e83cb67498ce3272146869014a95e9b4d030bab5274b2068e72e05760f396'}
+
+SOURCE: results/tables/stage17d_sf_response_unit_structure_audit.json BYTES: 3086
+AUDIT: status = SF_RESPONSE_UNIT_AND_INCIDENT_STRUCTURE_VERIFIED
+AUDIT: source_17b_audit_sha256 = 98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a
+AUDIT: source_17c_audit_sha256 = 9cfab55d9be0b981c9a203f8dd31df72740d21fc4fb289462855797b1fc51038
+AUDIT: source_files_sha256_checked = 12
+AUDIT: distinct_unit_ids_in_source = 307
+AUDIT: unit_incident_area_sha256 = c3da2813bb470a5a7723ca195d7f6983b7fe857a0b5669f2121d1c1390eb8cc7
+AUDIT: source_files_modified = False
+
+SOURCE: results/tables/stage17d_sf_unit_area_summary.csv BYTES: 17781
+COLUMNS: ['unit_id', 'response_rows_with_area', 'unique_incident_areas', 'most_frequent_incident_area', 'most_frequent_incident_area_share', 'verified_departure_station', 'interpretation']
+FIRST_ROW: {'unit_id': 'E03', 'response_rows_with_area': '9367', 'unique_incident_areas': '18', 'most_frequent_incident_area': '03', 'most_frequent_incident_area_share': '0.849258', 'verified_departure_station': 'NO', 'interpretation': 'incident area association only'}
+
+SOURCE: results/tables/stage17e_sf_canonical_cohorts_audit.json BYTES: 2794
+AUDIT: status = SF_INCIDENT_AND_RESPONSE_COHORTS_VERIFIED
+AUDIT: source_stage17b_sha256 = 98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a
+AUDIT: source_stage17c_sha256 = 9cfab55d9be0b981c9a203f8dd31df72740d21fc4fb289462855797b1fc51038
+AUDIT: source_stage17d_sha256 = 9a099ded5afa3d70af3fd2c8ae00ea2050b631c0b8fd65e3cdcf2ea1275620fb
+AUDIT: source_months_verified_sha256 = 12
+AUDIT: incident_table_sha256 = 1fefa578fdc7372b8a0a5e21f1118c23433500a3362791f7721ee0f4cc52175b
+AUDIT: response_table_sha256 = bac3a7902ad806af4ae270ad1bbda85aa27e3e2e3071920f368143915cdf3f8e
+AUDIT: source_files_modified = False
+
+SOURCE: results/tables/stage17e_sf_incident_cohorts.csv BYTES: 16600770
+COLUMNS: ['incident_number', 'cohort', 'first_recorded_month', 'last_recorded_month', 'response_rows', 'unique_unit_ids', 'distinct_incident_first_response_areas', 'unique_call_numbers', 'geocoded_response_rows', 'valid_time_response_rows', 'geocoded_valid_time_response_rows', 'incident_latitude', 'incident_longitude', 'geocoded_coordinate_consistent', 'minimum_observed_dispatch_to_scene_seconds', 'median_observed_dispatch_to_scene_seconds', 'maximum_observed_dispatch_to_scene_seconds', 'verified_departure_station']
+FIRST_ROW: {'incident_number': '25000001', 'cohort': 'train', 'first_recorded_month': '2025-01', 'last_recorded_month': '2025-01', 'response_rows': '1', 'unique_unit_ids': '1', 'distinct_incident_first_response_areas': '1', 'unique_call_numbers': '1', 'geocoded_response_rows': '1', 'valid_time_response_rows': '0', 'geocoded_valid_time_response_rows': '0', 'incident_latitude': '37.76511', 'incident_longitude': '-122.4187', 'geocoded_coordinate_consistent': 'YES', 'minimum_observed_dispatch_to_scene_seconds': '', 'median_observed_dispatch_to_scene_seconds': '', 'maximum_observed_dispatch_to_scene_seconds': '', 'verified_departure_station': 'NO'}
+
+SOURCE: results/tables/stage17e_sf_measured_unit_responses.csv BYTES: 49301719
+COLUMNS: ['incident_number', 'call_number', 'call_date', 'split', 'unit_id', 'unit_type', 'call_type_group', 'incident_first_response_area', 'incident_latitude', 'incident_longitude', 'dispatch_dttm', 'on_scene_dttm', 'observed_dispatch_to_scene_seconds', 'unit_code_prefix', 'unit_code_number_token', 'verified_departure_station']
+FIRST_ROW: {'incident_number': '25000102', 'call_number': '250010495', 'call_date': '2025-01-01T00:00:00.000', 'split': 'train', 'unit_id': 'T06', 'unit_type': 'TRUCK', 'call_type_group': 'Alarm', 'incident_first_response_area': '24', 'incident_latitude': '37.759708', 'incident_longitude': '-122.444629', 'dispatch_dttm': '2025-01-01T02:21:00.000', 'on_scene_dttm': '2025-01-01T02:28:33.000', 'observed_dispatch_to_scene_seconds': '453.000', 'unit_code_prefix': 'T', 'unit_code_number_token': '6', 'verified_departure_station': 'NO'}
+
+SOURCE: results/tables/stage17f_sf_cad_timing_by_unit_type.csv BYTES: 918
+COLUMNS: ['unit_type', 'eligible_response_rows', 'missing_enroute_rows', 'invalid_enroute_rows', 'valid_three_timestamp_rows', 'dispatch_to_enroute_median_s', 'enroute_to_scene_p10_s', 'enroute_to_scene_median_s', 'enroute_to_scene_p90_s', 'dispatch_to_scene_median_triplet_s', 'departure_station_verified']
+FIRST_ROW: {'unit_type': 'ENGINE', 'eligible_response_rows': '92087', 'missing_enroute_rows': '0', 'invalid_enroute_rows': '1', 'valid_three_timestamp_rows': '92086', 'dispatch_to_enroute_median_s': '78.0', 'enroute_to_scene_p10_s': '75.0', 'enroute_to_scene_median_s': '166.0', 'enroute_to_scene_p90_s': '320.0', 'dispatch_to_scene_median_triplet_s': '251.0', 'departure_station_verified': 'NO'}
+
+SOURCE: results/tables/stage17f_sf_timing_unit_area_audit.json BYTES: 2009
+AUDIT: status = SF_CAD_TIME_COMPONENTS_AND_UNIT_AREA_STABILITY_VERIFIED
+AUDIT: source_17b_sha256 = 98f2bd1163b94aba1283697673a90e60eb301fec622f825dd3d45227e9e87f8a
+AUDIT: source_17c_sha256 = 9cfab55d9be0b981c9a203f8dd31df72740d21fc4fb289462855797b1fc51038
+AUDIT: source_17d_sha256 = 9a099ded5afa3d70af3fd2c8ae00ea2050b631c0b8fd65e3cdcf2ea1275620fb
+AUDIT: source_17e_sha256 = 4226bf0e3a7432622a17bdc232962f294b0853dc71d1919bec8f03d9ae7b217e
+AUDIT: verified_2025_source_months = 12
+AUDIT: unit_area_csv = results/tables/stage17f_sf_unit_area_train_holdout.csv
+AUDIT: unit_area_sha256 = 87d8900a9304525a862d03f4ead94863dd98c91f86bd0c88ffc67576aff50e76
+AUDIT: cad_timing_csv = results/tables/stage17f_sf_cad_timing_by_unit_type.csv
+AUDIT: cad_timing_sha256 = ebccbfd0878f06ae1ba739a8aa59852eee8db68f68d5b9106f310aed21d6c7d3
+AUDIT: original_sources_modified = False
+
+SOURCE: results/tables/stage17f_sf_unit_area_train_holdout.csv BYTES: 15773
+COLUMNS: ['unit_id', 'train_unique_unit_incident_pairs', 'holdout_unique_unit_incident_pairs', 'train_distinct_incident_areas', 'holdout_distinct_incident_areas', 'train_modal_incident_area', 'train_modal_share', 'holdout_matches_train_modal_incident_area', 'holdout_modal_match_share', 'numeric_unit_token', 'train_area_equals_unit_number', 'holdout_area_equals_unit_number', 'minimum_support_met', 'departure_station_verified']
+FIRST_ROW: {'unit_id': 'ALS920', 'train_unique_unit_incident_pairs': '6', 'holdout_unique_unit_incident_pairs': '0', 'train_distinct_incident_areas': '3', 'holdout_distinct_incident_areas': '0', 'train_modal_incident_area': '01', 'train_modal_share': '0.333333', 'holdout_matches_train_modal_incident_area': '0', 'holdout_modal_match_share': '', 'numeric_unit_token': '920', 'train_area_equals_unit_number': '0', 'holdout_area_equals_unit_number': '0', 'minimum_support_met': '0', 'departure_station_verified': 'NO'}
+
+SOURCE: results/tables/stage17g_sf_official_station_registry.csv BYTES: 10385
+COLUMNS: ['station_number', 'listed_address', 'latitude', 'longitude', 'city_fsr_record_matches', 'city_fsr_unique_usable_points', 'geolocation_evidence', 'reference_scope', 'official_station_listing_url', 'municipal_facilities_url', 'independent_2025_address_confirmation', '2025_CAD_departure_station_proven']
+FIRST_ROW: {'station_number': '1', 'listed_address': '935 Folsom Street', 'latitude': '', 'longitude': '', 'city_fsr_record_matches': '0', 'city_fsr_unique_usable_points': '0', 'geolocation_evidence': 'NO_INDEPENDENT_CITY_GEO_MATCH', 'reference_scope': 'SFFD current public station listing', 'official_station_listing_url': 'https://sf-fire.org/fire-station-locations', 'municipal_facilities_url': 'https://data.sf.gov/City-Infrastructure/Map-Fire-and-Police-Facilities/nevm-hcgs', 'independent_2025_address_confirmation': 'NO', '2025_CAD_departure_station_proven': 'NO'}
+
+SOURCE: results/tables/stage17g_sf_station_origin_evidence_audit.json BYTES: 1965
+AUDIT: status = SF_PRESENT_DAY_STATION_REGISTRY_EVIDENCE_AUDITED
+AUDIT: source_stage17e_sha256 = 4226bf0e3a7432622a17bdc232962f294b0853dc71d1919bec8f03d9ae7b217e
+AUDIT: source_stage17f_sha256 = 3164e5ee11d8d2849f7eff106e42b72ebf5c5bb8f9a71e45be96e5b3b8db1cc7
+AUDIT: facility_snapshot_sha256 = 7ba1db8e8444af514a505df259763c8520f2391d7cb3b74bfe3fbcadcd7634a3
+AUDIT: official_station_registry_csv = results/tables/stage17g_sf_official_station_registry.csv
+AUDIT: official_station_registry_sha256 = 5c2224def1deeea34e37e2671c47acff7d25ab7b034fd44626b91dc7149f678f
+AUDIT: unit_candidate_csv = results/tables/stage17g_sf_unit_station_number_candidates.csv
+AUDIT: unit_candidate_sha256 = 72e8f4fbe6c422ecde519d0ef4774ce37e919e275680495e93210346dfb593ae
+
+SOURCE: results/tables/stage17g_sf_unit_station_number_candidates.csv BYTES: 5912
+COLUMNS: ['unit_id', 'naming_hypothesis_station_number', 'unit_code_group', 'official_station_reference_address', 'train_unit_incident_pairs', 'holdout_unit_incident_pairs', 'train_modal_incident_area', 'holdout_modal_area_match_fraction', 'evidence', 'geographic_origin_confirmed', 'specific_2025_dispatch_origin_confirmed']
+FIRST_ROW: {'unit_id': 'E01', 'naming_hypothesis_station_number': '1', 'unit_code_group': 'ENGINE', 'official_station_reference_address': '935 Folsom Street', 'train_unit_incident_pairs': '4759', 'holdout_unit_incident_pairs': '1824', 'train_modal_incident_area': '01', 'holdout_modal_area_match_fraction': '0.760965', 'evidence': 'UNIT_NAME_NUMBER_MATCH_ONLY', 'geographic_origin_confirmed': 'NO', 'specific_2025_dispatch_origin_confirmed': 'NO'}
+
+SOURCE: results/tables/stage17h_sf_independent_station_geocoding.csv BYTES: 8897
+COLUMNS: ['station_number', 'sffd_current_address', 'independent_layer_feature_count', 'address_corrob_matching_features', 'latitude', 'longitude', 'geographical_evidence_status', 'verified_2025_departure_origin', 'station_point_validated_as_of_2025', 'geographic_source']
+FIRST_ROW: {'station_number': '1', 'sffd_current_address': '935 Folsom Street', 'independent_layer_feature_count': '1', 'address_corrob_matching_features': '1', 'latitude': '37.7795096', 'longitude': '-122.4042487', 'geographical_evidence_status': 'ADDRESS_CORROBORATED_GEOGRAPHIC_POINT', 'verified_2025_departure_origin': 'NO', 'station_point_validated_as_of_2025': 'NO', 'geographic_source': 'https://services.arcgis.com/Zs2aNLFN00jrS4gG/ArcGIS/rest/services/Firefighting_ESF_4/FeatureServer/0'}
+
+SOURCE: results/tables/stage17h_sf_station_geocoding_audit.json BYTES: 2254
+AUDIT: status = SF_INDEPENDENT_STATION_GEO_EVIDENCE_AUDITED
+AUDIT: stage17g_audit_sha256 = 551eb89a0a863afc14fe67748890f6aa82537df37752d85f66314e4aa8c2f36f
+AUDIT: stage17g_registry_sha256 = 5c2224def1deeea34e37e2671c47acff7d25ab7b034fd44626b91dc7149f678f
+AUDIT: out_csv = results/tables/stage17h_sf_independent_station_geocoding.csv
+AUDIT: out_sha256 = 9aff74ff85a99441ada8114042d4b314101ea2ed055851154243f3864e70f3d4
+AUDIT: source_CAD_data_modified = False
+
+SOURCE: results/tables/stage17i_sf_station_nearest_road_nodes.csv BYTES: 4423
+COLUMNS: ['station_number', 'official_list_address', 'arcgis_latitude', 'arcgis_longitude', 'nearest_osm_node_id', 'nearest_node_latitude', 'nearest_node_longitude', 'straight_line_snap_m', 'geometric_snap_quality', 'directed_graph_reachability_proven', 'historical_2025_unit_departure_proven']
+FIRST_ROW: {'station_number': '1', 'official_list_address': '935 Folsom Street', 'arcgis_latitude': '37.7795096', 'arcgis_longitude': '-122.4042487', 'nearest_osm_node_id': '6925181345', 'nearest_node_latitude': '37.7793790', 'nearest_node_longitude': '-122.4043550', 'straight_line_snap_m': '17.268', 'geometric_snap_quality': 'NEAR_100M', 'directed_graph_reachability_proven': 'NO', 'historical_2025_unit_departure_proven': 'NO'}
+
+SOURCE: results/tables/stage17i_sf_station_road_snap_audit.json BYTES: 1740
+AUDIT: status = SF_STATION_TO_ROAD_NODE_PROXIMITY_AUDITED
+AUDIT: source_stage17h_audit_sha256 = dd3c712845e092d0e627424b8a0ca1c04b4e9f1ee68409786444d1f34ee81652
+AUDIT: source_stage17h_csv_sha256 = 9aff74ff85a99441ada8114042d4b314101ea2ed055851154243f3864e70f3d4
+AUDIT: source_arcgis_snapshot_sha256 = 13644c97234f02969d481463a303844ecbc0ebf830ec1049086246de77cf823c
+AUDIT: snap_csv = results/tables/stage17i_sf_station_nearest_road_nodes.csv
+AUDIT: snap_csv_sha256 = 82b78357b12ee91ed15bcc86ce09ae02cafe8a04b6ed8dee8448aa7a082b3aae
+AUDIT: unresolved_csv = results/tables/stage17i_sf_unresolved_station_evidence.csv
+AUDIT: unresolved_csv_sha256 = 07298629c2bc35ba36261bca425fc57a4bf85400faf56efa0f03a32227fc3d98
+AUDIT: raw_sources_modified = False
+
+SOURCE: results/tables/stage17i_sf_unresolved_station_evidence.csv BYTES: 970
+COLUMNS: ['station_number', 'official_list_address', 'previous_evidence_status', 'arcgis_candidate_count', 'arcgis_candidate_fields_json', 'verified_2025_departure']
+FIRST_ROW: {'station_number': '25', 'official_list_address': '3305 3rd Street', 'previous_evidence_status': 'UNVERIFIED_OR_MISSING_GEOGRAPHIC_POINT', 'arcgis_candidate_count': '1', 'arcgis_candidate_fields_json': '[{"station": "25", "address": "3305 3RD ST", "lat": 37.747627869999995, "long_": -122.38725810000001, "fs_text": "25"}]', 'verified_2025_departure': 'NO'}
+
+SOURCE: results/tables/stage17j_sf_directed_graph_preflight_audit.json BYTES: 2889
+AUDIT: status = SF_STATION_DIRECTED_EDGE_INCIDENCE_AUDITED
+AUDIT: stage17i_audit_sha256 = 233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3
+AUDIT: stage17i_snap_sha256 = 82b78357b12ee91ed15bcc86ce09ae02cafe8a04b6ed8dee8448aa7a082b3aae
+AUDIT: result_csv = results/tables/stage17j_sf_station_directed_degree.csv
+AUDIT: result_csv_sha256 = 20a34ac7d53c45f45c098089d3a59c9b8083b5e43dba8cf71b8e474e987b978a
+AUDIT: raw_sources_modified = False
+
+SOURCE: results/tables/stage17j_sf_station_directed_degree.csv BYTES: 2488
+COLUMNS: ['station_number', 'nearest_osm_node_id', 'station_point_snap_m', 'outgoing_edge_rows', 'incoming_edge_rows', 'edge_connectivity_status', 'directed_route_to_incident_verified', 'observed_2025_departure_verified']
+FIRST_ROW: {'station_number': '1', 'nearest_osm_node_id': '6925181345', 'station_point_snap_m': '17.268', 'outgoing_edge_rows': '2', 'incoming_edge_rows': '2', 'edge_connectivity_status': 'HAS_INCOMING_AND_OUTGOING', 'directed_route_to_incident_verified': 'NO', 'observed_2025_departure_verified': 'NO'}
+
+SOURCE: results/tables/stage17k_sf_reverse_edge_sample.csv BYTES: 162417
+COLUMNS: ['from_node', 'to_node', 'oneway_tag', 'reverse_row_present']
+FIRST_ROW: {'from_node': '5288682196', 'to_node': '5288682201', 'oneway_tag': 'yes', 'reverse_row_present': 'NO'}
+
+SOURCE: results/tables/stage17k_sf_road_orientation_audit.json BYTES: 8887
+AUDIT: status = SF_STORED_EDGE_ORIENTATION_DIAGNOSED_NOT_ROUTE_VALIDATED
+AUDIT: stage17j_audit_sha256 = 66f8e04062f31b2a3d0f6047e0287ba6fc74cd5bcf2a912543a2bb0c3d20630c
+AUDIT: sample_csv = results/tables/stage17k_sf_reverse_edge_sample.csv
+AUDIT: sample_sha256 = a37b372c125e5e23e71f78e3e57fa7c2743de399350ee6a5849921865794296a
+AUDIT: raw_sources_modified = False
+
+SOURCE: results/tables/stage17l_sf_directed_incident_accessibility_audit.json BYTES: 3350
+AUDIT: status = SF_40_STATION_DIRECTIONAL_INCIDENT_ROUTING_VERIFIED
+AUDIT: source_17e_audit_sha256 = 4226bf0e3a7432622a17bdc232962f294b0853dc71d1919bec8f03d9ae7b217e
+AUDIT: source_17i_audit_sha256 = 233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3
+AUDIT: source_17j_audit_sha256 = 66f8e04062f31b2a3d0f6047e0287ba6fc74cd5bcf2a912543a2bb0c3d20630c
+AUDIT: source_17k_audit_sha256 = d690ee2edd3d7f4ff228785e4668baa5ade638df4cee12c47cbc0e642c9111dd
+AUDIT: road_sqlite_sha256 = 3e770e969712ee7e0819402894e36d53937c2c5bdaed4a5ca77e3dfc1beb3bba
+AUDIT: result_csv = results/tables/stage17l_sf_hypothetical_station_incident_routes.csv
+AUDIT: result_sha256 = 0e3458d51767096c480786d1658afe38a6374708c89001de8d23d174a189d24b
+AUDIT: original_sources_modified = False
+
+SOURCE: results/tables/stage17l_sf_hypothetical_station_incident_routes.csv BYTES: 17456325
+COLUMNS: ['incident_number', 'cohort', 'incident_latitude', 'incident_longitude', 'incident_road_node_osm_id', 'incident_snap_distance_m', 'nearest_hypothetical_station_number', 'station_to_incident_directed_route_m', 'road_graph_reachability', 'observed_min_dispatch_to_scene_s', 'observed_median_dispatch_to_scene_s', 'real_vehicle_departure_station_verified']
+FIRST_ROW: {'incident_number': '25000002', 'cohort': 'train', 'incident_latitude': '37.778850', 'incident_longitude': '-122.392750', 'incident_road_node_osm_id': '65300049', 'incident_snap_distance_m': '2.962', 'nearest_hypothetical_station_number': '8', 'station_to_incident_directed_route_m': '423.551', 'road_graph_reachability': 'DIRECTED_ROUTE_FOUND', 'observed_min_dispatch_to_scene_s': '201.0', 'observed_median_dispatch_to_scene_s': '216.0', 'real_vehicle_departure_station_verified': 'NO'}
+
+SOURCE: results/tables/stage17m_sf_directed_roundtrip_geometry_audit.json BYTES: 7459
+AUDIT: status = SF_SAME_STATION_DIRECTED_ROUNDTRIP_GEOMETRY_VERIFIED
+AUDIT: stage17l_sha256 = 378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784
+AUDIT: stage17i_sha256 = 233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3
+AUDIT: stage17l_csv_sha256 = 0e3458d51767096c480786d1658afe38a6374708c89001de8d23d174a189d24b
+AUDIT: result_csv = results/tables/stage17m_sf_directed_roundtrip_mission_geometry.csv
+AUDIT: result_sha256 = 61e7b99075f9174e3a0b5ee1ecef91fc008683a4ec14c1f635ed1011ad4bf6b0
+AUDIT: origin_scenario = Minimum directed roundtrip among 40 contemporary station proxies; counterfactual not reconstructed actual vehicle origins.
+
+SOURCE: results/tables/stage17m_sf_directed_roundtrip_mission_geometry.csv BYTES: 18263813
+COLUMNS: ['incident_number', 'cohort', 'incident_snap_distance_m', 'route_status', 'nearest_outbound_station_number', 'shortest_outbound_m', 'outbound_station_return_m', 'minimum_roundtrip_station_number', 'roundtrip_outbound_m', 'roundtrip_return_m', 'minimum_same_station_roundtrip_m', 'return_to_same_station_required', 'actual_2025_departure_station_verified']
+FIRST_ROW: {'incident_number': '25000002', 'cohort': 'train', 'incident_snap_distance_m': '2.962', 'route_status': 'SAME_STATION_ROUNDTRIP_FOUND', 'nearest_outbound_station_number': '8', 'shortest_outbound_m': '423.551', 'outbound_station_return_m': '619.511', 'minimum_roundtrip_station_number': '8', 'roundtrip_outbound_m': '423.551', 'roundtrip_return_m': '619.511', 'minimum_same_station_roundtrip_m': '1043.062', 'return_to_same_station_required': 'YES', 'actual_2025_departure_station_verified': 'NO'}
+
+SOURCE: results/tables/stage17n_sf_energy_scenario_summary.csv BYTES: 8599
+COLUMNS: ['vehicle_profile', 'initial_soc_fraction', 'reserve_soc_fraction', 'scene_dwell_minutes', 'cohort', 'eligible_incidents', 'directed_roundtrip_routable', 'no_outbound_route', 'incident_snap_gt_250m', 'physical_zero_floor_feasible', 'reserve_floor_feasible', 'physical_share_of_routable_pct', 'reserve_share_of_routable_pct', 'physical_share_of_eligible_pct', 'reserve_share_of_eligible_pct', 'median_modelled_energy_kwh', 'p90_modelled_energy_kwh', 'reference_initial_soc']
+FIRST_ROW: {'vehicle_profile': 'scenario_M', 'initial_soc_fraction': '0.10', 'reserve_soc_fraction': '0.15', 'scene_dwell_minutes': '30', 'cohort': 'all', 'eligible_incidents': '172835', 'directed_roundtrip_routable': '172472', 'no_outbound_route': '342', 'incident_snap_gt_250m': '21', 'physical_zero_floor_feasible': '172472', 'reserve_floor_feasible': '0', 'physical_share_of_routable_pct': '100.0', 'reserve_share_of_routable_pct': '0.0', 'physical_share_of_eligible_pct': '99.789973', 'reserve_share_of_eligible_pct': '0.0', 'median_modelled_energy_kwh': '2.325682', 'p90_modelled_energy_kwh': '3.049881', 'reference_initial_soc': 'NO'}
+
+SOURCE: results/tables/stage17n_sf_precharge_energy_feasibility_audit.json BYTES: 2682
+AUDIT: status = SF_COUNTERFACTUAL_PRECHARGE_ENERGY_ENVELOPE_VERIFIED
+AUDIT: stage17m_audit_sha256 = b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50
+AUDIT: stage17l_audit_sha256 = 378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784
+AUDIT: source_roundtrip_csv_sha256 = 61e7b99075f9174e3a0b5ee1ecef91fc008683a4ec14c1f635ed1011ad4bf6b0
+AUDIT: simulation_scenarios = 24
+AUDIT: scenario_summary_csv = results/tables/stage17n_sf_energy_scenario_summary.csv
+AUDIT: scenario_summary_sha256 = 550d1971ea57700604907db8fdbc42c47af8796c0812685ab5bc35bc2be28af8
+AUDIT: reference_event_csv = results/tables/stage17n_sf_reference_event_energy.csv
+AUDIT: reference_event_sha256 = 7e9ef49e2c313be46d0caeed3bac0acb9688376ceebfc9b7a76e93670d5a7644
+AUDIT: source_incidents_synthetic = False
+
+SOURCE: results/tables/stage17n_sf_reference_event_energy.csv BYTES: 51477023
+COLUMNS: ['incident_number', 'cohort', 'profile', 'route_status', 'roundtrip_km', 'initial_soc_fraction', 'reserve_soc_fraction', 'scene_dwell_minutes', 'initial_energy_kwh', 'reserve_energy_kwh', 'modelled_traction_energy_kwh', 'modelled_scene_aux_energy_kwh', 'modelled_total_energy_kwh', 'remaining_energy_kwh', 'physical_zero_floor_feasible', 'reserve_floor_feasible', 'actual_vehicle_origin_observed', 'observed_electric_mission_success']
+FIRST_ROW: {'incident_number': '25000002', 'cohort': 'train', 'profile': 'scenario_M', 'route_status': 'SAME_STATION_ROUNDTRIP_FOUND', 'roundtrip_km': '1.043062', 'initial_soc_fraction': '0.15', 'reserve_soc_fraction': '0.15', 'scene_dwell_minutes': '30', 'initial_energy_kwh': '21.000000', 'reserve_energy_kwh': '21.000000', 'modelled_traction_energy_kwh': '0.677990', 'modelled_scene_aux_energy_kwh': '1.250000', 'modelled_total_energy_kwh': '1.927990', 'remaining_energy_kwh': '19.072010', 'physical_zero_floor_feasible': 'YES', 'reserve_floor_feasible': 'NO', 'actual_vehicle_origin_observed': 'NO', 'observed_electric_mission_success': 'NO'}
+
+SOURCE: results/tables/stage17o_sf_charging_candidate_source_inventory.csv BYTES: 8258
+COLUMNS: ['relative_path', 'size_bytes', 'format', 'schema_preview_status', 'schema_or_first_record_keys_json', 'sha256_if_at_most_64mb', 'charging_station_or_port_count_verified_here', 'operational_status_verified_here']
+FIRST_ROW: {'relative_path': 'data/raw/charging/san_francisco/afdc_station_snapshot.json', 'size_bytes': '10643466', 'format': '.json', 'schema_preview_status': 'JSON_TOP_LEVEL_AND_FIRST_PROPERTIES', 'schema_or_first_record_keys_json': '["station_locator_url", "total_results", "station_counts", "latitude", "longitude", "location_country", "precision", "offset", "fuel_stations"]', 'sha256_if_at_most_64mb': '26ffc2c19331cab48802bcccb85737eef6d6a1c8a3f4b1dd28c5b4abbb0c9fe0', 'charging_station_or_port_count_verified_here': 'NO', 'operational_status_verified_here': 'NO'}
+
+SOURCE: results/tables/stage17o_sf_energy_tail_charging_source_audit.json BYTES: 2197
+AUDIT: status = SF_ENERGY_TAIL_AND_CHARGING_SOURCE_DISCOVERY_AUDITED
+AUDIT: stage17n_audit_sha256 = adae126196d391d4be0bbdc1c2482778a841b96fc956d47956747d17fdfa0f09
+AUDIT: stage17m_audit_sha256 = b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50
+AUDIT: stage17l_audit_sha256 = 378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784
+AUDIT: charging_file_candidates = 20
+AUDIT: charging_sources_are_verified_operational = False
+AUDIT: H_failure_csv = results/tables/stage17o_sf_h_holdout_reserve_deficit_events.csv
+AUDIT: H_failure_csv_sha256 = 92b178633fe27314a1b833582656b4cf6c37fd0af6073bf668049ea5bd29f08a
+AUDIT: charging_inventory_csv = results/tables/stage17o_sf_charging_candidate_source_inventory.csv
+AUDIT: charging_inventory_sha256 = b0e314a146c3edde9d5f95c6c016917a701bcab77831b3c76e6df9d16b632ca4
+
+SOURCE: results/tables/stage17o_sf_h_holdout_reserve_deficit_events.csv BYTES: 13275
+COLUMNS: ['incident_number', 'cohort', 'modelled_roundtrip_km', 'total_demand_kwh', 'remaining_energy_kwh', 'reserve_requirement_kwh', 'reserve_shortfall_kwh', 'analytical_distance_limit_km', 'incident_latitude', 'incident_longitude', 'incident_snap_distance_m', 'min_roundtrip_station_number', 'roundtrip_outbound_m', 'roundtrip_return_m', 'actual_departure_origin_observed']
+FIRST_ROW: {'incident_number': '25140305', 'cohort': 'holdout', 'modelled_roundtrip_km': '16.623388', 'total_demand_kwh': '22.448066', 'remaining_energy_kwh': '37.551934', 'reserve_requirement_kwh': '48.000000', 'reserve_shortfall_kwh': '10.448066', 'analytical_distance_limit_km': '7.916667', 'incident_latitude': '37.829990', 'incident_longitude': '-122.374590', 'incident_snap_distance_m': '1.365', 'min_roundtrip_station_number': '35', 'roundtrip_outbound_m': '8374.240', 'roundtrip_return_m': '8249.148', 'actual_departure_origin_observed': 'NO'}
+
+SOURCE: results/tables/stage17p_sf_charger_detour_audit.json BYTES: 2756
+AUDIT: status = SF_H_HOLDOUT_DC_PROXY_DETOUR_GEOMETRY_AUDITED
+AUDIT: upstream_17o_sha256 = 6811f981ed8c1225556640609afff4a3037c226ad6324d73dafcedcd9b2af969
+AUDIT: upstream_17n_sha256 = adae126196d391d4be0bbdc1c2482778a841b96fc956d47956747d17fdfa0f09
+AUDIT: upstream_17m_sha256 = b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50
+AUDIT: upstream_17l_sha256 = 378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784
+AUDIT: charger_snapshot_sha256 = 26ffc2c19331cab48802bcccb85737eef6d6a1c8a3f4b1dd28c5b4abbb0c9fe0
+AUDIT: charger_snap_csv_path = results/tables/san_francisco_charging_road_snap.csv
+AUDIT: charger_snap_csv_sha256 = 34b7216a14ec8e1f623be8e401d1906336a5df7edb1d13cbb3eaed61cb7b385e
+AUDIT: outputs_csv = results/tables/stage17p_sf_h_holdout_directed_charger_detours.csv
+AUDIT: outputs_sha256 = eea012b710932f05c8521a453eef3824d113401f88ef412b0ef58770308ffec0
+AUDIT: qc_csv = results/tables/stage17p_sf_charger_filter_qc.csv
+AUDIT: qc_sha256 = a59a21c650104431de90ff52c5de47e313e9df4e53dc03e411b8959654423cdc
+AUDIT: source_data_modified = False
+
+SOURCE: results/tables/stage17p_sf_charger_filter_qc.csv BYTES: 314
+COLUMNS: ['filter_metric', 'value']
+FIRST_ROW: {'filter_metric': 'all_rows', 'value': '3244'}
+
+SOURCE: results/tables/stage17p_sf_h_holdout_directed_charger_detours.csv BYTES: 17496
+COLUMNS: ['incident_number', 'cohort', 'min_roundtrip_origin_station_number', 'direct_station_to_incident_m', 'direct_incident_to_station_m', 'direct_same_station_roundtrip_m', 'routable_dc_proxy_rows', 'reserve_safe_precharge_proxy_rows', 'physically_reachable_proxy_rows', 'hypothetical_access_status', 'selected_2026_charger_source_id', 'selected_charger_dc_ports_reported', 'incident_to_selected_charger_m', 'selected_charger_to_same_station_m', 'energy_at_charger_arrival_kwh', 'minimum_battery_side_charge_needed_kwh', 'reserve_preserved_before_charger', 'charging_power_and_availability_verified', 'specific_2025_dispatch_origin_verified', 'actual_electric_mission_outcome_observed']
+FIRST_ROW: {'incident_number': '25140269', 'cohort': 'holdout', 'min_roundtrip_origin_station_number': '35', 'direct_station_to_incident_m': '8234.207', 'direct_incident_to_station_m': '8109.116', 'direct_same_station_roundtrip_m': '16343.322', 'routable_dc_proxy_rows': '250', 'reserve_safe_precharge_proxy_rows': '0', 'physically_reachable_proxy_rows': '164', 'hypothetical_access_status': 'PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER', 'selected_2026_charger_source_id': 'AFDC:254505', 'selected_charger_dc_ports_reported': '1', 'incident_to_selected_charger_m': '8442.532', 'selected_charger_to_same_station_m': '638.041', 'energy_at_charger_arrival_kwh': '37.487913', 'minimum_battery_side_charge_needed_kwh': '11.277736', 'reserve_preserved_before_charger': 'NO', 'charging_power_and_availability_verified': 'NO', 'specific_2025_dispatch_origin_verified': 'NO', 'actual_electric_mission_outcome_observed': 'NO'}
+
+SOURCE: results/tables/stage17q_sf_15min_charge_requirement.csv BYTES: 14734
+COLUMNS: ['incident_number', 'origin_station_number', 'selected_dc_proxy_source_id', 'access_class', 'battery_energy_at_charger_kwh', 'reserve_energy_floor_kwh', 'reserve_deficit_at_charger_kwh', 'minimum_battery_side_charge_for_return_kwh', 'required_average_battery_side_kw_if_15min', 'required_average_charger_output_kw_if_eta_0_90', 'charge_transfer_empirically_verified', 'charger_compatibility_verified', 'operational_availability_verified', 'reserve_policy_preserved_before_charging']
+FIRST_ROW: {'incident_number': '25140269', 'origin_station_number': '35', 'selected_dc_proxy_source_id': 'AFDC:254505', 'access_class': 'PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER', 'battery_energy_at_charger_kwh': '37.487913', 'reserve_energy_floor_kwh': '48.000000', 'reserve_deficit_at_charger_kwh': '10.512087', 'minimum_battery_side_charge_for_return_kwh': '11.277736', 'required_average_battery_side_kw_if_15min': '45.110944', 'required_average_charger_output_kw_if_eta_0_90': '50.123271', 'charge_transfer_empirically_verified': 'NO', 'charger_compatibility_verified': 'NO', 'operational_availability_verified': 'NO', 'reserve_policy_preserved_before_charging': 'NO'}
+
+SOURCE: results/tables/stage17q_sf_charge_requirement_empirical_preflight_audit.json BYTES: 4596
+AUDIT: status = SF_CHARGER_15MIN_REQUIREMENTS_AND_MEASURED_SOURCE_PREFLIGHT_AUDITED
+AUDIT: source_17p_sha256 = 12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088
+AUDIT: source_17o_sha256 = 6811f981ed8c1225556640609afff4a3037c226ad6324d73dafcedcd9b2af969
+AUDIT: source_17n_sha256 = adae126196d391d4be0bbdc1c2482778a841b96fc956d47956747d17fdfa0f09
+AUDIT: source_17p_csv_sha256 = eea012b710932f05c8521a453eef3824d113401f88ef412b0ef58770308ffec0
+AUDIT: output_csv = results/tables/stage17q_sf_15min_charge_requirement.csv
+AUDIT: output_csv_sha256 = a4b8a31fd333671cd77fce44a1c80f487bb2b55b1e20acd7ec722220dc9aea01
+AUDIT: source_data_modified = False
+
+SOURCE: results/tables/stage17r2_sf_epfl_coverage_correction_audit.json BYTES: 2239
+AUDIT: status = SF_EPFL_EXPLICIT_COVERAGE_CORRECTED_COMPARISON_AUDITED
+AUDIT: source_stage17q_sha256 = fbae69223baea343fcaf3f9b98d6d3e0b0aaee95fc25d3aa228da13726adb850
+AUDIT: source_stage17r_sha256 = e41fbba0ed65e93d53ded4289e179953bec4ef2baa89126bee459f84fe992571
+AUDIT: source_stage13b_sha256 = 438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e
+AUDIT: source_windows_sha256 = e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b
+AUDIT: source_window_path = results/tables/stage13b_measured_ac_15min_windows.csv
+AUDIT: case_csv = results/tables/stage17r2_sf_epfl_reference_energy_comparison.csv
+AUDIT: case_csv_sha256 = 2a9f6b6907ec0490e4a3c611a178cd8a0e6f947a8e86e321fdb74911b42aea38
+AUDIT: window_qc_csv = results/tables/stage17r2_sf_epfl_coverage_qc.csv
+AUDIT: window_qc_sha256 = 485860b1e3f2136d2438b2688e841218e402f95c45bad4a5b2583aac84ab5a2b
+AUDIT: original_sources_modified = False
+
+SOURCE: results/tables/stage17r2_sf_epfl_coverage_qc.csv BYTES: 181045
+COLUMNS: ['source', 'session_key', 'coverage_status', 'sample_resolution', 'observed_interval_min', 'observed_bins', 'observed_ac_kwh_cap_50kw', 'qc_decision', 'modelled_battery_kwh_eta90']
+FIRST_ROW: {'source': 'EPFL_DC_AC_INPUT', 'session_key': 'ccs1|10', 'coverage_status': 'FIRST_COMPLETE_CONSECUTIVE_15MIN', 'sample_resolution': '1min', 'observed_interval_min': '15', 'observed_bins': '15', 'observed_ac_kwh_cap_50kw': '12.004267', 'qc_decision': 'ACCEPTED_EPFL_15MIN', 'modelled_battery_kwh_eta90': '10.803840'}
+
+SOURCE: results/tables/stage17r2_sf_epfl_reference_energy_comparison.csv BYTES: 1133
+COLUMNS: ['incident_number', 'origin_station_number', 'selected_dc_proxy_source_id', 'battery_energy_required_kwh', 'ac_input_required_kwh_eta90', 'valid_epfl_15min_windows', 'valid_epfl_session_count', 'window_energy_meets_requirement', 'window_fraction', 'session_median_energy_meets_requirement', 'session_median_fraction', 'interpretation', 'reserve_preserved_precharge', 'sf_site_energy_delivered_observed', 'real_time_availability_verified', 'vehicle_connector_compatibility_verified', 'mission_completion_observed']
+FIRST_ROW: {'incident_number': '25142228', 'origin_station_number': '19', 'selected_dc_proxy_source_id': 'AFDC:167543', 'battery_energy_required_kwh': '1.828776', 'ac_input_required_kwh_eta90': '2.031973', 'valid_epfl_15min_windows': '1650', 'valid_epfl_session_count': '1650', 'window_energy_meets_requirement': '1650', 'window_fraction': '1.000000', 'session_median_energy_meets_requirement': '1650', 'session_median_fraction': '1.000000', 'interpretation': 'INDEPENDENT_MEASURED_ENERGY_ENVELOPE', 'reserve_preserved_precharge': 'YES', 'sf_site_energy_delivered_observed': 'NO', 'real_time_availability_verified': 'NO', 'vehicle_connector_compatibility_verified': 'NO', 'mission_completion_observed': 'NO'}
+
+SOURCE: results/tables/stage17r_sf_epfl_15min_envelope_audit.json BYTES: 2792
+AUDIT: status = SF_EPFL_COVERAGE_GATE_UNRESOLVED_NO_CAPACITY_COMPARISON
+AUDIT: source_stage17q_sha256 = fbae69223baea343fcaf3f9b98d6d3e0b0aaee95fc25d3aa228da13726adb850
+AUDIT: source_stage17p_sha256 = 12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088
+AUDIT: source_stage13b_sha256 = 438f40b710d3b25ceb656c55bf568dc13f2eff13e1de8cf6948a53171136798e
+AUDIT: measured_windows_source_sha256 = e7fc8b4a104b36c465ac68e962405a39dbe3e3518942723d3486e00e18e8671b
+AUDIT: measured_windows_source_path = results/tables/stage13b_measured_ac_15min_windows.csv
+AUDIT: per_event_csv = results/tables/stage17r_sf_reserve_safe_empirical_charge_envelope.csv
+AUDIT: per_event_csv_sha256 = aa4688a8e23a679a341a50643f910f7b04f6fc6fa62e328deb7791044300fb46
+AUDIT: window_qc_csv = results/tables/stage17r_sf_epfl_measured_window_qc.csv
+AUDIT: window_qc_sha256 = 388284a0e002c96040a55112a56fead03e7958e9ebf07600417b0ca2bd41c32b
+AUDIT: source_files_modified = False
+
+SOURCE: results/tables/stage17r_sf_epfl_measured_window_qc.csv BYTES: 212613
+COLUMNS: ['source', 'session_key', 'sample_resolution', 'coverage_status', 'observed_interval_min', 'observed_bins', 'observed_ac_kwh_cap_50kw', 'qc_decision', 'battery_kwh_eta_0_90']
+FIRST_ROW: {'source': 'EPFL_DC_AC_INPUT', 'session_key': 'ccs1|10', 'sample_resolution': '1min', 'coverage_status': 'FIRST_COMPLETE_CONSECUTIVE_15MIN', 'observed_interval_min': '15', 'observed_bins': '15', 'observed_ac_kwh_cap_50kw': '12.004267', 'qc_decision': 'EXCLUDED_COVERAGE_LABEL_NOT_EXPLICITLY_VERIFIED', 'battery_kwh_eta_0_90': ''}
+
+SOURCE: results/tables/stage17r_sf_reserve_safe_empirical_charge_envelope.csv BYTES: 1211
+COLUMNS: ['incident_number', 'origin_station_number', 'selected_dc_proxy_source_id', 'battery_energy_needed_kwh', 'ac_input_kwh_needed_at_eta_0_90', 'theoretical_battery_kwh_cap_50kw_15min_eta_0_90', 'theoretical_limit_satisfied', 'epfl_qc_accepted_windows', 'epfl_qc_accepted_sessions', 'epfl_windows_energy_at_least_requirement', 'epfl_windows_matching_fraction', 'epfl_session_medians_at_least_requirement', 'epfl_session_median_matching_fraction', 'measurement_evidence_status', 'reserve_policy_preserved_before_charging', 'charger_availability_verified', 'vehicle_compatibility_verified', 'delivered_charging_at_sf_site_verified', 'actual_emergency_ev_mission_completed']
+FIRST_ROW: {'incident_number': '25142228', 'origin_station_number': '19', 'selected_dc_proxy_source_id': 'AFDC:167543', 'battery_energy_needed_kwh': '1.828776', 'ac_input_kwh_needed_at_eta_0_90': '2.031973', 'theoretical_battery_kwh_cap_50kw_15min_eta_0_90': '11.250000', 'theoretical_limit_satisfied': 'YES', 'epfl_qc_accepted_windows': '0', 'epfl_qc_accepted_sessions': '0', 'epfl_windows_energy_at_least_requirement': '0', 'epfl_windows_matching_fraction': '', 'epfl_session_medians_at_least_requirement': '0', 'epfl_session_median_matching_fraction': '', 'measurement_evidence_status': 'NO_EXPLICITLY_QUALIFIED_EPFL_WINDOWS', 'reserve_policy_preserved_before_charging': 'YES', 'charger_availability_verified': 'NO', 'vehicle_compatibility_verified': 'NO', 'delivered_charging_at_sf_site_verified': 'NO', 'actual_emergency_ev_mission_completed': 'NO'}
+
+SOURCE: results/tables/stage17s_sf_dc_site_loss_sensitivity_audit.json BYTES: 3423
+AUDIT: status = SF_RANDOM_DC_SITE_LOSS_ALTERNATIVE_REROUTING_AUDITED
+AUDIT: stage17p_audit_sha256 = 12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088
+AUDIT: stage17r2_audit_sha256 = e990815e4ff7041f1226dcd75b863ecf919aba34117f157caf2b1e8c1d50a7bc
+AUDIT: stage17q_audit_sha256 = fbae69223baea343fcaf3f9b98d6d3e0b0aaee95fc25d3aa228da13726adb850
+AUDIT: stage17l_audit_sha256 = 378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784
+AUDIT: stage17m_audit_sha256 = b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50
+AUDIT: stage17i_audit_sha256 = 233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3
+AUDIT: charger_snap_sha256 = 34b7216a14ec8e1f623be8e401d1906336a5df7edb1d13cbb3eaed61cb7b385e
+AUDIT: scenario_count = 162
+AUDIT: event_scenario_rows = 16362
+AUDIT: incident_scenario_csv = results/tables/stage17s_sf_site_loss_event_outcomes.csv
+AUDIT: incident_scenario_sha256 = 1ef75c5364e45ecb279d68f99cbfc1512595da668da2c2e94b7da79f1606f2fb
+AUDIT: summary_csv = results/tables/stage17s_sf_site_loss_scenarios.csv
+AUDIT: summary_sha256 = 401da2a4f3d6c406a516af6263e2b3258f770d7133eaf15f6a0d212f500be40a
+
+SOURCE: results/tables/stage17s_sf_site_loss_event_outcomes.csv BYTES: 3276301
+COLUMNS: ['scenario_id', 'site_loss_fraction', 'replicate', 'seed', 'site_count', 'site_removed_count', 'site_surviving_count', 'incident_number', 'baseline_class', 'outage_class', 'origin_station_number', 'selected_dc_proxy_source_id', 'battery_energy_at_charger_kwh', 'minimum_battery_side_charge_needed_kwh', 'reserve_safe_before_charging', 'theoretical_50kw_15min_energy_cap_met', 'epfl_reference_windows_meeting_requirement', 'epfl_reference_window_fraction', 'historical_departure_observed', 'charger_real_time_available_verified', 'sf_site_charge_delivered_observed']
+FIRST_ROW: {'scenario_id': 'L000_R00', 'site_loss_fraction': '0.00', 'replicate': '0', 'seed': '20261108', 'site_count': '274', 'site_removed_count': '0', 'site_surviving_count': '274', 'incident_number': '25140269', 'baseline_class': 'PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER', 'outage_class': 'PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER', 'origin_station_number': '35', 'selected_dc_proxy_source_id': 'AFDC:254505', 'battery_energy_at_charger_kwh': '37.487913', 'minimum_battery_side_charge_needed_kwh': '11.277736', 'reserve_safe_before_charging': 'NO', 'theoretical_50kw_15min_energy_cap_met': 'NO', 'epfl_reference_windows_meeting_requirement': '0', 'epfl_reference_window_fraction': '0.000000', 'historical_departure_observed': 'NO', 'charger_real_time_available_verified': 'NO', 'sf_site_charge_delivered_observed': 'NO'}
+
+SOURCE: results/tables/stage17s_sf_site_loss_scenarios.csv BYTES: 9155
+COLUMNS: ['scenario_id', 'site_loss_fraction', 'replicate', 'seed', 'source_site_count', 'removed_site_count', 'surviving_site_count', 'reserve_safe_precharge_events', 'physical_only_reserve_breached_events', 'no_physically_reachable_dc_proxy_events', 'original_reserve_safe_cases_still_reserve_safe', 'reserve_safe_with_epfl_reference_window_match', 'class_changes_from_no_loss', 'observed_charging_or_mission_completion']
+FIRST_ROW: {'scenario_id': 'L000_R00', 'site_loss_fraction': '0.00', 'replicate': '0', 'seed': '20261108', 'source_site_count': '274', 'removed_site_count': '0', 'surviving_site_count': '274', 'reserve_safe_precharge_events': '5', 'physical_only_reserve_breached_events': '96', 'no_physically_reachable_dc_proxy_events': '0', 'original_reserve_safe_cases_still_reserve_safe': '5', 'reserve_safe_with_epfl_reference_window_match': '5', 'class_changes_from_no_loss': '0', 'observed_charging_or_mission_completion': 'NO'}
+
+SOURCE: results/tables/stage17t_sf_joint_road_site_event_outcomes.csv BYTES: 1846591
+COLUMNS: ['joint_case_id', 'road_mask_id', 'site_mask_id', 'road_loss_fraction', 'site_loss_fraction', 'incident_number', 'origin_station_number', 'outage_class', 'selected_dc_source_id', 'battery_at_charger_kwh', 'minimum_battery_charge_needed_kwh', 'epfl_reference_windows_meeting_requirement', 'actual_dispatch_origin_observed', 'site_availability_observed', 'observed_ev_mission_completion']
+FIRST_ROW: {'joint_case_id': 'ROAD_0000BP_R00__L000_R00', 'road_mask_id': 'ROAD_0000BP_R00', 'site_mask_id': 'L000_R00', 'road_loss_fraction': '0.0000', 'site_loss_fraction': '0.00', 'incident_number': '25140269', 'origin_station_number': '35', 'outage_class': 'PHYSICAL_ONLY_RESERVE_BREACHED_BEFORE_CHARGER', 'selected_dc_source_id': 'AFDC:254505', 'battery_at_charger_kwh': '37.487913', 'minimum_battery_charge_needed_kwh': '11.277736', 'epfl_reference_windows_meeting_requirement': '0', 'actual_dispatch_origin_observed': 'NO', 'site_availability_observed': 'NO', 'observed_ev_mission_completion': 'NO'}
+
+SOURCE: results/tables/stage17t_sf_joint_road_site_loss_audit.json BYTES: 11273
+AUDIT: status = SF_PAIRED_RANDOM_ROAD_SEGMENT_AND_DC_SITE_LOSS_AUDITED
+AUDIT: charger_snapshot_sha256 = 34b7216a14ec8e1f623be8e401d1906336a5df7edb1d13cbb3eaed61cb7b385e
+AUDIT: road_graph_sqlite_sha256 = 3e770e969712ee7e0819402894e36d53937c2c5bdaed4a5ca77e3dfc1beb3bba
+AUDIT: dc_unique_source_ids = 274
+AUDIT: road_mask_count = 7
+AUDIT: site_mask_count = 17
+AUDIT: joint_scenario_count = 119
+AUDIT: event_scenario_rows = 12019
+AUDIT: stage17s_replayed_event_scenarios_exact = 1717
+AUDIT: event_csv = results/tables/stage17t_sf_joint_road_site_event_outcomes.csv
+AUDIT: event_sha256 = 1dee2df827ff6b9d0d585800c1d3f67fa6f2d5ddb82dbd2f9f374849583dad2f
+AUDIT: summary_csv = results/tables/stage17t_sf_joint_road_site_scenarios.csv
+AUDIT: summary_sha256 = 882975f2b0cfaf1dd4a06720441ee85605ae7d8058adfd8ec9183a4e7063c9d4
+AUDIT: source_data_modified = False
+
+SOURCE: results/tables/stage17t_sf_joint_road_site_scenarios.csv BYTES: 13331
+COLUMNS: ['joint_case_id', 'road_mask_id', 'site_mask_id', 'road_loss_fraction', 'site_loss_fraction', 'road_seed', 'site_seed', 'physical_segments_removed', 'directed_arcs_removed', 'source_sites_removed', 'reserve_safe', 'physical_only_reserve_breached', 'no_physical_dc_route', 'no_outbound_route', 'reserve_safe_epfl_reference_match', 'observed_mission_success']
+FIRST_ROW: {'joint_case_id': 'ROAD_0000BP_R00__L000_R00', 'road_mask_id': 'ROAD_0000BP_R00', 'site_mask_id': 'L000_R00', 'road_loss_fraction': '0.0000', 'site_loss_fraction': '0.00', 'road_seed': '20261109', 'site_seed': '20261108', 'physical_segments_removed': '0', 'directed_arcs_removed': '0', 'source_sites_removed': '0', 'reserve_safe': '5', 'physical_only_reserve_breached': '96', 'no_physical_dc_route': '0', 'no_outbound_route': '0', 'reserve_safe_epfl_reference_match': '5', 'observed_mission_success': 'NO'}
+
+SF_FIG14_GENERATED: NO - source column contract pending
+SF_FIG15_GENERATED: NO - source column contract pending
+
+SOURCE_DATA_MODIFIED: NO
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END ==========

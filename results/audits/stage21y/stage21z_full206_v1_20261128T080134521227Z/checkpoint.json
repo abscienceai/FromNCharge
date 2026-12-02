@@ -1,0 +1,8 @@
+{
+  "status": "IN_PROGRESS",
+  "completed": 200,
+  "counts": {
+    "UNAVOIDABLE_ALL_VALID_EDGES": 147,
+    "AVOIDABLE_ALL_VALID_EDGES": 53
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "18ab_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+  "18ac_sha256": "5d4c4ac5630dcc6968b6a4f240243f267b77af112129656a683beac9f9d162b5",
+  "berlin_contrasts": 18,
+  "city_specific_figures": 4,
+  "combined_overview_figures": 1,
+  "figures": {
+    "berlin_excess_access_loss": {
+      "pdf": {
+        "bytes": 14535,
+        "path": "results/figures/stage18ad_berlin_excess_access_loss.pdf",
+        "sha256": "452e613d00e2be43612a99b9c856143c9544d9acb04f268cbc54365ac25b387d"
+      },
+      "png": {
+        "bytes": 80225,
+        "path": "results/figures/stage18ad_berlin_excess_access_loss.png",
+        "sha256": "54a29be14cb0dbaa9e5df26d0b53f57d5c15264b84b6ac2c3f72fc862dc26013"
+      },
+      "svg": {
+        "bytes": 44026,
+        "path": "results/figures/stage18ad_berlin_excess_access_loss.svg",
+        "sha256": "b6936a08f033eaa8d9a687f9d8076d2c33dad925a9de58a82c880efcbda5dcac"
+      }
+    },
+    "four_city_overview": {
+      "pdf": {
+        "bytes": 27515,
+        "path": "results/figures/stage18ad_four_city_overview.pdf",
+        "sha256": "97af5df00e6e6d620dc630c4c0cf65e882fad32ee3f00a01e39feaa53180efeb"
+      },
+      "png": {
+        "bytes": 386271,
+        "path": "results/figures/stage18ad_four_city_overview.png",
+        "sha256": "882a347d15c2d33f6347b1b2d845ceae43fc2d47437530b799265ae145c43b96"
+      },
+      "svg": {
+        "bytes": 144405,
+        "path": "results/figures/stage18ad_four_city_overview.svg",
+        "sha256": "de76d8071e7a27ee9b5b9f426d06849697b820c177edfc775bae7ce22a0a51a0"
+      }
+    },
+    "london_refit_effect": {
+      "pdf": {
+        "bytes": 19553,
+        "path": "results/figures/stage18ad_london_refit_effect.pdf",
+        "sha256": "d55cd6b3c11ec2072d38aa309629b4cd2275bd7341a57a6c13c26366f10eac06"
+      },
+      "png": {
+        "bytes": 115715,
+        "path": "results/figures/stage18ad_london_refit_effect.png",
+        "sha256": "962ec094a940a8eb0b67e051be3ad422ab6c76dcf1b2653c7e0797aec8c3d615"
+      },
+      "svg": {
+        "bytes": 50555,
+        "path": "results/figures/stage18ad_london_refit_effect.svg",
+        "sha256": "6a459d97002edead4ea9bcfac73a1c73d84f58fd78e083009a7141a93b33d239"
+      }
+    },
+    "seattle_charge_essential": {
+      "pdf": {
+        "bytes": 14476,
+        "path": "results/figures/stage18ad_seattle_charge_essential.pdf",
+        "sha256": "2ab102212d02d32e35f42cefade8caea535a87412148b57b5e3f0353099a5bba"
+      },
+      "png": {
+        "bytes": 84708,
+        "path": "results/figures/stage18ad_seattle_charge_essential.png",
+        "sha256": "baef9e453632120f6e8abdec58f5138822dfac677048519c204af9e8b0858367"
+      },
+      "svg": {
+        "bytes": 50279,
+        "path": "results/figures/stage18ad_seattle_charge_essential.svg",
+        "sha256": "0e3d17b4080d06fb76f38c6ea83620aa98a42acdb2d8af46265dc2c0ab54b55c"
+      }
+    },
+    "sf_reserve_safe": {
+      "pdf": {
+        "bytes": 18493,
+        "path": "results/figures/stage18ad_sf_reserve_safe.pdf",
+        "sha256": "226f2e23f4f147b0d72fc7478a77e0ac88e3bc319b713fec4dd034cf9d90829b"
+      },
+      "png": {
+        "bytes": 93518,
+        "path": "results/figures/stage18ad_sf_reserve_safe.png",
+        "sha256": "46c65f35106c1efce35cad72c36cd54bf1a561d8f17221e8400732e1919ba927"
+      },
+      "svg": {
+        "bytes": 44387,
+        "path": "results/figures/stage18ad_sf_reserve_safe.svg",
+        "sha256": "9bcd50e3be68f2320a8b835f7529053a7492b825582030e6d8a44f763f545ea2"
+      }
+    }
+  },
+  "limitations": {
+    "berlin_not_incident_level": true,
+    "city_outcomes_pooled": false,
+    "figure_content_visual_peer_review_complete": false,
+    "observed_emergency_vehicle_mission_success": false,
+    "operational_chargers_observed": false,
+    "prior_results_modified": false,
+    "prism_manuscript_modified": false,
+    "simulations_rerun_at_this_stage": false,
+    "statistics_are_descriptive_not_confidence_intervals": true
+  },
+  "london_scenarios": 1056,
+  "seattle_focal_rows": 70,
+  "sf_baseline_road_scenarios": 17,
+  "source_csv_sha256": {
+    "berlin": "70a5990f65d8562add4120c2a1e89324d6da3a229d2e1baf3f1f86c0ba38013a",
+    "london": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+    "seattle": "ac3297975005ecdb26fb1bc732c908c6a8be113c1699d1f2dd8631449920e516",
+    "sf": "882975f2b0cfaf1dd4a06720441ee85605ae7d8058adfd8ec9183a4e7063c9d4"
+  },
+  "stage": "0.18AD",
+  "status": "FOUR_CITY_SEPARATE_ESTIMAND_PUBLICATION_FIGURES_CREATED"
+}

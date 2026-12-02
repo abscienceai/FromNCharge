@@ -1,0 +1,48 @@
+========== FROMNCHARGE 0.16C-D PILOT ==========
+[LIVE] Upstream SHA256 and 33 masks verified
+[LIVE] Pilot mask: corridor_q50__equal164__rep00 | Holdout routes: 3096
+[LIVE] Unreachable: 2 | Detoured >10m: 692
+[LIVE] Loading London graph and SCC labels
+[LIVE] Charger baseline max error m: 0.0005
+[LIVE] Charger routes recomputed; directed arcs removed: 164
+[LIVE] Computing three temporal cohorts
+PHASE: train_jan_jun PAIR_COUNT: 8487
+PHASE: validation_jul_sep PAIR_COUNT: 4897
+PHASE: assessment_oct_dec PAIR_COUNT: 3096
+THREE_PHASE_THRESHOLD_RECONCILIATION: EXACT
+VALIDATION_SELECTED_LAMBDA: 0.0
+TRAIN_VALIDATION_CANDIDATE: {"lambda": 0.0, "train_gain": 4318, "train_worst_station_loss": 52, "validation_gain": 2324, "validation_worst_station_loss": 32, "validation_gross_station_loss": 36, "validation_stations_loss_ge5": 1}
+TRAIN_VALIDATION_CANDIDATE: {"lambda": 0.25, "train_gain": 4315, "train_worst_station_loss": 2, "validation_gain": 2305, "validation_worst_station_loss": 2, "validation_gross_station_loss": 3, "validation_stations_loss_ge5": 0}
+TRAIN_VALIDATION_CANDIDATE: {"lambda": 0.5, "train_gain": 4315, "train_worst_station_loss": 2, "validation_gain": 2305, "validation_worst_station_loss": 2, "validation_gross_station_loss": 3, "validation_stations_loss_ge5": 0}
+TRAIN_VALIDATION_CANDIDATE: {"lambda": 1.0, "train_gain": 4313, "train_worst_station_loss": 0, "validation_gain": 2307, "validation_worst_station_loss": 0, "validation_gross_station_loss": 0, "validation_stations_loss_ge5": 0}
+TRAIN_VALIDATION_CANDIDATE: {"lambda": 2.0, "train_gain": 4313, "train_worst_station_loss": 0, "validation_gain": 2307, "validation_worst_station_loss": 0, "validation_gross_station_loss": 0, "validation_stations_loss_ge5": 0}
+TRAIN_VALIDATION_CANDIDATE: {"lambda": 4.0, "train_gain": 4313, "train_worst_station_loss": 0, "validation_gain": 2307, "validation_worst_station_loss": 0, "validation_gross_station_loss": 0, "validation_stations_loss_ge5": 0}
+TRAIN_VALIDATION_CANDIDATE: {"lambda": 8.0, "train_gain": 4313, "train_worst_station_loss": 0, "validation_gain": 2307, "validation_worst_station_loss": 0, "validation_gross_station_loss": 0, "validation_stations_loss_ge5": 0}
+ALL_LAMBDA_EXPLORATORY_ASSESSMENT: [{"lambda": 0.0, "validation_gain": 2324, "validation_worst_station_loss": 32, "holdout_total_feasible": 1583, "holdout_net_vs_frozen": 6, "holdout_worst_station_loss": 26, "holdout_gross_station_loss": 28, "holdout_stations_loss_ge5": 1, "new_cross_feasible": 0, "selected_by_original_rule": true}, {"lambda": 0.25, "validation_gain": 2305, "validation_worst_station_loss": 2, "holdout_total_feasible": 1578, "holdout_net_vs_frozen": 1, "holdout_worst_station_loss": 2, "holdout_gross_station_loss": 2, "holdout_stations_loss_ge5": 0, "new_cross_feasible": 0, "selected_by_original_rule": false}, {"lambda": 0.5, "validation_gain": 2305, "validation_worst_station_loss": 2, "holdout_total_feasible": 1578, "holdout_net_vs_frozen": 1, "holdout_worst_station_loss": 2, "holdout_gross_station_loss": 2, "holdout_stations_loss_ge5": 0, "new_cross_feasible": 0, "selected_by_original_rule": false}, {"lambda": 1.0, "validation_gain": 2307, "validation_worst_station_loss": 0, "holdout_total_feasible": 1580, "holdout_net_vs_frozen": 3, "holdout_worst_station_loss": 0, "holdout_gross_station_loss": 0, "holdout_stations_loss_ge5": 0, "new_cross_feasible": 0, "selected_by_original_rule": false}, {"lambda": 2.0, "validation_gain": 2307, "validation_worst_station_loss": 0, "holdout_total_feasible": 1580, "holdout_net_vs_frozen": 3, "holdout_worst_station_loss": 0, "holdout_gross_station_loss": 0, "holdout_stations_loss_ge5": 0, "new_cross_feasible": 0, "selected_by_original_rule": false}, {"lambda": 4.0, "validation_gain": 2307, "validation_worst_station_loss": 0, "holdout_total_feasible": 1580, "holdout_net_vs_frozen": 3, "holdout_worst_station_loss": 0, "holdout_gross_station_loss": 0, "holdout_stations_loss_ge5": 0, "new_cross_feasible": 0, "selected_by_original_rule": false}, {"lambda": 8.0, "validation_gain": 2307, "validation_worst_station_loss": 0, "holdout_total_feasible": 1580, "holdout_net_vs_frozen": 3, "holdout_worst_station_loss": 0, "holdout_gross_station_loss": 0, "holdout_stations_loss_ge5": 0, "new_cross_feasible": 0, "selected_by_original_rule": false}]
+EXPLORATORY_HOLDOUT: {"frozen": {"total_feasible": 1577, "net_vs_frozen": 0, "worst_station_net_loss": 0, "gross_station_net_loss": 0, "stations_loss_ge5": 0, "new_cross_feasible": 0}, "refit_jan_jun": {"total_feasible": 1583, "net_vs_frozen": 6, "worst_station_net_loss": 26, "gross_station_net_loss": 28, "stations_loss_ge5": 1, "new_cross_feasible": 0}, "raca_validation_selected": {"total_feasible": 1583, "net_vs_frozen": 6, "worst_station_net_loss": 26, "gross_station_net_loss": 28, "stations_loss_ge5": 1, "new_cross_feasible": 0}}
+[LIVE] Completed site mask: 0.9 rep 1 | scenarios: 1
+
+========== FINAL 0.16C-D PILOT ==========
+STATUS: EQUAL164_SINGLE_MASK_COMPUTED
+MASK_ID: corridor_q50__equal164__rep00
+DIRECTED_ARCS_REMOVED: 164
+SCENARIOS: 1
+STATION_ROWS: 101
+HOLDOUT_PAIRS: 3096
+HOLDOUT_NEWLY_UNREACHABLE: 2
+HOLDOUT_DETOURED_GT10M: 692
+SCENARIO_SHA256: 6800b30c715a5776baeaeee8e5cafc648c54968253bc3535c71fe31a1fb3874e
+STATION_SHA256: 8fef33bf1287a3100570eb11b07dfa1a8bade96ea51e36a6525fba35f537e33f
+BEST_REFIT_MINUS_FROZEN_PP: 0.0323
+WORST_REFIT_MINUS_FROZEN_PP: 0.0323
+AUDIT_SHA256: ff10ac5082864201f2dda664610bae622e81039794acc79a2da1bfdd4ad57c06
+RAW_DATA_MODIFIED: NO
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+FULL_33_MASKS_COMPLETED: NO
+========== REPORT END ==========
+
+STATUS: PASS
+ORIGINAL_SOURCES_MODIFIED: NO
+REPORT: results/audits/stage21p/stage21p_crossmask_corridor_q50__equal164__rep00_20261125T175623847133Z.json
+STAGE21P_CASE_DONE

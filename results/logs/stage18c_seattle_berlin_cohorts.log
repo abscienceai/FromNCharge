@@ -1,0 +1,64 @@
+========== FROMNCHARGE STAGE 0.18C ==========
+
+========== SEATTLE 2025 COHORT ==========
+MONTH: 2025-01 ROWS: 10780
+MONTH: 2025-02 ROWS: 10147
+MONTH: 2025-03 ROWS: 10886
+MONTH: 2025-04 ROWS: 10361
+MONTH: 2025-05 ROWS: 10596
+MONTH: 2025-06 ROWS: 9590
+MONTH: 2025-07 ROWS: 10275
+MONTH: 2025-08 ROWS: 9863
+MONTH: 2025-09 ROWS: 9235
+MONTH: 2025-10 ROWS: 9584
+MONTH: 2025-11 ROWS: 8874
+MONTH: 2025-12 ROWS: 9108
+TRAIN_ROWS: 91733 HOLDOUT_ROWS: 27566
+CALL_CANDIDATE_COUNTS: {'MEDICAL_CALL_CANDIDATE': 83066, 'FIRE_ALARM_CALL_CANDIDATE': 10713, 'OTHER_UNMAPPED_CALL': 13399, 'FIRE_RELATED_CALL_CANDIDATE': 6655, 'TECHNICAL_RESCUE_CALL_CANDIDATE': 2506, 'ROAD_TRAFFIC_CALL_REVIEW': 2960}
+COORDINATE_DIAGNOSTICS: {'BROAD_SEATTLE_ENVELOPE': 119089, 'MISSING_OR_INVALID': 201, 'OUTSIDE_DIAGNOSTIC_ENVELOPE': 9}
+TYPE_CLASSIFICATION_IS_PROVISIONAL: YES
+
+========== BERLIN DAILY/MONTHLY RECONCILIATION ==========
+DAILY_DATA_ROWS: 3225 MONTHLY_DATA_ROWS: 107
+DAILY_DATE_MIN: 2018-01-01 DAILY_DATE_MAX: 2026-11-06
+YEAR_DAY_COVERAGE: {'2018': 365, '2019': 365, '2020': 366, '2021': 365, '2022': 365, '2023': 365, '2024': 366, '2025': 365, '2026': 303}
+YEAR_TOTAL_REPORTED_MISSIONS_FROM_DAILY: {'2018': 465755, '2019': 474736, '2020': 468682, '2021': 492231, '2022': 528921, '2023': 514830, '2024': 534452, '2025': 558721, '2026': 476268}
+RECONCILIATION_STATUS_COUNTS: {'FULL_MONTH_COUNTS_MATCH': 96, 'PARTIAL_DAILY_COVERAGE': 6, 'FULL_MONTH_COUNTS_MISMATCH': 5}
+COUNT_FIELD_MISSING_VALUES: {}
+FIRST_FULL_MONTH_MISMATCHES: [('2026-02', ['mission_count_all', 'mission_count_ems', 'mission_count_ems_critical', 'mission_count_ems_critical_cpr', 'mission_count_fire', 'mission_count_technical_rescue', 'mission_count_rd1', 'mission_count_rd2', 'mission_count_rd3', 'mission_count_rd4', 'mission_count_rd5']), ('2026-03', ['mission_count_all', 'mission_count_ems', 'mission_count_ems_critical', 'mission_count_ems_critical_cpr', 'mission_count_fire', 'mission_count_technical_rescue', 'mission_count_rd1', 'mission_count_rd2', 'mission_count_rd3', 'mission_count_rd4', 'mission_count_rd5']), ('2026-05', ['mission_count_all', 'mission_count_ems', 'mission_count_ems_critical', 'mission_count_ems_critical_cpr', 'mission_count_fire', 'mission_count_technical_rescue', 'mission_count_rd1', 'mission_count_rd2', 'mission_count_rd3', 'mission_count_rd4', 'mission_count_rd5']), ('2026-09', ['mission_count_all', 'mission_count_ems', 'mission_count_ems_critical', 'mission_count_ems_critical_cpr', 'mission_count_fire', 'mission_count_technical_rescue', 'mission_count_rd1', 'mission_count_rd2', 'mission_count_rd3', 'mission_count_rd4', 'mission_count_rd5']), ('2026-10', ['mission_count_all', 'mission_count_ems', 'mission_count_ems_critical', 'mission_count_ems_critical_cpr', 'mission_count_fire', 'mission_count_technical_rescue', 'mission_count_rd1', 'mission_count_rd2', 'mission_count_rd3', 'mission_count_rd4', 'mission_count_rd5'])]
+BERLIN_INDIVIDUAL_MISSION_ROUTES_PRESENT_IN_SOURCES: NO
+
+========== GRAPH AND ORIGIN GATE ==========
+GRAPH: SEATTLE
+TABLE: road_nodes COLUMNS: ['osm_id', 'lon', 'lat'] SAMPLE: [29445653, -122.3196898, 47.64248]
+TABLE: road_edges COLUMNS: ['edge_id', 'osm_way_id', 'segment_index', 'from_node', 'to_node', 'length_m', 'highway', 'oneway_tag', 'maxspeed_tag', 'bridge_tag', 'tunnel_tag'] SAMPLE: [1, 4634293, 1, 335444348, 4240314157, 6.059082639688019, 'motorway', 'yes', '40 mph', '', '']
+TABLE: node_rtree COLUMNS: ['osm_id', 'min_lon', 'max_lon', 'min_lat', 'max_lat'] SAMPLE: [1743212429, -122.69859313964844, -122.69857788085938, 47.20404052734375, 47.20404815673828]
+GRAPH: BERLIN
+TABLE: road_nodes COLUMNS: ['osm_id', 'lon', 'lat'] SAMPLE: [172539, 13.335496, 52.5652095]
+TABLE: road_edges COLUMNS: ['edge_id', 'osm_way_id', 'segment_index', 'from_node', 'to_node', 'length_m', 'highway', 'oneway_tag', 'maxspeed_tag', 'bridge_tag', 'tunnel_tag'] SAMPLE: [1, 4045150, 1, 6376074932, 262146912, 3.333676801925535, 'residential', '', '50', '', '']
+TABLE: node_rtree COLUMNS: ['osm_id', 'min_lon', 'max_lon', 'min_lat', 'max_lat'] SAMPLE: [27396789, 13.131133079528809, 13.131134986877441, 52.382080078125, 52.38208770751953]
+SEATTLE_STATION_FILE_CANDIDATES: ['data/raw/charging/seattle/afdc_station_snapshot.json']
+SEATTLE_VERIFIED_HISTORICAL_DEPARTURE_STATIONS: NO
+GRAPH_SHORTEST_PATH_SIMULATED: NO
+
+========== FINAL 0.18C ==========
+STATUS: SEATTLE_CANDIDATE_COHORT_BERLIN_AGGREGATES_AUDITED
+SEATTLE_ROWS: 119299
+SEATTLE_TRAIN: 91733
+SEATTLE_HOLDOUT: 27566
+SEATTLE_VALID_REGIONAL_COORDINATES: 119089
+SEATTLE_STATION_FILE_CANDIDATES: 1
+BERLIN_DAILY_ROWS: 3225
+BERLIN_MONTHLY_ROWS: 107
+BERLIN_RECONCILIATION: {'FULL_MONTH_COUNTS_MATCH': 96, 'PARTIAL_DAILY_COVERAGE': 6, 'FULL_MONTH_COUNTS_MISMATCH': 5}
+SEATTLE_CSV_STATUS: CREATED
+BERLIN_CSV_STATUS: CREATED
+AUDIT_STATUS: CREATED
+SEATTLE_CSV_SHA256: 2673d420104f337e8c8185f9981564711d684f34c7629888e2247cae35da1ebf
+BERLIN_CSV_SHA256: ce3c00b5603923082b79cd7e32a2ec9582acc07045cefd621b6766422876e9df
+AUDIT_SHA256: 593d50335515e3e5f43567546633e2cd0eb0251cfb3e6a0b3195ad9349a89fbe
+RAW_DATA_MODIFIED: NO
+PRIOR_RESULTS_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+NEW_SIMULATION_PERFORMED: NO
+========== REPORT END ==========

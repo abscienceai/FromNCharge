@@ -1,0 +1,42 @@
+{
+  "stage": "0.15H",
+  "status": "STATION_CLUSTER_PAIRED_BOOTSTRAP_COMPLETED",
+  "created_utc": "2026-11-08T04:59:54.960359+00:00",
+  "stations": 101,
+  "holdout_pairs": 3096,
+  "input_scenarios": 640,
+  "weighted_stage15e_reproductions": 640,
+  "strict_stage15g_reproductions": 640,
+  "stage15d_baseline_checks": 40,
+  "station_outcome_rows": 64640,
+  "paired_contrasts": 32,
+  "bootstrap_replications": 2000,
+  "bootstrap_seed": 20261108,
+  "station_cluster_count": 101,
+  "quantile_interval": [
+    0.025,
+    0.975
+  ],
+  "fixed_loss_mask_repetitions_at_90pct": 3,
+  "effect_aggregation_across_fixed_masks": "paired mean, not pooled mask samples",
+  "source_stage15e_sha256": "0829696bf7b0e7aea68fe669fb0d0cdcdd5bee6c0bb8fdb35dd46bddd168576f",
+  "source_stage15g_sha256": "68f27f21acc5b54cd0e59a9d3c258f60c4003442cd440d2fe1d3398a131ef125",
+  "station_csv": "results/tables/stage15h_station_level_coupled_outcomes.csv",
+  "station_sha256": "4baa68f080a6a39de7ec154eb295a1552bedfb400b8f88c757bc7a5af03c0f65",
+  "contrasts_csv": "results/tables/stage15h_station_cluster_bootstrap.csv",
+  "contrasts_sha256": "cb8501213e7272ddb2b08eef99699339f989f9d3519e23b944a93b9a06de614f",
+  "original_road_distance_error_m": 0.0004999984485039022,
+  "caveats": [
+    "Station-bootstrap intervals describe station resampling conditional on the scenario model and fixed outage masks.",
+    "These are not 95% confidence intervals for actual London infrastructure reliability.",
+    "One incident can be represented by multiple stations, so dependence across stations remains unaddressed.",
+    "Three outage masks do not support outage-distribution confidence intervals.",
+    "Station-incident pairs are not independent real EV deployments.",
+    "Charger sites are unverified 2026 road-node proxies, matched with 2025 dispatches.",
+    "Vehicle parameters, road closures, charging slots, power and efficiency are assumptions.",
+    "Strict lexicographic assignment is optimized on train only; holdout is evaluation only."
+  ],
+  "raw_files_modified": false,
+  "previous_results_modified": false,
+  "manuscript_modified": false
+}

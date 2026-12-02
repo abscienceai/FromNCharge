@@ -1,0 +1,81 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'numpy'
+Collecting numpy<3,>=1.26
+  Downloading numpy-2.5.4-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (6.6 kB)
+Collecting scipy==1.15.3
+  Downloading scipy-1.15.3-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (61 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.0/62.0 kB 891.2 kB/s eta 0:00:00
+Collecting numpy<3,>=1.26
+  Downloading numpy-2.4.6-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (6.6 kB)
+Downloading scipy-1.15.3-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (35.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.2/35.2 MB 9.5 MB/s eta 0:00:00
+Downloading numpy-2.4.6-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 14.3 MB/s eta 0:00:00
+Installing collected packages: numpy, scipy
+Successfully installed numpy-2.4.6 scipy-1.15.3
+[london] Component audit: 1,035,917 nodes, 1,977,740 edges
+Traceback (most recent call last):
+  File "/home/msoylu/alper/FromNCharge/src/cities/stage10c_graphs.py", line 815, in <module>
+    main()
+  File "/home/msoylu/alper/FromNCharge/src/cities/stage10c_graphs.py", line 805, in main
+    save_part(args.city, args.task, result)
+  File "/home/msoylu/alper/FromNCharge/src/cities/stage10c_graphs.py", line 715, in save_part
+    json.dumps(
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable
+[berlin] Building preliminary graph...
+[berlin] Scanned 500,000 ways; selected 42,281; edges 375,793; elapsed 2s
+[berlin] Scanned 1,000,000 ways; selected 109,885; edges 733,710; elapsed 4s
+[berlin] Building spatial indexes...
+[berlin] build: BUILT
+[berlin] Component audit: 529,618 nodes, 1,011,184 edges
+[berlin] quality: COMPONENTS_AUDITED
+[seattle] Building preliminary graph...
+[seattle] Scanned 500,000 ways; selected 86,186; edges 1,441,344; elapsed 7s
+[seattle] Scanned 1,000,000 ways; selected 145,061; edges 2,027,075; elapsed 11s
+[seattle] Scanned 1,500,000 ways; selected 195,601; edges 2,360,280; elapsed 13s
+[seattle] Scanned 2,000,000 ways; selected 231,051; edges 2,741,378; elapsed 15s
+[seattle] Scanned 2,500,000 ways; selected 262,239; edges 3,089,158; elapsed 17s
+[seattle] Scanned 3,000,000 ways; selected 279,685; edges 3,275,586; elapsed 19s
+[seattle] Scanned 3,500,000 ways; selected 293,244; edges 3,367,344; elapsed 20s
+[seattle] Scanned 4,000,000 ways; selected 300,163; edges 3,413,994; elapsed 21s
+[seattle] Scanned 4,500,000 ways; selected 308,141; edges 3,484,438; elapsed 22s
+[seattle] Scanned 5,000,000 ways; selected 325,452; edges 3,598,165; elapsed 24s
+[seattle] Building spatial indexes...
+[seattle] build: BUILT
+[seattle] Component audit: 1,801,984 nodes, 3,605,778 edges
+[seattle] quality: COMPONENTS_AUDITED
+[san_francisco] Building preliminary graph...
+[san_francisco] Scanned 500,000 ways; selected 61,704; edges 975,124; elapsed 9s
+[san_francisco] Scanned 1,000,000 ways; selected 63,222; edges 994,053; elapsed 10s
+[san_francisco] Scanned 1,500,000 ways; selected 73,964; edges 1,120,744; elapsed 12s
+[san_francisco] Scanned 2,000,000 ways; selected 96,380; edges 1,372,278; elapsed 14s
+[san_francisco] Scanned 2,500,000 ways; selected 129,168; edges 1,570,212; elapsed 16s
+[san_francisco] Scanned 3,000,000 ways; selected 163,833; edges 1,813,846; elapsed 18s
+[san_francisco] Scanned 3,500,000 ways; selected 209,445; edges 2,104,400; elapsed 20s
+[san_francisco] Scanned 4,000,000 ways; selected 235,415; edges 2,287,568; elapsed 23s
+[san_francisco] Scanned 4,500,000 ways; selected 245,690; edges 2,386,943; elapsed 24s
+[san_francisco] Scanned 5,000,000 ways; selected 257,118; edges 2,480,649; elapsed 26s
+[san_francisco] Scanned 5,500,000 ways; selected 263,521; edges 2,516,132; elapsed 27s
+[san_francisco] Scanned 6,000,000 ways; selected 282,880; edges 2,606,524; elapsed 29s
+[san_francisco] Scanned 6,500,000 ways; selected 289,254; edges 2,646,233; elapsed 30s
+[san_francisco] Scanned 7,000,000 ways; selected 294,494; edges 2,681,192; elapsed 31s
+[san_francisco] Building spatial indexes...
+[san_francisco] build: BUILT
+[san_francisco] Component audit: 1,443,008 nodes, 2,754,490 edges
+[san_francisco] quality: COMPONENTS_AUDITED

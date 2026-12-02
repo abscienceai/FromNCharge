@@ -1,0 +1,215 @@
+========== FROMNCHARGE STAGE 0.19J ==========
+DATASET: EVENT_RETURN PATH: results/tables/stage18r_seattle_dc_to_station_directed_returns.csv
+SCHEMA: EVENT_RETURN ["road_mask_id", "station_proxy_number", "dc_source_id", "dc_to_station_directed_m", "dc_to_station_reachable", "actual_dispatch_or_charger_status_observed"]
+ROWS: EVENT_RETURN 33957 COMPLETE: True
+ROW_EXAMPLE: EVENT_RETURN {"road_mask_id": "ROAD_0000BP_R00", "station_proxy_number": "2", "dc_source_id": "AFDC:102489", "dc_to_station_directed_m": "34071.700509", "dc_to_station_reachable": "YES", "actual_dispatch_or_charger_status_observed": "NO"}
+ROW_EXAMPLE: EVENT_RETURN {"road_mask_id": "ROAD_0000BP_R00", "station_proxy_number": "2", "dc_source_id": "AFDC:104285", "dc_to_station_directed_m": "17522.925163", "dc_to_station_reachable": "YES", "actual_dispatch_or_charger_status_observed": "NO"}
+DATASET: SCENARIO_SUMMARY PATH: results/tables/stage18r_seattle_measured_window_completion_summary.csv
+SCHEMA: SCENARIO_SUMMARY ["road_mask_id", "site_mask_id", "profile", "initial_soc_fraction", "scene_dwell_min", "temporal_split", "events", "dc_topology_opportunities", "reserve_safe_dc_arrivals", "return_leg_reachable_with_capacity", "dc_stops_requiring_charge", "dc_stops_not_requiring_charge", "direct_nocharge_reserve_safe", "one_15min_session_p10_completion", "one_15min_session_p50_completion", "one_15min_session_p90_completion", "direct_or_one_15min_p50_completion", "mean_completion_count_across_447_session_medians", "needed_battery_kwh_median_given_charge_required", "accepted_measured_epfl_sessions", "eta_battery_from_meter_ac_assumed", "charger_live_compatibility_observed", "real_emergency_ev_mission_observed"]
+ROWS: SCENARIO_SUMMARY 8568 COMPLETE: True
+ROW_EXAMPLE: SCENARIO_SUMMARY {"road_mask_id": "ROAD_0000BP_R00", "site_mask_id": "L000_R00", "profile": "scenario_M", "initial_soc_fraction": "0.100000", "scene_dwell_min": "30", "temporal_split": "all", "events": "1024", "dc_topology_opportunities": "1024", "reserve_safe_dc_arrivals": "0", "return_leg_reachable_with_capacity": "0", "dc_stops_requiring_charge": "0", "dc_stops_not_requiring_charge": "0", "direct_nocharge_reserve_safe": "0", "one_15min_session_p10_completion": "0", "one_15min_session_p50_completion": "0", "one_15min_session_p90_completion": "0", "direct_or_one_15min_p50_completion": "0", "mean_completion_count_across_447_session_medians": "0.000000", "needed_battery_kwh_median_given_charge_required": "", "accepted_measured_epfl_sessions": "447", "eta_battery_from_meter_ac_assumed": "0.9", "charger_live_compatibility_observed": "NO", "real_emergency_ev_mission_observed": "NO"}
+ROW_EXAMPLE: SCENARIO_SUMMARY {"road_mask_id": "ROAD_0000BP_R00", "site_mask_id": "L000_R00", "profile": "scenario_M", "initial_soc_fraction": "0.100000", "scene_dwell_min": "30", "temporal_split": "train", "events": "512", "dc_topology_opportunities": "512", "reserve_safe_dc_arrivals": "0", "return_leg_reachable_with_capacity": "0", "dc_stops_requiring_charge": "0", "dc_stops_not_requiring_charge": "0", "direct_nocharge_reserve_safe": "0", "one_15min_session_p10_completion": "0", "one_15min_session_p50_completion": "0", "one_15min_session_p90_completion": "0", "direct_or_one_15min_p50_completion": "0", "mean_completion_count_across_447_session_medians": "0.000000", "needed_battery_kwh_median_given_charge_required": "", "accepted_measured_epfl_sessions": "447", "eta_battery_from_meter_ac_assumed": "0.9", "charger_live_compatibility_observed": "NO", "real_emergency_ev_mission_observed": "NO"}
+DATASET: MEASURED_SESSIONS PATH: results/tables/stage18r_epfl_session_median_15min_energy.csv
+SCHEMA: MEASURED_SESSIONS ["connector", "observed_session_id", "official_session_id", "accepted_15min_windows", "session_median_ac_input_kwh", "session_median_modelled_battery_kwh_eta90", "source_is_measured_ccs_not_seattle_ev"]
+ROWS: MEASURED_SESSIONS 447 COMPLETE: True
+ROW_EXAMPLE: MEASURED_SESSIONS {"connector": "CCS1", "observed_session_id": "10", "official_session_id": "10", "accepted_15min_windows": "1", "session_median_ac_input_kwh": "8.595000", "session_median_modelled_battery_kwh_eta90": "7.735500", "source_is_measured_ccs_not_seattle_ev": "YES"}
+ROW_EXAMPLE: MEASURED_SESSIONS {"connector": "CCS1", "observed_session_id": "1001", "official_session_id": "1001", "accepted_15min_windows": "1", "session_median_ac_input_kwh": "10.496000", "session_median_modelled_battery_kwh_eta90": "9.446400", "source_is_measured_ccs_not_seattle_ev": "YES"}
+ENGINE_RELEVANT_SOURCE_LINES: 47
+ENGINE_L0003: 
+ENGINE_L0004: Counterfactual completion under measured EPFL session-median AC inputs,
+ENGINE_L0005: assumed eta=0.90, 50-kW gate, 15-min charger dwell, and fixed Seattle
+ENGINE_L0006: station/nearest-available-DC choices. Not observed Seattle charging.
+ENGINE_L0007: """
+ENGINE_L0008: import csv
+ENGINE_L0009: import gc
+ENGINE_L0010: import hashlib
+ENGINE_L0035: Q = T / 'stage18q_epfl_measured_15min_coverage_audit.json'
+ENGINE_L0036: HELPER = ROOT / 'src/simulation/stage18l_seattle_road_disruption.py'
+ENGINE_L0037: SESS = T / 'stage18r_epfl_session_median_15min_energy.csv'
+ENGINE_L0038: GEO = T / 'stage18r_seattle_dc_to_station_directed_returns.csv'
+ENGINE_L0039: SUMMARY = T / 'stage18r_seattle_measured_window_completion_summary.csv'
+ENGINE_L0040: AUDIT = T / 'stage18r_seattle_measured_window_completion_audit.json'
+ENGINE_L0041: 
+ENGINE_L0042: STATUS = {
+ENGINE_L0271:                     row['official_session_id'],
+ENGINE_L0272:                 'accepted_15min_windows': len(v),
+ENGINE_L0273:                 'session_median_ac_input_kwh':
+ENGINE_L0274:                     val(np.median(v)),
+ENGINE_L0275:                 'session_median_modelled_battery_kwh_eta90':
+ENGINE_L0276:                     val(ETA * np.median(v)),
+ENGINE_L0277:                 'source_is_measured_ccs_not_seattle_ev':
+ENGINE_L0278:                     'YES',
+ENGINE_L0279:             })
+ENGINE_L0282:         np.array([
+ENGINE_L0283:             float(
+ENGINE_L0284:                 r['session_median_modelled_battery_kwh_eta90']
+ENGINE_L0285:             )
+ENGINE_L0286:             for r in session_rows
+ENGINE_L0287:         ])
+ENGINE_L0288:     )
+ENGINE_L0295: 
+ENGINE_L0296:     print(
+ENGINE_L0297:         'EPFL_SESSION_MEDIAN_15MIN_ENVELOPES:',
+ENGINE_L0298:         len(session_rows),
+ENGINE_L0299:         'WINDOWS:', n_windows,
+ENGINE_L0300:         'ETA90_KWH_P10_P50_P90:',
+ENGINE_L0301:         val(p10), val(p50), val(p90),
+ENGINE_L0330:     site_info = {
+ENGINE_L0331:         r['source_id']:
+ENGINE_L0332:             int(r['nearest_osm_node_id'])
+ENGINE_L0333:         for r in csv_lines(
+ENGINE_L0334:             checked(
+ENGINE_L0335:                 ROOT / j['eligible_dc_site_csv'],
+ENGINE_L0336:                 j['eligible_dc_site_csv_sha256']
+ENGINE_L0438:     )
+ENGINE_L0439: 
+ENGINE_L0440:     # Load previously audited incident-to-nearest-DC decisions.
+ENGINE_L0441:     events_by_road = defaultdict(
+ENGINE_L0442:         lambda: defaultdict(list)
+ENGINE_L0443:     )
+ENGINE_L0444: 
+ENGINE_L0480:                 float(r['initial_soc_fraction']), 6
+ENGINE_L0481:             ),
+ENGINE_L0482:             int(r['scene_dwell_minutes']),
+ENGINE_L0483:             r['temporal_split']
+ENGINE_L0484:         )
+ENGINE_L0485: 
+ENGINE_L0486:         if key in ref_summary:
+ENGINE_L0507:         (p, float(soc), int(dw))
+ENGINE_L0508:         for p in ('scenario_M', 'scenario_H')
+ENGINE_L0509:         for dw in sorted(h['dwell_minutes_grid'])
+ENGINE_L0510:         for soc in sorted(h['soc_grid'])
+ENGINE_L0511:     ]
+ENGINE_L0512: 
+ENGINE_L0513:     if len(grid) != 24:
+ENGINE_L0603:                 or len({
+ENGINE_L0604:                     x['incident_number']
+ENGINE_L0605:                     for x in event_list
+ENGINE_L0606:                 }) != 1024
+ENGINE_L0607:             ):
+ENGINE_L0608:                 raise RuntimeError(
+ENGINE_L0609:                     'Incomplete joint cohort: '
+ENGINE_L0613:             splits_array = np.array([
+ENGINE_L0614:                 r['temporal_split']
+ENGINE_L0615:                 for r in event_list
+ENGINE_L0616:             ])
+ENGINE_L0617: 
+ENGINE_L0618:             if Counter(splits_array) != Counter({
+ENGINE_L0619:                 'train': 512,
+ENGINE_L0626:             eligible_dc = np.array([
+ENGINE_L0627:                 r['postincident_dc_opportunity'] == 'YES'
+ENGINE_L0628:                 for r in event_list
+ENGINE_L0629:             ], dtype=bool)
+ENGINE_L0630: 
+ENGINE_L0631:             forward_m = np.full(
+ENGINE_L0632:                 1024, np.inf, dtype=np.float64
+ENGINE_L0641:             )
+ENGINE_L0642: 
+ENGINE_L0643:             for ix, evt in enumerate(event_list):
+ENGINE_L0644:                 if evt['direct_nocharge_roundtrip_m']:
+ENGINE_L0645:                     direct_m[ix] = float(
+ENGINE_L0646:                         evt['direct_nocharge_roundtrip_m']
+ENGINE_L0647:                     )
+ENGINE_L0648: 
+ENGINE_L0649:                 if not eligible_dc[ix]:
+ENGINE_L0650:                     if evt['nearest_eligible_dc_source_id']:
+ENGINE_L0651:                         raise RuntimeError(
+ENGINE_L0652:                             'Unreachable event assigned DC source'
+ENGINE_L0653:                         )
+ENGINE_L0654:                     continue
+ENGINE_L0659: 
+ENGINE_L0660:                 dc = evt[
+ENGINE_L0661:                     'nearest_eligible_dc_source_id'
+ENGINE_L0662:                 ]
+ENGINE_L0663: 
+ENGINE_L0664:                 if (
+ENGINE_L0665:                     s not in station_number_idx
+ENGINE_L0687:                     )
+ENGINE_L0688: 
+ENGINE_L0689:             for profile, soc, dwell in grid:
+ENGINE_L0690:                 cfg = h['profiles'][profile]
+ENGINE_L0691: 
+ENGINE_L0692:                 cap = float(
+ENGINE_L0693:                     cfg['battery_kwh']
+ENGINE_L0704:                 aux = (
+ENGINE_L0705:                     float(cfg['scene_aux_kw'])
+ENGINE_L0706:                     * dwell / 60.0
+ENGINE_L0707:                 )
+ENGINE_L0708: 
+ENGINE_L0709:                 initial = cap * soc
+ENGINE_L0710: 
+ENGINE_L0755:                 )
+ENGINE_L0756: 
+ENGINE_L0757:                 nocharge_via_dc = (
+ENGINE_L0758:                     capacity_ok
+ENGINE_L0759:                     & ~need_charge
+ENGINE_L0760:                 )
+ENGINE_L0761: 
+ENGINE_L0809:                         profile,
+ENGINE_L0810:                         round(soc, 6),
+ENGINE_L0811:                         dwell,
+ENGINE_L0812:                         split
+ENGINE_L0813:                     )
+ENGINE_L0814: 
+ENGINE_L0815:                     ref = ref_summary.get(key)
+ENGINE_L0826:                     if accepted != int(
+ENGINE_L0827:                         ref[
+ENGINE_L0828:                             'dc_arrival_reserve_safe_events'
+ENGINE_L0829:                         ]
+ENGINE_L0830:                     ):
+ENGINE_L0831:                         raise RuntimeError(
+ENGINE_L0832:                             '0.18M DC arrival replay mismatch: '
+ENGINE_L0838:                     ) != int(
+ENGINE_L0839:                         ref[
+ENGINE_L0840:                             'direct_nocharge_reserve_safe_events'
+ENGINE_L0841:                         ]
+ENGINE_L0842:                     ):
+ENGINE_L0843:                         raise RuntimeError(
+ENGINE_L0844:                             '0.18L no-charge replay mismatch: '
+ENGINE_L0858:                         'initial_soc_fraction':
+ENGINE_L0859:                             f'{soc:.6f}',
+ENGINE_L0860:                         'scene_dwell_min': dwell,
+ENGINE_L0861:                         'temporal_split': split,
+ENGINE_L0862:                         'events': len(ids),
+ENGINE_L0863:                         'dc_topology_opportunities':
+ENGINE_L0864:                             int(eligible_dc[ids].sum()),
+ENGINE_L0865:                         'reserve_safe_dc_arrivals':
+ENGINE_L0866:                             accepted,
+ENGINE_L0867:                         'return_leg_reachable_with_capacity':
+ENGINE_L0868:                             int(capacity_ok[ids].sum()),
+ENGINE_L0869:                         'dc_stops_requiring_charge':
+ENGINE_L0870:                             int(need_charge[ids].sum()),
+ENGINE_L0871:                         'dc_stops_not_requiring_charge':
+ENGINE_L0872:                             int(nocharge_via_dc[ids].sum()),
+ENGINE_L0873:                         'direct_nocharge_reserve_safe':
+ENGINE_L0874:                             int(direct_safe[ids].sum()),
+ENGINE_L0875:                         'one_15min_session_p10_completion':
+ENGINE_L0876:                             int(completion['p10'][ids].sum()),
+ENGINE_L0877:                         'one_15min_session_p50_completion':
+ENGINE_L0886:                                 )[ids].sum()
+ENGINE_L0887:                             ),
+ENGINE_L0888:                         'mean_completion_count_across_447_session_medians':
+ENGINE_L0889:                             val(
+ENGINE_L0890:                                 float(
+ENGINE_L0891:                                     eligible_session_counts[ids].sum()
+ENGINE_L0892:                                 ) / len(session_battery)
+ENGINE_L0893:                             ),
+ENGINE_L0894:                         'needed_battery_kwh_median_given_charge_required':
+ENGINE_L0895:                             val(np.median(vals))
+ENGINE_L0896:                             if len(vals)
+ENGINE_L0897:                             else '',
+ENGINE_L0898:                         'accepted_measured_epfl_sessions':
+ENGINE_L0967:                 r['profile'],
+ENGINE_L0968:                 float(r['initial_soc_fraction']),
+ENGINE_L0969:                 r['scene_dwell_min']
+ENGINE_L0970:             ) in (
+ENGINE_L0971:                 ('scenario_M', .20, 90),
+ENGINE_L0972:                 ('scenario_H', .25, 90)
+ADDITIONAL_EVENT_RELATED_CSVS: [{"path": "results/tables/stage18ai_eta080_epfl_session_median_15min_energy.csv", "size_bytes": 17034}, {"path": "results/tables/stage18ai_eta080_seattle_dc_to_station_directed_returns.csv", "size_bytes": 1716648}, {"path": "results/tables/stage18ai_eta090_epfl_session_median_15min_energy.csv", "size_bytes": 17067}, {"path": "results/tables/stage18ai_eta090_seattle_dc_to_station_directed_returns.csv", "size_bytes": 1716648}, {"path": "results/tables/stage18ai_eta095_epfl_session_median_15min_energy.csv", "size_bytes": 17098}, {"path": "results/tables/stage18ai_eta095_seattle_dc_to_station_directed_returns.csv", "size_bytes": 1716648}, {"path": "results/tables/stage18aq_london_port_weighted_routes.csv", "size_bytes": 9747}, {"path": "results/tables/stage18h_seattle_energy_event_scenarios.csv", "size_bytes": 5526301}, {"path": "results/tables/stage18h_seattle_energy_scenario_summary.csv", "size_bytes": 3704}, {"path": "results/tables/stage18l_seattle_mask_incident_route_summary.csv", "size_bytes": 917296}, {"path": "results/tables/stage18l_seattle_mask_station_incident_routes.csv", "size_bytes": 19663953}, {"path": "results/tables/stage18l_seattle_road_energy_scenarios.csv", "size_bytes": 38514}, {"path": "results/tables/stage18m_seattle_joint_dc_event_opportunity.csv", "size_bytes": 13618739}, {"path": "results/tables/stage18r_epfl_session_median_15min_energy.csv", "size_bytes": 17067}, {"path": "results/tables/stage18r_seattle_dc_to_station_directed_returns.csv", "size_bytes": 1716648}, {"path": "results/tables/stage18s_seattle_charge_essential_focus_summary.csv", "size_bytes": 7810}]
+========== FINAL STAGE 0.19J ==========
+STATUS: REAL_MISSION_REPLAY_SOURCE_CONTRACT_INVENTORIED
+AUDIT: CREATED SHA256: dc628c104d2a74d3597516232868a57f3fc9ed1522ebdba26aea89f752ca83bb
+MISSION_LEVEL_FALSE_SAFE_ANALYSIS_COMPLETED: NO
+RAW_DATA_MODIFIED: NO
+MANUSCRIPT_MODIFIED: NO
+========== REPORT END =========

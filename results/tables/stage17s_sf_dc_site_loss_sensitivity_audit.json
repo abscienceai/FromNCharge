@@ -1,0 +1,103 @@
+{
+  "stage": "0.17S",
+  "status": "SF_RANDOM_DC_SITE_LOSS_ALTERNATIVE_REROUTING_AUDITED",
+  "project_root": "/home/msoylu/alper/FromNCharge",
+  "generated_utc": "2026-11-08T21:11:02.447725+00:00",
+  "baseline_replay_101_exact": true,
+  "stage17p_audit_sha256": "12a639539edd2ce689568411c332bef17fbe702b63c43edace148be1f2250088",
+  "stage17r2_audit_sha256": "e990815e4ff7041f1226dcd75b863ecf919aba34117f157caf2b1e8c1d50a7bc",
+  "stage17q_audit_sha256": "fbae69223baea343fcaf3f9b98d6d3e0b0aaee95fc25d3aa228da13726adb850",
+  "stage17l_audit_sha256": "378dd0c4a2061ea4a32337479c7546fc225e1e3b11d2a6068620364d2a093784",
+  "stage17m_audit_sha256": "b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50",
+  "stage17i_audit_sha256": "233d8a64015216b1f86cc615325049cfe9ab61b88765ad3c38bf4afe6cd643b3",
+  "charger_snap_sha256": "34b7216a14ec8e1f623be8e401d1906336a5df7edb1d13cbb3eaed61cb7b385e",
+  "strict_dc_proxy_rows": 274,
+  "strict_dc_proxy_unique_nodes": 243,
+  "outage_site_count": 274,
+  "outage_unit": "unique_source_id",
+  "loss_fractions": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    1
+  ],
+  "replicates_per_interior_fraction": 32,
+  "scenario_count": 162,
+  "incident_count": 101,
+  "event_scenario_rows": 16362,
+  "by_loss": {
+    "0.00": {
+      "masks": 1,
+      "reserve_safe_mean": 5.0,
+      "reserve_safe_min": 5,
+      "reserve_safe_max": 5,
+      "physical_only_mean": 96.0,
+      "no_physical_route_mean": 0.0
+    },
+    "0.10": {
+      "masks": 32,
+      "reserve_safe_mean": 4.875,
+      "reserve_safe_min": 3,
+      "reserve_safe_max": 5,
+      "physical_only_mean": 96.125,
+      "no_physical_route_mean": 0.0
+    },
+    "0.25": {
+      "masks": 32,
+      "reserve_safe_mean": 4.2188,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 5,
+      "physical_only_mean": 96.7812,
+      "no_physical_route_mean": 0.0
+    },
+    "0.50": {
+      "masks": 32,
+      "reserve_safe_mean": 3.5938,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 5,
+      "physical_only_mean": 97.4062,
+      "no_physical_route_mean": 0.0
+    },
+    "0.75": {
+      "masks": 32,
+      "reserve_safe_mean": 1.75,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 5,
+      "physical_only_mean": 99.25,
+      "no_physical_route_mean": 0.0
+    },
+    "0.90": {
+      "masks": 32,
+      "reserve_safe_mean": 0.6562,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 5,
+      "physical_only_mean": 100.3438,
+      "no_physical_route_mean": 0.0
+    },
+    "1.00": {
+      "masks": 1,
+      "reserve_safe_mean": 0.0,
+      "reserve_safe_min": 0,
+      "reserve_safe_max": 0,
+      "physical_only_mean": 0.0,
+      "no_physical_route_mean": 101.0
+    }
+  },
+  "incident_scenario_csv": "results/tables/stage17s_sf_site_loss_event_outcomes.csv",
+  "incident_scenario_sha256": "1ef75c5364e45ecb279d68f99cbfc1512595da668da2c2e94b7da79f1606f2fb",
+  "summary_csv": "results/tables/stage17s_sf_site_loss_scenarios.csv",
+  "summary_sha256": "401da2a4f3d6c406a516af6263e2b3258f770d7133eaf15f6a0d212f500be40a",
+  "road_edges_removed": 0,
+  "random_site_loss_not_observed_cascading": true,
+  "empirical_reference_not_site_specific": true,
+  "real_time_availability_verified": false,
+  "vehicle_compatibility_verified": false,
+  "historical_departures_observed": false,
+  "observed_ev_mission_success": false,
+  "raw_data_modified": false,
+  "previous_results_modified": false,
+  "prism_modified": false
+}

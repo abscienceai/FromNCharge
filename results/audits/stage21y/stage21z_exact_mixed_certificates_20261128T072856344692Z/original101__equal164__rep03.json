@@ -1,0 +1,8 @@
+{
+  "classification": "ALREADY_NONMIXED",
+  "baseline_mixed": false,
+  "baseline_worst": 0,
+  "tests": {},
+  "mask": "original101__equal164__rep03",
+  "input_sha256": "ba4c4d3198996d3a91776548102d0a34d5002e3afc82e7685a76e3479625b015"
+}

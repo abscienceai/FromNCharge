@@ -1,0 +1,2905 @@
+{
+  "status": "PASS",
+  "source_sha256": {
+    "risk": "c9b6235c830b14b75ebc177a3bfe7313f6e442ceb1eb991fa24a30324e9a119d",
+    "scenario": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0",
+    "stage21h": "eaef2f91c23bd73e1cd60319e50aae30fb2403689784bbc026ef4ecd6c78d297",
+    "stage21x": "b7ac2792146740a4d47cb78c0e1a795af1c27ca07cb4b7719288943eaf3d1cfe",
+    "stage16d": "129c196de6bc0dd8c3101f6bb745746ca6dff62230fedb6326bbf97534360fc8",
+    "export": "a4536d33b9de6c30772dd01c2f890a2b6c007e2e3c0f8e3c5d2d761cdcf44991"
+  },
+  "total_mixed": 206,
+  "previous_24_allvalid_reused": true,
+  "holdout_oracle_ex_post": true,
+  "matched_training_gain_and_cost": true,
+  "cases": [
+    {
+      "identity": [
+        "corridor_q25__equal164__rep00",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/000_corridor_q25__equal164__rep00__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "abf524aff424b56531ff09a2deda5b667c9278b5cc77e1ccff362d710127a31d",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep00",
+        0.9,
+        1,
+        2,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/001_corridor_q25__equal164__rep00__L0.9__R1__P2__scenario_H/certificate.json",
+      "input_sha256": "7c7db1a98a6b66e728541d7ebafc7438673a8442738f127908455ef958a6a1c1",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep00",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/002_corridor_q25__equal164__rep00__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "28def90049d3c092f4850dedb9fed8d6bce518e677b0efa9018afb22991bc032",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep00",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/003_corridor_q25__equal164__rep00__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "4462b7fd2c38485ca1494c34f298c59954dc6b938aa605615070dd2daaac9b65",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep00",
+        0.9,
+        3,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/004_corridor_q25__equal164__rep00__L0.9__R3__P1__scenario_H/certificate.json",
+      "input_sha256": "4ebc9f6b97072791b97f890acb35144333947e73d23781285043b11615703afd",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep00",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/005_corridor_q25__equal164__rep00__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "1963db36bdf0cc2501074324d5c6e3dfab263e4f6909d12c029929b5910a5ec8",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep00",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/006_corridor_q25__equal164__rep00__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "b8b08485f4f4f2bdf6e136c40132d0576aae2bd802d098e2d93778ce268f92a3",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep01",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/007_corridor_q25__equal164__rep01__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "305e8958288ac5740773bf809b851b4139c7d96348caf669ef97271720882fe1",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep01",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q25__equal164__rep01.json",
+      "input_sha256": "79fbe4b4293d33d7ca1060505eabb2d966cd1b2d6f0346cd8aa8aca862dec324",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep01",
+        0.9,
+        1,
+        2,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/009_corridor_q25__equal164__rep01__L0.9__R1__P2__scenario_H/certificate.json",
+      "input_sha256": "f5459ce7ef079aec8e5e52d7b55a0d6b3f1ab03c34b4445009986dd4224bfae8",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep01",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/010_corridor_q25__equal164__rep01__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "4e73040f89db296503922c0a864c9a526f229f6c052266ca077724f04c7af0f8",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep01",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/011_corridor_q25__equal164__rep01__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "4cefdcf3fea05615b11d1666b4fe26fc4cfcb59bfcb237787da8398bc955da51",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep01",
+        0.9,
+        3,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/012_corridor_q25__equal164__rep01__L0.9__R3__P1__scenario_H/certificate.json",
+      "input_sha256": "870ca0be56585469b393cfb87ec42e6461af940ef042e389a96a8b9c3789a783",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep01",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/013_corridor_q25__equal164__rep01__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "28c742624d688f3f34bfa9b0dec0ba6306a7cea1a40bb624844c03c58750327a",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep01",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/014_corridor_q25__equal164__rep01__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "b9174c514713f2ef62c7667f76758c0c5c5554df9faeec12180c82230219edd2",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep02",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/015_corridor_q25__equal164__rep02__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "de69b92a17aaef6bf40e9fc7e16fcf83eb2ec7d86e5f0f8363770a313dc7ebc7",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep02",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q25__equal164__rep02.json",
+      "input_sha256": "ae7ba6fc39f1f151712bfa759cf1f0f890c15a5400b2a5c4dfd5379640a2b2e4",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep02",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/017_corridor_q25__equal164__rep02__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "b2291d362399c18ae93ef7e97f9ea4322dc2225be3e66014e6c9ed6bf0492f40",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep02",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/018_corridor_q25__equal164__rep02__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "eecec53b55ab8797d76de9573c007362e4f56c507ac123b3926bbcb21ce8de5d",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep02",
+        0.9,
+        3,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/019_corridor_q25__equal164__rep02__L0.9__R3__P1__scenario_H/certificate.json",
+      "input_sha256": "d58f00d841149e403501d33c7f8a7634e1e08ca6420caf01c384d7e612352b10",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep02",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/020_corridor_q25__equal164__rep02__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "b78cdc4458d1c43df684c8aa81520b7838213c9e675cbd84d58aa160eb4ef15a",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep02",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/021_corridor_q25__equal164__rep02__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "8d605a1afcbb1c9ef97330976d7f93bf4a9905d083314adfc5c2549af3fd0d31",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep03",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/022_corridor_q25__equal164__rep03__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "2de859230968fae2144b16897d7b0dd2e017d6a702f2a08e2e58ec722096aca3",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep03",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q25__equal164__rep03.json",
+      "input_sha256": "c58f906f87e710cfe3bcc1f6bca0549bafe46eedf5d2da6ea39ee9429d2dee1b",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep03",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/024_corridor_q25__equal164__rep03__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "750809892a4a1e9c1cb4f79f7d9f372e200106e6a346348343c424a158468f60",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep03",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/025_corridor_q25__equal164__rep03__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "7abe9b218375e522597f5c8ba48d5706b8ccaef758d52db32e7f663f32d66806",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep03",
+        0.9,
+        3,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/026_corridor_q25__equal164__rep03__L0.9__R3__P1__scenario_H/certificate.json",
+      "input_sha256": "66b614f938ca174ec24b01c95e3adf047534acd553d4cc1377817da40cb70b9a",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep03",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/027_corridor_q25__equal164__rep03__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "6a0f5e6f5fa84d3cf2c95a10e51935d94df140d6c43da715c2b09361b470da4f",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep03",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/028_corridor_q25__equal164__rep03__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "085f1e23b2311ab979f107b27baa97b388702102f703c466c45eb1e5d759fdeb",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep04",
+        0.0,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/029_corridor_q25__equal164__rep04__L0.0__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "3e637a57b31fa624f6bfbfbab8849405f3137c2410517978fc4fef0e46245531",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep04",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/030_corridor_q25__equal164__rep04__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "03f237bc293759902eafb316e9e0aad39ddc69bc379a6623829397b6ac1817ad",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep04",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q25__equal164__rep04.json",
+      "input_sha256": "e1e8a49f3bab954456b009e88c75a0ea711646dd8dddee5cb0f4c85dbd0c3f1e",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep04",
+        0.9,
+        1,
+        2,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/032_corridor_q25__equal164__rep04__L0.9__R1__P2__scenario_H/certificate.json",
+      "input_sha256": "cd4b758f08872b3c8a7757dc8cee3a815edd6c0e559fde2e79f6828f497700f1",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep04",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/033_corridor_q25__equal164__rep04__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "58b23a085f422a59ee9e3c4663f2832ae9cc4cc0f4c5c4c5035245c0a1953047",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep04",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/034_corridor_q25__equal164__rep04__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "025b6fae532c7fa4981dd4726f39699efa26777f8801741cf7c69ba8e20c5fc4",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep04",
+        0.9,
+        3,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/035_corridor_q25__equal164__rep04__L0.9__R3__P1__scenario_H/certificate.json",
+      "input_sha256": "b41c66294f6f0f0ba5c204319050ffda513a904d8578a2839a37291252c763ea",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep04",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/036_corridor_q25__equal164__rep04__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "36f25fe08d26aa1e02305ddc059d0f708be7e1d82bb1fc16116cdd0409a8df3b",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep04",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/037_corridor_q25__equal164__rep04__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "f17fc00493ab1e99f0089e19735b3e9026ad8a721c607ddf8201699736bb6ae0",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep05",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/038_corridor_q25__equal164__rep05__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "06d4ee9b7af97acafbbc8d694c7f56a002792985741ac07c1f93475683786513",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep05",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q25__equal164__rep05.json",
+      "input_sha256": "aa99df6030c09abfb3a6103072578d52f134288c1dafa3f4a36bdef1ee9e0eb0",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep05",
+        0.9,
+        1,
+        2,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/040_corridor_q25__equal164__rep05__L0.9__R1__P2__scenario_H/certificate.json",
+      "input_sha256": "c68a9a9542ed94277d0490664ee6088b0f8760760ed4a8ab9826abe0812b26e5",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep05",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/041_corridor_q25__equal164__rep05__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "9ed708cc9d73b46e05f0dd6c9beb0cdd8a6d928e74a3a352851a2c9724bc3a99",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep05",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/042_corridor_q25__equal164__rep05__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "beefed6580354807c2bcd646bf0688dc6d60965cc8e8ec1c3fe870c3a40db11c",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep05",
+        0.9,
+        3,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/043_corridor_q25__equal164__rep05__L0.9__R3__P1__scenario_H/certificate.json",
+      "input_sha256": "1d8cf32c87af8b7e299171c032465eb67b0d36d476f36fa80d68e80bf3f6723d",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep05",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/044_corridor_q25__equal164__rep05__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "e18410179af14e7c2b44a78ac61a0d87e444d085ae8d56a9804c70c3d43d4766",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep05",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/045_corridor_q25__equal164__rep05__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "b218af7b8cd04320fb861c1c4b77a0773f45ddc5cda24fa1597abe5137e21f50",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep06",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/046_corridor_q25__equal164__rep06__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "62259879caf930717e93214f6bfda0e8891c04b0b46f246e4a8648f6067c887a",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep06",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q25__equal164__rep06.json",
+      "input_sha256": "278da078e8329adf0092072d527c5b4fb1351073a262eb2ceabcdf13076c0dc0",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep06",
+        0.9,
+        1,
+        2,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/048_corridor_q25__equal164__rep06__L0.9__R1__P2__scenario_H/certificate.json",
+      "input_sha256": "2388c329a38f657ca64e3fdbddc8c0550bb00cc33b2116cd882a896f65a0b824",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep06",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/049_corridor_q25__equal164__rep06__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "2e6cf6ef2fdb7753a70089867e89645043f41835bb4a9bb136da3fc321f75090",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep06",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/050_corridor_q25__equal164__rep06__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "7b6ff42e453bb1f561b2616786501447a469b8dc4cc24f9ed6df3ea64601304a",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep06",
+        0.9,
+        3,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/051_corridor_q25__equal164__rep06__L0.9__R3__P1__scenario_H/certificate.json",
+      "input_sha256": "0bf1e09ab884df6aa95490c8408e1d97e19ad5ffbddfd141bafa3d7001e9e4c0",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep06",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/052_corridor_q25__equal164__rep06__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "ef2f69f5f00c6bebfbe718e0b35a82394829f6b15a687dfbf09286b007f171fa",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep06",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/053_corridor_q25__equal164__rep06__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "c63311fa8c6608c655558871a235773f56fcb6572e02c33fc793cd3cc943bd16",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep07",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/054_corridor_q25__equal164__rep07__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "9ed21bd34301971017b7e8f537183db12f0528a4831bc15375c2d82dabff1e5f",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep07",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q25__equal164__rep07.json",
+      "input_sha256": "2a5d5118ebd22ba852b85b3275976a1f91ee6abaa88cd6b4235fd6d9ad65685a",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep07",
+        0.9,
+        1,
+        2,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/056_corridor_q25__equal164__rep07__L0.9__R1__P2__scenario_H/certificate.json",
+      "input_sha256": "7eb0ce829e71317b324d9fb757b8543532d5c2554bec0076785fb9076a2a9450",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep07",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/057_corridor_q25__equal164__rep07__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "6b05681ce0b693ca0ac261af0a897e289e6daf48f20e481512b5ed052eb95765",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep07",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/058_corridor_q25__equal164__rep07__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "5de860bfa51a6f6fd0e46a731eef538185fb5672f90bf5d46c491eb99b1a09b6",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep07",
+        0.9,
+        3,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/059_corridor_q25__equal164__rep07__L0.9__R3__P1__scenario_H/certificate.json",
+      "input_sha256": "03581a34cf8eda743b8de0bfd02834d1c7448f3f02633cef400993822e8aff29",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep07",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/060_corridor_q25__equal164__rep07__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "3cf0c5b07c13dab6c20ddbd7723dd677982d353a15c185cb929533f338b0e5ec",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q25__equal164__rep07",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/061_corridor_q25__equal164__rep07__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "26d6e423d502ceed6ba14e9794a23209f612a582691e60a55dd4fc0a253701c0",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep00",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/062_corridor_q50__equal164__rep00__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "22702640e43e42de1244fcef1c681ac1dee023dd7795678fc41d126cb1295b46",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep00",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/063_corridor_q50__equal164__rep00__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "f673f671a5e40801515a89d3a5bc92971432f005e0f7f6197f1d0b11840ea1a3",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep00",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q50__equal164__rep00.json",
+      "input_sha256": "c166339ce3c88b3bb299604d06b101172208e48b3f31c291e75c85d077084bec",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep00",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/065_corridor_q50__equal164__rep00__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "24f18f4762dc9cb6a8a065249c9f6a39c71259ce9a87911901f77b629ec23d7d",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep00",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/066_corridor_q50__equal164__rep00__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "6902018d723a8a6ecb521ed2c7c2f1f3f35e9418bd782c88c60663b84d845e03",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep01",
+        0.5,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/067_corridor_q50__equal164__rep01__L0.5__R1__P1__scenario_M/certificate.json",
+      "input_sha256": "70b0ad742a60fd1404033c62444b7a3743374bdb934cb448fda9e14a733ba1c6",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep01",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/068_corridor_q50__equal164__rep01__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "d8810e4b0c0fec72ab53fdca5e7aee6c48ca2b041ea3ea0446d872dd45448069",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep01",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/069_corridor_q50__equal164__rep01__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "572cb8ee9dceaad8145f6990e2629f32fd38371cfb9684707165f3210f8cdc81",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep01",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q50__equal164__rep01.json",
+      "input_sha256": "16231771ecb3800c32696df708f8ca15946cfc86c2b3f4ae1a34187b887600cb",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep01",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/071_corridor_q50__equal164__rep01__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "0949beff2fc1e86f1e36e05c0755dfaf62226aaa2388a7e85dd07739a6610025",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep01",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/072_corridor_q50__equal164__rep01__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "e9127d1ec439b77c543ccf35b171368c7be3bdb7a666918b59021c320c0a8c6f",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep02",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/073_corridor_q50__equal164__rep02__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "89766f92a5b79cf13a53db7878b09c1dce8c207b1475925a2c206660bf61a776",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep02",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/074_corridor_q50__equal164__rep02__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "0ce3e3b5446869e1cc65280e89fe98b9841833678ab483a6d38ce64f3cd94016",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep02",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q50__equal164__rep02.json",
+      "input_sha256": "06882bcc015bdd2a654de7337176aa297924af64ddea43106622b65af5dcd44d",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep02",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/076_corridor_q50__equal164__rep02__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "ca57e7fb99746661858d8beae5d38e2334491f68135e29312876a39f86e66849",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep02",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/077_corridor_q50__equal164__rep02__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "17b35067d7d1e914cd1e226c6159de64b40dd4768cf9abb46982e53e1870c53f",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep03",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/078_corridor_q50__equal164__rep03__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "89e35c3a113c76b75f733db6deb2b44dd8aad7a0f412283f7e31cab737ff81d9",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep03",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/079_corridor_q50__equal164__rep03__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "45653dfd0d08fd3078b15311f70566162319fee67bdfe024e7d70f0ed6894b06",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep03",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q50__equal164__rep03.json",
+      "input_sha256": "cca444d505e16712cd8b907c5b42d20a18e4476a36bfd75228ded3a696f0f872",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep03",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/081_corridor_q50__equal164__rep03__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "8daac2e37fef2d8d0bd6909dc26ffe56383d625f69d8d548d645fe2406f06983",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep03",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/082_corridor_q50__equal164__rep03__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "63320f2e1321795e77e24e9e9b6ef60eadb7766e53dc7f6cbe3af81c7584bb97",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep04",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/083_corridor_q50__equal164__rep04__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "ff0e0c0e899041b54d9217ff940cc22008e4b6af20b5a0d11cd942dca1b11f4b",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep04",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/084_corridor_q50__equal164__rep04__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "788aa632427fba11cbcbe29f53a0669fce2819529e3dafb2206b299e3e2e2392",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep04",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q50__equal164__rep04.json",
+      "input_sha256": "f91221b0a2bc1d1b57c6482bbd2a7d3b5df80bf92ca8ac25ac5131dc6f1b5876",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep04",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/086_corridor_q50__equal164__rep04__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "5a6694164372ee711e4f3dbf751d00df353366bf833cbf69998f8e797568520f",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep04",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/087_corridor_q50__equal164__rep04__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "8bc8265fefe7d8d5eaba9e677fdd619cad413a2e29787c5e8c5fde9aa63dee8b",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep05",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/088_corridor_q50__equal164__rep05__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "c573849604b9bf1e4bed8d8a41ca55af3942c822d2b84f120730092cdf21b0b8",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep05",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/089_corridor_q50__equal164__rep05__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "433ef0e144986a14a55d7a5eb6ea698dedf2ba29cc9abc518571885fadcde7b8",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep05",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q50__equal164__rep05.json",
+      "input_sha256": "33e65d3536b3a7ee5c763e004f67039dcbe9c1d1f793007d7e1a07ff9519656b",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep05",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/091_corridor_q50__equal164__rep05__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "ab09a6d1512d7374126840281fe08ecdbaf8c3ab0033f1b2134ceaf87d72f81e",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep05",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/092_corridor_q50__equal164__rep05__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "f22e7e12cb5ba59fe29226963ff90df22fd556db4e4c247d95e7aa6f86e9d448",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep06",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/093_corridor_q50__equal164__rep06__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "0b944b56e7c486c195fe234079480a7d9726280c3b3769ca724974dbdbfcf343",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep06",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/094_corridor_q50__equal164__rep06__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "b7a8679b10eb0b771e4a4ded447fd682498a45b9fcd3392d7749ed698e8f59e2",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep06",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q50__equal164__rep06.json",
+      "input_sha256": "9e48eaf6d509516c534f4742ee59710148d76c814784133a8a60a9baf33f88b5",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep06",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/096_corridor_q50__equal164__rep06__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "6d57d193114577925b292808b439bf8f6b3d4b2154185c8aff369a8aecc737d3",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep06",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/097_corridor_q50__equal164__rep06__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "405491f29826fe697caf1f9a7f952fed91b1d718629c88f488453751afd69bb2",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep07",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/098_corridor_q50__equal164__rep07__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "b491fffc4b513dece76d7f46b931b879d9ffbbdc0e0a986884af2dff3d5f2688",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep07",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q50__equal164__rep07.json",
+      "input_sha256": "e71611c91ea7d33dc4fc987a9165efe657ca480895a099a64f25cd04785fc353",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep07",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/100_corridor_q50__equal164__rep07__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "d314815d93d68ecc0a111fd62800a2e77b19dd304afecee21b745e596b9c234a",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q50__equal164__rep07",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/101_corridor_q50__equal164__rep07__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "8049732d4e0553a69bbca2b336d9b63012f165f6e7d65e18f4932bc905490fb8",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep00",
+        0.0,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/102_corridor_q75__equal164__rep00__L0.0__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "6f59c0cc612af700deed777db6aee6537e43c2a23ee7fed785cd0fce1b3a4b04",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep00",
+        0.5,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/103_corridor_q75__equal164__rep00__L0.5__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "1d42705dadb93d8b80e83e4af0b9351f85272cfe93ac5b75ecdb27a1b3fbf835",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep00",
+        0.5,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/104_corridor_q75__equal164__rep00__L0.5__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "472b288e8ac52b5b7e1ca0df672c20a4711626047ae5fbd5ac1f60d2b21e0160",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep00",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/105_corridor_q75__equal164__rep00__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "0fe7727908cd23bc893114d789fc39cc229ab2dcf617e0d8cae76c1b9845f674",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep00",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/106_corridor_q75__equal164__rep00__L0.9__R1__P1__scenario_M/certificate.json",
+      "input_sha256": "8714daf2362043fa126ae6afb752117bc2e60b61afe5bbc9ccbd2ff4c977ad30",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep00",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/107_corridor_q75__equal164__rep00__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "86c8c02a778fa3f47734471dbf7193e4f4616476ad1a60b9cc033a60be23ac9a",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep00",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/108_corridor_q75__equal164__rep00__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "078fd393603cbe0fba2b96bd94e1d01da932e7003f12b7483d2197331a668d11",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep00",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/109_corridor_q75__equal164__rep00__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "7d9c82c620caac4d93ce34ca80700b762e8b2470deece4f1b43fb8f4be0f0e71",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep00",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/110_corridor_q75__equal164__rep00__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "7f579932031487dfe1433c5b55a43b59c2b7de680f6504dc8042542ed44128e3",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep01",
+        0.0,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/111_corridor_q75__equal164__rep01__L0.0__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "40f88f284222a53f3fe25f4f3c802f7e5492770d49d7bdc3af0d437e5425e35a",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep01",
+        0.5,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/112_corridor_q75__equal164__rep01__L0.5__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "125adcab9a9bc5957884b0d881859ef03fa04eab57e10b88c284a7e20694a5c6",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep01",
+        0.5,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/113_corridor_q75__equal164__rep01__L0.5__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "3c70370ef3a1984dfa1d7c1244a03a2d7dd1701749c0c6b4d2f889ad08642270",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep01",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/114_corridor_q75__equal164__rep01__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "b24b11323d58db5ba5e9c3c3114c94e3d9742e9b4d71a98958ef5573eb774b50",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep01",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q75__equal164__rep01.json",
+      "input_sha256": "e2ec76f8d082e59cfeed92d881af82eaea83c59bbef1472c705d085fd0951214",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep01",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/116_corridor_q75__equal164__rep01__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "aa879d4be213cef4b0bfbf9b879d82f4578810fc0d81b19f24dc5033ed3489bf",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep01",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/117_corridor_q75__equal164__rep01__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "b309cd63a000b3177afef48cc1d8371336b13a2ba1fd3145a57058cb7443e8f4",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep01",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/118_corridor_q75__equal164__rep01__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "b324b029ceddad0b565c19b8ea0e6a72ad9a5357742d02999547bff1c3cf8f4c",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep01",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/119_corridor_q75__equal164__rep01__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "20759bb38fa07df8d68dddd447756c7f81ab8abd02c5cf3700294974c5f49d56",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep02",
+        0.0,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/120_corridor_q75__equal164__rep02__L0.0__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "481a8f8b958717411a819e6999e057031af13cd137b8764e5e2c8260faa4f7b7",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep02",
+        0.5,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/121_corridor_q75__equal164__rep02__L0.5__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "33ef9d8e44895cf14d129e71ca26e349b24740743b0c831ac9574f717ac61051",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep02",
+        0.5,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/122_corridor_q75__equal164__rep02__L0.5__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "a8aa1d396555d320ec0607fcbf6c7df092cd6dfeb37b7954ae06283007671282",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep02",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/123_corridor_q75__equal164__rep02__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "cb1a5d449eefb3b793693705e9c1bc3b04bb47908b5eb75cddb58e161062a0f2",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep02",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q75__equal164__rep02.json",
+      "input_sha256": "61a145950c80b38b371b4d9c7f2e454831058db3b710d0f190cab1af96becd28",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep02",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/125_corridor_q75__equal164__rep02__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "5e0b36925cb4d1e79e719c6fb102087d2a4783c0c63febecf45fec23d97746c7",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep02",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/126_corridor_q75__equal164__rep02__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "5feea3dc7c1f669a7a2f0b59845255f8b2ddc93e7f3821328359d26a9c6d2ab2",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep02",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/127_corridor_q75__equal164__rep02__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "87b36741dbd890afce7d801dfdf7242185386f99149464e2b01cd2e5dfa2c120",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep02",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/128_corridor_q75__equal164__rep02__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "3836c08f0008223c7a7ad96381296f197e23cc316503e64bc2cbaf95ae2a50a9",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep03",
+        0.0,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/129_corridor_q75__equal164__rep03__L0.0__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "3ffc5bdf14b840e4ea33fae742133054f98aea6fe162b00263760b356d69120b",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep03",
+        0.5,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/130_corridor_q75__equal164__rep03__L0.5__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "54b3709e678eab4363e6308a9c748e4f1b0b4194981dd447e53b70499864d021",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep03",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/131_corridor_q75__equal164__rep03__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "7c899c0cf4ee5dd764c025cafcde276e94373e32a00afc731c0be65ab9ef5b85",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep03",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q75__equal164__rep03.json",
+      "input_sha256": "1cf389efc5c290167fe97f7b9434bf8e2de0d795e08e6689785e4aeadd778ccc",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep03",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/133_corridor_q75__equal164__rep03__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "1b45e3ff5c1b0e2b538ae828327e93bc7b124682e2a4d6b1b9a4ab21c1938597",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep03",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/134_corridor_q75__equal164__rep03__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "3207376b0ac04c12db5a6081385c3c0fa410b6b99197fe916164682dca33f976",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep03",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/135_corridor_q75__equal164__rep03__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "aa9c5f73ff6b0f92b078d95b36c9dc63e77941c63fff456a98a80b45b50eaa30",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep03",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/136_corridor_q75__equal164__rep03__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "2995eb5145ce6f24e5eccf54946feafd8c8dce458e952424a4fb53698f8caa8e",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep04",
+        0.0,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/137_corridor_q75__equal164__rep04__L0.0__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "8d88191312d40c0926058afed22bb1d541372ed99dbf9eeb87a56db87ab4013e",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep04",
+        0.5,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/138_corridor_q75__equal164__rep04__L0.5__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "14f67f01b33e95706e9df121133c286054217ec037dcc90206d2790f7cd9f81d",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep04",
+        0.5,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/139_corridor_q75__equal164__rep04__L0.5__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "4d2b7829aea113a005ac1de2be0f3214f6d162539292a6a58de5a9c9b2705f0c",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep04",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/140_corridor_q75__equal164__rep04__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "db0587c92d6b4babf7b93b9bd45e777ea2f7275bfcc2a7bac07ec38e91226ae9",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep04",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q75__equal164__rep04.json",
+      "input_sha256": "8db64c28d63839802f7c8b86367d530af230f1e7a15db05984d23da34779981a",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep04",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/142_corridor_q75__equal164__rep04__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "f46594d94e1930c6f6989fe3e1096320b4b2d6c5c30e3300484ec90c2c9c964c",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep04",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/143_corridor_q75__equal164__rep04__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "4aca6eca88d6975f9e7fc989a0c4c0fd4ba8dd18bee28f020b264b55378a6634",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep04",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/144_corridor_q75__equal164__rep04__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "83d83a5b4bc61bc9c97617d098f113ef906563a8f46d89d6afaa981c5d57369f",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep04",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/145_corridor_q75__equal164__rep04__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "bdb96034c33293e3ed39cb5e8dda502cb021ae1d083ed67fd8cbeab193c0f42c",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep05",
+        0.0,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/146_corridor_q75__equal164__rep05__L0.0__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "4776849ff255d58dff76535cc7606f42f75db5bb15737372aa8100351e388a2e",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep05",
+        0.5,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/147_corridor_q75__equal164__rep05__L0.5__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "80d7259727aed53caf4f498b46c684ba5a1467e10d59ff21a24676a7da9adf33",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep05",
+        0.5,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/148_corridor_q75__equal164__rep05__L0.5__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "b6114c2c163f8871aa06a61b80395f3c45373c1785126caa0233917903b4373c",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep05",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/149_corridor_q75__equal164__rep05__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "1a1abed232e9cfae1424a4828e72760a03659aaf0467fb6b3e0c981dcde7a39e",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep05",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q75__equal164__rep05.json",
+      "input_sha256": "512fae81b4ac34ff06db758d229e3da5e18857cbbc1d35da1ee173cf144a2ee3",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep05",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/151_corridor_q75__equal164__rep05__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "94fdf42a10cba49e53a57eab497059fd17cc7b099e9aeb58178959977a0e2030",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep05",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/152_corridor_q75__equal164__rep05__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "eca6509bc06f3d31c795fdcc7fa02473d3e36be7bd44218226710c696107ec50",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep05",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/153_corridor_q75__equal164__rep05__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "7839259d492f7d14249eff143986036eaa4c883a67ff6a03cb42d38d0d0fbeb1",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep05",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/154_corridor_q75__equal164__rep05__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "c25692a4027631e70c9029dde9aa68e750869dd7355fe7b3b2f32d95f3d654a3",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep06",
+        0.0,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/155_corridor_q75__equal164__rep06__L0.0__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "ae8e493215dfe7b6889c0f86984581f3b50364f53c8c2d04aeb8c2a9dbf15611",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep06",
+        0.5,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/156_corridor_q75__equal164__rep06__L0.5__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "86ac238d104129b46db04ec9d300a681925f699f41ec84088d2b905d973ee9c3",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep06",
+        0.5,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/157_corridor_q75__equal164__rep06__L0.5__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "a0fcc0ec9e2e670c1ea3cfac6ffade6d811f80ead7c9c5289ecc5922840042ee",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep06",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/158_corridor_q75__equal164__rep06__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "2d046e0d7b3f2a94d646ff5e1e2b70b254d65115e2373e81eb7ef252986930e8",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep06",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q75__equal164__rep06.json",
+      "input_sha256": "c30493df6324f560748d748dfd39fd8155fac1cab1bc2f003a112722ac5256aa",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep06",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/160_corridor_q75__equal164__rep06__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "30d4d37ea6f5d22b50e6e159243a0f4da9feff754c800c09bd8959c7334a5fb6",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep06",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/161_corridor_q75__equal164__rep06__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "773f62fcd66cb1dd9fe02c1ac6336d034dee4ef245f42d299a44615b0f6e8b73",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep06",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/162_corridor_q75__equal164__rep06__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "781055a2108dff71c4db816de3993c113a8f037465d90dfb4d9e434b2e496f66",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep06",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/163_corridor_q75__equal164__rep06__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "3d692d322e907d09d45c2182168b67779d3d0fe6a7ae2100d1464d3061cce443",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep07",
+        0.0,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/164_corridor_q75__equal164__rep07__L0.0__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "c519fefbe6af041e38322b5a3e1230cfe03fd0dd3394f54f2a9cb4d6865efc5c",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep07",
+        0.5,
+        1,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/165_corridor_q75__equal164__rep07__L0.5__R1__P2__scenario_M/certificate.json",
+      "input_sha256": "d1ac02231c3bfc20b48a58bdb0a6e01f8ebb05e1a0ec31b7f4f634be9c4748c8",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep07",
+        0.5,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/166_corridor_q75__equal164__rep07__L0.5__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "5ff1feb20307131321952ce06c34b6eb0323b138931edd11ab40e393c8bbf736",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep07",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/167_corridor_q75__equal164__rep07__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "d4d206414c0260c2f9deb13bf1078cf3cfc6d30b76d77db30a069ea8addb481f",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep07",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/corridor_q75__equal164__rep07.json",
+      "input_sha256": "6120f8b2bd1578d71e3f1af0be64255eafb909ad11e37baee3e0d5cb56a0b7fa",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep07",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/169_corridor_q75__equal164__rep07__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "bfe08327f34df1e69da7078d4fef72d4619e9a36af0bd0bf3b8466ea692d41b2",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep07",
+        0.9,
+        2,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/170_corridor_q75__equal164__rep07__L0.9__R2__P2__scenario_M/certificate.json",
+      "input_sha256": "954da9fb4a7bf01819aeec123f2551609d5488bbf38bd067e146393068b4e33a",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep07",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/171_corridor_q75__equal164__rep07__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "ae7a69c05f06e483cbfccb534d2f827b04ff9291ded623079cf3745eace12774",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "corridor_q75__equal164__rep07",
+        0.9,
+        3,
+        2,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/172_corridor_q75__equal164__rep07__L0.9__R3__P2__scenario_M/certificate.json",
+      "input_sha256": "cf8314bd3eb68ec7c47e07bebd214cc0f05cd65cd5a79b71f3a53a987b81909e",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep00",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/173_original101__equal164__rep00__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "1e80e8469d11d126f8b6a0180eff7e8ea73c390f3b339d7e452e474382a46b04",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep00",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/174_original101__equal164__rep00__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "45d017d1de9c5653604282e13e2c05c39814ffbd3f0a4cf944e050e70404cbfe",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep00",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/175_original101__equal164__rep00__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "e4305f72399ea6daf7869c86969e257c9c1c6167365f0a7678149b36759af3cb",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep00",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/176_original101__equal164__rep00__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "f2597efc7875745c10a6a87fa221d3d97586e26ae1abc1168f678913d6191f26",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep01",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/177_original101__equal164__rep01__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "e679b79f64db36020880c884b0d14c1b188163f6380d28231d1c386b8d24ca2b",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep01",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/178_original101__equal164__rep01__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "582864bec99b85ac2b69d5b10a9075583fbff107f9dd310b1d85362ca2aacd9e",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep01",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/179_original101__equal164__rep01__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "43b78c841e5244b29f660fe9d5b16f648c75fa22f3de8150d73dfe0f950cd316",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep01",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/180_original101__equal164__rep01__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "d376abdc47cd7465ecb2a8e6ba06c78c217b9549dbf2d0d11ef96276b7720b0e",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep02",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/181_original101__equal164__rep02__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "51f3333ae8f3396676a4c80092c75876ae65b3bfe598fa8c97c1a93484166b5a",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep02",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/182_original101__equal164__rep02__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "31b0218bf700299f74a4b06aeb84af87f9fe3ba153471a025c21e87208029c48",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep02",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/183_original101__equal164__rep02__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "d1ec45b85495cbb1cd6a4bf76b5b395ede51fa99cb20cd35e170756505024587",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep02",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/184_original101__equal164__rep02__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "12370d7d7232d375f3b91fd3dbf697563fa07a96c8d18db3162be3b264aee598",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep03",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/185_original101__equal164__rep03__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "0c171075500b32f8e4d58c940568a1b9febc5f89a60db2ed3ab1f11ba629aed1",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep03",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/186_original101__equal164__rep03__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "b28a54d949c5acb300f0a7a722b3c21330f99344c632d504db64b3c0e64e059b",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep03",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/187_original101__equal164__rep03__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "f370829cff338661ee910c5a52064d878e9045fed8442dc0348f722e2612849b",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep03",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/188_original101__equal164__rep03__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "74080d92c19c2b7ad793376a7fc65b71c6fac4830418699c74e963a156aab99e",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep04",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/189_original101__equal164__rep04__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "e23f81a9e87eb5ad13e8fe20cd560aaf62efcbe50642708b164a573430beca70",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep04",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/190_original101__equal164__rep04__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "290d2e8ca057dd280a30950771e33c2985fcba715953ec3bdf53fe909bba6a66",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep04",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/191_original101__equal164__rep04__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "86fcb2424b0dbf1981b7d96e903e47db70f488bec8bfa718afd94cbcf3f648e4",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep04",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/192_original101__equal164__rep04__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "67a4e7382c39a685a99705f798ccacb2a3da391f5cb969c7f42c8f458cc3acbf",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep05",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/193_original101__equal164__rep05__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "9ac43a22d3e63b9a18b357156a9fe9f29d3f05ce98ac754911d6361290bf2803",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep05",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/194_original101__equal164__rep05__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "0664e920bdc18767fa2abf620b396718c028ce70f5b635ea5dfddba0e8281d92",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep05",
+        0.9,
+        1,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_allvalid_certificates_20261128T074053420504Z/original101__equal164__rep05.json",
+      "input_sha256": "4a0c5d8c950855cc94a998addb0263a157bd05b3ce24b7ed819b8991c0a29115",
+      "source": "VERIFIED_20261128_ALLVALID"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep05",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/196_original101__equal164__rep05__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "83200660b992335cce209ca2460860fe8d20d9415cd2aa60d8775d6ad7293470",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep05",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/197_original101__equal164__rep05__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "64e4d5ecdfb2a580f5e57d71ecd56d0d2757baf4fc10d8697876ac872a2f4b89",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep06",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/198_original101__equal164__rep06__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "cd257f79c697648565404036fdfb31651dc577d34991d20413545b88d91fd005",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep06",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/199_original101__equal164__rep06__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "baebca7eea61fa26b189fb6d9ba148e4d596487a43edca2693137dd7e35629d6",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep06",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/200_original101__equal164__rep06__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "b27f6591345a670a1a20a1a0ca554d251c50d7233d45a726411adeaa03fed377",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep06",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/201_original101__equal164__rep06__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "6409f884fa8a70077bb6eb0b45e8504da73b71273571e61f0d4f6b4f31642f76",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep07",
+        0.5,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "AVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/202_original101__equal164__rep07__L0.5__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "fe2aef274c31c9ece7076993015bca035436c82e49b9189c58e69bded6e30e8b",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep07",
+        0.9,
+        1,
+        1,
+        "scenario_H",
+        0.25
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/203_original101__equal164__rep07__L0.9__R1__P1__scenario_H/certificate.json",
+      "input_sha256": "790802228156c3dd594477c1f522c4fdc98e28b380908d84db90ab3811806927",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep07",
+        0.9,
+        2,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/204_original101__equal164__rep07__L0.9__R2__P1__scenario_M/certificate.json",
+      "input_sha256": "600a8905ee02b512200c8ee02a5e50342f9c8ad24ae250af7a4b3defa79aa6e1",
+      "source": "NEW"
+    },
+    {
+      "identity": [
+        "original101__equal164__rep07",
+        0.9,
+        3,
+        1,
+        "scenario_M",
+        0.15
+      ],
+      "classification": "UNAVOIDABLE_ALL_VALID_EDGES",
+      "certificate_path": "results/audits/stage21y/stage21z_full206_v1_20261128T080134521227Z/205_original101__equal164__rep07__L0.9__R3__P1__scenario_M/certificate.json",
+      "input_sha256": "3c08e696a00eff6c0980d3b9356c5bc44f03d9cd4b6535f3350d626f516dbd9d",
+      "source": "NEW"
+    }
+  ],
+  "counts": {
+    "UNAVOIDABLE_ALL_VALID_EDGES": 152,
+    "AVOIDABLE_ALL_VALID_EDGES": 54
+  }
+}

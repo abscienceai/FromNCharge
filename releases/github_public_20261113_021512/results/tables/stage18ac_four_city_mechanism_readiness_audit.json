@@ -1,0 +1,177 @@
+{
+  "berlin_severity_csv": "results/tables/stage18ac_berlin_interaction_by_severity.csv",
+  "berlin_severity_sha256": "03f4089ee960aa231041a19645d34afe16b12bd9379598f59128fcc266702ae9",
+  "berlin_sign_counts": {
+    "negative": 0,
+    "positive": 14,
+    "zero": 4
+  },
+  "limits": {
+    "berlin_repeated_road_site_masks_not_independent_samples": true,
+    "london_repeated_masks_not_independent_samples": true,
+    "no_city_outcomes_pooled": true,
+    "only_existing_source_tables_read": true,
+    "prior_outputs_modified": false,
+    "prism_manuscript_modified": false,
+    "sf_seattle_numerical_sensitivity_not_claimed_this_stage": true
+  },
+  "london_sign_counts": {
+    "negative": 22,
+    "positive": 732,
+    "zero": 302
+  },
+  "london_strata_csv": "results/tables/stage18ac_london_refit_mechanism_strata.csv",
+  "london_strata_sha256": "793b2876fcd35d171a6223f9c6f62f542df4f3169241a2fca0be6d867bd6bf30",
+  "source_18ab_audit_sha256": "f47cfa18b6e28157c01edc262639f4cbfba231c729dc9180a66f5d4e0f85f4b0",
+  "stage": "0.18AC",
+  "status": "FOUR_CITY_MECHANISM_SCHEMA_AND_LONDON_BERLIN_STRATA_AUDITED",
+  "verified_source_csvs": {
+    "berlin_interactions": {
+      "columns": [
+        "road_loss_bp",
+        "road_rep",
+        "site_loss_percent",
+        "site_rep",
+        "road_only_loss",
+        "site_only_loss",
+        "joint_loss",
+        "excess_vs_additive_nodes"
+      ],
+      "path": "results/tables/stage18z_berlin_interaction_18_pairs.csv",
+      "rows": 18,
+      "sha256": "70a5990f65d8562add4120c2a1e89324d6da3a229d2e1baf3f1f86c0ba38013a"
+    },
+    "london_scenarios": {
+      "columns": [
+        "mask_id",
+        "road_variant",
+        "site_loss_fraction",
+        "site_replicate",
+        "site_seed",
+        "ports_per_site",
+        "vehicle_profile",
+        "starting_soc",
+        "measured_source",
+        "reserve_policy",
+        "holdout_pairs",
+        "unreachable_pairs",
+        "old_nocharge_feasible",
+        "new_nocharge_feasible",
+        "old_charging_feasible",
+        "frozen_charging_feasible",
+        "refitted_charging_feasible",
+        "frozen_vs_old_pp",
+        "refit_vs_old_pp",
+        "refit_vs_frozen_pp",
+        "holdout_used_for_fit",
+        "observed_outage"
+      ],
+      "path": "results/tables/stage16d_london_equal164_charge_mission_scenarios.csv",
+      "rows": 1056,
+      "sha256": "8a7cd6251136804a24a269933d555d5a43265b54ce8c4e6c1c99b1ae3fdb57c0"
+    },
+    "seattle_energy_splits": {
+      "columns": [
+        "road_mask_id",
+        "site_mask_id",
+        "profile",
+        "initial_soc_fraction",
+        "scene_dwell_min",
+        "temporal_split",
+        "events",
+        "dc_topology_opportunities",
+        "reserve_safe_dc_arrivals",
+        "return_leg_reachable_with_capacity",
+        "dc_stops_requiring_charge",
+        "dc_stops_not_requiring_charge",
+        "direct_nocharge_reserve_safe",
+        "one_15min_session_p10_completion",
+        "one_15min_session_p50_completion",
+        "one_15min_session_p90_completion",
+        "direct_or_one_15min_p50_completion",
+        "mean_completion_count_across_447_session_medians",
+        "needed_battery_kwh_median_given_charge_required",
+        "accepted_measured_epfl_sessions",
+        "eta_battery_from_meter_ac_assumed",
+        "charger_live_compatibility_observed",
+        "real_emergency_ev_mission_observed"
+      ],
+      "path": "results/tables/stage18r_seattle_measured_window_completion_summary.csv",
+      "rows": 8568,
+      "sha256": "00e2b015ba74295e13a5231951ca579fec606499795fcf79c8575a1079614d42"
+    },
+    "seattle_focal": {
+      "columns": [
+        "road_mask_id",
+        "dc_site_mask_id",
+        "profile",
+        "starting_soc_fraction",
+        "scene_dwell_minutes",
+        "fixed_incident_count",
+        "dc_topology_opportunity",
+        "reserve_safe_arrival",
+        "direct_nocharge_safe",
+        "via_dc_nocharge_safe",
+        "positive_charge_required_for_dc_return",
+        "dc_p10_completion",
+        "dc_p50_completion",
+        "dc_p90_completion",
+        "direct_or_dc_p50_completion",
+        "incremental_p50_over_direct",
+        "positive_charging_essential_incremental_p50",
+        "no_charge_detour_incremental",
+        "median_positive_battery_charge_required_kwh",
+        "assumed_ac_to_battery_efficiency",
+        "postcharge_success_observed"
+      ],
+      "path": "results/tables/stage18s_seattle_charge_essential_focus_summary.csv",
+      "rows": 70,
+      "sha256": "ac3297975005ecdb26fb1bc732c908c6a8be113c1699d1f2dd8631449920e516"
+    },
+    "sf_events": {
+      "columns": [
+        "joint_case_id",
+        "road_mask_id",
+        "site_mask_id",
+        "road_loss_fraction",
+        "site_loss_fraction",
+        "incident_number",
+        "origin_station_number",
+        "outage_class",
+        "selected_dc_source_id",
+        "battery_at_charger_kwh",
+        "minimum_battery_charge_needed_kwh",
+        "epfl_reference_windows_meeting_requirement",
+        "actual_dispatch_origin_observed",
+        "site_availability_observed",
+        "observed_ev_mission_completion"
+      ],
+      "path": "results/tables/stage17t_sf_joint_road_site_event_outcomes.csv",
+      "rows": 12019,
+      "sha256": "1dee2df827ff6b9d0d585800c1d3f67fa6f2d5ddb82dbd2f9f374849583dad2f"
+    },
+    "sf_joint_cases": {
+      "columns": [
+        "joint_case_id",
+        "road_mask_id",
+        "site_mask_id",
+        "road_loss_fraction",
+        "site_loss_fraction",
+        "road_seed",
+        "site_seed",
+        "physical_segments_removed",
+        "directed_arcs_removed",
+        "source_sites_removed",
+        "reserve_safe",
+        "physical_only_reserve_breached",
+        "no_physical_dc_route",
+        "no_outbound_route",
+        "reserve_safe_epfl_reference_match",
+        "observed_mission_success"
+      ],
+      "path": "results/tables/stage17t_sf_joint_road_site_scenarios.csv",
+      "rows": 119,
+      "sha256": "882975f2b0cfaf1dd4a06720441ee85605ae7d8058adfd8ec9183a4e7063c9d4"
+    }
+  }
+}

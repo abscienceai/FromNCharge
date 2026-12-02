@@ -1,0 +1,66 @@
+[LIVE] Road nodes verified: 1443008
+[LIVE] Road edges loaded: 600000
+[LIVE] Road edges loaded: 1200000
+[LIVE] Road edges loaded: 1800000
+[LIVE] Road edges loaded: 2400000
+[LIVE] Directed graph and reverse ready: 2754488
+[LIVE] Roundtrip 1/40 | station: 1 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 2/40 | station: 2 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 3/40 | station: 3 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 4/40 | station: 4 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 5/40 | station: 5 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 6/40 | station: 6 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 7/40 | station: 7 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 8/40 | station: 8 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 9/40 | station: 9 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 10/40 | station: 10 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 11/40 | station: 11 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 12/40 | station: 12 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 13/40 | station: 13 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 14/40 | station: 14 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 15/40 | station: 15 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 16/40 | station: 16 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 17/40 | station: 17 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 18/40 | station: 18 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 19/40 | station: 19 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 20/40 | station: 20 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 21/40 | station: 21 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 22/40 | station: 22 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 23/40 | station: 23 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 24/40 | station: 24 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 25/40 | station: 26 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 26/40 | station: 28 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 27/40 | station: 29 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 28/40 | station: 31 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 29/40 | station: 32 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 30/40 | station: 34 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 31/40 | station: 35 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 32/40 | station: 36 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 33/40 | station: 38 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 34/40 | station: 39 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 35/40 | station: 40 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 36/40 | station: 41 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 37/40 | station: 42 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 38/40 | station: 43 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 39/40 | station: 44 | outbound: 172476 | complete return: 172476
+[LIVE] Roundtrip 40/40 | station: 51 | outbound: 172476 | complete return: 172476
+
+========== FROMNCHARGE 0.17M ==========
+STATUS: SF_SAME_STATION_DIRECTED_ROUNDTRIP_GEOMETRY_VERIFIED
+ELIGIBLE_INCIDENTS: 172835
+STATUS_COUNTS: {'SAME_STATION_ROUNDTRIP_FOUND': 172472, 'NO_OUTBOUND_ROUTE': 342, 'SNAP_GT_250M': 21}
+SPLIT_STATUS_COUNTS: {'train': {'SAME_STATION_ROUNDTRIP_FOUND': 128509, 'NO_OUTBOUND_ROUTE': 275, 'SNAP_GT_250M': 16}, 'holdout': {'SAME_STATION_ROUNDTRIP_FOUND': 43963, 'NO_OUTBOUND_ROUTE': 67, 'SNAP_GT_250M': 5}}
+ROUNDTRIP_ROUTABLE_INCIDENTS: 172472
+OUTBOUND_MINIMUM_STATION_HAS_RETURN_ROUTE: 172472
+DIFFERENT_STATION_MIN_ROUNDTRIP_VS_MIN_OUTBOUND: 12684
+MINIMUM_ROUNDTRIP_MEDIAN_M: 1654.896
+MINIMUM_ROUNDTRIP_P90_M: 2769.047
+MINIMUM_ROUNDTRIP_OUTBOUND_MEDIAN_M: 820.29
+MINIMUM_ROUNDTRIP_RETURN_MEDIAN_M: 832.763
+MAX_17L_SHORTEST_OUTBOUND_DIFFERENCE_M: 0.000499954
+RESULT_SHA256: 61e7b99075f9174e3a0b5ee1ecef91fc008683a4ec14c1f635ed1011ad4bf6b0
+AUDIT_SHA256: b651c372673abb11c9ebd4be53f64cad6297f66c3df3e83817d4de54cd1b8a50
+ACTUAL_2025_UNIT_DEPARTURES_VERIFIED: NO
+REAL_EV_MISSION_SUCCESS_VERIFIED: NO
+RAW_SOURCES_MODIFIED: NO
+PRISM_MODIFIED: NO
